@@ -1,0 +1,519 @@
+﻿database,tag,title,doi,year,id
+EuropePMCMeta,lookup,Location-Scale Models in Demography: A Useful Re-parameterization of Mortality Models.,10.1007/s10680-018-9497-x,2019,MED:31656456
+EuropePMCMeta,lookup,"Brain aging and garbage cleaning : Modelling the role of sleep, glymphatic system, and microglia senescence in the propagation of inflammaging.",10.1007/s00281-020-00816-x,2020,MED:33034735
+EuropePMCMeta,lookup,How the effects of aging and stresses of life are integrated in mortality rates: insights for genetic studies of human health and longevity.,10.1007/s10522-015-9594-8,2016,MED:26280653
+EuropePMCMeta,lookup,What is lifespan regulation and why does it exist?,10.1007/s10522-011-9338-3,2011,MED:21512719
+EuropePMCMeta,lookup,Modulation of aging profiles in isogenic populations of Caenorhabditis elegans by bacteria causing different extrinsic mortality rates.,10.1007/s10522-009-9228-0,2010,MED:19444640
+EuropePMCMeta,lookup,Rising amyotrophic lateral sclerosis mortality in France 1968-1990: increased life expectancy and inter-disease competition as an explanation.,10.1007/bf00900964,1994,MED:7931447
+EuropePMCMeta,lookup,Determination of Biological Age: Geriatric Assessment vs Biological Biomarkers.,10.1007/s11912-021-01097-9,2021,MED:34269912
+EuropePMCMeta,lookup,The Methuselah Effect: The Pernicious Impact of Unreported Deaths on Old-Age Mortality Estimates.,10.1007/s13524-017-0623-x,2017,MED:29094262
+EuropePMCMeta,lookup,"HEALTHIER, WEALTHIER, AND WISER: A DEMONSTRATION OF COMPOSITIONAL CHANGES IN AGING COHORTS DUE TO SELECTIVE MORTALITY.",10.1007/s11113-013-9273-x,2013,MED:25075152
+EuropePMCMeta,lookup,"Longitudinal Gompertzian analysis of cervical cancer mortality in the US, 1962-1987: a method of quantitatively demonstrating changing environmental influences upon deterministic mortality dynamics.",10.1016/0047-6374(92)90058-l,1992,MED:1602842
+EuropePMCMeta,lookup,"Mortality among the elderly in the U.S., 1956-1987: demonstration of the upper boundary to Gompertzian mortality.",10.1016/0047-6374(92)90055-i,1992,MED:1569788
+EuropePMCMeta,lookup,Aging and mortality: manifestations of natural 'non-selection'.,10.1016/0047-6374(92)90049-j,1992,MED:1569784
+EuropePMCMeta,lookup,"Longitudinal Gompertzian analysis of primary malignant brain tumor mortality in the U.S., 1962-1987: rising mortality in the elderly is the natural consequence of competitive deterministic dynamics.",10.1016/0047-6374(91)90036-y,1991,MED:1753807
+EuropePMCMeta,lookup,"The dynamics of aging and mortality in the United States, 1900-1988.",10.1016/0047-6374(92)90072-l,1992,MED:1340515
+EuropePMCMeta,lookup,"Longitudinal Gompertzian analysis of pancreatic cancer mortality in the U.S., 1962-1987: distinguishing between competitive and environmental influences upon evolving mortality patterns.",10.1016/0047-6374(91)90017-t,1991,MED:1824124
+EuropePMCMeta,lookup,"Longitudinal Gompertzian analysis of prostate cancer mortality in the U.S., 1962-1987: a method of demonstrating relative environmental, genetic and competitive influences upon mortality.",10.1016/0047-6374(91)90037-z,1991,MED:1753808
+EuropePMCMeta,lookup,"Longitudinal Gompertzian analysis of breast cancer mortality in the U.S., 1962-1987: demonstration of a disorder displaying complex deterministic mortality dynamics.",10.1016/0047-6374(91)90125-j,1991,MED:1745070
+EuropePMCMeta,lookup,"Longitudinal Gompertzian analysis of stomach cancer mortality in the U.S., 1962-1987: a thermodynamic analogy of its declining mortality.",10.1016/0047-6374(91)90133-k,1991,MED:1921513
+EuropePMCMeta,lookup,"Longitudinal Gompertzian analysis of lung cancer mortality in the U.S., 1968-1986. Rising lung cancer mortality is the natural consequence of competitive deterministic mortality dynamics.",10.1016/0047-6374(91)90075-b,1991,MED:1890888
+EuropePMCMeta,lookup,A new analysis of United Nations mortality statistics.,10.1016/0047-6374(91)90022-r,1991,MED:2002698
+EuropePMCMeta,lookup,"Longitudinal Gompertzian analysis of ischemic heart disease mortality in the U.S., 1962-1986: a method of demonstrating the deterministic dynamics describing its decline.",10.1016/0047-6374(91)90020-z,1991,MED:2002696
+EuropePMCMeta,lookup,"Longitudinal Gompertzian analysis of Parkinson's disease mortality in the U.S., 1955-1986: the dramatic increase in overall mortality since 1980 is the natural consequence of deterministic mortality dynamics.",10.1016/0047-6374(90)90150-e,1990,MED:2232914
+EuropePMCMeta,lookup,"Longitudinal Gompertzian analysis of stroke mortality in the U.S., 1951-1986: declining stroke mortality is the natural consequence of competitive deterministic mortality dynamics.",10.1016/0047-6374(90)90151-5,1990,MED:2232915
+EuropePMCMeta,lookup,Longevity hormesis. A review.,10.1016/0047-6374(90)90158-c,1990,MED:2405215
+EuropePMCMeta,lookup,On the thermodynamical and biological interpretation of the Gompertzian mortality rate distribution.,10.1016/0047-6374(88)90047-4,1988,MED:3285105
+EuropePMCMeta,lookup,A formal mortality analysis for populations of unicellular organisms (Saccharomyces cerevisiae).,10.1016/0047-6374(87)90092-3,1987,MED:3306185
+EuropePMCMeta,lookup,"Randomness, redundancy and repair: roles and relevance to biological aging.",10.1016/0047-6374(80)90103-7,1980,MED:7206810
+EuropePMCMeta,lookup,The death rate of lysogenic bacteria after ultraviolet induction follows Gompertz's law.,10.1016/0047-6374(73)90011-0,1973,MED:4199830
+EuropePMCMeta,lookup,Water use and mortality risk of four tropical canopy trees with different leaf phenology during the 2016 El Niño drought,10.1016/j.agrformet.2024.110035,2024,AGR:IND608391940
+EuropePMCMeta,lookup,"Longitudinal Gompertzian analysis of mortality from pancreatic cancer in Japan, 1955-1993.",10.1016/0047-6374(96)01760-5,1996,MED:8898311
+EuropePMCMeta,lookup,"Longitudinal Gompertzian and Weibull analyses of adult mortality in Spain (Europe), 1900-1992.",10.1016/0047-6374(96)01751-4,1996,MED:8844647
+EuropePMCMeta,lookup,Mortality dynamics of density in the Mediterranean fruit fly.,10.1016/0531-5565(95)00013-5,1995,MED:8867529
+EuropePMCMeta,lookup,"Longitudinal Gompertzian analysis of Parkinson's disease mortality in Japan, 1950-1993.",10.1016/0047-6374(95)01661-9,1995,MED:8789252
+EuropePMCMeta,lookup,"Longitudinal gompertzian analysis of mortality from stomach cancer in Japan, 1950-1993.",10.1016/0047-6374(95)01669-4,1995,MED:8786660
+EuropePMCMeta,lookup,A mortality kinetics approach to characterizing the fractionated exposure-mortality response relationship of radon progeny.,10.1016/0047-6374(95)01606-z,1995,MED:8569287
+EuropePMCMeta,lookup,How long can humans live? Lower bound for biological limit of human longevity calculated from Danish twin data using correlated frailty model.,10.1016/0047-6374(94)01567-6,1995,MED:7564568
+EuropePMCMeta,lookup,How square is the survival curve of a given species?,10.1016/0531-5565(94)00042-2,1995,MED:7758536
+EuropePMCMeta,lookup,Increasing multiple myeloma mortality among the elderly: a manifestation of aging and differential survival.,10.1016/0047-6374(94)01505-g,1995,MED:7739269
+EuropePMCMeta,lookup,Defining the impact of prevention and improved management upon stroke mortality.,10.1016/0895-4356(94)90197-x,1994,MED:7730897
+EuropePMCMeta,lookup,"Aging, genomic entropy and carcinogenesis: implications derived from longitudinal age-specific colon cancer mortality rate dynamics.",10.1016/0047-6374(93)90098-c,1993,MED:8196422
+EuropePMCMeta,lookup,Reinterpreting mortality statistics: some uses of Gompertzian analysis in epidemiological research.,10.1016/0895-4356(93)90174-y,1993,MED:8263579
+EuropePMCMeta,lookup,The Gompertz function: distinguishing mathematical from biological limitations.,10.1016/0047-6374(93)90069-4,1993,MED:8377528
+EuropePMCMeta,lookup,Cross-sectional Gompertzian analysis: the development of a Gompertz mortality ratio (GMR) and its applicability.,10.1016/0047-6374(93)90146-i,1993,MED:8350654
+EuropePMCMeta,lookup,"The dynamics of aging and mortality in the People's Republic of China, 1957-1990.",10.1016/0047-6374(93)90002-9,1993,MED:8326746
+EuropePMCMeta,lookup,"Longitudinal Gompertzian analysis of non-Hodgkin's lymphoma mortality in the US, 1979-1988: demonstration of the environmental basis for rising overall mortality.",10.1016/0047-6374(93)90112-5,1993,MED:8469034
+EuropePMCMeta,lookup,A comparison of methods for estimating mortality parameters from survival data.,10.1016/0047-6374(93)90014-i,1993,MED:8469019
+EuropePMCMeta,lookup,Static and dynamic models of interdisease competition: past and projected mortality from amyotrophic lateral sclerosis and multiple sclerosis.,10.1016/0047-6374(93)90010-o,1993,MED:8469015
+EuropePMCMeta,lookup,"Rising cancer mortality in the United States, 1962-1987: evidence against environmental causation.",10.1016/0273-2300(92)90023-3,1992,MED:1410658
+EuropePMCMeta,lookup,"Longitudinal Gompertzian analysis of emphysema mortality in the US, 1962-1987: the differing basis for evolving mortality patterns in men and women.",10.1016/0047-6374(92)90104-l,1992,MED:1630154
+EuropePMCMeta,lookup,Genomic insights into marine environment adaptation and conservation of the threatened olive ridley turtle (<i>Lepidochelys olivacea</i>).,10.1016/j.isci.2025.111776,2025,MED:39925424
+EuropePMCMeta,lookup,"Daily temperature fluctuations intensify the toxicokinetics and toxicodynamics of phenanthrene in Enchytraeus albidus (Oligochaeta), increasing overall toxicity risk.",10.1016/j.jhazmat.2025.139828,2025,MED:40946463
+EuropePMCMeta,lookup,The age-dependent regulation of pancreatic islet landscape is fueled by a HNF1a-immune signaling loop.,10.1016/j.mad.2024.111951,2024,MED:38825059
+EuropePMCMeta,lookup,"What do we mean by ""aging""? Questions and perspectives revealed by studies in Drosophila.",10.1016/j.mad.2023.111839,2023,MED:37354919
+EuropePMCMeta,lookup,Plasticity of cold and heat stress tolerance induced by hardening and acclimation in the melon thrips.,10.1016/j.jinsphys.2024.104619,2024,MED:38301801
+EuropePMCMeta,lookup,Autonomic nervous system and postural control regulation during orthostatic test as putative markers of physical resilience among community-dwelling older adults.,10.1016/j.exger.2023.112292,2023,MED:37738781
+EuropePMCMeta,lookup,"Thermal tolerance of western corn rootworm: Critical thermal limits, knock-down resistance, and chill coma recovery.",10.1016/j.jtherbio.2022.103338,2022,MED:36195381
+EuropePMCMeta,lookup,Thermal tolerance of two Diptera that pollinate thermogenic plants.,10.1016/j.jtherbio.2022.103339,2022,MED:36195396
+EuropePMCMeta,lookup,How perceived predation risk shapes patterns of aging in water fleas.,10.1016/j.exger.2015.05.008,2015,MED:25985923
+EuropePMCMeta,lookup,Excess male mortality and age-specific mortality trajectories under different mortality conditions: a lesson from the heat wave of summer 2003.,10.1016/j.mad.2012.04.004,2012,MED:22564660
+EuropePMCMeta,lookup,Basic principle of the lifespan in the nematode C. elegans.,10.1016/j.mad.2007.07.003,2007,MED:17707465
+EuropePMCMeta,lookup,Lifesaving explains mortality decline with time.,10.1016/j.mbs.2005.04.004,2005,MED:15963535
+EuropePMCMeta,lookup,Social vulnerability and aging of elderly people in the United States.,10.1016/j.ssmph.2021.100924,2021,MED:34604495
+EuropePMCMeta,lookup,The evolution of demographic methods.,10.1016/j.ssresearch.2022.102768,2022,MED:36058610
+EuropePMCMeta,lookup,Coral composition and bottom-wave metrics improve understanding of the patchiness of cyclone damage on reefs.,10.1016/j.scitotenv.2021.150178,2022,MED:34798733
+EuropePMCMeta,lookup,Coral reef habitat mapping: A combination of object-based image analysis and ecological modelling,10.1016/j.rse.2018.02.005,2018,AGR:IND605906745
+EuropePMCMeta,lookup,China's oldest-old-prospects for good health in late life.,10.1016/s0140-6736(17)30699-2,2017,MED:28285815
+EuropePMCMeta,lookup,Advice to an aging scientist.,10.1016/s0047-6374(02)00021-0,2002,MED:12044932
+EuropePMCMeta,lookup,Use of mathematical models of survivorship in the study of biomarkers of aging: the role of heterogeneity.,10.1016/s0047-6374(01)00271-8,2001,MED:11470133
+EuropePMCMeta,lookup,Mathematical modeling of the aging processes and the mechanisms of mortality: paramount role of heterogeneity.,10.1016/s0531-5565(01)00092-4,2001,MED:11602204
+EuropePMCMeta,lookup,A new biodemographic model to explain the trajectory of mortality.,10.1016/s0531-5565(00)00249-7,2001,MED:11295522
+EuropePMCMeta,lookup,A system approach modelling of the three-stage non-linear kinetics in biological ageing.,10.1016/s0047-6374(00)00233-5,2001,MED:11311316
+EuropePMCMeta,lookup,How the United Nations mortality tables hang together.,10.1016/s0047-6374(99)00108-6,2000,MED:10708261
+EuropePMCMeta,lookup,"[Gompertzian analysis of mortality due to lung cancer in Spain, 1968-1995].",10.1016/s0213-9111(99)71367-1,1999,MED:10490664
+EuropePMCMeta,lookup,Mortality from congenital anomalies.,10.1016/s0047-6374(98)00103-1,1998,MED:9862238
+EuropePMCMeta,lookup,On the viability of a physiological system. Regulation of potassium by aldosterone.,10.1016/s0764-4469(99)80020-1,1998,MED:9835017
+EuropePMCMeta,lookup,"Aging, increasing genomic entropy, and neurodegenerative disease.",10.1016/s0733-8619(05)70093-1,1998,MED:9666049
+EuropePMCMeta,lookup,"[Gompertzian analysis of ischemic cardiopathy mortality in Spain, 1951-1992].",10.1016/s0300-8932(98)74775-x,1998,MED:9666698
+EuropePMCMeta,lookup,Nonrandom sequence of slope-intercept estimates in longitudinal gompertzian analysis suggests biological relevance.,10.1016/s0047-6374(97)00141-3,1998,MED:9578115
+EuropePMCMeta,lookup,The size of the subpopulation susceptible to malignant neoplasm of the brain.,10.1016/s0047-6374(97)00180-2,1998,MED:9593324
+EuropePMCMeta,lookup,Multiphasic models of survival: analysis of mortality rate change regions and the issue of finite species lifespan.,10.1016/s0531-5565(96)00100-3,1997,MED:9193895
+EuropePMCMeta,lookup,Vulnerability of amphibians to global warming.,10.1038/s41586-025-08665-0,2025,MED:40044855
+EuropePMCMeta,lookup,Female reproductive aging in seven primate species: Patterns and consequences.,10.1073/pnas.2117669119,2022,MED:35533284
+EuropePMCMeta,lookup,3D assessment of a coral reef at Lalo Atoll reveals varying responses of habitat metrics following a catastrophic hurricane.,10.1038/s41598-021-91509-4,2021,MED:34103641
+EuropePMCMeta,lookup,Aging in the USA: similarities and disparities across time and space.,10.1038/s41598-020-71269-3,2020,MED:32868867
+EuropePMCMeta,lookup,Anticipating critical transitions in epithelial-hybrid-mesenchymal cell-fate determination.,10.1073/pnas.1913773116,2019,MED:31843939
+EuropePMCMeta,lookup,NetworkDynamics.jl-Composing and simulating complex networks in Julia.,10.1063/5.0051387,2021,MED:34241293
+EuropePMCMeta,lookup,Erratum: Sample-based approach can outperform the classical dynamical analysis - experimental confirmation of the basin stability method.,10.1038/s41598-017-12315-5,2017,MED:28993679
+EuropePMCMeta,lookup,"Coral recovery in the central Maldives archipelago since the last major mass-bleaching, in 1998.",10.1038/srep34720,2016,MED:27694823
+EuropePMCMeta,lookup,Uncovering variation in the patterns of aging.,10.1073/pnas.1606110113,2016,MED:27226301
+EuropePMCMeta,lookup,"The Coral Trait Database, a curated database of trait information for coral species from the global oceans.",10.1038/sdata.2016.17,2016,MED:27023900
+EuropePMCMeta,lookup,New Insights to Compare and Choose TKTD Models for Survival Based on an Interlaboratory Study for Lymnaea stagnalis Exposed to Cd.,10.1021/acs.est.7b05464,2018,MED:29298052
+EuropePMCMeta,lookup,Robust Fit of Toxicokinetic-Toxicodynamic Models Using Prior Knowledge Contained in the Design of Survival Toxicity Tests.,10.1021/acs.est.6b05326,2017,MED:28271889
+EuropePMCMeta,lookup,Heating stress patterns in Caenorhabditis elegans longevity and survivorship.,10.1023/a:1010091315368,2001,MED:11708615
+EuropePMCMeta,lookup,Biphasic Gompertzian malignant melanoma mortality rate dynamics: a manifestation of population genetic heterogeneity.,10.1080/03014469500004172,1995,MED:8815778
+EuropePMCMeta,lookup,CONDITIONS OF WORK AND MAN'S HEALTH: TOMORROW'S PROBLEMS.,10.1080/00039896.1965.10664223,1965,MED:14334037
+EuropePMCMeta,lookup,"Temporal dynamics of polar bear (&lt;i&gt;Ursus maritimus&lt;/i&gt;) pregnancy rates in western Hudson Bay: influence of mass, age and timing of first breeding.",10.1093/conphys/coaf058,2025,MED:40761534
+EuropePMCMeta,lookup,Primary and secondary growth of Pinus halepensis are more sensitive to inter-annual drought variability than to 14 years of rainfall exclusion in a Mediterranean forest.,10.1093/aob/mcaf036,2025,MED:40056430
+EuropePMCMeta,lookup,"Determinants of mobility in community-dwelling older adults: a network analysis before, during, and two years after the onset of the COVID-19 pandemic.",10.1093/gerona/glaf162,2025,MED:40694354
+EuropePMCMeta,lookup,The Power of a Complex Systems Perspective to Elucidate Aging.,10.1093/gerona/glae210,2024,MED:39352172
+EuropePMCMeta,lookup,Metrics of Physiological Network Topology Are Novel Biomarkers to Capture Functional Disability and Health.,10.1093/gerona/glae268,2024,MED:39500737
+EuropePMCMeta,lookup,Demographic trade-offs and functional shifts in a hurricane-impacted tropical forest.,10.1093/aob/mcad004,2023,MED:36702550
+EuropePMCMeta,lookup,Disturbance-Induced Changes in Population Size Structure Promote Coral Biodiversity.,10.1086/726738,2023,MED:37963122
+EuropePMCMeta,lookup,Feature Selection Algorithms Enhance the Accuracy of Frailty Indexes as Measures of Biological Age.,10.1093/gerona/glab018,2021,MED:33471059
+EuropePMCMeta,lookup,By the narrowest of margins: nano-scale modification of pit membranes and the fate of plants during drought. A commentary on: 'Intervessel pit membrane thickness best explains variation in embolism resistance amongst stems of Arabidopsis thaliana accessions'.,10.1093/aob/mcab047,2021,MED:34230960
+EuropePMCMeta,lookup,Vulnerability to xylem cavitation of Hakea species (Proteaceae) from a range of biomes and life histories predicted by climatic niche.,10.1093/aob/mcab020,2021,MED:33606015
+EuropePMCMeta,lookup,The role of illness acuity on the association between frailty and mortality in emergency department patients referred to internal medicine.,10.1093/ageing/afaa089,2020,MED:32392289
+EuropePMCMeta,lookup,No Evidence for Constitutive Innate Immune Senescence in a Longitudinal Study of a Wild Bird.,10.1086/717937,2022,MED:34870562
+EuropePMCMeta,lookup,A simulation study of the role of cohort forces in mortality patterns.,10.1080/19485565.2019.1568673,2018,MED:31852335
+EuropePMCMeta,lookup,Changes in the Lethality of Frailty Over 30 Years: Evidence From Two Cohorts of 70-Year-Olds in Gothenburg Sweden.,10.1093/gerona/glw160,2017,MED:27522060
+EuropePMCMeta,lookup,Disentangling Pre- and Postnatal Maternal Age Effects on Offspring Performance in an Insect with Elaborate Maternal Care.,10.1086/699654,2018,MED:30332586
+EuropePMCMeta,lookup,Screening for grades of frailty using electronic health records: where do we go from here?,10.1093/ageing/afw057,2016,MED:27121682
+EuropePMCMeta,lookup,Paradoxical physiological transitions from aging to late life in Drosophila.,10.1089/rej.2011.1201,2012,MED:22233126
+EuropePMCMeta,lookup,The U-shaped response of initial mortality in Caenorhabditis elegans to mild heat shock: does it explain recent trends in human mortality?,10.1093/gerona/63.7.660,2008,MED:18693219
+EuropePMCMeta,lookup,Individual aging and mortality rate: how are they related?,10.1080/19485565.2002.9989059,2002,MED:14652918
+EuropePMCMeta,lookup,Stem xylem dysfunction causes acute panicle dehydration of rice under flooded conditions in dry winds.,10.1093/plphys/kiaf597,2025,MED:41250858
+EuropePMCMeta,lookup,Increasing air-filled vessels has little influence on vulnerability to drought-induced embolism in two species with long maximum xylem vessel length but low vessel connectivity.,10.1093/treephys/tpaf041,2025,MED:40188479
+EuropePMCMeta,lookup,Exploring the connection between autophagy and heat-stress tolerance in <i>Drosophila melanogaster</i>.,10.1098/rspb.2023.1305,2023,MED:37700658
+EuropePMCMeta,lookup,Stomatal closure as a driver of minimum leaf conductance declines at high temperature and vapor pressure deficit in Quercus.,10.1093/plphys/kiae551,2024,MED:39418086
+EuropePMCMeta,lookup,Rapamycin supplementation of <i>Drosophila melanogaster</i> larvae results in less viable adults with smaller cells.,10.1098/rsos.230080,2023,MED:37351490
+EuropePMCMeta,lookup,Linking critical thermal maximum to mortality from thermal stress in a cold-water frog.,10.1098/rsbl.2023.0106,2023,MED:37311548
+EuropePMCMeta,lookup,A biphasic model of lifespan in nematode <i>Caenorhabditis elegans</i> worm.,10.1098/rsos.220991,2023,MED:36756060
+EuropePMCMeta,lookup,Linkages between stem vulnerability curves and tree demography and their implications for plant physiological modeling.,10.1093/treephys/tpae078,2024,MED:38959856
+EuropePMCMeta,lookup,Dynamic modeling of stem water content during the dormant period in walnut trees.,10.1093/treephys/tpad128,2024,MED:37847599
+EuropePMCMeta,lookup,"Use of near-infrared spectroscopy to estimate physical, anatomical and hydraulic properties of Eucalyptus wood.",10.1093/treephys/tpac132,2023,MED:36383394
+EuropePMCMeta,lookup,The relative area of vessels in xylem correlates with stem embolism resistance within and between genera.,10.1093/treephys/tpac110,2023,MED:36070431
+EuropePMCMeta,lookup,Modelling the linkage between coral assemblage structure and pattern of environmental forcing.,10.1098/rsos.200565,2020,MED:33204448
+EuropePMCMeta,lookup,"Aging clocks, entropy, and the limits of age-reversal",10.1101/2022.02.06.479300,2022,PPR:PPR452434
+EuropePMCMeta,lookup,A Proposal for Finite But Unbounded Human Lifetimes,10.1101/2022.01.07.474862,2022,PPR:PPR440604
+EuropePMCMeta,lookup,Accuracy of the pneumatic method for estimating xylem vulnerability to embolism in temperate diffuse-porous tree species,10.1101/2021.02.15.431295,2021,PPR:PPR283536
+EuropePMCMeta,lookup,"Relative water content consistently predicts drought mortality risk in seedling populations with different morphology, physiology, and times to death",10.1101/2020.12.08.416917,2020,PPR:PPR251058
+EuropePMCMeta,lookup,Drought tolerance of  <i>Hakea</i>  species (Proteaceae) from a range of biomes and life-histories predicted by climatic niche,10.1101/2020.09.01.276931,2020,PPR:PPR208312
+EuropePMCMeta,lookup,Plasticity of the xylem vulnerability to embolism in poplar relies on quantitative pit properties rather than on pit structure,10.1101/2020.05.14.096222,2020,PPR:PPR162877
+EuropePMCMeta,lookup,Disturbance-induced changes in size-structure promote coral biodiversity,10.1101/2020.05.21.094797,2020,PPR:PPR165935
+EuropePMCMeta,lookup,Identification of a blood test-based biomarker of aging through deep learning of aging trajectories in large phenotypic datasets of mice,10.1101/2020.01.23.917286,2020,PPR:PPR110186
+EuropePMCMeta,lookup,Superposition of survival curves as a tool for epistasis analysis of longevity interventions,10.1101/147173,2017,PPR:PPR28140
+EuropePMCMeta,lookup,Computational Analysis of Lifespan Experiment Reproducibility,10.1101/107417,2017,PPR:PPR26550
+EuropePMCMeta,lookup,How life history can sway the fixation probability of mutants,10.1101/050914,2016,PPR:PPR30732
+EuropePMCMeta,lookup,Unitary mortality law and species-specific age.,10.1098/rspb.1996.0211,1996,MED:8952088
+EuropePMCMeta,lookup,Tracking morphological development in stony corals,10.1101/2025.11.20.689442,2025,PPR:PPR1122718
+EuropePMCMeta,lookup,"Slow Gompertzian aging in long-lived  <i>C. elegans</i>  results from expansion of decrepitude, not decelerated aging",10.1101/2025.04.13.648378,2025,PPR:PPR1008530
+EuropePMCMeta,lookup,Widespread sex-biased gene expression reflects female-biased longevity in a species with environmental sex determination,10.1101/2025.11.26.690843,2025,PPR:PPR1128209
+EuropePMCMeta,lookup,Elevated developmental temperatures below the lethal limit reduce  <i>Aedes aegypti</i>  fertility,10.1101/2024.10.10.617713,2024,PPR:PPR923779
+EuropePMCMeta,lookup,Nature vs nurture? Light availability drives phenotypic plasticity within a reef coral species,10.1101/2025.09.30.679437,2025,PPR:PPR1094212
+EuropePMCMeta,lookup,"Morphological and heat-tolerance traits are associated with progression and impact of, but not vulnerability to, tree decline",10.1101/2025.09.25.677476,2025,PPR:PPR1091068
+EuropePMCMeta,lookup,"Maximum water stress is decoupled from climate, traits and growth in a xeric oak",10.1101/2025.08.22.666972,2025,PPR:PPR1072176
+EuropePMCMeta,lookup,Single-cell-based evidence for GLS1 inhibitor as a bona fide senolytic agent in vivo,10.1101/2025.07.22.666220,2025,PPR:PPR1053762
+EuropePMCMeta,lookup,Aerobic scope is sustained through a heatwave in juvenile Atlantic salmon,10.1101/2025.07.03.662906,2025,PPR:PPR1046995
+EuropePMCMeta,lookup,Order matters: Autocorrelation of temperature dictates extinction risk in populations with nonlinear thermal performance,10.1101/2024.12.19.629491,2024,PPR:PPR959355
+EuropePMCMeta,lookup,Multi-year drought strengthens positive and negative functional diversity effects on tree growth response,10.1101/2024.11.21.622593,2024,PPR:PPR944039
+EuropePMCMeta,lookup,Negative resilience trends to more frequent extreme droughts in Mediterranean oak species,10.1101/2024.11.19.624310,2024,PPR:PPR944126
+EuropePMCMeta,lookup,Comparison of morphological and physiological response to drought stress among temperate forest understory forbs and graminoids,10.1101/2024.10.01.615773,2024,PPR:PPR918405
+EuropePMCMeta,lookup,"Using fibre-optic sensing for non-invasive, continuous dendrometry of mature tree trunks",10.1101/2024.05.10.593544,2024,PPR:PPR851734
+EuropePMCMeta,lookup,Evolutionary Approaches in Aging Research.,10.1101/cshperspect.a041195,2022,MED:36041879
+EuropePMCMeta,lookup,"Exploring thermal tolerance across time and space in a tropical bivalve,  <i>Pinctada margaritifera</i>",10.1101/2024.04.02.587172,2024,PPR:PPR833782
+EuropePMCMeta,lookup,Transcriptional drift in aging cells: A global de-controller,10.1101/2023.11.21.568122,2023,PPR:PPR763247
+EuropePMCMeta,lookup,Intercellular competitive growth dynamics with microenvironmental feedback.,10.1103/physreve.108.054105,2023,MED:38115538
+EuropePMCMeta,lookup,Enhanced cellular longevity arising from environmental fluctuations,10.1101/2023.07.05.547867,2023,PPR:PPR687828
+EuropePMCMeta,lookup,Major axes of variation in tree demography across global forests,10.1101/2023.01.11.523538,2023,PPR:PPR596009
+EuropePMCMeta,lookup,Microhabitat and ontogenetic variation of thermal tolerance in complex ectotherm life cycles,10.1101/2022.12.14.520433,2022,PPR:PPR585820
+EuropePMCMeta,lookup,Dieback of stringybark eucalypt forests in the Mount Lofty Ranges,10.1101/2022.11.03.515134,2022,PPR:PPR567699
+EuropePMCMeta,lookup,Unraveling the relationship between cancer and life history traits in vertebrates,10.1101/2022.07.12.499088,2022,PPR:PPR519508
+EuropePMCMeta,lookup,Larger but younger fish when growth outpaces mortality in heated ecosystem,10.1101/2022.04.13.488128,2022,PPR:PPR481540
+EuropePMCMeta,lookup,Physiological trait networks enhance understanding of crop growth and water use in contrasting environments,10.1101/2022.03.11.482897,2022,PPR:PPR468411
+EuropePMCMeta,lookup,Heterogeneity in heat shock response dynamics caused by translation fidelity decline and proteostasis collapse,10.1101/822072,2019,PPR:PPR100192
+EuropePMCMeta,lookup,Recommendations to address uncertainties in environmental risk assessment using toxicokinetics-toxicodynamics models,10.1101/356469,2018,PPR:PPR8212
+EuropePMCMeta,lookup,Evaluating the diversity of maternal age effects upon neonatal survival across animal species,10.1101/373340,2018,PPR:PPR45484
+EuropePMCMeta,lookup,Interdependence Theory of Tissue Failure: Bulk and Boundary Effects,10.1101/232595,2017,PPR:PPR15592
+EuropePMCMeta,lookup,"When Do Tumours Develop? Neoplastic Processes Across Different Timescales: Age, Season and Round the Circadian Clock.",10.1111/eva.70024,2024,MED:39444444
+EuropePMCMeta,lookup,The Effect of Temperature Variability on Biological Responses of Ectothermic Animals-A Meta-Analysis.,10.1111/ele.14511,2024,MED:39354891
+EuropePMCMeta,lookup,Declining tree growth resilience mediates subsequent forest mortality in the US Mountain West.,10.1111/gcb.16826,2023,MED:37344959
+EuropePMCMeta,lookup,Re-estimation of juvenile Isurus oxyrinchus growth in the Mexican Pacific through a multimodel inference approach and verification of growth band periodicity.,10.1111/jfb.15381,2023,MED:36928930
+EuropePMCMeta,lookup,The diversity of population responses to environmental change.,10.1111/ele.13195,2019,MED:30536594
+EuropePMCMeta,lookup,"Interannual variability of distribution, abundance and population dynamics of the smooth hammerhead Sphyrna zygaena (Linnaeus, 1758) in the central-southeast Pacific Ocean.",10.1111/jfb.14360,2020,MED:32347538
+EuropePMCMeta,lookup,Climate and plant trait strategies determine tree carbon allocation to leaves and mediate future forest productivity.,10.1111/gcb.14680,2019,MED:31070834
+EuropePMCMeta,lookup,State transitions: a major mortality risk for seasonal species.,10.1111/ele.12785,2017,MED:28635125
+EuropePMCMeta,lookup,Individual heterogeneity determines sex differences in mortality in a monogamous bird with reversed sexual dimorphism.,10.1111/1365-2656.12677,2017,MED:28393353
+EuropePMCMeta,lookup,Hierarchical spatial patterns in Caribbean reef benthic assemblages,10.1111/jbi.12509,2015,AGR:IND603408888
+EuropePMCMeta,lookup,Eco‐evolutionary dynamics in plants: interactive processes at overlapping time‐scales and their implications,10.1111/1365-2745.12432,2015,AGR:IND603407555
+EuropePMCMeta,lookup,Robustness as a non-localizable relational phenomenon.,10.1111/brv.12067,2014,MED:25165799
+EuropePMCMeta,lookup,Assessment of individual risk of death using self-report data: an artificial neural network compared with a frailty index.,10.1111/j.1532-5415.2004.52319.x,2004,MED:15209659
+EuropePMCMeta,lookup,Axolotls retain fertility throughout lifespan.,10.1186/s12915-026-02545-3,2026,MED:41689039
+EuropePMCMeta,lookup,Temporally disjunct herbaceous species differ in leaf embolism resistance.,10.1111/nph.70335,2025,MED:40598862
+EuropePMCMeta,lookup,Age-associated changes in the lymphoid tissues of Boa constrictor.,10.1186/s12979-025-00519-7,2025,MED:40537772
+EuropePMCMeta,lookup,Weak link or strong foundation? Vulnerability of fine root networks and stems to xylem embolism.,10.1111/nph.20115,2024,MED:39267263
+EuropePMCMeta,lookup,Bark water uptake through lenticels increases stem hydration and contributes to stem swelling.,10.1111/pce.14733,2024,MED:37811590
+EuropePMCMeta,lookup,Physiological Mechanisms of Acute Upper Thermal Tolerance in Fish.,10.1152/physiol.00027.2022,2023,MED:36787401
+EuropePMCMeta,lookup,"Frailty, nutrition-related parameters, and mortality across the adult age spectrum.",10.1186/s12916-018-1176-6,2018,MED:30360759
+EuropePMCMeta,lookup,Mortality by education level at late-adult ages in Turin: a survival analysis using frailty models with period and cohort approaches.,10.1136/bmjopen-2013-002841,2013,MED:23824314
+EuropePMCMeta,lookup,"Temporal Scaling of Age-Dependent Mortality: Dynamics of Aging in Caenorhabditis elegans Is Easy to Speed Up or Slow Down, but Its Overall Trajectory Is Stable.",10.1134/s0006297916080125,2016,MED:27677559
+EuropePMCMeta,lookup,Contribution of Quantitative Methods of Estimating Mortality Dynamics to Explaining Mechanisms of Aging.,10.1134/s0006297915120020,2015,MED:26638679
+EuropePMCMeta,lookup,Phenoptosis as genetically determined aging influenced by signals from the environment.,10.1134/s0006297913090058,2013,MED:24228921
+EuropePMCMeta,lookup,Identification of a multistate continuous-time nonhomogeneous Markov chain model for patients with decreased renal function.,10.1177/0272989x12466731,2013,MED:23275452
+EuropePMCMeta,lookup,"[Effect of antioxidant beta-(4-hydroxy-3,5-ditertbutylphenyl) propionic acid (phenosan) on the development of malignant neoplasms].",10.1134/s1062359007050111,2007,MED:18038626
+EuropePMCMeta,lookup,Inadequate intensity of various components of total environmental signals can lead to natural aging.,10.1196/annals.1354.007,2006,MED:16803969
+EuropePMCMeta,lookup,"Long-term effects of a severe tropical cyclone on coral reef habitat and fish assemblages at the Whitsunday Islands, central Great Barrier Reef.",10.1371/journal.pone.0329995,2026,MED:41739781
+EuropePMCMeta,lookup,Initial coral assemblage drives benthic community response to different disturbance type events.,10.1371/journal.pone.0317515,2025,MED:40440585
+EuropePMCMeta,lookup,Population structure of yellowtail snapper using age-based life history and otolith shape in southern Gulf of México.,10.1371/journal.pone.0320012,2025,MED:40238898
+EuropePMCMeta,lookup,Using a penalized likelihood to detect mortality deceleration.,10.1371/journal.pone.0294428,2023,MED:37972099
+EuropePMCMeta,lookup,Physiological aging in India: The role of the epidemiological transition.,10.1371/journal.pone.0287259,2023,MED:37467173
+EuropePMCMeta,lookup,Life history optimisation drives latitudinal gradients and responses to global change in marine fishes.,10.1371/journal.pbio.3002114,2023,MED:37228036
+EuropePMCMeta,lookup,"Testing evolutionary adaptation potential under climate change in invertebrates (mostly Drosophila): findings, limitations and directions.",10.1242/jeb.245749,2023,MED:37475600
+EuropePMCMeta,lookup,Parrotfish corallivory on stress-tolerant corals in the Anthropocene.,10.1371/journal.pone.0250725,2021,MED:34499664
+EuropePMCMeta,lookup,Mortality as a Function of Survival.,10.1215/00703370-10429097,2023,MED:36705545
+EuropePMCMeta,lookup,A Unified Model of Cohort Mortality.,10.1215/00703370-10286336,2022,MED:36326026
+EuropePMCMeta,lookup,"Proceedings of the Canadian Frailty Network Workshop: Identifying Biomarkers of Frailty to Support Frailty Risk Assessment, Diagnosis and Prognosis. Toronto, January 15, 2018.",10.14283/jfa.2019.12,2019,MED:31237310
+EuropePMCMeta,lookup,"Population structure of the hydrocoral Millepora platyphylla in habitats experiencing different flow regimes in Moorea, French Polynesia.",10.1371/journal.pone.0173513,2017,MED:28273119
+EuropePMCMeta,lookup,Birth mass is the key to understanding the negative correlation between lifespan and body size in dogs.,10.18632/aging.101081,2016,MED:27956710
+EuropePMCMeta,lookup,An Applied Framework for Incorporating Multiple Sources of Uncertainty in Fisheries Stock Assessments.,10.1371/journal.pone.0154922,2016,MED:27163586
+EuropePMCMeta,lookup,Impacts and recovery from severe tropical cyclone Yasi on the Great Barrier Reef.,10.1371/journal.pone.0121272,2015,MED:25874718
+EuropePMCMeta,lookup,Decelerating mortality rates in older ages and its prospects through Lee-Carter approach.,10.1371/journal.pone.0050941,2012,MED:23236414
+EuropePMCMeta,lookup,Life-history plasticity and sustainable exploitation: a theory of growth compensation applied to walleye management.,10.1890/12-2020.1,2014,MED:24640533
+EuropePMCMeta,lookup,Cellular senescence as a source of chronic microinflammation that promotes the aging process.,10.2183/pjab.101.014,2025,MED:40222899
+EuropePMCMeta,lookup,Morphological evidence of immunosenescence in Boa constrictor?,10.21203/rs.3.rs-6171887/v1,2025,PPR:PPR988762
+EuropePMCMeta,lookup,Changes in Frailty Predict Changes in Cognition in Older Men: The Honolulu-Asia Aging Study.,10.3233/jad-151172,2016,MED:27314525
+EuropePMCMeta,lookup,Memory in Leopard Geckos (&lt;i&gt;Eublepharis macularius&lt;/i&gt;) in a Morris Water Maze Task.,10.3390/ani15142014,2025,MED:40723477
+EuropePMCMeta,lookup,Resting Body Temperature and Long-Term Survival in Older Adults at a Mental Health Center: Cross-Sectional and Longitudinal Data.,10.3390/jcm14030713,2025,MED:39941385
+EuropePMCMeta,lookup,Different hydraulic and photosynthetic responses to summer drought between newly sprouted and established Moso bamboo culms.,10.3389/fpls.2023.1252862,2023,MED:37900750
+EuropePMCMeta,lookup,The Relevance of Time in Biological Scaling.,10.3390/biology12081084,2023,MED:37626969
+EuropePMCMeta,lookup,Life expectancy tables for dogs and cats derived from clinical data.,10.3389/fvets.2023.1082102,2023,MED:36896289
+EuropePMCMeta,lookup,Responses to Drought Stress in Poplar: What Do We Know and What Can We Learn?,10.3390/life13020533,2023,MED:36836891
+EuropePMCMeta,lookup,Why Does Child Mortality Decrease With Age? Modeling the Age-Associated Decrease in Mortality Rate Using WHO Metadata From 25 Countries.,10.3389/fped.2021.657298,2021,MED:34458207
+EuropePMCMeta,lookup,"Healthy, Active Aging for People and Dogs.",10.3389/fvets.2021.655191,2021,MED:34164450
+EuropePMCMeta,lookup,One Century of Forest Monitoring Data in Switzerland Reveals Species- and Site-Specific Trends of Climate-Induced Tree Mortality.,10.3389/fpls.2019.00307,2019,MED:30967884
+EuropePMCMeta,lookup,Early-Warning Signals of Individual Tree Mortality Based on Annual Radial Growth.,10.3389/fpls.2018.01964,2018,MED:30713543
+EuropePMCMeta,lookup,Modeling the Age-Associated Decrease in Mortality Rate for Congenital Anomalies of the Central Nervous System Using WHO Metadata From Nine European Countries.,10.3389/fneur.2018.00585,2018,MED:30087651
+EuropePMCMeta,lookup,Why do lifespan variability trends for the young and old diverge? A perturbation analysis.,10.4054/demres.2014.30.48,2014,MED:25685053
+EuropePMCMeta,lookup,Differential effects of nutrients and consumer pressure on sympatric cryptic coral species (Pocillopora spp.).,10.1002/ecy.70079,2025,MED:40329653
+EuropePMCMeta,lookup,Warming increases survival and asexual fitness in a facultatively sexual freshwater cnidarian with winter diapause.,10.1002/ece3.9981,2023,MED:37056695
+EuropePMCMeta,lookup,Resource availability modulates the effect of body size on reproductive development.,10.1002/ece3.9722,2023,MED:36620418
+EuropePMCMeta,lookup,Measuring complexity for hierarchical models using effective degrees of freedom.,10.1002/ecy.4327,2024,MED:38859712
+EuropePMCMeta,lookup,"Seychelles warblers with silver spoons: Juvenile body mass is a lifelong predictor of annual survival, but not annual reproduction or senescence.",10.1002/ece3.9049,2022,MED:35813920
+EuropePMCMeta,lookup,"Traits, landmarks and outlines: Three congruent sides of a tale on coral reef fish morphology.",10.1002/ece3.8787,2022,MED:35475185
+EuropePMCMeta,lookup,Stony coral populations are more sensitive to changes in vital rates in disturbed environments.,10.1002/eap.2234,2021,MED:33064870
+EuropePMCMeta,lookup,Seeking Resistance in Coral Reef Ecosystems: The Interplay of Biophysical Factors and Bleaching Resistance under a Changing Climate: The Interplay of a Reef's Biophysical Factors Can Mitigate the Coral Bleaching Response.,10.1002/bies.201800226,2019,MED:31215669
+EuropePMCMeta,lookup,Refining mortality estimates in shark demographic analyses: a Bayesian inverse matrix approach.,10.1002/eap.1687,2018,MED:29345743
+EuropePMCMeta,lookup,Environmental drivers of coral reef carbonate production and bioerosion: a multi-scale analysis.,10.1002/ecy.1946,2017,MED:28707327
+EuropePMCMeta,lookup,Influence of dietary specialization and resource availability on geographical variation in abundance of butterflyfish.,10.1002/ece3.253,2012,MED:22957144
+EuropePMCMeta,lookup,Spatial organization and connectivity of wood rays in Pinus massoniana xylem based on high-resolution μCT-assisted network analysis.,10.1007/s00425-023-04185-1,2023,MED:37358610
+EuropePMCMeta,lookup,Environmental conditions and herbivore biomass determine coral reef benthic community composition: implications for quantitative baselines.,10.1007/s00338-018-01737-w,2018,MED:30930680
+EuropePMCMeta,lookup,Coupled beta diversity patterns among coral reef benthic taxa.,10.1007/s00442-020-04826-2,2021,MED:33394129
+EuropePMCMeta,lookup,Physiological underpinnings in life-history trade-offs in man's most popular selection experiment: the dog.,10.1007/s00360-016-1002-4,2016,MED:27222254
+EuropePMCMeta,lookup,How size and genetic diversity shape lifespan across breeds of purebred dogs.,10.1007/s11357-022-00653-w,2023,MED:36066765
+EuropePMCMeta,lookup,Post-settlement demographics of reef building corals suggest prolonged recruitment bottlenecks.,10.1007/s00442-022-05196-7,2022,MED:35661251
+EuropePMCMeta,lookup,Poly(A) RNA sequencing reveals age-related differences in the prefrontal cortex of dogs.,10.1007/s11357-022-00533-3,2022,MED:35288843
+EuropePMCMeta,lookup,Canine Cognitive Dysfunction (CCD) scores correlate with amyloid beta 42 levels in dog brain tissue.,10.1007/s11357-021-00422-1,2021,MED:34417706
+EuropePMCMeta,lookup,"Breed-related expression patterns of Ki67, γH2AX, and p21 during ageing in the canine liver.",10.1007/s11259-020-09784-x,2021,MED:33301127
+EuropePMCMeta,lookup,Age influences domestic dog cognitive performance independent of average breed lifespan.,10.1007/s10071-020-01385-0,2020,MED:32356029
+EuropePMCMeta,lookup,"Body size, inbreeding, and lifespan in domestic dogs.",10.1007/s10592-019-01240-x,2020,MED:32607099
+EuropePMCMeta,lookup,Cellular energetics and mitochondrial uncoupling in canine aging.,10.1007/s11357-019-00062-6,2019,MED:30937823
+EuropePMCMeta,lookup,Optimum lionfish yield: a non-traditional management concept for invasive lionfish (Pterois spp.) fisheries,10.1007/s10530-020-02398-z,2021,AGR:IND607286446
+EuropePMCMeta,lookup,Adaptive spatial working memory assessments for aging pet dogs.,10.1007/s10071-020-01447-3,2021,MED:33185769
+EuropePMCMeta,lookup,Evaluation of management procedures for a length-frequency data-limited fishery.,10.1007/s11356-019-04521-7,2019,MED:30963434
+EuropePMCMeta,lookup,Peripheral leukocyte populations and oxidative stress biomarkers in aged dogs showing impaired cognitive abilities.,10.1007/s11357-015-9778-9,2015,MED:25905581
+EuropePMCMeta,lookup,The somatotropic axis may not modulate ageing and longevity in humans.,10.1007/s10522-015-9632-6,2016,MED:26712318
+EuropePMCMeta,lookup,"Tropical storm off Myanmar coast sweeps reefs in Ritchie's Archipelago, Andaman.",10.1007/s10661-012-2948-7,2013,MED:23135061
+EuropePMCMeta,lookup,Animal Chiropractic: A Basic Description and Its Importance in Veterinary Practice.,10.1016/j.cvsm.2025.06.016,2025,MED:40695662
+EuropePMCMeta,lookup,A megafauna in distress: Unsustainable exploitation of tiger sharks in the Arabian Sea and implications for conservation,10.1016/j.biocon.2025.111049,2025,AGR:IND608956158
+EuropePMCMeta,lookup,"Prevention of cardiovascular disease for healthy aging and longevity: A new scoring system and related ""mechanisms-hallmarks-biomarkers"".",10.1016/j.arr.2025.102727,2025,MED:40096912
+EuropePMCMeta,lookup,Automatic classification of dog barking using deep learning.,10.1016/j.beproc.2024.105028,2024,MED:38648990
+EuropePMCMeta,lookup,The role of quality of life data as an endpoint for collecting real-world evidence within geroscience clinical trials.,10.1016/j.arr.2024.102293,2024,MED:38574864
+EuropePMCMeta,lookup,Length-based stock assessment for Procambarus clarkii aquaculture management in China: An alarming of ongoing recruitment overfishing,10.1016/j.aquaculture.2023.740182,2024,AGR:IND608222562
+EuropePMCMeta,lookup,Veterinary Spinal Manipulative Therapy or Animal Chiropractic in Veterinary Rehabilitation.,10.1016/j.cvsm.2023.02.008,2023,MED:36997408
+EuropePMCMeta,lookup,Crystal orientation mapping and microindentation reveal anisotropy in Porites skeletons.,10.1016/j.actbio.2022.08.012,2022,MED:35963519
+EuropePMCMeta,lookup,Owner reported sensory impairments affect behavioural signs associated with cognitive decline in dogs.,10.1016/j.beproc.2018.07.013,2018,MED:30055284
+EuropePMCMeta,lookup,Moving beyond the current limits of data analysis in longevity and healthy lifespan studies.,10.1016/j.drudis.2019.08.008,2019,MED:31499187
+EuropePMCMeta,lookup,Can survival analyses detect hunting pressure in a highly connected species? Lessons from straw-coloured fruit bats.,10.1016/j.biocon.2016.06.003,2016,MED:27499548
+EuropePMCMeta,lookup,Pelagic Subsidies Underpin Fish Productivity on a Degraded Coral Reef.,10.1016/j.cub.2019.03.044,2019,MED:31006572
+EuropePMCMeta,lookup,Ageing: it's a dog's life.,10.1016/j.cub.2013.04.005,2013,MED:23701689
+EuropePMCMeta,lookup,Modeling the impact of biota on polychlorinated biphenyls (PCBs) fate and transport in Lake Ontario using a population-based multi-compartment fugacity approach.,10.1016/j.envpol.2018.05.068,2018,MED:29906766
+EuropePMCMeta,lookup,Internal hydrodynamics within the skeleton of <i>Acropora pulchra</i> coral.,10.1016/j.isci.2025.111742,2025,MED:39925420
+EuropePMCMeta,lookup,"Estimation of life history parameters of the Gangetic leaffish, <i>Nandus nandus</i> from southern coastal waters of Bangladesh: Implications for sustainable management.",10.1016/j.heliyon.2024.e38167,2024,MED:39347384
+EuropePMCMeta,lookup,Host-parasite interactions between Unionicola savadiensis and freshwater mussels reveal infestation patterns and metabolic adaptations in Himalayan streams.,10.1016/j.jip.2025.108460,2026,MED:40998156
+EuropePMCMeta,lookup,Ecological quantitative criteria for reef site prioritisation to maximise survivorship and growth of outplanted corals.,10.1016/j.jenvman.2025.126585,2025,MED:40712522
+EuropePMCMeta,lookup,"Small canine mammary tumours have different prognostic factors: A study of 3,470 tumours.",10.1016/j.jcpa.2025.02.004,2025,MED:40267545
+EuropePMCMeta,lookup,Microbiological and hematological aspects of canine pyometra and associated risk factors.,10.1016/j.heliyon.2023.e22368,2023,MED:38076069
+EuropePMCMeta,lookup,Gene purging and the evolution of Neoave metabolism and longevity.,10.1016/j.jbc.2023.105409,2023,MED:37918802
+EuropePMCMeta,lookup,Evaluation of Yellow Sea anchovy (<i>Engraulis japonicus</i>) fishery for management strategies using a data-limited management toolkit.,10.1016/j.heliyon.2023.e18058,2023,MED:37539283
+EuropePMCMeta,lookup,Grain-sized moxibustion at Zusanli (ST36) promotes hepatic autophagy in rats with hyperlipidemia by regulating the ULK1 and TFEB expression through the AMPK/mTOR signaling pathway.,10.1016/j.heliyon.2023.e15316,2023,MED:37144182
+EuropePMCMeta,lookup,Intense scuba diving does not alter activity patterns of predatory reef fish: Evidence from a protected tourism hotspot.,10.1016/j.jenvman.2023.118491,2023,MED:37390579
+EuropePMCMeta,lookup,Mathematical modelling for Zoonotic Visceral Leishmaniasis dynamics: A new analysis considering updated parameters and notified human Brazilian data.,10.1016/j.idm.2017.03.002,2017,MED:29928734
+EuropePMCMeta,lookup,Improving dynamic phytoplankton reserve-utilization models with an indirect proxy for internal nitrogen.,10.1016/j.jtbi.2016.05.023,2016,MED:27216639
+EuropePMCMeta,lookup,Age-specific bone tumour incidence rates are governed by stem cell exhaustion influencing the supply and demand of progenitor cells.,10.1016/j.mad.2014.06.001,2014,MED:24927913
+EuropePMCMeta,lookup,"Background mortality rates for recovering populations of Acropora cytherea in the Chagos Archipelago, central Indian Ocean.",10.1016/j.marenvres.2013.02.007,2013,MED:23518368
+EuropePMCMeta,lookup,Flow-induced pruning of branched systems and brittle reconfiguration.,10.1016/j.jtbi.2011.06.027,2011,MED:21723876
+EuropePMCMeta,lookup,Rainfall induces time-lagged changes in the proportion of tropical aquatic hosts infected with metazoan parasites.,10.1016/j.ijpara.2010.01.009,2010,MED:20178804
+EuropePMCMeta,lookup,Genome-wide statistical evidence elucidates candidate factors of life expectancy in dogs.,10.1016/j.mocell.2024.100162,2025,MED:39580055
+EuropePMCMeta,lookup,Risk or relief? The influence of river plumes on coral bleaching and disease in marginal and extreme reefs.,10.1016/j.marpolbul.2025.118741,2026,MED:40997537
+EuropePMCMeta,lookup,No-take area status is not sufficient to protect the population of a reef-building coral in Barbados.,10.1016/j.marenvres.2025.107336,2025,MED:40609247
+EuropePMCMeta,lookup,Factors related to longevity and mortality of dogs in Italy.,10.1016/j.prevetmed.2024.106155,2024,MED:38394961
+EuropePMCMeta,lookup,"Differential bleaching susceptibility among coral taxa and colony sizes, relative to bleaching severity across Australia's Great Barrier Reef and Coral Sea Marine Parks.",10.1016/j.marpolbul.2023.114907,2023,MED:37080018
+EuropePMCMeta,lookup,A population-based simultaneous fugacity model design for polychlorinated biphenyls (PCBs) transport in an aquatic system.,10.1016/j.mex.2018.07.001,2018,MED:30386732
+EuropePMCMeta,lookup,"Zone specific trends in coral cover, genera and growth-forms in the World-Heritage listed Ningaloo Reef.",10.1016/j.marenvres.2020.105020,2020,MED:32858265
+EuropePMCMeta,lookup,Coral reef degradation affects the potential for reef recovery after disturbance.,10.1016/j.marenvres.2018.09.022,2018,MED:30274715
+EuropePMCMeta,lookup,"Pollution and coral damage caused by derelict fishing gear on coral reefs around Koh Tao, Gulf of Thailand.",10.1016/j.marpolbul.2018.08.033,2018,MED:30301009
+EuropePMCMeta,lookup,Prediction of solar irradiance using ray-tracing techniques for coral macro- and micro-habitats.,10.1016/j.marenvres.2018.08.004,2018,MED:30115534
+EuropePMCMeta,lookup,The implications of recurrent disturbances within the world's hottest coral reef.,10.1016/j.marpolbul.2015.10.006,2016,MED:26478453
+EuropePMCMeta,lookup,The size-structure of corals with contrasting life-histories: A multi-scale analysis across environmental conditions.,10.1016/j.marenvres.2015.10.004,2015,MED:26525871
+EuropePMCMeta,lookup,Impact of sea-level rise on cross-shore sediment transport on fetch-limited barrier reef island beaches under modal and cyclonic conditions.,10.1016/j.marpolbul.2015.06.017,2015,MED:26093817
+EuropePMCMeta,lookup,A current life table and causes of death for insured dogs in Japan.,10.1016/j.prevetmed.2015.03.018,2015,MED:25896026
+EuropePMCMeta,lookup,Resilience of branching and massive corals to wave loading under sea level rise--a coupled computational fluid dynamics-structural analysis.,10.1016/j.marpolbul.2014.07.038,2014,MED:25113099
+EuropePMCMeta,lookup,Impact of sea-level rise and coral mortality on the wave dynamics and wave forces on barrier reefs.,10.1016/j.marpolbul.2014.03.058,2014,MED:24768171
+EuropePMCMeta,lookup,Island shadow effects and the wave climate of the Western Tuamotu Archipelago (French Polynesia) inferred from altimetry and numerical model data.,10.1016/j.marpolbul.2012.05.042,2012,MED:22795488
+EuropePMCMeta,lookup,Trade-offs in a reef-building coral after six years of thermal acclimation.,10.1016/j.scitotenv.2024.174589,2024,MED:38981551
+EuropePMCMeta,lookup,Molecular Mechanisms Determining Lifespan in Short- and Long-Lived Species.,10.1016/j.tem.2017.07.004,2017,MED:28888702
+EuropePMCMeta,lookup,The companion dog as a unique translational model for aging.,10.1016/j.semcdb.2017.08.024,2017,MED:28803893
+EuropePMCMeta,lookup,Wnt signaling restores evolutionary loss of robust foot regeneration rates in Hydra.,10.1038/s41467-025-66299-2,2025,MED:41372180
+EuropePMCMeta,lookup,Identification of genes associated with longevity in dogs: 9 candidate genes described in Cavalier King Charles Spaniel.,10.1016/j.vas.2024.100420,2025,MED:39823074
+EuropePMCMeta,lookup,A control theory framework and in situ experimental platform for informing restoration of coral reefs.,10.1038/s41559-025-02741-4,2025,MED:40588537
+EuropePMCMeta,lookup,Prospective study of successful autologous dendritic cell therapy in dogs with splenic stage II hemangiosarcoma.,10.1016/j.tvjl.2024.106196,2024,MED:39004264
+EuropePMCMeta,lookup,Culling corallivores improves short-term coral recovery under bleaching scenarios.,10.1038/s41467-022-30213-x,2022,MED:35534497
+EuropePMCMeta,lookup,Fast-growing species shape the evolution of reef corals.,10.1038/s41467-022-30234-6,2022,MED:35504876
+EuropePMCMeta,lookup,Persisting Effects in <i>Daphnia magna</i> Following an Acute Exposure to Flowback and Produced Waters from the Montney Formation.,10.1021/acs.est.2c07441,2023,MED:36724135
+EuropePMCMeta,lookup,"Wave exposure reduces herbivory in post-disturbed reefs by filtering species composition, abundance and behaviour of key fish herbivores.",10.1038/s41598-020-66475-y,2020,MED:32561833
+EuropePMCMeta,lookup,A genomic predictor of lifespan in vertebrates.,10.1038/s41598-019-54447-w,2019,MED:31831772
+EuropePMCMeta,lookup,"Exposure, vulnerability, and resiliency of French Polynesian coral reefs to environmental disturbances.",10.1038/s41598-018-38228-5,2019,MED:30705361
+EuropePMCMeta,lookup,"Implications of high rates of sexual recruitment in driving rapid reef recovery in Mo'orea, French Polynesia.",10.1038/s41598-018-34686-z,2018,MED:30413729
+EuropePMCMeta,lookup,"Decadal erosion of coral assemblages by multiple disturbances in the Palm Islands, central Great Barrier Reef.",10.1038/s41598-018-29608-y,2018,MED:30089786
+EuropePMCMeta,lookup,A geometric basis for surface habitat complexity and biodiversity.,10.1038/s41559-020-1281-8,2020,MED:32839543
+EuropePMCMeta,lookup,Impact of biology knowledge on the conservation and management of large pelagic sharks.,10.1038/s41598-017-09427-3,2017,MED:28878365
+EuropePMCMeta,lookup,A functional approach to the structural complexity of coral assemblages based on colony morphological features.,10.1038/s41598-017-10334-w,2017,MED:28852107
+EuropePMCMeta,lookup,Social-environmental drivers inform strategic management of coral reefs in the Anthropocene.,10.1038/s41559-019-0953-8,2019,MED:31406279
+EuropePMCMeta,lookup,Comparative genetics of longevity and cancer: insights from long-lived rodents.,10.1038/nrg3728,2014,MED:24981598
+EuropePMCMeta,lookup,The effectiveness of coral reefs for coastal hazard risk reduction and adaptation.,10.1038/ncomms4794,2014,MED:24825660
+EuropePMCMeta,lookup,"Demographic history, selection and functional diversity of the canine genome.",10.1038/nrg.2017.67,2017,MED:28944780
+EuropePMCMeta,lookup,A Trait-Based Approach to Advance Coral Reef Science.,10.1016/j.tree.2016.02.012,2016,MED:26969335
+EuropePMCMeta,lookup,Predicting climate-driven regime shifts versus rebound potential in coral reefs.,10.1038/nature14140,2015,MED:25607371
+EuropePMCMeta,lookup,Impact of nutrition on ageing the process. Bridging the gap: the animal perspective.,10.1017/s0007114514003900,2015,MED:25588384
+EuropePMCMeta,lookup,Inbreeding impact on litter size and survival in selected canine breeds.,10.1016/j.tvjl.2014.11.008,2015,MED:25475165
+EuropePMCMeta,lookup,Wave energy and other environmental drivers as predictors of seeded-coral performance on the great barrier reef.,10.1038/s41598-025-22199-5,2025,MED:41184376
+EuropePMCMeta,lookup,"Enhancing epigenetic aging clocks in cetaceans: accurate age estimations in small endangered delphinids, killer whales, pilot whales, belugas, humpbacks, and bowhead whales.",10.1038/s41598-025-86705-5,2025,MED:39900928
+EuropePMCMeta,lookup,Telomere length is longer following diapause in two solitary bee species.,10.1038/s41598-024-61613-2,2024,MED:38755232
+EuropePMCMeta,lookup,Decadal demographic shifts and size-dependent disturbance responses of corals in a subtropical warming hotspot.,10.1038/s41598-024-56890-w,2024,MED:38491152
+EuropePMCMeta,lookup,Prediction of habitat complexity using a trait-based approach on coral reefs in Guam.,10.1038/s41598-023-38138-1,2023,MED:37422484
+EuropePMCMeta,lookup,Eye lens-derived Δ<sup>14</sup>C signatures validate extreme longevity in the deepwater scorpaenid blackbelly rosefish (Helicolenus dactylopterus).,10.1038/s41598-023-34680-0,2023,MED:37156913
+EuropePMCMeta,lookup,"Activity patterns are associated with fractional lifespan, memory, and gait speed in aged dogs.",10.1038/s41598-023-29181-z,2023,MED:36788306
+EuropePMCMeta,lookup,Experimental considerations of acute heat stress assays to quantify coral thermal tolerance.,10.1038/s41598-022-20138-2,2022,MED:36207307
+EuropePMCMeta,lookup,Dangerous demographics in post-bleach corals reveal boom-bust versus protracted declines.,10.1038/s41598-021-98239-7,2021,MED:34552159
+EuropePMCMeta,lookup,Projected effects of ocean warming on an iconic pelagic fish and its fishery.,10.1038/s41598-021-88171-1,2021,MED:33888813
+EuropePMCMeta,lookup,Immature symbiotic system between horizontally transmitted green algae and brown hydra.,10.1038/s41598-021-82489-6,2021,MED:33536483
+EuropePMCMeta,lookup,Ethics in canine reproduction - a survey among veterinarians who provide canine reproductive services.,10.1055/a-1661-3053,2022,MED:34729723
+EuropePMCMeta,lookup,"Corrigendum: The Coral Trait Database, a curated database of trait information for coral species from the global oceans.",10.1038/sdata.2017.174,2017,MED:29206222
+EuropePMCMeta,lookup,Spatial competition dynamics between reef corals under ocean acidification.,10.1038/srep40288,2017,MED:28067281
+EuropePMCMeta,lookup,A robust operational model for predicting where tropical cyclone waves damage coral reefs.,10.1038/srep26009,2016,MED:27184607
+EuropePMCMeta,lookup,Postglacial fringing-reef to barrier-reef conversion on Tahiti links Darwin's reef types.,10.1038/srep04997,2014,MED:24845540
+EuropePMCMeta,lookup,&lt;i&gt;ATG&lt;/i&gt; gene duplication in vertebrates: evolutionary divergence and its functional implications.,10.1080/15548627.2026.2618126,2026,MED:41550068
+EuropePMCMeta,lookup,Inhibition of bacterial growth by antibiotics: a minimal model.,10.1088/1478-3975/ae1343,2025,MED:41086836
+EuropePMCMeta,lookup,Relative Contributions of Size and Shape to Coral Demography.,10.1086/735482,2025,MED:40446298
+EuropePMCMeta,lookup,"Evidence for adaptive morphological plasticity in the Caribbean coral, <i>Acropora cervicornis</i>.",10.1073/pnas.2203925119,2022,MED:36442118
+EuropePMCMeta,lookup,DNA methylation clocks for dogs and humans.,10.1073/pnas.2120887119,2022,MED:35580182
+EuropePMCMeta,lookup,"The effects of age, sex, weight, and breed on canid methylomes.",10.1080/15592294.2022.2069385,2022,MED:35502722
+EuropePMCMeta,lookup,A novel regulatory gene promotes novel cell fate by suppressing ancestral fate in the sea anemone <i>Nematostella vectensis</i>.,10.1073/pnas.2113701119,2022,MED:35500123
+EuropePMCMeta,lookup,High Investment in Reproduction Is Associated with Reduced Life Span in Dogs.,10.1086/722531,2023,MED:36724469
+EuropePMCMeta,lookup,Biogeographical disparity in the functional diversity and redundancy of corals.,10.1073/pnas.1716643115,2018,MED:29507193
+EuropePMCMeta,lookup,"Responses to Alteration of Atmospheric Oxygen and Social Environment Suggest Trade-Offs among Growth Rate, Life Span, and Stress Susceptibility in Giant Mealworms (<i>Zophobas morio</i>).",10.1086/710726,2020,MED:32758057
+EuropePMCMeta,lookup,Dendritic connectivity controls biodiversity patterns in experimental metacommunities.,10.1073/pnas.1119651109,2012,MED:22460788
+EuropePMCMeta,lookup,Heterospecific aggression and dominance in a guild of coral-feeding fishes: the roles of dietary ecology and phylogeny.,10.1086/670821,2013,MED:23852351
+EuropePMCMeta,lookup,The intrinsic dimension of gene expression during cell differentiation.,10.1093/nar/gkaf805,2025,MED:40889499
+EuropePMCMeta,lookup,Xylem-dwelling pathogen unaffected by local xylem vessel network properties in grapevines (Vitis spp.).,10.1093/aob/mcae016,2024,MED:38334466
+EuropePMCMeta,lookup,Vein network redundancy and mechanical resistance mitigate gas exchange losses under simulated herbivory in desert plants.,10.1093/aobpla/plad002,2023,MED:36959913
+EuropePMCMeta,lookup,Evolutionary responses of a reef-building coral to climate change at the end of the last glacial maximum.,10.1093/molbev/msac201,2022,MED:36219871
+EuropePMCMeta,lookup,The Physiological Conundrum That is the Domestic Dog.,10.1093/icb/icab005,2021,MED:33705526
+EuropePMCMeta,lookup,"Dogs as Pets and Pests: Global Patterns of Canine Abundance, Activity, and Health.",10.1093/icb/icab046,2021,MED:33940621
+EuropePMCMeta,lookup,Do Female Dogs Age Differently Than Male Dogs?,10.1093/gerona/glx061,2018,MED:28472238
+EuropePMCMeta,lookup,Pervasive Effects of Aging on Gene Expression in Wild Wolves.,10.1093/molbev/msw072,2016,MED:27189566
+EuropePMCMeta,lookup,Winter temperatures decrease swimming performance and limit distributions of tropical damselfishes.,10.1093/conphys/cov039,2015,MED:27293724
+EuropePMCMeta,lookup,"""The Same Thing That Makes You Live Can Kill You in the End"": Exploring the Effects of Growth Rates and Longevity on Cellular Metabolic Rates and Oxidative Stress in Mammals and Birds.",10.1093/icb/icy090,2018,MED:29982421
+EuropePMCMeta,lookup,"Sex-specific Tradeoffs With Growth and Fitness Following Life-span Extension by Rapamycin in an Outcrossing Nematode, Caenorhabditis remanei.",10.1093/gerona/glv174,2016,MED:26472877
+EuropePMCMeta,lookup,Confronting the physiological bottleneck: A challenge from ecomechanics.,10.1093/icb/icp070,2009,MED:20607137
+EuropePMCMeta,lookup,A physiological crisis drives the coral recruitment bottleneck.,10.1098/rsbl.2025.0103,2025,MED:40527468
+EuropePMCMeta,lookup,Ancient frameworks as modern templates: exploring reef rubble consolidation in an ancient reef system.,10.1098/rspb.2024.2123,2025,MED:39904386
+EuropePMCMeta,lookup,Embolism propagation in &lt;i&gt;Adiantum&lt;/i&gt; leaves and in a biomimetic system with constrictions.,10.1098/rsif.2024.0103,2024,MED:39140327
+EuropePMCMeta,lookup,Depth variation in benthic community response to repeated marine heatwaves on remote Central Indian Ocean reefs.,10.1098/rsos.231246,2024,MED:38545610
+EuropePMCMeta,lookup,Highly conserved thermal performance strategies may limit adaptive potential in corals.,10.1098/rspb.2022.1703,2023,MED:36629109
+EuropePMCMeta,lookup,Persistence of a sessile benthic organism promoted by a morphological strategy combining sheets and trees.,10.1098/rspb.2022.0952,2022,MED:35858059
+EuropePMCMeta,lookup,Evaporation-driven internal hydraulic redistribution alleviates root drought stress: Mechanisms and modeling.,10.1093/plphys/kiad364,2023,MED:37350505
+EuropePMCMeta,lookup,Long-term shifts in the colony size structure of coral populations along the Great Barrier Reef.,10.1098/rspb.2020.1432,2020,MED:33049171
+EuropePMCMeta,lookup,Climatic and local stressor interactions threaten tropical forests and coral reefs.,10.1098/rstb.2019.0116,2020,MED:31983328
+EuropePMCMeta,lookup,Deficits in functional trait diversity following recovery on coral reefs.,10.1098/rspb.2019.2628,2020,MED:31910784
+EuropePMCMeta,lookup,Divergent stem hydraulic strategies of Caragana korshinskii resprouts following a disturbance.,10.1093/treephys/tpab108,2022,MED:34387352
+EuropePMCMeta,lookup,Testing biodiversity theory using species richness of reef-building corals across a depth gradient.,10.1098/rsbl.2019.0493,2019,MED:31662067
+EuropePMCMeta,lookup,Hydraulic consequences of enzymatic breakdown of grapevine pit membranes.,10.1093/plphys/kiab191,2021,MED:33905519
+EuropePMCMeta,lookup,Drivers of recovery and reassembly of coral reef communities.,10.1098/rspb.2018.2908,2019,MED:30963834
+EuropePMCMeta,lookup,Transient amplification enhances the persistence of tropicalising coral populations in marginal high latitude environments,10.1101/2021.04.23.441133,2021,PPR:PPR316345
+EuropePMCMeta,lookup,A framework for selectively breeding corals for assisted evolution,10.1101/2021.02.23.432469,2021,PPR:PPR287870
+EuropePMCMeta,lookup,Resonance in physiologically structured population models,10.1101/2021.01.18.427157,2021,PPR:PPR269418
+EuropePMCMeta,lookup,Cumulative impacts across Australia’s Great Barrier Reef: A mechanistic evaluation,10.1101/2020.12.01.406413,2020,PPR:PPR248182
+EuropePMCMeta,lookup,"Somatic growth and telomere dynamics in vertebrates: relationships, mechanisms and consequences.",10.1098/rstb.2016.0446,2018,MED:29335370
+EuropePMCMeta,lookup,Epigenetic clock and DNA methylation studies of roe deer in the wild,10.1101/2020.09.21.306613,2020,PPR:PPR217959
+EuropePMCMeta,lookup,Seasonal variation in sexual readiness in a facultatively sexual freshwater cnidarian with diapausing eggs,10.1101/2020.05.27.119123,2020,PPR:PPR169211
+EuropePMCMeta,lookup,A spatially explicit and mechanistic model for exploring coral reef dynamics,10.1101/2020.04.11.036913,2020,PPR:PPR150882
+EuropePMCMeta,lookup,Stony coral populations are more sensitive to changes in vital rates in disturbed environments,10.1101/2020.02.17.952424,2020,PPR:PPR113393
+EuropePMCMeta,lookup,A geometric basis for surface habitat complexity and biodiversity,10.1101/2020.02.03.929521,2020,PPR:PPR111619
+EuropePMCMeta,lookup,Allometric growth in reef-building corals.,10.1098/rspb.2017.0053,2017,MED:28330923
+EuropePMCMeta,lookup,On being the right size: increased body size is associated with reduced telomere length under natural conditions.,10.1098/rspb.2015.2331,2015,MED:26631569
+EuropePMCMeta,lookup,Species differences in tumour responses to cancer chemotherapy.,10.1098/rstb.2014.0233,2015,MED:26056373
+EuropePMCMeta,lookup,"The fishing and natural mortality of large, piscivorous Bull Trout and Rainbow Trout in Kootenay Lake, British Columbia (2008-2013)",10.1101/068387,2016,PPR:PPR29347
+EuropePMCMeta,lookup,Human activity selectively impacts the ecosystem roles of parrotfishes on coral reefs.,10.1098/rspb.2011.1906,2012,MED:22090383
+EuropePMCMeta,lookup,"High-performance spider webs: integrating biomechanics, ecology and behaviour.",10.1098/rsif.2010.0454,2011,MED:21036911
+EuropePMCMeta,lookup,Climate-mediated mechanical changes to post-disturbance coral assemblages.,10.1098/rsbl.2008.0249,2008,MED:18628114
+EuropePMCMeta,lookup,Decay in transcriptional information flow is a hallmark of cellular aging,10.1101/2025.10.30.685689,2025,PPR:PPR1111414
+EuropePMCMeta,lookup,<i>ATG</i>  gene duplication in vertebrates: evolutionary divergence and its functional implications,10.1101/2025.10.24.684263,2025,PPR:PPR1107309
+EuropePMCMeta,lookup,Demographic insights for coral restoration,10.1101/2025.10.21.683544,2025,PPR:PPR1106344
+EuropePMCMeta,lookup,Dispersal-induced persistence of chaotic ecosystems under extreme climatic events,10.1101/2025.07.29.667107,2025,PPR:PPR1056736
+EuropePMCMeta,lookup,Functional assessments of short-term spatial memory in the Dog Aging Project identify strong associations with age that are not moderated by body mass,10.1101/2025.06.30.662397,2025,PPR:PPR1044557
+EuropePMCMeta,lookup,Proactive Coral Reef Restoration Using Thermally Tolerant Corals in Hawai‘i,10.1101/2025.03.28.646055,2025,PPR:PPR996457
+EuropePMCMeta,lookup,Wnt signaling restores evolutionary loss of regenerative potential in  <i>Hydra</i>,10.1101/2025.03.18.643955,2025,PPR:PPR991492
+EuropePMCMeta,lookup,habtools: an R package to calculate 3D metrics for surfaces and objects,10.1101/2024.09.19.613985,2024,PPR:PPR914934
+EuropePMCMeta,lookup,The microbiota affects stem cell decision making in  <i>Hydra</i>,10.1101/2024.08.20.608462,2024,PPR:PPR900701
+EuropePMCMeta,lookup,Stochasticity explains non-genetic inheritance of lifespan and apparent trade-offs between reproduction and ageing,10.1101/2023.03.06.531380,2023,PPR:PPR627382
+EuropePMCMeta,lookup,Impacts of a prolonged marine heatwave and chronic local human disturbance on juvenile coral assemblages,10.1101/2024.02.23.581720,2024,PPR:PPR810658
+EuropePMCMeta,lookup,Comparative genomics of two closely related coral species with different spawning seasons reveals genomic regions possibly associated with gametogenesis,10.1101/2023.08.03.551769,2023,PPR:PPR703100
+EuropePMCMeta,lookup,"The relationship between diet, plasma glucose, and cancer prevalence across vertebrates",10.1101/2023.07.31.551378,2023,PPR:PPR701086
+EuropePMCMeta,lookup,Trade-offs in a reef-building coral after six years of thermal acclimation,10.1101/2023.07.20.549699,2023,PPR:PPR696200
+EuropePMCMeta,lookup,"Coral demographic performances in New Caledonia, a video transect approach to operationalize imagery-based investigation of population and community dynamics",10.1101/2023.05.12.540552,2023,PPR:PPR659985
+EuropePMCMeta,lookup,SLC3A2 N-glycosylation and alternate evolutionary trajectories for amino acid metabolism,10.1101/2022.11.15.516651,2022,PPR:PPR572521
+EuropePMCMeta,lookup,High-latitude marginal reefs support fewer but bigger corals than their tropical counterparts,10.1101/2022.10.20.513025,2022,PPR:PPR562483
+EuropePMCMeta,lookup,Towards modelling cold-water coral reef-scale crumbling: Including morphological variability in mechanical surrogate models,10.1101/2022.10.06.511005,2022,PPR:PPR555586
+EuropePMCMeta,lookup,Evaluating instruments for assessing healthspan: a multi-center cross-sectional study on health-related quality of life (HRQL) and frailty in the companion dog,10.1101/2022.07.21.500746,2022,PPR:PPR523015
+EuropePMCMeta,lookup,Colony size frequency distribution across gradients of reef health in disturbed coral reefs in Northeast Peninsular Malaysia,10.1101/2022.05.21.492910,2022,PPR:PPR496430
+EuropePMCMeta,lookup,"Evidence for adaptive morphological plasticity in the Caribbean coral,  <i>Acropora cervicornis</i>",10.1101/2022.03.04.483038,2022,PPR:PPR464916
+EuropePMCMeta,lookup,Evolutionary responses of a reef-building coral to climate change at the end of the last glacial maximum,10.1101/2022.04.02.486852,2022,PPR:PPR477429
+EuropePMCMeta,lookup,Coral niche construction: coral recruitment increases along a coral-built structural complexity gradient,10.1101/2021.10.14.464352,2021,PPR:PPR408035
+EuropePMCMeta,lookup,"The effects of age, sex, weight and breed on canid methylomes",10.1101/2021.10.05.463246,2021,PPR:PPR404801
+EuropePMCMeta,lookup,Hidden in the deep: distinct benthic trajectories call for monitoring of mesophotic reefs,10.1101/2021.08.01.454664,2021,PPR:PPR377248
+EuropePMCMeta,lookup,Epigenetic predictors of maximum lifespan and other life history traits in mammals,10.1101/2021.05.16.444078,2021,PPR:PPR341270
+EuropePMCMeta,lookup,"Aging, computation, and the evolution of neural regeneration processes",10.1101/780163,2019,PPR:PPR93755
+EuropePMCMeta,lookup,Saving large fish through harvest slots outperforms the classical minimum-length limit when the aim is to achieve multiple harvest and catch-related fisheries objectives,10.1101/738708,2019,PPR:PPR89394
+EuropePMCMeta,lookup,The Companion Dog as a Model for the Longevity Dividend.,10.1101/cshperspect.a026633,2016,MED:26729759
+EuropePMCMeta,lookup,QUANTIFYING CORAL MORPHOLOGY,10.1101/553453,2019,PPR:PPR70769
+EuropePMCMeta,lookup,Improved prediction of chronological age from DNA methylation limits it as a biomarker of ageing,10.1101/327890,2018,PPR:PPR11309
+EuropePMCMeta,lookup,Legacy effects of anthropogenic disturbances modulate dynamics in the world's coral reefs.,10.1111/gcb.16686,2023,MED:36932916
+EuropePMCMeta,lookup,Coral adaptation to climate change: Meta-analysis reveals high heritability across multiple traits.,10.1111/gcb.15829,2021,MED:34482591
+EuropePMCMeta,lookup,The spatial footprint and patchiness of large-scale disturbances on coral reefs.,10.1111/gcb.15805,2021,MED:34390297
+EuropePMCMeta,lookup,Recovery disparity between coral cover and the physical functionality of reefs with impaired coral assemblages.,10.1111/gcb.15431,2021,MED:33131196
+EuropePMCMeta,lookup,Towards modelling the future risk of cyclone wave damage to the world's coral reefs.,10.1111/gcb.15136,2020,MED:32459881
+EuropePMCMeta,lookup,Using genetic inference to re-evaluate the minimum longevity of the lemon shark Negaprion brevirostris.,10.1111/jfb.12943,2016,MED:27060882
+EuropePMCMeta,lookup,Quantifying the response of structural complexity and community composition to environmental change in marine communities.,10.1111/gcb.13197,2016,MED:26679689
+EuropePMCMeta,lookup,Tropical cyclone cooling combats region-wide coral bleaching.,10.1111/gcb.12541,2014,MED:24474700
+EuropePMCMeta,lookup,How much time can herbivore protection buy for coral reefs under realistic regimes of hurricanes and coral bleaching,10.1111/j.1365-2486.2010.02366.x,2011,AGR:IND44571359
+EuropePMCMeta,lookup,"Will increased storm disturbance affect the biodiversity of intertidal, nonscleractinian sessile fauna on coral reefs?",10.1111/j.1365-2486.2008.01644.x,2008,AGR:IND44145299
+EuropePMCMeta,lookup,Stems and leaves of angiosperms follow a convex trade-off to optimise hydraulic safety and efficiency.,10.1111/nph.70895,2026,MED:41521525
+EuropePMCMeta,lookup,"Growth and reproductive dynamics of the devil firefish, Pterois miles (Bennett, 1828), in the Eastern Mediterranean Sea.",10.1111/jfb.70296,2026,MED:41331854
+EuropePMCMeta,lookup,Long-Term Outcomes of Mitral Valve Repair With Artificial Chordae and Annuloplasty for Myxomatous Mitral Valve Disease in Dogs.,10.1111/jvim.70171,2025,MED:40525587
+EuropePMCMeta,lookup,Comparison of population dynamics parameters estimated for 34 bony fishes in oligotrophic Mediterranean shelf/break waters.,10.1111/jfb.70302,2026,MED:41400588
+EuropePMCMeta,lookup,Liana attachment to supports leads to profound changes in xylem anatomy and transcriptional profile of cambium and differentiating xylem.,10.1111/pce.15094,2024,MED:39169844
+EuropePMCMeta,lookup,Sap flow through partially embolized xylem vessel networks.,10.1111/pce.14990,2024,MED:38826042
+EuropePMCMeta,lookup,The root of the problem: diverse vulnerability to xylem cavitation found within the root system of wheat plants.,10.1111/nph.19017,2023,MED:37306005
+EuropePMCMeta,lookup,Laser ablation tomography (LATscan) as a new tool for anatomical studies of woody plants.,10.1111/nph.18831,2023,MED:36811411
+EuropePMCMeta,lookup,Life history of the humpnose big-eye bream Monotaxis grandoculis.,10.1111/jfb.15065,2022,MED:35439324
+EuropePMCMeta,lookup,Artificial size selection experiment reveals telomere length dynamics and fitness consequences in a wild passerine.,10.1111/mec.16340,2022,MED:34997994
+EuropePMCMeta,lookup,Xylem embolism spread is largely prevented by interconduit pit membranes until the majority of conduits are gas-filled.,10.1111/pce.14253,2022,MED:34984700
+EuropePMCMeta,lookup,"The life history of longnose emperors (Lethrinus olivaceus) and a data-limited assessment of their stock to support fisheries management at Rangiroa Atoll, French Polynesia.",10.1111/jfb.14977,2022,MED:34918780
+EuropePMCMeta,lookup,"Exceptional longevity in a lightly exploited, semi-anadromous clupeid (Perth herring Nematalosa vlaminghi) within a degraded estuarine environment.",10.1111/jfb.14950,2022,MED:34796914
+EuropePMCMeta,lookup,Geographical variation in age and growth of the endemic Australian sciaenid Atractoscion atelodus.,10.1111/jfb.14957,2022,MED:34813090
+EuropePMCMeta,lookup,"Age, growth and reproductive life-history characteristics infer a high population productivity for the sustainably fished protogynous hermaphroditic yellowspotted rockcod (Epinephelus areolatus) in north-western Australia.",10.1111/jfb.14889,2021,MED:34431089
+EuropePMCMeta,lookup,The life history characteristics of Neosebastes pandus and the relationship between sexually dimorphic growth and reproductive strategy among Scorpaeniformes.,10.1111/jfb.14557,2021,MED:32978809
+EuropePMCMeta,lookup,Life-history characteristics of an exploited bonefish Albula glossodonta population in a remote South Pacific atoll.,10.1111/jfb.14057,2019,MED:31119738
+EuropePMCMeta,lookup,The immunotherapy of canine osteosarcoma: a historical and systematic review.,10.1111/jvim.12603,2015,MED:25929293
+EuropePMCMeta,lookup,Life history and initial assessment of fishing impacts on the by-catch species Dules auriga (Teleostei: Serranidae) in southern Brazil.,10.1111/jfb.13390,2017,MED:28770585
+EuropePMCMeta,lookup,Fire coral clones demonstrate phenotypic plasticity among reef habitats.,10.1111/mec.14165,2017,MED:28475270
+EuropePMCMeta,lookup,"Life history evolution, reproduction, and the origins of sex-dependent aging and longevity.",10.1111/nyas.13302,2017,MED:28009055
+EuropePMCMeta,lookup,Growth and annual survival estimates to examine the ecology of larval lamprey and the implications of ageing error in fitting models.,10.1111/jfb.13230,2017,MED:27976386
+EuropePMCMeta,lookup,Biological characteristics of three co-occurring species of armorhead from different genera vary markedly from previous results for the Pentacerotidae.,10.1111/jfb.13049,2016,MED:27346411
+EuropePMCMeta,lookup,Comparative genomics of two closely related Acropora coral species with different spawning seasons reveals genomic regions possibly associated with gametogenesis.,10.1186/s12862-025-02432-5,2025,MED:40887617
+EuropePMCMeta,lookup,Yorkshire Terriers under primary veterinary care in the UK - demography and disorders.,10.1186/s40575-025-00145-y,2025,MED:42135803
+EuropePMCMeta,lookup,"A comparative study on the age, growth, and mortality of Gobio huanghensis (Luo, Le &amp; Chen, 1977) in the Gansu and Ningxia sections of the upper Yellow River, China.",10.1186/s12862-024-02217-2,2024,MED:38443849
+EuropePMCMeta,lookup,Morbidity and mortality in elderly dogs - a model for human aging.,10.1186/s12917-022-03518-8,2022,MED:36581919
+EuropePMCMeta,lookup,Going through changes - the role of autophagy during reprogramming and differentiation.,10.1242/jcs.261655,2024,MED:38393817
+EuropePMCMeta,lookup,Four novel genes associated with longevity found in Cane corso purebred dogs.,10.1186/s12917-022-03290-9,2022,MED:35590325
+EuropePMCMeta,lookup,Autophagy and its role in regeneration and remodeling within invertebrate.,10.1186/s13578-020-00467-3,2020,MED:32974004
+EuropePMCMeta,lookup,Lifespan of companion dogs seen in three independent primary care veterinary clinics in the United States.,10.1186/s40575-020-00086-8,2020,MED:32835231
+EuropePMCMeta,lookup,Variation in actuarial senescence does not reflect life span variation across mammals.,10.1371/journal.pbio.3000432,2019,MED:31518381
+EuropePMCMeta,lookup,Role of water flow regime in the swimming behaviour and escape performance of a schooling fish.,10.1242/bio.031997,2018,MED:30237289
+EuropePMCMeta,lookup,Estimating the life expectancy of companion dogs in Japan using pet cemetery data.,10.1292/jvms.17-0384,2018,MED:29798968
+EuropePMCMeta,lookup,A multi-trait systems approach reveals a response cascade to bleaching in corals.,10.1186/s12915-017-0459-2,2017,MED:29216891
+EuropePMCMeta,lookup,Effects of membrane fatty acid composition on cellular metabolism and oxidative stress in dermal fibroblasts from small and large breed dogs.,10.1242/jeb.221804,2020,MED:32457060
+EuropePMCMeta,lookup,Demography and disorders of German Shepherd Dogs under primary veterinary care in the UK.,10.1186/s40575-017-0046-4,2017,MED:28770095
+EuropePMCMeta,lookup,Life expectancy and causes of death in Bernese mountain dogs in Switzerland.,10.1186/s12917-016-0782-9,2016,MED:27457701
+EuropePMCMeta,lookup,Exceptional longevity and potential determinants of successful ageing in a cohort of 39 Labrador retrievers: results of a prospective longitudinal study.,10.1186/s13028-016-0206-7,2016,MED:27169845
+EuropePMCMeta,lookup,Risk factors for canine cognitive dysfunction syndrome in Slovakia.,10.1186/s13028-016-0196-5,2016,MED:26927954
+EuropePMCMeta,lookup,Dynamic stability of coral reefs on the west Australian coast.,10.1371/journal.pone.0069863,2013,MED:23922829
+EuropePMCMeta,lookup,"Calcification, storm damage and population resilience of tabular corals under climate change.",10.1371/journal.pone.0046637,2012,MED:23056379
+EuropePMCMeta,lookup,"The roles of dimensionality, canopies and complexity in ecosystem monitoring.",10.1371/journal.pone.0027307,2011,MED:22073311
+EuropePMCMeta,lookup,Disturbance and the dynamics of coral cover on the Great Barrier Reef (1995-2009).,10.1371/journal.pone.0017516,2011,MED:21423742
+EuropePMCMeta,lookup,Integrating physiological and biomechanical drivers of population growth over environmental gradients on coral reefs.,10.1242/jeb.061002,2012,MED:22357590
+EuropePMCMeta,lookup,Methodological advances in predicting flow-induced dynamics of plants using mechanical-engineering theory.,10.1242/jeb.058933,2012,MED:22357585
+EuropePMCMeta,lookup,How can we achieve more accurate reporting of average dog lifespan?,10.2460/javma.24.01.0068,2024,MED:38866045
+EuropePMCMeta,lookup,"Somatotropic Axis, Pace of Life and Aging.",10.3389/fendo.2022.916139,2022,MED:35909509
+EuropePMCMeta,lookup,Twenty-year record of white pox disease in the Florida Keys: importance of environmental risk factors as drivers of coral health.,10.3354/dao03727,2023,MED:37260163
+EuropePMCMeta,lookup,Do Early-Life Conditions Drive Variation in Senescence of Female Bighorn Sheep?,10.3389/fcell.2021.637692,2021,MED:34095112
+EuropePMCMeta,lookup,The phenotype of aging in the dog: how aging impacts the health and well-being of dogs and their caregivers.,10.2460/javma.22.02.0088,2022,MED:35429372
+EuropePMCMeta,lookup,Genetic Pathways of Aging and Their Relevance in the Dog as a Natural Model of Human Aging.,10.3389/fgene.2019.00948,2019,MED:31681409
+EuropePMCMeta,lookup,Growth hormone and aging: a clinical review.,10.3389/fragi.2025.1549453,2025,MED:40260058
+EuropePMCMeta,lookup,Effect of preharvest conditions on cut-flower quality.,10.3389/fpls.2023.1281456,2023,MED:38023857
+EuropePMCMeta,lookup,Winning the race with aging: age-related changes in gait speed and its association with cognitive performance in dogs.,10.3389/fvets.2023.1150590,2023,MED:37396989
+EuropePMCMeta,lookup,Demographic Analysis of Shortfin Mako Shark (<i>Isurus oxyrinchus</i>) in the South Pacific Ocean.,10.3390/ani12223229,2022,MED:36428456
+EuropePMCMeta,lookup,Assessment of risk factors in dogs with presumptive advanced canine cognitive dysfunction.,10.3389/fvets.2022.958488,2022,MED:36330158
+EuropePMCMeta,lookup,Population Differences and Host Species Predict Variation in the Diversity of Host-Associated Microbes in <i>Hydra</i>.,10.3389/fmicb.2022.799333,2022,MED:35308397
+EuropePMCMeta,lookup,Variations in Pedicel Structural Properties Among Four Pear Species (<i>Pyrus</i>): Insights Into the Relationship Between the Fruit Characteristics and the Pedicel Structure.,10.3389/fpls.2022.815283,2022,MED:35173757
+EuropePMCMeta,lookup,Population Pharmacokinetic Model of Iohexol in Dogs to Estimate Glomerular Filtration Rate and Optimize Sampling Time.,10.3389/fphar.2021.634404,2021,MED:33995036
+EuropePMCMeta,lookup,How Old Is My Dog? Identification of Rational Age Groupings in Pet Dogs Based Upon Normative Age-Linked Processes.,10.3389/fvets.2021.643085,2021,MED:33987218
+EuropePMCMeta,lookup,Demographic Change Across the Lifespan of Pet Dogs and Their Impact on Health Status.,10.3389/fvets.2018.00200,2018,MED:30191153
+EuropePMCMeta,lookup,"Linking Biological Parameters to Fishery Management: Stock Assessment of Green Tiger Prawn, &lt;i&gt;Penaeus semisulcatus&lt;/i&gt; De Haan, 1844 Along the Red Sea Coast of Saudi Arabia.",10.3390/biology15010008,2025,MED:41514849
+EuropePMCMeta,lookup,Population Dynamics of the Florida Softshell Turtle (&lt;i&gt;Apalone ferox&lt;/i&gt;) in a Protected Spring Ecosystem.,10.3390/biology14081018,2025,MED:40906173
+EuropePMCMeta,lookup,"Life History Traits and Fishery Dynamics of Speckled Shrimp, &lt;i&gt;Metapenaeus monoceros&lt;/i&gt; (Fabricius, 1798), Along the Saudi Arabian Red Sea Coast.",10.3390/biology14040406,2025,MED:40282271
+EuropePMCMeta,lookup,"Abundance, Size Structure, and Growth of the Invasive Blue Crab <i>Callinectes sapidus</i> in the Lesina Lagoon, Southern Adriatic Sea.",10.3390/biology13121051,2024,MED:39765718
+EuropePMCMeta,lookup,Personality Unleashed: Surveying Correlation of Neuter Status and Social Behaviour in Mixed-Breed Male Dogs across Weight Classes.,10.3390/ani14162445,2024,MED:39199978
+EuropePMCMeta,lookup,Life History Parameters and Fishing Aspects of the Alien Nimble Spray Crab <i>Percnon gibbesi</i> in a Native Area of the Central-East Atlantic.,10.3390/ani13081427,2023,MED:37106990
+EuropePMCMeta,lookup,"Comparative Population Dynamics of <i>Schizothorax wangchiachii</i> (Cyprinidae: Schizothoracinae) in the Middle Reaches of the Yalong River and the Upper Reaches of the Jinsha River, China.",10.3390/ani13132209,2023,MED:37444008
+EuropePMCMeta,lookup,Biological Knowledge of Thornback Ray (<i>Raja clavata</i>) from the Azores: Improving Scientific Information for the Effectiveness of Species-Specific Management Measures.,10.3390/biology10070676,2021,MED:34356531
+EuropePMCMeta,lookup,Contributions to Management Strategies in the NE Atlantic Regarding the Life History and Population Structure of a Key Deep-Sea Fish (<i>Mora Moro</i>).,10.3390/biology10060522,2021,MED:34208250
+EuropePMCMeta,lookup,Battle of the Sexes in Best of Breed: Sex Influences Dogs' Success in the Show Ring.,10.3390/ani8120240,2018,MED:30567298
+EuropePMCMeta,lookup,Factors Informing Outcomes for Older Cats and Dogs in Animal Shelters.,10.3390/ani8030036,2018,MED:29518897
+EuropePMCMeta,lookup,Maternal Obesity Decreases Offspring Lifespan,10.64898/2026.02.04.703858,2026,PPR:PPR1224757
+EuropePMCMeta,lookup,Age-specific variations in hematological and biochemical parameters in middle- and large-sized of dogs.,10.4142/jvs.2020.21.e7,2020,MED:31940686
+EuropePMCMeta,lookup,Comparison of naturally aging and D-galactose induced aging model in beagle dogs.,10.3892/etm.2017.5327,2017,MED:29285136
+EuropePMCMeta,lookup,Risk Factors Associated with Lifespan in Pet Dogs Evaluated in Primary Care Veterinary Hospitals.,10.5326/jaaha-ms-6763,2019,MED:30870610
+EuropePMCMeta,lookup,The time distribution of biological phenomena – illustrated with the London marathon,10.7287/peerj.preprints.27175v1,2018,PPR:PPR54969

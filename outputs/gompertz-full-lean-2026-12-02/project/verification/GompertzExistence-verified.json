@@ -1,0 +1,12 @@
+{
+  "sha256": "519209c8c2b5d3dc0d9f4059b1258e793c1f0d16b596f1edf712d728172c300d",
+  "theorems": [
+    "exists_on_window",
+    "windows_compatible",
+    "exists_global_of_bounded_lipschitz"
+  ],
+  "count": 3,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T12:55:31.021084"
+}

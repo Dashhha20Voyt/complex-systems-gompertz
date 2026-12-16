@@ -1,0 +1,232 @@
+species,q0,delta,first,family,form,hasBud,hasDepth
+Actaea cordifolia,10.350000000000003,-1.350213147185528,-1.0113387333909984,Ranunculaceae,Herbaceous perennial,False,False
+Actaea elata,0.824999999999998,5.179543258531763,5.179543258531763,Ranunculaceae,Herbaceous perennial,False,False
+Actaea spicata,5.000000000000004,2.167345032038792,2.167345032038792,Ranunculaceae,Herbaceous perennial,True,True
+Adenocarpus gibbsianus,26.4,1.7378266982290502,1.7378266982290502,Leguminosae,Herbaceous perennial,False,False
+Aesculus turbinata,0.3000000000000002,0.0,0.0,Sapindaceae,Tree,False,False
+Agave potatorum,11.166666666666664,-5.867733905480891,0.0205332713567485,Asparagaceae,Succulent,False,False
+Agrimonia eupatoria,0.0,1.6038639774727859,1.6038639774727859,Rosaceae,Herbaceous perennial,True,True
+Allium sativum,83.3014,2.7679911772568238,2.7679911772568238,Amaryllidaceae,Herbaceous perennial,True,True
+Allium vineale,84.3636,0.0422679902362554,0.0422679902362554,Amaryllidaceae,Herbaceous perennial,True,True
+Alnus incana,9.5,0.7738284717386313,-0.8636899760435801,Betulaceae,Tree,True,True
+Anarrhinum fruticosum,12.449999999999994,-0.6458124579015407,0.0,Plantaginaceae,Herbaceous perennial,False,False
+Anthericum liliago,43.15,5.551115123125782e-15,5.551115123125782e-15,Asparagaceae,Herbaceous perennial,True,True
+Anthericum ramosum,67.45,0.0,0.0,Asparagaceae,Herbaceous perennial,True,True
+Anthyllis vulneraria,11.862499999999997,-2.722542626239708,-14.610467874802923,Leguminosae,Herbaceous perennial,True,True
+Antirrhinum lopesianum,11.750000000000004,0.1997925781183941,-1.5320472396826768,Acanthaceae,Herbaceous perennial,False,False
+Ardisia elliptica,0.2500000000000002,0.064311537880624,0.3273689172602623,Primulaceae,Shrub,False,False
+Arenaria grandiflora,7.349999999999996,-1.587416456899149,-2.284167628664746,Caryophyllaceae,Herbaceous perennial,False,False
+Ariocarpus scaphirostris,0.0333333333333333,0.001556886429589,0.0001009642023541,Cactaceae,Succulent,False,False
+Armeria merinoi,16.650000000000002,0.3935635695981154,0.8414153461441254,Plumbaginaceae,Herbaceous perennial,False,False
+Artemisia genipi,7.649999999999997,0.15021829887422294,-4.316725185813258,Compositae,Herbaceous perennial,False,False
+Asplenium adulterinum,3.5382999999999996,0.0,0.0,Aspleniaceae,Fern,True,True
+Asplenium cuneifolium,2.0201999999999942,0.3265478328888349,0.3265478328888349,Aspleniaceae,Fern,True,True
+Astragalus alopecurus,5.263200000000001,0.0,0.0,Leguminosae,Herbaceous perennial,False,False
+Astragalus peckii,36.0,2.471864338519653,-1.0016109232358241,Leguminosae,Herbaceous perennial,False,False
+Astragalus scaphoides,10.7175,-0.04875000110632909,-0.04875000110632909,Fabaceae,Herbaceous perennial,False,False
+Astragalus tremolsianus,3.475000000000003,-0.8584871543412667,-2.2116413935572456,Leguminosae,Herbaceous perennial,False,False
+Astragalus tyghensis,13.166666666666668,1.4954949412337035,-7.497707381183805,Leguminosae,Herbaceous perennial,False,False
+Astrocaryum aculeatissimum,0.6149999999999989,-4.336808689942017e-17,0.0,Arecaceae,Palm,False,False
+Astrophytum asterias,29.5,-7.413482192993842,-0.5007627369473522,Cactaceae,Succulent,False,False
+Astrophytum capricorne,26.075,-4.771815347528415,-19.90836367938295,Cactaceae,Succulent,False,False
+Astrophytum ornatum,8.752916666666668,-0.33392610801669476,0.6617106509970881,Cactaceae,Succulent,False,False
+Atriplex acanthocarpa,31.025,1.9014220047847363,3.286416347636878,Amaranthaceae,Shrub,False,False
+Atriplex canescens,10.600000000000003,-3.4609501489214294,-7.909637128858682,Amaranthaceae,Shrub,False,False
+Aurinia saxatilis,31.0,9.413297096754746,9.413297096754746,Brassicaceae,Herbaceous perennial,True,True
+Bencomia exstipulata,0.05,-1.1102230246251565e-14,0.0,Rosaceae,Shrub,False,False
+Borassus aethiopum,3.8000000000000034,0.0,0.0,Arecaceae,Palm,False,False
+Brassavola cucullata,0.08500000000000166,1.0273943797042882,1.0273943797042882,Orchidaceae,Epiphyte,False,False
+Brassica insularis,6.699999999999995,3.3318483527982834,3.3318483527982834,Brassicaceae,Herbaceous perennial,False,False
+Calathea ovandensis,6.446999999999999,1.2432693143873987,-1.4741494693699175,Marantaceae,Herbaceous perennial,False,False
+Calochortus albus,22.66666666666667,-12.766583148566717,3.585315582337351,Liliaceae,Herbaceous perennial,False,False
+Calochortus lyallii,9.585,0.0972565153041615,0.5348738435707268,Liliaceae,Herbaceous perennial,False,False
+Calochortus obispoensis,2.0000000000000018,0.09685727052702842,0.09685727052702875,Liliaceae,Herbaceous perennial,False,False
+Calochortus pulchellus,9.0,-5.9422527755479795,0.14945034685892591,Liliaceae,Herbaceous perennial,False,False
+Calochortus tiburonensis,6.5,-1.2964313689502849,-1.2964313689502849,Liliaceae,Herbaceous perennial,False,False
+Castanea dentata,0.3000000000000002,0.18545563395444145,0.3867315709356833,Fagaceae,Tree,False,False
+Catopsis compacta,6.699999999999995,0.9317167831670914,0.9317167831670914,Bromeliaceae,Epiphyte,False,False
+Catopsis sessiliflora,0.0,18.312883488444484,18.312883488444484,Bromeliaceae,Epiphyte,False,False
+Cecropia obtusifolia,8.166666666666671,-2.053872074800168,-11.578575451917873,Urticaceae,Tree,False,False
+Chamaecrista lineata,7.35,6.773506606280806,3.631157057624746,Leguminosae,Herbaceous perennial,False,False
+Chamaedorea radicalis,2.924999999999999,0.004121430598654358,0.1374829702188357,Arecaceae,Palm,False,False
+Cheirolophus metlesicsii,37.05,-3.602008615935773,6.375998721430453,Compositae,Herbaceous perennial,False,False
+Chlorocardium rodiei,1.075000000000001,0.0041472724249409,0.0137525805016913,Lauraceae,Tree,False,False
+Cleistesiopsis bifaria,91.0,0.0,0.0,Orchidaceae,Herbaceous perennial,False,False
+Cleistesiopsis divaricata,53.5,0.0,0.0,Orchidaceae,Herbaceous perennial,False,False
+Clidemia hirta,0.21250000000000016,-0.0179562855689046,-0.0499608838929355,Melastomataceae,Shrub,False,False
+Conradina glabra,9.087499999999997,-1.2463190870078595,-2.217395570570577,Lamiaceae,Shrub,False,False
+Corallorhiza trifida,86.1,-23.81745120551092,-23.81745120551092,Orchidaceae,Herbaceous perennial,True,True
+Cryptantha flava,25.8200675,-0.6548078462226132,-24.595394374910043,Boraginaceae,Herbaceous perennial,False,False
+Cypripedium calceolus,12.0,-2.981135712679736,-11.559792596627704,Orchidaceae,Herbaceous perennial,True,True
+Cypripedium fasciculatum,2.0500000000000074,1.1759489629133257,1.1759489629133257,Orchidaceae,Herbaceous perennial,False,False
+Cystoseira zosteroides,29.019750000000002,-12.513649565095834,8.574345707316924,Fzcaceae,Algae,False,False
+Cytisus scoparius,13.149999999999999,-4.9855196121629515,-9.938279991550882,Fabaceae,Shrub,True,True
+Danthonia sericea,2.4,-1.4420594364795023,-7.06037035399082,Poaceae,Herbaceous perennial,False,False
+Dicentra canadensis,9.52,-0.04708646198949795,-0.047086461989498174,Papaveraceae,Herbaceous perennial,False,False
+Dicerandra frutescens,22.36666666666666,0.1450696323184203,-3.6270182817834007,Lamiaceae,Herbaceous perennial,False,False
+Dicymbe altsonii,0.3333333333333336,0.0025629532098947,0.0002491224032064,Leguminosae,Tree,False,False
+Dioon caputoi,0.2500000000000002,0.0589808194494579,0.1222059442308021,Zamiaceae,Palm,False,False
+Dioon edule,0.0,0.0811414444176761,0.0811414444176761,Zamiaceae,Palm,False,False
+Dioon merolae,0.01999999999999965,2.217910801127765e-05,2.217910801127765e-05,Zamiaceae,Palm,False,False
+Dioon spinulosum,0.2000000000000001,0.0,0.0,Zamiaceae,Palm,False,False
+Dorycnium spectabile,15.500000000000002,0.0,0.0,Leguminosae,Herbaceous perennial,False,False
+Dracocephalum austriacum,1.9624999999999977,-0.14810735723519095,-1.0667861603681994,Lamiaceae,Herbaceous perennial,False,False
+Duguetia neglecta,0.9999999999999972,0.0326363126341945,0.0152486262802398,Annonaceae,Tree,False,False
+Echinacea angustifolia,2.8,-0.025276352749512204,0.6102240936283032,Compositae,Herbaceous perennial,False,False
+Echinocactus platyacanthus,3.25,-1.0161645679993323,-0.1637055247194596,Cactaceae,Succulent,False,False
+Echinospartum ibericum,0.0,0.0586799221689714,0.0660751056717035,Leguminosae,Herbaceous perennial,False,False
+Eriogonum longifolium,5.24,1.0216582772089366,1.0216582772089366,Polygonaceae,Herbaceous perennial,False,False
+Erodium paularense,7.116666666666665,-2.0583395933007838,-6.281662028026869,Geraniaceae,Herbaceous perennial,False,False
+Erycina crista-galli,59.324999999999996,1.2521390870284725,0.879905461634364,Orchidaceae,Epiphyte,False,False
+Eryngium cuneifolium,25.18518333333333,-0.6524342870553881,-2.1537531276968505,Apiaceae,Herbaceous perennial,False,False
+Eryngium maritimum,26.450000000000003,0.0,0.0,Apiaceae,Herbaceous perennial,True,True
+Escobaria robbinsorum,1.4500000000000013,0.0,0.0,Cactaceae,Succulent,False,False
+Euphorbia fontqueriana,8.425,-0.3769225793716254,-1.9625722550253188,Euphorbiaceae,Succulent,False,False
+Euphorbia telephioides,0.0,5.160156837275688,5.160156837275687,Euphorbiaceae,Herbaceous perennial,False,False
+Euterpe edulis,0.5000000000000004,0.0,0.0,Arecaceae,Palm,False,False
+Euterpe precatoria,4.283333333333331,0.0054114174192681965,0.0163349944131863,Arecaceae,Palm,False,False
+Frasera speciosa,13.8461,-7.0518238891003175,-2.3910549471155784,Gentianaceae,Herbaceous perennial,False,False
+Gentiana pneumonanthe,1.9231,2.840261471115779,2.840261471115779,Gentianaceae,Herbaceous perennial,True,True
+Geonoma pohliana,11.066666666666666,1.8632910687645,0.9261962060566841,Arecaceae,Palm,False,False
+Geranium sylvaticum,3.0000000000000027,5.113648301239812,5.620663200738118,Geraniaceae,Herbaceous perennial,True,True
+Geum reptans,2.666666666666667,0.3648588109866265,-0.9896889073821413,Rosaceae,Herbaceous perennial,False,False
+Geum rivale,2.8999999999999915,1.1102230246251564e-14,1.1102230246251564e-14,Rosaceae,Herbaceous perennial,True,True
+Gracilaria gracilis,3.251266666666667,-0.47557075673730925,0.0,Gracilariaceae,Algae,False,False
+Guaiacum sanctum,0.7185714285714292,0.02511771025012725,-0.01976195948668595,Zygophyllaceae,Tree,False,False
+Helianthemum juliae,7.050000000000001,0.0,0.0,Cistaceae,Shrub,False,False
+Helianthemum polygonoides,29.4,-2.504855026132091,-5.851585742839793,Cistaceae,Herbaceous perennial,False,False
+Helianthemum teneriffae,47.45,2.636025260800026,11.455305898003992,Cistaceae,Herbaceous perennial,False,False
+Heliconia acuminata,0.3514999999999976,-0.12675684551300045,-0.9276213397884925,Heliconiaceae,Herbaceous perennial,False,False
+Hilaria mutica,25.008333333333336,0.5054886376238188,-11.807800408906814,Poaceae,Herbaceous perennial,False,False
+Horkelia congesta,6.399999999999999,0.5719231357572179,-1.3724526004914417,Rosaceae,Herbaceous perennial,False,False
+Hydrastis canadensis,0.0,0.0,0.0,Ranunculaceae,Herbaceous perennial,False,False
+Iriartea deltoidea,8.196666666666667,-1.391777012789666,0.6355027786112966,Arecaceae,Palm,False,False
+Jacobaea vulgaris,47.0,-38.55325360014065,-38.55325360014065,Compositae,Herbaceous perennial,False,False
+Jurinea fontqueri,51.0,-18.05965280584661,-17.739125454470372,Compositae,Herbaceous perennial,False,False
+Khaya senegalensis,0.0099999999999988,0.0,0.0,Meliaceae,Tree,False,False
+Kosteletzkya pentacarpos,2.325000000000002,-0.6588486012377952,-1.774177304780683,Malvaceae,Herbaceous perennial,False,False
+Lantana camara,0.4041666666666647,-0.07873260685456625,0.10910116442496842,Verbenaceae,Shrub,False,False
+Laserpitium longiradium,7.7499999999999964,-0.2991690436701445,-0.2991690436701445,Apiaceae,Herbaceous perennial,False,False
+Lathyrus vernus,1.3392999999999933,0.7931272601208156,0.07904872970274088,Leguminosae,Herbaceous perennial,True,True
+Lechea cernua,24.633333333333336,-1.1782234510000666,-13.374144048897534,Cistaceae,Herbaceous perennial,False,False
+Lechea deckertii,25.65,-3.5953676510407817,-2.592584199561804,Cistaceae,Herbaceous perennial,False,False
+Lepidium davisii,11.475500000000006,2.0331233658649417,2.0331233658649417,Brassicaceae,Herbaceous perennial,False,False
+Lespedeza juncea,11.43783333333333,4.134355013133196,-11.889463472783955,Leguminosae,Herbaceous perennial,False,False
+Lespedeza virginica,29.666666666666664,-15.828268734311438,-49.73755195442019,Fabaceae,Herbaceous perennial,False,False
+Liatris scariosa,11.111099999999997,-1.1102230246251565e-14,-1.1102230246251565e-14,Compositae,Herbaceous perennial,False,False
+Limonium erectum,21.8,1.0813714604923446,-1.6443578236860934,Plumbaginaceae,Herbaceous perennial,False,False
+Limonium geronense,15.600000000000003,-0.5358068959892701,1.6247728463078537,Plumbaginaceae,Herbaceous perennial,False,False
+Limonium malacitanum,17.525000000000002,2.787069787963825,-2.2762803964255784,Plumbaginaceae,Herbaceous perennial,False,False
+Linum flavum,13.0,0.0,0.0,Linaceae,Herbaceous perennial,True,True
+Linum tenuifolium,23.0,0.0,0.0,Linaceae,Herbaceous perennial,True,True
+Lomatium bradshawii,13.5,6.671981898973795,5.077132475037349,Apiaceae,Herbaceous perennial,False,False
+Lomatium cookii,15.375000000000004,-4.722436955240787,-3.435692784590872,Apiaceae,Herbaceous perennial,False,False
+Lonicera maackii,0.0,0.9237912421383944,0.9237912421383944,Caprifoliaceae,Shrub,False,False
+Lophophora diffusa,10.787500000000001,1.1154408631837769,-4.223121920814499,Cactaceae,Succulent,False,False
+Lotus arinagensis,49.08333333333333,-11.518979967883581,-23.34042910679385,Leguminosae,Herbaceous perennial,False,False
+Lupinus lepidus,44.9,1.72823747198384,0.9122655651078893,Leguminosae,Herbaceous perennial,False,False
+Lupinus tidestromii,31.570000000000007,-2.3288226876454377,-1.7767652496081476,Leguminosae,Herbaceous perennial,False,False
+Magnolia macrophylla,4.999999999999999,2.7304178585528387,6.159849994140398,Magnoliaceae,Tree,False,False
+Mammillaria crucigera,7.991428571428571,-0.3528913315861314,-4.522462475246996,Cactaceae,Succulent,False,False
+Mammillaria gaumeri,7.379999999999999,-2.961833046451802,-0.366647239902701,Cactaceae,Succulent,False,False
+Mammillaria hernandezii,6.766666666666661,-0.25184930056459526,-0.6292945703271491,Cactaceae,Succulent,False,False
+Mammillaria huitzilopochtli,16.86666666666667,0.0073132454856267,0.9809976947661614,Cactaceae,Succulent,False,False
+Mammillaria magnimamma,3.8583333333333303,0.40517723823045154,-3.6827721660171617,Cactaceae,Succulent,False,False
+Mammillaria napina,5.337499999999999,-0.17100119865204602,-0.6910886852450782,Cactaceae,Succulent,False,False
+Mammillaria pectinifera,27.8,-1.3150394766895943,5.873994948080874,Cactaceae,Succulent,False,False
+Mammillaria solisioides,31.966666666666665,-4.036537832764559,0.4706949859045961,Cactaceae,Succulent,False,False
+Mammillaria supertexta,19.266666666666666,0.1061035708092544,0.2029525849446045,Cactaceae,Succulent,False,False
+Manilkara zapota,0.8000000000000007,0.0,0.0,Sapotaceae,Tree,False,False
+Melocactus bahiensis,3.1000000000000028,0.0,0.0,Cactaceae,Succulent,False,False
+Melocactus ernestii,3.850000000000003,0.0,0.0,Cactaceae,Succulent,False,False
+Microberlinia bisulcata,0.2000000000000001,0.0,0.0,Leguminosae,Tree,False,False
+Mimulus cardinalis,45.94666666666666,-12.718842596604588,-36.42278153949775,Phrymaceae,Herbaceous perennial,False,False
+Mimulus lewisii,19.909999999999997,-1.9623157820410986,-11.258520448057524,Phrymaceae,Herbaceous perennial,False,False
+Neobuxbaumia macrocephala,3.325,0.9911210435314488,0.517799226467186,Cactaceae,Succulent,False,False
+Neobuxbaumia mezcalaensis,3.7,0.4408202051785298,0.5360704983774278,Cactaceae,Succulent,False,False
+Neobuxbaumia polylopha,2.3616666666666677,-0.37099564660995177,-1.0267681555740482,Cactaceae,Succulent,False,False
+Neobuxbaumia tetetzo,3.2333333333333325,-0.0829529130080178,0.0565692097104664,Cactaceae,Succulent,False,False
+Oenothera deltoides,49.50000000000001,-0.6166633283241185,-2.0738608941256453,Onagraceae,Herbaceous perennial,False,False
+Oncidium poikilostalix,11.49,-0.23148810731334207,-0.5464964868707345,Orchidaceae,Epiphyte,False,False
+Opuntia rastrera,0.0042857142857138,1.0201871809519982,1.171902187097562,Cactaceae,Succulent,False,False
+Orchis purpurea,0.0,0.0,0.0,Orchidaceae,Herbaceous perennial,True,True
+Oxalis acetosella,10.199999999999998,3.826602901481774,4.009657969499436,Oxalidaceae,Herbaceous perennial,True,True
+Oxytropis jabalambrensis,62.625,-2.562204033366383,1.1602125882277885,Leguminosae,Herbaceous perennial,False,False
+Panax quinquefolius,3.999999999999996,-0.3882499476936495,-1.432374900733202,Araliaceae,Herbaceous perennial,False,False
+Parolinia glabriuscula,3.7000000000000033,-0.2591217573702722,-0.4377333354241064,Brassicaceae,Herbaceous perennial,False,False
+Pediocactus bradyi,6.499999999999995,1.1102230246251564e-14,0.0,Cactaceae,Succulent,False,False
+Persoonia bargoensis,11.816666666666665,0.080808453824945,2.7628018687858527,Proteaceae,Shrub,False,False
+Persoonia glaucescens,5.199999999999997,-0.8431730103949167,1.9905417052622052,Proteaceae,Shrub,False,False
+Petrocoptis pyrenaica,5.186666666666665,-1.1960515319532523,-9.45303576909371,Caryophyllaceae,Herbaceous perennial,False,False
+Phyllanthus emblica,8.43835,-5.551115123125782e-15,-5.551115123125782e-15,Phyllanthaceae,Tree,False,False
+Phyllanthus indofischeri,0.05,0.017486197712577,0.0351099324615855,Phyllanthaceae,Tree,False,False
+Pinus strobus,1.0000000000000009,0.0,0.0,Pinaceae,Tree,True,False
+Plantago coronopus,55.6866,0.0,0.0,Plantaginaceae,Herbaceous perennial,True,True
+Plantago media,2.0000000000000018,1.877455782475168,1.877455782475168,Plantaginaceae,Herbaceous perennial,True,True
+Poa alpina,6.849999999999999,-0.4760884901607091,-2.2129352370966417,Poaceae,Herbaceous perennial,True,True
+Polemonium van-bruntiae,51.0,-11.100503785903124,-11.100503785903124,Polemoniaceae,Herbaceous perennial,False,False
+Polygonella basiramia,59.881666666666675,13.382319867375053,45.870323247338796,Polygonaceae,Herbaceous perennial,False,False
+Potentilla recta,25.0,2.10589590081105,2.10589590081105,Rosaceae,Herbaceous perennial,True,True
+Primula farinosa,7.299999999999995,0.2000993413858065,0.2000993413858065,Primulaceae,Herbaceous perennial,True,True
+Primula veris,4.449999999999996,4.1225835390893035,1.9264952102902084,Primulaceae,Herbaceous perennial,True,True
+Primula vulgaris,2.816666666666662,0.19010243500211393,-2.416176123027852,Primulaceae,Herbaceous perennial,True,True
+Prosartes lanuginosa,14.800000000000002,11.205456180843367,12.750102290029043,Liliaceae,Herbaceous perennial,False,False
+Prosopis glandulosa,0.09583333333333666,-0.02968933754079385,0.025479690206814412,Leguminosae,Tree,False,False
+Prosopis laevigata,8.924999999999999,-7.2410741531971965,2.530803133556347,Leguminosae,Tree,False,False
+Prunus africana,1.6149999999999998,0.0043920026910938,0.0100467963135675,Rosaceae,Tree,False,False
+Pseudomisopates rivas-martinezii,68.0,1.1102230246251564e-14,0.0,Scrophulariaceae,Herbaceous perennial,False,False
+Psoralea esculenta,0.0,1.962253579739148,1.9622535797391485,Fabaceae,Herbaceous perennial,False,False
+Pterocarpus angolensis,2.533333333333336,0.0828586547870408,0.0370215955537656,Leguminosae,Tree,False,False
+Pterocereus gaumeri,6.859999999999999,-0.19458278894260786,-1.0032981621172443,Cactaceae,Succulent,False,False
+Purshia subintegra,0.5000000000000004,1.5765112192859698,1.5765112192859698,Rosaceae,Shrub,False,False
+Pyrrocoma radiata,6.8750000000000036,5.028214910257564,5.028214910257564,Compositae,Herbaceous perennial,False,False
+Ramonda myconi,0.00166666666666645,0.0018483127193142002,0.30680962030489867,Gesneriaceae,Herbaceous perennial,False,False
+Ranunculus peltatus,57.2,11.30818479428486,11.30818479428486,Ranunculaceae,Herbaceous perennial,False,False
+Rhododendron ponticum,11.35,-0.2978883305609206,-0.593143319618239,Ericaceae,Tree,False,False
+Rosa multiflora,0.0,4.171449173814413,4.171449173814413,Rosaceae,Shrub,False,False
+Rosmarinus tomentosus,0.0,0.0,0.0,Lamiaceae,Shrub,False,False
+Rumex rupestris,17.25000000000001,3.6065616257174415,4.270912185515307,Polygonaceae,Herbaceous perennial,False,False
+Sabal minor,1.583333333333334,-0.7056663288190894,1.2127765025017556,Arecaceae,Palm,False,False
+Sabal yapa,0.0,0.0,0.0,Arecaceae,Palm,False,False
+Santolina melidensis,13.3,1.9419902791825103,4.918523908189054,Compositae,Herbaceous perennial,False,False
+Sapium sebiferum,0.002380952380953,-1.1102230246251563e-15,1.1102230246251565e-14,Euphorbiaceae,Tree,False,False
+Saponaria bellidifolia,0.0,0.6504647102357375,0.6504647102357375,Caryophyllaceae,Herbaceous perennial,False,False
+Sarcocapnos baetica,1.4500000000000013,0.0,0.0,Papaveraceae,Herbaceous perennial,False,False
+Sarcocapnos enneaphylla,47.2,0.0,0.0,Papaveraceae,Herbaceous perennial,False,False
+Sarcocapnos pulcherrima,4.699999999999998,-5.551115123125782e-15,-5.551115123125782e-15,Papaveraceae,Herbaceous perennial,False,False
+Sarracenia purpurea,7.810000000000006,-4.17821902928619,-4.17821902928619,Sarraceniaceae,Herbaceous perennial,False,False
+Saxifraga aizoides,6.641666666666668,0.3201234697212771,0.01201249873225005,Saxifragaceae,Herbaceous perennial,False,False
+Saxifraga cotyledon,23.4125,-3.4941467841160936,6.039411156674996,Saxifragaceae,Herbaceous perennial,False,False
+Serapias cordigera,17.050000000000004,-2.787291518038737,-2.787291518038737,Orchidaceae,Herbaceous perennial,False,False
+Shorea leprosula,2.100000000000002,0.0108395666611802,0.0231803162165422,Dipterocarpaceae,Tree,False,False
+Silene Ciliata,3.150000000000003,-0.7896611703272032,-3.948095451355027,Caryophyllaceae,Herbaceous perennial,False,False
+Silene regia,5.33046666666667,1.824779806608732,0.0396505320836237,Caryophyllaceae,Herbaceous perennial,False,False
+Silene spaldingii,7.106800000000002,-2.576237412084642,-2.576237412084642,Caryophyllaceae,Herbaceous perennial,False,False
+Solidago altissima,1.8000000000000016,-1.7906753563866395,-6.976854600359228,Compositae,Herbaceous perennial,False,False
+Stenocereus eruca,4.425000000000001,-1.116871808331649,0.0178519392574849,Cactaceae,Succulent,False,False
+Succisa pratensis,6.605312500000002,5.268931619216526,3.4301608425321684,Caprifoliaceae,Herbaceous perennial,True,True
+Swallenia alexandrae,4.000000000000004,0.0,0.0,Poaceae,Herbaceous perennial,False,False
+Taraxacum erythrospermum,44.99999999999999,0.0,0.0,Compositae,Herbaceous perennial,False,False
+Tetraberlinia bifoliolata,2.100000000000002,0.0,0.0,Leguminosae,Tree,False,False
+Thymus vulgaris,1.6000000000000014,0.26524388462116527,0.6097180742602626,Lamiaceae,Herbaceous perennial,True,True
+Tillandsia brachycaulos,49.9,-1.1143622236129136,4.350443895762202,Bromeliaceae,Epiphyte,False,False
+Tillandsia deppeana,21.4,7.205847699107344,7.205847699107344,Bromeliaceae,Epiphyte,False,False
+Tillandsia juncea,0.0,3.968710720557611,3.968710720557611,Bromeliaceae,Epiphyte,False,False
+Tillandsia multicaulis,9.957450000000001,-0.11547757016592047,0.14067807158275025,Bromeliaceae,Epiphyte,False,False
+Tillandsia punctulata,8.044,4.375093000813694,4.915043146992493,Bromeliaceae,Epiphyte,False,False
+Tillandsia recurvata,11.0,-0.8465221241901695,-0.7808194400193424,Bromeliaceae,Epiphyte,False,False
+Tillandsia violacea,7.300000000000001,0.0210190769268727,0.1397769743828991,Bromeliaceae,Epiphyte,False,False
+Trillium grandiflorum,5.07,-0.4646173185254725,-0.8497270025372927,Melanthiaceae,Herbaceous perennial,False,False
+Trillium ovatum,0.0,0.0,0.0,Melanthiaceae,Herbaceous perennial,False,False
+Trillium persistens,19.5,-0.00204052201349665,-0.00204052201349665,Melanthiaceae,Herbaceous perennial,False,False
+Trollius europaeus,5.533333333333335,5.950579191527556,6.355751950657096,Ranunculaceae,Herbaceous perennial,False,False
+Trollius laxus,4.588102083333336,0.2540537201350376,-1.075866979417556,Ranunculaceae,Herbaceous perennial,False,False
+Tsuga canadensis,1.429999999999998,-0.03106054969061245,-0.0399246964158883,Pinaceae,Tree,False,False
+Ulex gallii,1.500000000000003,0.0227101382074301,-0.0006745134640606,Leguminosae,Shrub,False,False
+Ulex minor,2.361538461538461,-0.0444661953876119,-0.0663802010054781,Leguminosae,Shrub,False,False
+Vella pseudocytisus,6.699999999999999,-1.162778772795631,-4.99301669035529,Brassicaceae,Shrub,False,False
+Verbascum fontqueri,84.8,0.6467623821156732,0.0,Scrophulariaceae,Herbaceous perennial,False,False
+Verticordia staminosa,0.2133333333333357,0.06778916634271015,0.11572744662814435,Myrtaceae,Shrub,False,False
+Vitaliana primuliflora,9.575,2.387712795333758,-1.482237856858054,Primulaceae,Herbaceous perennial,False,False
+Zamia amblyphyllidia,0.0,1.3737610434719218,1.3737610434719218,Zamiaceae,Palm,False,False
+Zea diploperennis,12.994349999999997,15.793721938375986,17.02718690634549,Poaceae,Herbaceous perennial,False,False

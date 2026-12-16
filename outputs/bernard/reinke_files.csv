@@ -1,0 +1,3 @@
+﻿version,file,url,sha256,local
+/api/v2/versions/470898,FinalData_wEndos.csv,https://datadryad.org/api/v2/versions/470898/download,bcf40f13a47158cc03a3e6fb4d1d63d69524e171664ad13f554e71b808159f1e,0_FinalData_wEndos.csv
+/api/v2/versions/470898,science.abm0151_data_s1_corrected.xlsx,https://datadryad.org/api/v2/versions/470898/download,3bba696d2fca0eaf418a9ca52436c7073429389f724bc37adc61b579eb46e213,2_science.abm0151_data_s1_corrected.xlsx

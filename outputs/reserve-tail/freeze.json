@@ -1,0 +1,6 @@
+{
+  "training_trees": 40,
+  "annual_steps": 67,
+  "test_trees": 138,
+  "sha256": "a387b938dc082df74d168af7ed461ebcd29147e05d579b902052b5f4902abffc"
+}

@@ -1,0 +1,142 @@
+id,species,arm,secondary_injury,strip,can_90,crown,basp,trsp,brsp,episode,survival_1993,survival_1994,survival_1995,recovery_1993,recovery_1994,recovery_1995,confirmed_alive_1993,confirmed_alive_1994,confirmed_alive_1995,green_after_event_by_1997
+6,ACRU,B,TRSC,3,S,0,True,False,False,new,1,0,0,0,0,0,1,1,1,True
+28,ACRU,A,CHSC,3,I,0,True,True,False,repeat,1,0,0,0,0,0,1,1,1,True
+32,QURU,A,CHSC,3,C,0,False,True,True,new,0,0,0,0,0,0,0,0,0,False
+35,ACRU,A,MISN TRSC,3,S,1,True,True,False,repeat,1,0,0,0,0,0,1,1,1,True
+46,ACRU,A,CHSC,3,C,2,True,True,True,new,1,1,1,1,1,1,1,1,1,False
+62,QURU,A,CHSC,3,C,1,False,True,False,new,0,0,0,0,0,0,0,0,0,False
+68,QURU,A,CHSC,3,C,2,False,True,False,new,1,1,0,0,0,0,1,1,0,False
+73,QURU,A,CHSC,3,C,2,False,True,True,new,1,1,0,0,0,0,1,1,0,False
+74,ACRU,B,TRSC,3,S,0,True,True,True,repeat,1,1,1,0,0,1,1,1,1,False
+78,ACRU,A,TRSC,3,S,1,True,True,True,repeat,1,0,0,0,0,0,1,0,0,False
+79,ACRU,A,TRSC,3,S,2,False,False,True,repeat,1,1,1,1,1,1,1,1,1,False
+81,QURU,A,CHSC,3,C,1,False,True,False,new,1,0,0,0,0,0,1,0,0,False
+82,ACRU,A,TRSC,3,S,0,False,True,False,repeat,1,1,0,0,0,0,1,1,0,False
+89,QURU,A,CHSC,3,C,2,True,True,False,new,1,1,1,1,1,1,1,1,1,False
+113,QURU,A,CHSC,3,C,0,False,True,False,new,0,0,0,0,0,0,0,0,0,False
+114,ACRU,A,CHSC,3,I,0,True,False,False,repeat,1,0,0,0,0,0,1,0,0,False
+115,ACRU,A,CHSC,3,I,0,False,True,False,new,0,0,0,0,0,0,1,1,1,True
+126,QURU,A,CHSC,3,C,1,False,True,True,new,1,0,0,0,0,0,1,0,0,False
+140,QURU,B,MISN,3,S,0,True,True,False,repeat,1,1,1,0,0,0,1,1,1,False
+150,QURU,A,CHSC,3,C,0,False,True,False,new,0,0,0,0,0,0,0,0,0,False
+152,ACRU,B,SHAT,3,S,0,True,True,False,repeat,1,1,1,0,0,0,1,1,1,False
+153,ACRU,A,MISN,3,S,0,False,True,False,repeat,0,0,0,0,0,0,0,0,0,False
+158,ACRU,A,NONE,3,S,0,False,True,False,new,0,0,0,0,0,0,0,0,0,False
+162,ACRU,A,CHSC,3,C,1,True,False,False,new,0,0,0,0,0,0,0,0,0,False
+165,ACRU,B,MASN,3,S,1,True,True,False,new,1,1,1,0,0,0,1,1,1,False
+170,QURU,A,CHSC,3,C,1,True,True,True,new,0,0,0,0,0,0,0,0,0,False
+175,QURU,B,SHAT TRSC,3,I,0,True,False,False,repeat,0,0,0,0,0,0,1,1,1,True
+183,ACRU,A,CHSC,3,I,2,False,True,False,new,1,1,1,0,0,0,1,1,1,False
+189,ACRU,A,CHSC,3,I,2,True,True,False,new,1,1,0,0,0,0,1,1,0,False
+192,ACRU,B,TRSC,3,S,2,True,True,False,repeat,1,1,1,0,0,0,1,1,1,False
+193,ACRU,A,TRSC,3,S,2,True,True,False,repeat,1,1,1,0,0,0,1,1,1,False
+199,ACRU,A,TRSC,3,S,0,True,False,False,repeat,1,0,0,0,0,0,1,1,1,True
+203,ACRU,B,MISN,3,S,1,False,True,True,repeat,1,1,1,0,1,1,1,1,1,False
+204,QURU,A,CASC,3,I,0,True,False,False,repeat,0,0,0,0,0,0,0,0,0,False
+213,QURU,A,CHSC,3,C,1,True,True,True,new,0,0,0,0,0,0,0,0,0,False
+217,ACRU,B,SHAT,3,S,0,True,False,False,repeat,0,0,0,0,0,0,1,1,1,True
+221,ACRU,B,CHSC,3,C,2,False,True,True,new,1,1,1,0,0,0,1,1,1,False
+222,ACRU,A,TRSC,3,S,0,False,True,True,repeat,0,0,0,0,0,0,1,1,1,True
+224,ACRU,A,CHSC,3,C,2,True,True,True,new,1,1,1,0,0,0,1,1,1,False
+227,ACRU,B,TRSC,3,S,1,False,False,False,new,1,0,0,0,0,0,1,0,0,False
+229,QURU,A,CHSC,3,C,2,False,True,True,new,1,0,0,0,0,0,1,0,0,False
+234,ACRU,A,NONE,3,S,1,False,False,True,new,1,1,1,0,0,0,1,1,1,False
+248,ACRU,A,TRSC,2,S,1,False,True,False,repeat,1,0,0,0,0,0,1,1,1,True
+251,QURU,A,CHSC,2,C,0,True,False,False,new,0,0,0,0,0,0,0,0,0,False
+255,ACRU,B,CHSC,2,I,0,True,False,False,repeat,1,0,0,0,0,0,1,1,1,True
+259,QURU,A,CHSC,2,C,2,False,True,True,new,1,1,0,0,0,0,1,1,1,True
+260,QURU,A,CHSC,2,C,1,False,True,False,new,0,0,0,0,0,0,0,0,0,False
+267,QURU,A,CHSC,2,C,1,False,True,False,new,0,0,0,0,0,0,0,0,0,False
+280,ACRU,A,CHSC,2,C,1,False,False,False,new,1,1,0,0,0,0,1,1,0,False
+287,ACRU,A,TRSC,2,S,0,False,True,False,repeat,1,1,1,0,0,0,1,1,1,False
+288,ACRU,B,TRSC,2,S,2,True,True,False,new,1,0,0,0,0,0,1,1,1,True
+291,ACRU,A,TRSC,2,I,1,False,True,False,new,1,1,1,0,0,0,1,1,1,False
+296,ACRU,A,TRSC,2,C,2,True,True,True,new,1,0,0,0,0,0,1,0,0,False
+298,ACRU,B,TRSC,2,S,1,False,False,False,repeat,1,0,0,0,0,0,1,1,1,True
+299,ACRU,A,TRSC,3,S,2,True,True,False,new,1,0,0,0,0,0,1,1,1,True
+305,ACRU,A,TRSC CHSC,2,I,2,True,True,False,new,1,1,0,0,0,0,1,1,1,True
+315,ACRU,B,TRSC,2,S,0,True,False,False,repeat,0,0,0,0,0,0,1,1,1,True
+318,QURU,A,CHSC,2,C,0,True,False,False,new,0,0,0,0,0,0,0,0,0,False
+329,ACRU,A,TRSC CHSC,2,I,2,True,True,False,new,1,1,1,0,0,0,1,1,1,False
+353,ACRU,A,TRSC CHSC,2,I,2,False,True,False,repeat,1,1,1,0,0,1,1,1,1,False
+355,QURU,A,CHSC,2,I,0,True,False,False,repeat,1,1,1,0,0,0,1,1,1,False
+361,QURU,A,CHSC,2,C,2,False,True,True,new,1,1,1,0,0,0,1,1,1,False
+365,ACRU,A,CHSC,2,I,0,False,False,True,repeat,0,0,0,0,0,0,0,0,0,False
+374,ACRU,A,TRSC CHSC,2,I,2,False,False,False,new,1,1,0,0,0,0,1,1,0,False
+387,QURU,A,CHSC,2,C,1,False,True,True,new,1,1,1,0,0,0,1,1,1,False
+390,QURU,A,CHSC,2,C,0,False,True,True,new,0,0,0,0,0,0,0,0,0,False
+393,ACRU,A,TRSC,2,S,0,True,True,False,new,1,0,0,0,0,0,1,0,0,False
+394,ACRU,B,TRSC,2,S,0,True,True,False,new,1,1,1,0,0,0,1,1,1,False
+404,QURU,A,CASC,2,C,0,False,True,False,new,0,0,0,0,0,0,0,0,0,False
+415,QURU,B,SHAT,2,C,0,True,False,False,repeat,1,1,1,0,0,0,1,1,1,False
+426,QURU,A,CHSC,2,C,0,True,False,True,new,0,0,0,0,0,0,0,0,0,False
+437,QURU,A,CHSC,2,C,0,False,True,True,new,0,0,0,0,0,0,0,0,0,False
+446,ACRU,B,TRSC,2,S,0,True,False,False,repeat,1,0,0,0,0,0,1,1,1,True
+451,ACRU,A,CHSC,2,I,2,False,True,True,new,1,1,1,0,1,1,1,1,1,False
+457,QURU,A,MISN,2,C,0,False,True,False,new,0,0,0,0,0,0,0,0,0,False
+470,QURU,A,CHSC,2,C,0,False,True,True,new,0,0,0,0,0,0,0,0,0,False
+492,ACRU,A,TRSC,2,C,2,False,True,True,new,1,1,1,0,0,0,1,1,1,False
+498,QURU,A,CHSC,1,D,0,False,True,True,new,0,0,0,0,0,0,0,0,0,False
+499,ACRU,B,TRSC,1,S,0,True,False,False,repeat,1,0,0,0,0,0,1,1,1,True
+503,ACRU,B,SHAT,1,S,2,True,True,True,new,1,1,1,1,1,1,1,1,1,False
+507,ACRU,B,SHAT,1,S,0,True,False,False,repeat,1,0,0,0,0,0,1,0,0,False
+530,QURU,A,CHSC MISN,1,C,1,False,False,True,new,1,0,0,0,0,0,1,0,0,False
+538,ACRU,A,MISN,1,C,2,False,True,True,new,1,0,0,0,0,0,1,0,0,False
+542,ACRU,B,NONE,1,S,0,True,False,False,repeat,0,0,0,0,0,0,1,1,1,True
+546,ACRU,A,CASC,1,S,0,False,True,False,repeat,0,0,0,0,0,0,0,0,0,False
+560,QURU,A,MISN,1,C,0,False,True,True,new,0,0,0,0,0,0,0,0,0,False
+561,ACRU,A,TPSN,1,S,0,True,False,False,repeat,1,1,1,0,0,0,1,1,1,False
+573,QURU,A,CHSC CRSN,1,C,0,True,False,False,repeat,0,0,0,0,0,0,0,0,0,False
+580,QURU,A,CHSC MISN,1,C,1,False,True,True,new,0,0,0,0,0,0,0,0,0,False
+600,ACRU,B,MISN,1,S,2,True,False,False,repeat,1,1,1,0,0,1,1,1,1,False
+616,ACRU,B,TRSC?CASC MISN,1,S,2,True,True,False,new,1,1,1,0,0,0,1,1,1,False
+620,ACRU,A,CASC TRSC,1,S,2,False,False,False,new,1,1,1,0,0,0,1,1,1,False
+634,QURU,A,CHSC MISN,1,C,1,True,True,True,new,0,0,0,0,0,0,0,0,0,False
+637,ACRU,B,TRSC CASC,1,S,0,False,True,True,repeat,1,1,1,0,0,0,1,1,1,False
+648,ACRU,B,CRSN TRSC,1,S,0,True,False,False,repeat,1,0,0,0,0,0,1,0,0,False
+649,ACRU,A,NONE,1,S,1,True,False,False,new,1,1,1,0,0,0,1,1,1,False
+651,ACRU,B,NONE,1,S,0,True,False,False,repeat,1,1,0,0,0,0,1,1,0,False
+653,ACRU,A,CHSC,1,C,0,True,True,False,new,1,1,1,0,0,0,1,1,1,False
+655,ACRU,A,CHSC MISN,1,C,2,True,False,False,new,1,1,1,0,0,0,1,1,1,False
+660,QURU,A,CHSC,1,C,0,False,True,False,new,0,0,0,0,0,0,0,0,0,False
+667,ACRU,B,CASC,1,I,0,True,True,False,repeat,1,1,1,0,0,0,1,1,1,False
+668,ACRU,A,TRSC,1,S,0,True,False,False,repeat,1,1,1,0,0,0,1,1,1,False
+669,ACRU,B,TRSC,1,S,0,True,False,False,repeat,1,1,0,0,0,0,1,1,1,True
+672,QURU,A,CHSC MISN,1,C,1,True,True,False,new,0,0,0,0,0,0,1,1,1,True
+674,QURU,A,MISN,1,C,1,True,True,False,new,1,0,0,0,0,0,1,0,0,False
+675,ACRU,B,MISN,1,S,0,True,False,False,repeat,1,1,1,0,0,0,1,1,1,False
+687,QURU,A,MISN,0,C,2,False,True,False,new,0,0,0,0,0,0,0,0,0,False
+695,QURU,A,CHSC MISN,0,C,0,False,True,False,new,0,0,0,0,0,0,0,0,0,False
+696,QURU,A,TRSC,0,C,0,False,True,False,new,0,0,0,0,0,0,0,0,0,False
+718,ACRU,A,CHSC,0,C,2,False,True,False,new,1,1,0,1,1,1,1,1,0,False
+724,ACRU,A,MISN,0,C,2,True,True,False,new,1,1,1,0,0,0,1,1,1,False
+728,ACRU,A,CHSC,0,C,2,True,False,False,new,1,1,1,0,0,1,1,1,1,False
+750,ACRU,A,CHSC,0,C,2,False,True,False,new,0,0,0,0,0,0,0,0,0,False
+760,ACRU,A,CHSC MISN,0,I,2,True,True,False,new,1,1,0,0,0,0,1,1,1,True
+761,QURU,A,CHSC MISN,0,C,1,False,True,False,new,1,0,0,0,0,0,1,0,0,False
+764,QURU,A,CHSC MISN,0,C,1,False,True,False,new,1,0,0,0,0,0,1,0,0,False
+769,ACRU,A,CHSC,0,I,1,False,True,False,new,1,0,0,0,0,0,1,0,0,False
+771,ACRU,A,CHSC,0,I,2,False,True,False,new,1,1,1,0,0,1,1,1,1,False
+778,ACRU,A,CRSN,0,S,2,True,True,False,repeat,1,1,1,0,0,1,1,1,1,False
+779,ACRU,B,TPSN,0,S,2,True,True,False,new,1,1,1,0,0,0,1,1,1,False
+781,QURU,A,CHSC MISN MASN,0,C,0,True,False,False,new,0,0,0,0,0,0,0,0,0,False
+790,ACRU,B,LEAN TRSC,0,S,2,True,True,True,repeat,1,1,1,0,0,1,1,1,1,False
+792,QURU,A,CHSC MISN,0,C,0,False,True,False,new,0,0,0,0,0,0,0,0,0,False
+796,ACRU,B,CHSC TRSC,0,I,0,False,True,False,new,1,1,1,0,0,0,1,1,1,False
+799,ACRU,A,CHSC MISN,0,I,1,True,True,False,new,1,1,1,0,0,0,1,1,1,False
+817,QURU,A,CHSC MISN MASN,0,C,1,False,True,False,new,1,0,0,0,0,0,1,0,0,False
+818,ACRU,B,TRSC TPSN,0,S,0,True,True,False,repeat,1,1,1,0,0,1,1,1,1,False
+819,ACRU,B,CASC,0,I,0,True,True,False,repeat,1,0,0,0,0,0,1,1,1,True
+823,ACRU,A,NONE,0,S,0,True,True,False,repeat,1,1,1,0,0,0,1,1,1,False
+825,ACRU,B,NONE,0,S,0,True,True,False,repeat,1,1,1,0,0,0,1,1,1,False
+833,ACRU,A,CASC TRSC,0,I,1,True,True,False,new,1,1,1,0,0,0,1,1,1,False
+837,ACRU,A,MISN CHSC,0,C,2,True,True,True,repeat,1,1,0,0,0,0,1,1,1,True
+838,ACRU,A,TPSN,0,S,0,True,False,False,repeat,0,0,0,0,0,0,1,1,1,True
+846,ACRU,B,LEAN,0,S,1,True,False,True,repeat,1,1,1,0,0,0,1,1,1,False
+852,QURU,A,CHSC MASN,0,C,0,True,True,False,new,0,0,0,0,0,0,0,0,0,False
+857,ACRU,B,TPSN TRSC LEAN,0,S,2,True,True,False,new,1,1,1,0,0,1,1,1,1,False
+858,ACRU,B,MISN,0,S,0,True,False,False,repeat,1,1,0,0,0,0,1,1,1,True
+867,ACRU,A,CHSC MISN CASC,0,C,1,False,True,True,new,0,0,0,0,0,0,0,0,0,False
+870,QURU,A,CHSC MISN,0,C,1,False,False,False,new,0,0,0,0,0,0,1,1,1,True
+886,ACRU,A,MISN,0,C,2,False,False,False,new,1,1,1,0,1,1,1,1,1,False
+890,ACRU,A,MISN,0,S,1,False,True,True,repeat,1,1,1,0,0,1,1,1,1,False

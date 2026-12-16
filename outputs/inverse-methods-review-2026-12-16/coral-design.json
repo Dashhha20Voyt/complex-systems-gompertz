@@ -1,0 +1,19 @@
+{
+  "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0174000.s003",
+  "sha256": "d51f44c4cbaf69b2156ce88e60743c5c83ffcf8bbeb3a3f6b290a0844fb473cf",
+  "three_fields_nonblank": 931,
+  "rows_with_numeric_tag": 808,
+  "distinct_coded_keys": 929,
+  "core_keys": 788,
+  "cells_present": 79,
+  "possible_cells": 80,
+  "smallest_nonempty": 9,
+  "largest_cell": 11,
+  "additive_design_rank": 17,
+  "additive_columns": 17,
+  "excluded_control_labels": [
+    "Control1",
+    "Control2"
+  ],
+  "scope": "Growth-Mortality sheet, A/B/C only, numeric tags with optional letters. Key count is not total published enrolment or number of known fates."
+}

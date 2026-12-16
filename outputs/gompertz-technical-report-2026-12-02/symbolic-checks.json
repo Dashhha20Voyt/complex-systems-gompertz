@@ -1,0 +1,77 @@
+{
+  "software": "SymPy",
+  "version": "1.14.0",
+  "checks": [
+    {
+      "identity": "resource budget",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "identity": "Dulac divergence corrected from input",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "identity": "stationary scalar equation",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "identity": "stationary discriminant threshold",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "identity": "general Jacobian determinant",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "identity": "marked branching solution",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "identity": "frailty population hazard",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "identity": "threshold survival derivative",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "identity": "Poisson threshold derivative m=1",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "identity": "Poisson threshold derivative m=2",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "identity": "Poisson threshold derivative m=3",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "identity": "Poisson threshold derivative m=4",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "identity": "Poisson threshold derivative m=5",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "identity": "Poisson threshold derivative m=6",
+      "residual": "0",
+      "passed": true
+    }
+  ],
+  "scope": "Algebraic identities and six finite threshold cases only; not a formal proof of global ODE dynamics or empirical validity"
+}

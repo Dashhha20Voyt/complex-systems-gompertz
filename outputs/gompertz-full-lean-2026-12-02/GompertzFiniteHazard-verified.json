@@ -1,0 +1,10 @@
+{
+  "sha256": "f12961747dfee84616907efc84a794cbd31588006330d24f9ebebda00dc67782",
+  "theorems": [
+    "finite_hazard_from_survival"
+  ],
+  "count": 1,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T13:56:40.723753"
+}

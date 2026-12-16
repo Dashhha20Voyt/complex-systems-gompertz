@@ -1,0 +1,13 @@
+Lean and mathlib v4.24.0
+SHA256 cbe7c9f1016547f41997fc6007f4bc8236d62e45d262cc3e57672c705c5d9fe0
+Exit 0
+'Repair.relative_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.tangent_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.pivotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.precursor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.no_double_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.association_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.coupling_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.growth_cap' depends on axioms: [propext, Classical.choice, Quot.sound]

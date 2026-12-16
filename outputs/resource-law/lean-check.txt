@@ -1,0 +1,15 @@
+Lean and mathlib v4.24.0
+SHA256 f3eae951870ce0b8174c8e951c5858994bf774cca9c6fb5f20f65e745583492f
+Exit 0
+'Resource.load_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resource.insufficient_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resource.finite_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resource.cut_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resource.deadline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resource.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resource.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resource.slope_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resource.hazard_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resource.hazard_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resource.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resource.selection' depends on axioms: [propext, Classical.choice, Quot.sound]

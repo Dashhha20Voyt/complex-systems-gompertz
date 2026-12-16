@@ -1,0 +1,7 @@
+group,n,marker,missed,upper95_one_sided
+renal_primary,14,creatinine,6,0.6749715183962249
+renal_primary,14,creatinine_or_SDMA,0,0.19263617565013527
+other_primary_with_CKD,5,creatinine,4,0.9897937816869885
+other_primary_with_CKD,5,creatinine_or_SDMA,0,0.45071972834694096
+all_necropsy_CKD,19,creatinine,10,0.7260541549176798
+all_necropsy_CKD,19,creatinine_or_SDMA,0,0.14586850331224344

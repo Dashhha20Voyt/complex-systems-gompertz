@@ -1,0 +1,151 @@
+{
+  "tool": "SymPy",
+  "version": "1.14.0",
+  "checks": [
+    {
+      "name": "adaptive resource cancellation",
+      "result": "exact zero"
+    },
+    {
+      "name": "stationary resource curve",
+      "result": "exact zero"
+    },
+    {
+      "name": "nullcline determinant",
+      "result": "exact zero"
+    },
+    {
+      "name": "stationary trace",
+      "result": "exact zero"
+    },
+    {
+      "name": "stationary determinant",
+      "result": "exact zero"
+    },
+    {
+      "name": "discriminant identity",
+      "result": "exact zero"
+    },
+    {
+      "name": "fold threshold for c beta minus q positive",
+      "result": "exact zero"
+    },
+    {
+      "name": "general J local determinant",
+      "result": "exact zero"
+    },
+    {
+      "name": "inverse clock differentiation",
+      "result": "exact zero"
+    },
+    {
+      "name": "threshold hazard m=1",
+      "result": "exact zero"
+    },
+    {
+      "name": "Erlang first passage density m=1",
+      "result": "exact zero"
+    },
+    {
+      "name": "Erlang small clock m=1",
+      "result": "1"
+    },
+    {
+      "name": "multihit Gompertz correction m=1",
+      "result": "exact zero"
+    },
+    {
+      "name": "threshold hazard m=2",
+      "result": "exact zero"
+    },
+    {
+      "name": "Erlang first passage density m=2",
+      "result": "exact zero"
+    },
+    {
+      "name": "Erlang small clock m=2",
+      "result": "1/2"
+    },
+    {
+      "name": "multihit Gompertz correction m=2",
+      "result": "exact zero"
+    },
+    {
+      "name": "threshold hazard m=3",
+      "result": "exact zero"
+    },
+    {
+      "name": "Erlang first passage density m=3",
+      "result": "exact zero"
+    },
+    {
+      "name": "Erlang small clock m=3",
+      "result": "1/6"
+    },
+    {
+      "name": "multihit Gompertz correction m=3",
+      "result": "exact zero"
+    },
+    {
+      "name": "threshold hazard m=4",
+      "result": "exact zero"
+    },
+    {
+      "name": "Erlang first passage density m=4",
+      "result": "exact zero"
+    },
+    {
+      "name": "Erlang small clock m=4",
+      "result": "1/24"
+    },
+    {
+      "name": "multihit Gompertz correction m=4",
+      "result": "exact zero"
+    },
+    {
+      "name": "threshold hazard m=5",
+      "result": "exact zero"
+    },
+    {
+      "name": "Erlang first passage density m=5",
+      "result": "exact zero"
+    },
+    {
+      "name": "Erlang small clock m=5",
+      "result": "1/120"
+    },
+    {
+      "name": "multihit Gompertz correction m=5",
+      "result": "exact zero"
+    },
+    {
+      "name": "threshold hazard m=6",
+      "result": "exact zero"
+    },
+    {
+      "name": "Erlang first passage density m=6",
+      "result": "exact zero"
+    },
+    {
+      "name": "Erlang small clock m=6",
+      "result": "1/720"
+    },
+    {
+      "name": "multihit Gompertz correction m=6",
+      "result": "exact zero"
+    },
+    {
+      "name": "critical invariant reserve",
+      "result": "exact zero"
+    },
+    {
+      "name": "critical linear damage",
+      "result": "exact zero"
+    },
+    {
+      "name": "frailty mixture hazard",
+      "result": "exact zero"
+    }
+  ],
+  "scope": "Exact symbolic identities and six Erlang examples; not a proof of global ODE behavior or all m."
+}

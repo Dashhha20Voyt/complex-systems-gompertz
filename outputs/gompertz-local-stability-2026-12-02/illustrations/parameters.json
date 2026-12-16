@@ -1,0 +1,53 @@
+{
+  "purpose": "didactic mathematical illustrations; no empirical data",
+  "phase": {
+    "parameters": {
+      "s": 0.2,
+      "beta": 1.0,
+      "k": 1.0,
+      "mu": 0.5,
+      "c": 1.0,
+      "J0": 1.5,
+      "q": 0.5
+    },
+    "J": "J0+q*x",
+    "equilibria": [
+      {
+        "x": 0.1366750419289201,
+        "R": 2.4633249580710794,
+        "trace": -2.099999999999999,
+        "determinant": 0.6633249580710797
+      },
+      {
+        "x": 1.4633249580710799,
+        "R": 1.13667504192892,
+        "trace": -2.0999999999999996,
+        "determinant": -0.6633249580710799
+      }
+    ],
+    "plot": "two local windows of one vector field"
+  },
+  "fpt": {
+    "x": "C*exp(b*t), imposed illustrative exposure path",
+    "parameters": {
+      "b": 0.35,
+      "kappa": 0.03,
+      "C": 1.0,
+      "m": 2,
+      "n": 1000000,
+      "a_n": 0.001
+    },
+    "U": "kappa*C*(exp(b*t)-1)/b",
+    "h_inf": "U*Uprime",
+    "h_n": "U*Uprime/(1+a_n*U)",
+    "gompertz": "kappa^2*C^2/b * exp(2*b*t)",
+    "window": [
+      10,
+      20
+    ],
+    "max_relative_error_in_window": 0.08668279201407036,
+    "interval_check": "ratio has one maximum; minimum at an endpoint, both evaluated",
+    "relation_to_phase": "separate example; not a trajectory of the phase portrait parameters"
+  },
+  "formal_proofs_changed": false
+}

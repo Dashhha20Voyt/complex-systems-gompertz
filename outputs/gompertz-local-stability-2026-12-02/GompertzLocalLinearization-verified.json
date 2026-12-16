@@ -1,0 +1,11 @@
+{
+  "sha256": "7184a971c657ed45f887a34d2542096e978c212d31b134614c709eefbf551b8c",
+  "theorems": [
+    "matrix_apply",
+    "local_decay_from_derivative"
+  ],
+  "count": 2,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T14:40:19.281911"
+}

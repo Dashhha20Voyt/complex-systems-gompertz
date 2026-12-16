@@ -1,0 +1,50 @@
+Decisions before calculation of marker-outcome associations in this analysis.
+Existing day-600 results and early/late weight-only comparisons are known.
+Use the DRiDO historical peak from day 180, signed 30-day weight rate, diet
+and weighing schedule as before. Pick only temperature and RDWcv. Use the
+authors' processed pre-landmark measurements and the actual age of the same
+assay, with no interpolation. The first CBC occurs on day 335 or later.
+Report last available values and their ages, and repeat with both markers
+measured within 120 days. Secondary contemporaneous landmarks at 375 and
+1080 fixed from the assay schedule alone. These target different populations.
+Temperature in adjusted degrees with diet interaction is primary; additional
+check subtracts the individual's pre-diet reading (<180 days), requiring
+a different later reading for a usable change. RDWcv is published on a log
+scale. The upstream study-wide batch corrections cannot be refitted here.
+
+Validate by whole breeding generation. Use conditional logistic risk in each
+of (0,30], (30,90], (90,180] among mice still under observation at the start
+of the interval. Use only predictors known at the original landmark. Multiply
+survivals to form coherent unconditional probabilities of each band and death
+by 180. Previous penalty 0.1. IPCW estimated within age and generation. Death
+definition as in earlier work, missing mice censored at last recorded exit.
+Primary scores are binary IPCW Brier and natural-log loss. Within each scope,
+every model evaluated on identical rows. Average scores equally over evaluable
+generation-age cells, calibration by age including signed errors. For all
+910 mice, transform markers using the training fold and fill unavailable
+standardized values with zero, with no missingness or exam-wave indicators.
+This tests predictions with partial data, not a contemporaneous measurement.
+Also fit/evaluate all models on the common complete historical observations.
+For synchronized panel compare on the same mice/ages with recent measures.
+Training never uses held-out outcomes. Report descriptive baseline-relative
+gain divided by age-model gain only for positive denominator. M2 is an age
+benchmark, not a bound. Add age on top of both for residual age dependence.
+
+Original pair 300/900: RDW/both direct comparisons unavailable by design.
+For direct comparisons use common fine cells at both ages (generation, diet,
+weight ratio bins .05 and rate bins 1 g/30 days, then absolute temperature
+bins 1 degree and, when available, RDW bins 1 point in exp(log RDWcv)).
+Keep identical subjects in every comparison within a panel. Fix the coarse
+cell mix by sums of the smaller age counts in the fine cells. Standardize
+temperature and/or RDW to marginals of this same fine-cell target. Including
+age as a covariate cannot directly match different ages at equal age.
+Report signed and mean absolute empirical gaps by generation/diet, and by
+fixed baseline-predicted risk quartiles learned from training. Separately
+compute same-weight residual calibration gaps for all supported models, ages
+and time bands. Report coverage; sparse cells make absolute gaps noisy.
+No tests of marker mechanism or attribution of age/strain/site differences.
+
+Exploratory support audit after the joint recent comparison retained only
+two animals per age: also quantify overlap for RDW alone, and for ages 450
+and 900 (earliest original landmark with CBC and original oldest landmark).
+These latter readings have different ages at the time of prediction.

@@ -1,0 +1,13 @@
+{
+  "sha256": "002c9cb93ecb9a5fb623f0cbf591e168f405a214dd6ca1d2a403005a57d2d51c",
+  "theorems": [
+    "partialExp_leading",
+    "threshold_clock_hazard_limit",
+    "threshold_log_tail",
+    "finite_cumulative_power"
+  ],
+  "count": 4,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T14:10:10.179704"
+}

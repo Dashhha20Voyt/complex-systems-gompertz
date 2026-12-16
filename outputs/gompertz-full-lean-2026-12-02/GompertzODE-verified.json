@@ -1,0 +1,17 @@
+{
+  "sha256": "deece7fe84dba602090df2faba7a9a9bd98e7ecacb628a9e2f95af879115af36",
+  "theorems": [
+    "scalar_comparison",
+    "rescaled_hasDerivWithinAt",
+    "weighted_forcing_integrable",
+    "bounded_forcing_exponential_amplitude",
+    "upper_barrier",
+    "damage_nonneg",
+    "resource_upper_bound",
+    "amplitude_nonneg"
+  ],
+  "count": 8,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T11:57:29.783218"
+}

@@ -1,0 +1,16 @@
+sample,fold,n,events
+mouse,cohort1,45,0
+mouse,cohort10,6,0
+mouse,cohort13,60,3
+mouse,cohort14,37,0
+mouse,cohort16,35,6
+mouse,cohort3,60,11
+mouse,cohort4,49,3
+mouse,cohort6,101,15
+mouse,cohort7,78,1
+mouse,cohort8,57,2
+mouse,cohort9,48,0
+human_1.0,G,1343,59
+human_1.0,H,1459,71
+human_2.0,G,1389,44
+human_2.0,H,1576,61

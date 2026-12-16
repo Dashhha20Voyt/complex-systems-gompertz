@@ -1,0 +1,11 @@
+Lean and mathlib v4.24.0
+SHA256 d27bfbb825e5a8999d54d41f2c235c3e7c081ee0d8e1b507d49bb670238997e1
+Exit 0
+'Growth.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Growth.curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Growth.curvature_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Growth.two_causes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Growth.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Growth.men' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Growth.women' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Growth.dogs' depends on axioms: [propext, Classical.choice, Quot.sound]

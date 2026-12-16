@@ -1,0 +1,7 @@
+current_RDW_adjusted,contrast,HR,lo,hi
+False,new_vs_neither,1.597599873,0.9419569527,2.70959872
+False,persistent_vs_neither,0.8830706655,0.24955868,3.124771298
+False,persistent_vs_new,0.5527483324,0.1604767427,1.903894072
+True,new_vs_neither,1.184569165,0.5832921829,2.405662457
+True,persistent_vs_neither,0.6593340973,0.1727853519,2.515962419
+True,persistent_vs_new,0.5566024483,0.1609004938,1.925452671

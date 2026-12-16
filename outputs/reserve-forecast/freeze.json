@@ -1,0 +1,5 @@
+{
+  "train_trees": 40,
+  "train_frequency": 0.125,
+  "prediction_sha256": "2165ffce21050bc07fed46fa421f281164cb46a37a6b957b1bd9ef73758e03db"
+}

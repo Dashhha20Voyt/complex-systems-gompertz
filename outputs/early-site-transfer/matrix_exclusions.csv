@@ -1,0 +1,32 @@
+species,site,reason,db,study,country,eco,habitat,year
+Paramuricea clavata,Cap de Creus,no three contiguous years with matched early donor in group,,,,,,
+Paramuricea clavata,Medes Islands,no three contiguous years with matched early donor in group,,,,,,
+Actaea spicata,Site A,no three contiguous years with matched early donor in group,,,,,,
+Actaea spicata,Site B,no three contiguous years with matched early donor in group,,,,,,
+Asplenium adulterinum,Forest 3,invalid needed future column or no survivors,plant,10.3732/ajb.0900351,CZE,TBM,forest,2004.0
+Asplenium adulterinum,Open 1,invalid needed future column or no survivors,plant,10.3732/ajb.0900351,CZE,TBM,open,2004.0
+Asplenium adulterinum,Open 2,invalid needed future column or no survivors,plant,10.3732/ajb.0900351,CZE,TBM,open,2004.0
+Asplenium adulterinum,Open 3,undefined early stage transition or independent risk,plant,10.3732/ajb.0900351,CZE,TBM,open,2004.0
+Asplenium cuneifolium,Forest 1,invalid needed future column or no survivors,plant,10.3732/ajb.0900351,CZE,TBM,forest,2004.0
+Asplenium cuneifolium,Open 1,no three contiguous years with matched early donor in group,,,,,,
+Dracocephalum austriacum,Cisarska rokle (C1),no three contiguous years with matched early donor in group,,,,,,
+Dracocephalum austriacum,Haknovec (C2),no three contiguous years with matched early donor in group,,,,,,
+Dracocephalum austriacum,Kodska stena (C3),no three contiguous years with matched early donor in group,,,,,,
+Dracocephalum austriacum,Kodska stena (C4),no three contiguous years with matched early donor in group,,,,,,
+Dracocephalum austriacum,Domicke skrapy (S2),no three contiguous years with matched early donor in group,,,,,,
+Dracocephalum austriacum,Zadielsky kamen (S1),no three contiguous years with matched early donor in group,,,,,,
+Dracocephalum austriacum,Zelezne vrata (S3),no three contiguous years with matched early donor in group,,,,,,
+Plantago media,Site A,undefined early stage transition or independent risk,plant,10.2307/3236803,SWE,FGS,unrecorded,1993.0
+Plantago media,Site B,undefined early stage transition or independent risk,plant,10.2307/3236803,SWE,FGS,unrecorded,1993.0
+Trillium grandiflorum,Deezik Creek,no three contiguous years with matched early donor in group,,,,,,
+Trillium grandiflorum,Ellis Road,no three contiguous years with matched early donor in group,,,,,,
+Trillium grandiflorum,Liembach Road,no three contiguous years with matched early donor in group,,,,,,
+Trollius europaeus,Gragetopshof (GTH),no three contiguous years with matched early donor in group,,,,,,
+Trollius europaeus,Hastorf (HAS),no three contiguous years with matched early donor in group,,,,,,
+Trollius europaeus,Hucksdorf (HUK),no three contiguous years with matched early donor in group,,,,,,
+Trollius europaeus,Jägerwiese (JAGab),no three contiguous years with matched early donor in group,,,,,,
+Trollius europaeus,Jägerwiese (JAGw),no three contiguous years with matched early donor in group,,,,,,
+Trollius europaeus,Nevern (NEV),no three contiguous years with matched early donor in group,,,,,,
+Trollius europaeus,Rödengrund (RDG),no three contiguous years with matched early donor in group,,,,,,
+Trollius europaeus,Rödengrund (RDGab),no three contiguous years with matched early donor in group,,,,,,
+Trollius europaeus,Schepenwiese (SPW),no three contiguous years with matched early donor in group,,,,,,

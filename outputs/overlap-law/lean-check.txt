@@ -1,0 +1,14 @@
+Lean and mathlib v4.24.0
+SHA256 513bea02fcc9ab8b573ec62261d383ccb0ef79eaa5033177b6ab982edaf149fc
+Exit 0
+'Overlap.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.duplicate_saving' does not depend on any axioms
+'Overlap.saving_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.upper_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.lower_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.barrier_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.bin_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.positive_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.nonpositive_tests' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,17 @@
+Retrospective transfer rule for Einheber & Carter (1966), DOI 10.1084/jem.123.2.239
+
+Origin = complete loss of renal tissue. Endpoint = all-cause death. Time in hours.
+Train on Experiment I males; validate on distinct Experiment II males. Keep germfree
+and conventionalized animals separate. Use Experiment II sham males only to measure
+the risk with renal tissue retained. No double counting of this risk after removal.
+
+Transfer the donor empirical survival curve unchanged within each microbial status.
+Only n, mean (to the nearest hour), minimum, maximum and SEM are published.
+Report pointwise bounds using n, mean and range, with times continuous and extrema
+as reported. The midpoint is a representative point prediction, not imputed data.
+Compare to bounds computed separately for the held-out animals. Compare reported
+means directly. Evaluate 0-168 h; report fixed 24-hour grid, plus diagnostic 84 h.
+Test rounding sensitivity of range endpoints. Do not select or fit a parametric law.
+Do not treat the dispersion implied by missing observations as sampling uncertainty.
+These are retrospective rules written after reading the published tables, not a
+prospectively registered or blinded validation. This is post-failure survival only.

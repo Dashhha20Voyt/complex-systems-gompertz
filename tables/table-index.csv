@@ -1,0 +1,1186 @@
+table,uncompressed_bytes,columns_in_source_order
+outputs/additive-transfer/components.csv.gz,166181,mutant; series; scanner; n; independent_scanner; matched_wt; B_outside_WT; model; time; age_component; duration_component
+outputs/additive-transfer/curves.csv.gz,1869242,mutant; scanner; n; model; clock; time; predicted; observed
+outputs/additive-transfer/folds.csv,29571,mutant; series; scanner; n; independent_scanner; matched_wt; B_outside_WT; model; train_n; donor_atom; D_mae; R_mae; R_rmst15; obs_R_rmst15; S20; obs_S20
+outputs/additive-transfer/frailty.csv,355,k; recent; early; young; old
+outputs/additive-transfer/summary.csv,3931,mutant; model; D_mae; R_mae; R_rmst15; obs_R_rmst15
+outputs/additive-transfer/support-and-wildtype.csv,6054,mutant; scanner; kind; model; n; D_mae; R_mae
+outputs/adult-root-check/quebec.csv,289,plot; origin; soil; dead_stems; grafted_to_live_tree
+outputs/adult-root-check/saitama.csv,596,stand; locality; age; elevation; slope; year; n; pct1; pct2; pct3
+outputs/adult-root-check/saitama_bounds.csv,487,stand; stand_age; elevation_m; slope_deg; n; first; second; third; loss_min; loss_max; death_min; death_max; risk_diff_min; risk_diff_max
+outputs/adult-root-check/tama.csv,271,stump; first_shoot; last_shoot_loss; surviving_shoots_final
+outputs/adult-root-check/tama_bounds.csv,107,shoot_status_autumn_2011; n; positive_final; root_death_min; root_death_max
+outputs/age-at-failure/animal_age_bands.csv,52880,species; cell; left; right; risk_set; first_markers; observed_risk; deaths; marker_by_death; marker_before_death; deaths_without_marker; expected_miss_period_1d; expected_miss_period_4d; median_registered_lag_days; upper_count_missed_among_deaths; lower_count_missed_among_deaths; onset_count_lower_without_validated_negatives; onset_count_upper_without_validated_negatives
+outputs/age-at-failure/animal_daily.csv,467405,species; cell; left; right; risk_set; first_markers; observed_risk; deaths; marker_by_death; marker_before_death; deaths_without_marker; expected_miss_period_1d; expected_miss_period_4d; median_registered_lag_days; upper_count_missed_among_deaths; lower_count_missed_among_deaths; onset_count_lower_without_validated_negatives; onset_count_upper_without_validated_negatives
+outputs/age-at-failure/fly_bounds.csv,1445,rotation; left; right; lower; upper; missing_mass
+outputs/age-at-failure/fly_compatible_profiles.csv,4339,rotation; profile; feasible; age; unseen_survival_mass; recorded_survival_mass; total_survival; missing_mass
+outputs/age-at-failure/forecasts.csv,403660,species; rotation; cell; method; left; right; survival_left; survival_right; risk
+outputs/age-at-failure/machine_algorithms.csv,990,algorithm; n; never_seen; correct_day; median_abs_error_days
+outputs/age-at-failure/machine_detection.csv,47989,cell; grid; left; right; manual_events; same_bin; machine_earlier; machine_later; no_machine_event; machine_only_in_bin
+outputs/age-at-failure/performance.csv,12798,species; rotation; window; method; point_class; validation_interval_class; mae; n_env; n_validation; min_at_risk; min_deaths; conditional_delta_low_vs_marker_only; conditional_delta_high_vs_marker_only; conditional_delta_low_vs_delay; conditional_delta_high_vs_delay; conditional_delta_low_vs_delay_seen_only; conditional_delta_high_vs_delay_seen_only; conditional_delta_low_vs_reference_without_visits; conditional_delta_high_vs_reference_without_visits; conditional_delta_low_vs_donor_deaths; conditional_delta_high_vs_donor_deaths
+outputs/age-at-failure/plant_age_by_visit.csv,14823,age; cell; left_month; right_month; risk_set; markers; marker_risk; deaths; alive_at_start; leaves_measured_at_end; minimum_optional; minimum_obligatory; maximum_either; initial_cohort
+outputs/age-at-failure/plant_age_summary.csv,672,age; cell; n; marked; deaths; unmarked_deaths
+outputs/age-at-failure/plant_transfer.csv,668,block; competition; age; n_months; predicted; observed
+outputs/age-at-failure/test_groups.csv,9211,species; rotation; cell; n_validation; n_timing; n_lag; n_marker; n_invalid_lag; validation_units; n_daily_seen; n_daily_missed; missing_mass
+outputs/age-blood/age_calibration_fresh_pair.csv,1738,landmark; model; observed; predicted; cal_error; brier; logloss
+outputs/age-blood/age_calibration_post_cbc.csv,3360,landmark; model; observed; predicted; cal_error; brier; logloss
+outputs/age-blood/age_calibration_post_cbc_weak_penalty.csv,3388,landmark; model; observed; predicted; cal_error; brier; logloss
+outputs/age-blood/estimates_fresh_pair.csv,6437,metric; group; quantity; estimate; lo; hi
+outputs/age-blood/estimates_post_cbc.csv,6361,metric; group; quantity; estimate; lo; hi
+outputs/age-blood/estimates_post_cbc_weak_penalty.csv,3763,metric; group; quantity; estimate
+outputs/age-blood/intermediate_overlap.csv,5110,pair; fine; cells; coarse_cells; coarse_with_multiple_marker_bins; young; old; target_mass; period; model; kind; mean; abs_generation_diet; abs_quartile
+outputs/age-blood/loss_fresh_pair.csv,380,model; brier; logloss
+outputs/age-blood/loss_post_cbc.csv,378,model; brier; logloss
+outputs/age-blood/loss_post_cbc_weak_penalty.csv,382,model; brier; logloss
+outputs/age-blood/mouse_coverage.csv,201,landmark; eligible; with_panel; fresh; median_Rdw_lag; median_T_lag
+outputs/age-blood/mouse_predictions_fresh_pair.csv,366815,MouseID; Generation; Diet; landmark; days; event; ratio; rate; temp; rdw; weight_p; quartile; age_p; rdw_p; rdw_age_p; both_p; both_age_p; cbc_p; cbc_age_p; cbc_temp_p; cbc_temp_age_p; y; ipcw; period
+outputs/age-blood/mouse_predictions_post_cbc.csv,634136,MouseID; Generation; Diet; landmark; days; event; ratio; rate; temp; rdw; weight_p; quartile; age_p; rdw_p; rdw_age_p; both_p; both_age_p; cbc_p; cbc_age_p; cbc_temp_p; cbc_temp_age_p; y; ipcw; period
+outputs/age-blood/mouse_predictions_post_cbc_weak_penalty.csv,634842,MouseID; Generation; Diet; landmark; days; event; ratio; rate; temp; rdw; weight_p; quartile; age_p; rdw_p; rdw_age_p; both_p; both_age_p; cbc_p; cbc_age_p; cbc_temp_p; cbc_temp_age_p; y; ipcw; period
+outputs/age-blood/nhanes_coverage.csv,266,cycle; examined; linked; complete; measured_above_recall; above_by_five_pct; events
+outputs/age-blood/nhanes_estimates.csv,6162,metric; quantity; estimate; lo; hi; analysis; n; events; months
+outputs/age-blood/nhanes_scores.csv,14140,cycle; model; brier; logloss; auc; within; observed; predicted; analysis
+outputs/age-blood/nhanes_sources.csv,4841,name; url; sha256
+outputs/age-blood/nhanes_support.csv,691,model; young; old; young_available; old_available; cells; young_events; old_events; young_risk; old_risk; gap; months; shrink; shrink_lo; shrink_hi
+outputs/age-blood/original_factorial.csv,754,scope; metric; age_gain; marker_gain; age_after; markers_after; shared; shared_frac_age; retained_frac_marker
+outputs/age-blood/ranks_fresh_pair.csv,5288,generation; age; model; auc; within_diet
+outputs/age-blood/ranks_post_cbc.csv,10557,generation; age; model; auc; within_diet
+outputs/age-blood/ranks_post_cbc_weak_penalty.csv,10559,generation; age; model; auc; within_diet
+outputs/age-regeneration/age.csv,265,Cohort; n; assessed; dead; unknown; low; high; early; p_early; age_min; age_max
+outputs/age-regeneration/age_env.csv,655,dry; clip; Cohort; n; assessed; dead; unknown; low; high; early; p_early; age_min; age_max
+outputs/age-regeneration/heldout_environment.csv,875,block; dry; clip; n_test; n_train_old; n_train_young; n_test_old; n_test_young; pred; actual; lo; hi; status
+outputs/age-regeneration/heldout_same_species.csv,2350,block; dry; clip; Species; n_test; n_train_old; n_train_young; n_test_old; n_test_young; status
+outputs/age-regeneration/same_fire_species.csv,80,block; subplot; species; dry; clip; n; early_old; early_young; riskdiff_lo; riskdiff_hi
+outputs/age-regeneration/speed.csv,182,sprout; n; assessed; dead; unknown; low; high; early; p_early; age_min; age_max
+outputs/age-regeneration/speed_env.csv,466,dry; clip; sprout; n; assessed; dead; unknown; low; high; early; p_early; age_min; age_max
+outputs/age-regeneration/within_age.csv,136,strata; aligned; opposite; distinct_deaths
+outputs/age-vulnerability/cause_age_gaps.csv,3869,cause; adjust; quantity; estimate; lo; hi; months
+outputs/age-vulnerability/cause_counts.csv,169,months; cause; events; n
+outputs/age-vulnerability/cause_effects.csv,5636,cause; metric; quantity; estimate; lo; hi; months
+outputs/age-vulnerability/cause_fold_scores.csv,16113,cycle; model; cause; events; predicted; observed; brier; logloss; months
+outputs/age-vulnerability/cause_sensitivity.csv,7290,cause; metric; quantity; estimate; lo; hi; analysis; events_heart_category
+outputs/age-vulnerability/cause_support.csv,1114,cause; adjust; cells; young_n; old_n; young_events; old_events; young_risk; old_risk; months
+outputs/age-vulnerability/cbc_sampling.csv,295,records; mice; median_first_lag; median_end_lag; frac_other_nearby; median_dip; sham_dip; paired_dip_difference; frac_dip_positive; median_return; sham_return; paired_return_difference
+outputs/age-vulnerability/dynamic_coverage.csv,81,analysis; n; mice
+outputs/age-vulnerability/dynamic_estimates.csv,13618,metric; model; quantity; estimate; lo; hi; analysis
+outputs/age-vulnerability/dynamic_fold_scores.csv,33568,Generation; landmark; period; model; n; brier; logloss; observed; predicted; cal_error
+outputs/age-vulnerability/freshness.csv,1381,analysis; variable; older_over_younger; lo; hi; joint_p; ages; mice; events
+outputs/age-vulnerability/group_slopes.csv,1983,dataset; model; group; log_slope; HR
+outputs/age-vulnerability/heldout_intensity.csv,631,dataset; fold; events; gain_per_event
+outputs/age-vulnerability/intensity_coverage.csv,199,dataset; subjects; rows; events; exposure; unit; clusters; strata
+outputs/age-vulnerability/interactions.csv,1532,dataset; variable; contrast; HR; lo; hi
+outputs/age-vulnerability/joint_tests.csv,346,dataset; model; df1; df2; F; p
+outputs/age-vulnerability/slope_dispersion.csv,302,dataset; SD_before; SD_after; reduction; lo; hi
+outputs/age-vulnerability/trajectory_age_summary.csv,364,landmark; n; n_sd; sd120; ar120; max_temp_120; max_temp_60; n_pericbc; dip; return_rate
+outputs/aging-axes/audit_controls.csv,1257,cohort; n; events; C_direct; NLL_direct; max_logtime_discrepancy; C_fi; NLL_fi; cases_30; controls_30; unknown_30; cases_90; controls_90; unknown_90; cases_180; controls_180; unknown_180; cases_365; controls_365; unknown_365
+outputs/aging-axes/cv_folds.csv,6153,split; fold; penalty; n; events; n_func_train; n_func_test; n_surv_train; functional_mae; functional_context_mae; n_informative; nll_context; c_context; nll_one; c_one; nll_two; c_two; improvement_nll; improvement_c
+outputs/aging-axes/cv_nested.csv,452,fold; extra_penalty; inner_gain; outer_gain; nll_one; nll_selected
+outputs/aging-axes/cv_predictions.csv,106847,id; fold; model; time; event; log_years; loss
+outputs/aging-axes/cv_summary.csv,995,split; penalty; folds; n; events; n_func; wins; improvement_nll; improvement_c; c_context; c_one; c_two; nll_context; nll_one; nll_two; functional_mae; functional_context_mae; pooled_nll_gain; min_leave_fold_gain; max_leave_fold_gain
+outputs/aging-axes/cv_weights.csv,73854,split; fold; penalty; item; function_direction; survival_orthogonal
+outputs/aging-axes/full_life_36.csv,211,profile; n; sd365; full_sd; after_year; mean365; full_mean
+outputs/aging-axes/full_life_tests.csv,166,first; second; observed_days; assignments; p; p_holm
+outputs/aging-axes/item_history.csv,5282,item; matching; strata; n0; rec_lo0; rec_hi0; known0; days0; n1; rec_lo1; rec_hi1; known1; days1; rec_low; rec_high; days_diff; p_recovery; p_life; holm_p_life; holm_p_recovery
+outputs/aging-axes/item_screen.csv,2684,item; eligible_mild; strata; n0; days0; n1; rec_lo1; rec_hi1; known1; days1; days_diff
+outputs/aging-axes/item_swaps.csv,49898,first; second; strata; n0; rec_lo0; rec_hi0; known0; days0; n1; rec_lo1; rec_hi1; known1; days1; rec_low; rec_high; days_diff; supported; p_forward; p_reverse; holm_forward; holm_reverse
+outputs/aging-axes/tree_1991.csv,1493,species; horizon; outcome; n1; known1; lo1; hi1; n0; known0; lo0; hi0; diff_lo; diff_hi
+outputs/aging-law-audit/butterfly_check.csv,5001,diet; day; n; confirmed_deaths; earlier_censors; pred; observed_lower; observed_upper
+outputs/aging-law-audit/butterfly_predictions.csv,43327,ID; Diet; landmark_age; margin; day; pred
+outputs/aging-law-audit/butterfly_training.csv,2304,ID; Diet; margin_1; margin_3; Date_1; Date_3; slope
+outputs/architecture-test/age_contrasts.csv,6684,sample; group; n; young_max; old_min; observed; base; extra; raw
+outputs/architecture-test/coefficients.csv,61174,sample; fold; model; intercept; ld; crown; ld_gain; ld_loss; crown_gain; crown_loss; past_ld; past_cr; log_stems; age; male; total; asymmetry; weak; strong; mean; worst; coat; movement; eyes; body; respiration; damage; recovery
+outputs/architecture-test/exact.csv,666387,species; db; Family; study; Authors; YearPublication; DOI_ISBN; Journal; id; states; active; first_classes; full_classes; ties; distinct; opposite; max_gap5; max_gap10; last_split; linear_coordinates; rank_all; scalar_error5; scalar_error10max; sufficient; horizons; certified_error
+outputs/architecture-test/exact_pairs.csv,2531724,species; db; Family; study; Authors; YearPublication; DOI_ISBN; Journal; id; i; j; first_split; q_exact; opposite; a_stage; a_q1; a_q2; a_S1; a_S2; a_S3; a_S4; a_S5; a_S6; a_S7; a_S8; a_S9; a_S10; b_stage; b_q1; b_q2; b_S1; b_S2; b_S3; b_S4; b_S5; b_S6; b_S7; b_S8; b_S9; b_S10
+outputs/architecture-test/examples.csv,2262621,species; db; Authors; YearPublication; DOI_ISBN; Journal; id; criterion; test; a_stage; a_index; a_q; a_change; a_curve; a_S5; a_moves; b_stage; b_index; b_q; b_change; b_curve; b_S5; b_moves
+outputs/architecture-test/extrapolation.csv,6322859,id; index; species; Family; db; model; mae; maximum; year10; target10
+outputs/architecture-test/fixed_coordinates.csv,370260,id; early_error; early_amplification; early_noisy; spread_error; spread_amplification; spread_noisy
+outputs/architecture-test/folds.csv,32217,sample; fold; n; events; n_train; base; base_brier; base_prob; history; history_brier; history_prob; signed; signed_brier; signed_prob; diameter_only_change; diameter_only_change_brier; diameter_only_change_prob; crown_only_change; crown_only_change_brier; crown_only_change_prob; stems; stems_brier; stems_prob; asymmetry; asymmetry_brier; asymmetry_prob; weak; weak_brier; weak_prob; strong; strong_brier; strong_prob; worst; worst_brier; worst_prob; groups; groups_brier; groups_prob; combined; combined_brier; combined_prob
+outputs/architecture-test/forest_flow.csv,373,state; sample; n; species; plots
+outputs/architecture-test/matrix_check.csv,431944,species; db; Authors; YearPublication; DOI_ISBN; Journal; id; states; pairs; equal_pairs; equal_opposite; equal_different; equal_5gap; equal_10gap; near_pairs; near_opposite; near_different; near_5gap; near_10gap
+outputs/architecture-test/matrix_selection.csv,386398,id; species; db; Family; study; Authors; YearPublication; DOI_ISBN; Journal
+outputs/architecture-test/random_groups.csv,14662,sample; model; draw; loss
+outputs/architecture-test/rising_errors.csv,62937,model; species; mae
+outputs/architecture-test/scores.csv,4683,sample; model; n; events; clusters; folds; observed; predicted; loss; brier; delta; lo; hi; wins
+outputs/architecture-test/sensitivity.csv,4096,sample; model; n; events; clusters; folds; observed; predicted; loss; brier; delta; lo; hi; wins
+outputs/architecture-test/species.csv,28572,db; species; matrices; ties_any; different_any; opposite_any; max_gap5_pp; scalar_error_over_one_any; min_linear_dimension; max_linear_dimension; max_sufficient_for_tolerance
+outputs/architecture-test/species_errors.csv,123529,db; model; species; mae; maximum
+outputs/architecture-test/stage_curves.csv,2437931,id; index; S0; S1; S2; S3; S4; S5; S6; S7; S8; S9; S10
+outputs/atlas/247375.csv,284,stage; q0; q5; eligible
+outputs/atlas/249922.csv,139,stage; q0; q5; eligible
+outputs/atlas/catalog.csv,236622,name; ru; kingdom; family; form; named; records; usable; annual; delta; D; R; V; flip; opposite; observation; example; reference
+outputs/atlas/forest.csv,8261,species; n; dead; plots; states; age_min; age_max; young_max; old_min; n1; n2; dead1; dead2; young_pct; old_pct; delta; dt1; dt2; lo; hi; trend
+outputs/atlas/heldout.csv,70247,db; species; logdim; density; loops; bidirectional; fecund_share; delta; train; zero; mean; graph
+outputs/atlas/matrices.csv,6621756,SpeciesAccepted; Family; Class; Order; OrganismType; Authors; YearPublication; DOI_ISBN; Journal; MatrixSplit; MatrixTreatment; MatrixCaptivity; MatrixSeasonal; MatrixComposite; MatrixCriteriaAge; MatrixCriteriaSize; MatrixCriteriaOntogeny; MatrixPopulation; ProjectionInterval; db; species; named; id; study; excess; start; dim; starts; density; loops; bidirectional; fecund_share; q0; q1; q2; q3; q4; q5; D; R; V; S5; delta; swing; reversal; status; pure_lo; pure_hi; primary
+outputs/atlas/species.csv,334584,db; species; named; family; form; records; usable; annual; age_inputs; all_delta; all_D; all_R; all_V; all_q0; all_q5; all_swing; all_studies; all_trend; all_opposite; all_opposite_studies; all_min; all_max; delta; D; R; V; q0; q5; swing; studies; trend; opposite; opposite_studies; min; max
+outputs/barrier-miss-bound/savola_by_protein.csv,237,protein; death; ever; live; terminal_only; even; odd
+outputs/barrier-miss-bound/transferred_bounds.csv,615,table; positive; total; penalty; sensitivity_floor; true_events_upper; missed_upper; deaths_without_event_lower
+outputs/bernard/audit.csv,5925,doi; title; authors; nrefs; exact; key; cited_author; cited_title; cited_journal; cited_year; url; error
+outputs/bernard/baseline.csv,5273,year; title; doi; url; note
+outputs/bernard/categories.csv,106,Renal; Lymph; rows
+outputs/bernard/endotherms.csv,1982,record; species; Renal; Lymph; slope
+outputs/bernard/extra.csv,1726,item; url; access; error
+outputs/bernard/indices.csv,1123,source; url; reported; rows; error
+outputs/bernard/links.csv,4217,source; doi; title; id
+outputs/bernard/matched.csv,1785,population; species; Renal; Lymph; slope; lower95; upper95; individuals; known_age; fraction_known; interval; source
+outputs/bernard/reinke_files.csv,446,version; file; url; sha256; local
+outputs/bernard/related.csv,1448,label; url; relation
+outputs/bernard/retry.csv,1166,doi; title; authors; nrefs; exact; key; cited_author; cited_title; cited_journal; cited_year; url; error
+outputs/bernard/review.csv,16816,reference; title; doi; url; work_group; found_in; material; interpretation
+outputs/bernard/sensitivity.csv,164,subset; populations; species; positive; includes_zero; negative
+outputs/biological-basis/contrasts.csv,16741,n; n_old; clusters; strata; young; old; gap; floor; pt_lo; pt_hi; family_lo; family_hi; species; outcome; mode; cut; total; known; all_n; min_missing; max_missing
+outputs/biological-basis/size.csv,1759,species; endpoint; match; n; plots; gap; lo; hi
+outputs/biological-basis/transfer.csv,1567,n; n_old; clusters; strata; young; old; gap; floor; pt_lo; pt_hi; family_lo; family_hi; region; total; known; min_missing; all_n; max_missing
+outputs/biological-coefficients/cells.csv,40039,study; series; env; period; age_class; block; model; n; deaths; predicted; observed; baseline; sse; base_sse
+outputs/biological-coefficients/direction.csv,11995,series; env; block; model; age_class; predicted_change; observed_change; baseline_change; study; comparison; period
+outputs/biological-coefficients/fits.csv,21582,study; series; env; period; age_class; block; n_target; donor_blocks; pos1; pos2; mean1; mean2; freq1; freq2; mean_p; count_p; anchor_n; q1; q2; anchor_u; inv_p; inv_u; bounded_p; bounded_u; baseline; zero_alive; alive_missing_count
+outputs/biological-coefficients/lophelia_oxygen.csv,692,DO_treatment; tank; individual; temp_mean; DO_mean; percent_survivorship
+outputs/biological-coefficients/lophelia_temp.csv,1196,temp_treatment; individual; temperature; salinity; livePolypsNum_start; livePolypsNum_end; percent_survivorship
+outputs/biological-coefficients/oxygen_check.csv,74,DO_treatment; count; min; max
+outputs/biological-coefficients/pair_bounds.csv,1028,temp; n; lower; upper; shock; beta; independent
+outputs/biological-coefficients/pair_holdout.csv,814,temp; actual_temp; salinity; held; zeros; local_p; shock_u; risk; brier; baseline_brier
+outputs/biological-coefficients/pair_moments.csv,492,temp; fragments; n; y; zero; A; B; mean_loss; p; u; third_n; third; predicted_third; beta_third
+outputs/biological-coefficients/scores.csv,796,study; model; n; cells; brier; base_brier
+outputs/biological-coefficients/strata.csv,7486,study; series; env; period; age_class; pos1; pos2; mean1; mean2; freq1; freq2; mean_p; count_p; anchor_n; q1; q2; anchor_u; inv_p; inv_u; bounded_p; bounded_u; baseline; zero_alive; alive_missing_count; blocks
+outputs/biological-coefficients/survival_heldout.csv,3570,series; env; block; from_month; to_month; n; known_alive; unknown; observed_lower; observed_upper; survival_no_shock; survival_referenced; survival_bounded; survival_baseline
+outputs/biological-test/convex.csv,2962,table; mode; m; D; factor; ages; q_mid; q_left; q_right
+outputs/biological-test/demography.csv,918723,id; species; family; form; study; authors; year; journal; doi; t; delta
+outputs/biological-test/predictions.csv,14646,t; penalty; drop; species; family; y; mean; median; fit; train
+outputs/biological-test/scores.csv,1133,t; penalty; drop; n; families; base; median; zero; fit; gain; low; high; better; family_gain
+outputs/biological-test/shorter.csv,2516,size; year; start; end; b
+outputs/biological-test/slopes.csv,9406,size; year; start; b; lo; hi; q8; q3or5; absolute
+outputs/biological-test/uk_counts.csv,4338,table; age; dead; alive
+outputs/biological-test/us_e.csv,9437,size; age; year; e
+outputs/biological-universality/contrasts.csv,1065,species; method; Hratio; y
+outputs/biological-universality/errors.csv,2669,scenario; model; MALE; count; geometric_factor
+outputs/biological-universality/intervals.csv,440,species; low; high; method
+outputs/biological-universality/mortality.csv,2809,species; stage; method; n; dead; exposure; h
+outputs/biological-universality/physiology.csv,1657,species; stage; ordinary; challenge; variant; source
+outputs/biological-universality/physiology_sensitivity.csv,800,species; assumed_corr; low; high
+outputs/biological-universality/predictions.csv,25920,scenario; species; model; q; Rratio; actual; predicted; log_error; factor
+outputs/biological-universality/reserve.csv,569,species; variant; Rratio; x
+outputs/biological-universality/two_species.csv,166,source; target; q; forecast; observed
+outputs/biological-validation/calibration.csv,10493,species; model; w; error; lo; hi; n; deaths; missing
+outputs/biological-validation/follow.csv,12691,species; n; missing; clusters; t1; t2; dead1; dead2; lam; obs1; obs2; obs; obs_lo; obs_hi; obs_valid; obsratio; obsratio_lo; obsratio_hi; obsratio_valid; fit1; fit2; fit; fit_lo; fit_hi; fit_valid; fitratio; fitratio_lo; fitratio_hi; fitratio_valid; error; error_lo; error_hi; error_valid
+outputs/biological-validation/gaps.csv,46526,species; area; analysis; n; dead; missing; clusters; lam; auc_exposure; auc_burden; min; max; young; young_risk; young_age; old; old_risk; old_age; y; burden; exposure; flat; ageonly; count; both; ind; net; full; k2; k3; gap; gap_lo; gap_hi; gap_valid; residual; residual_lo; residual_hi; residual_valid
+outputs/biological-validation/plant_groups.csv,187,z; age; size; sum
+outputs/biological-validation/plant_test.csv,244,strata; overlap; old_deaths; expected; two_sided
+outputs/biological-validation/rates.csv,22369,species; model; pairs; testpairs; loss; training; success; upper; floor; gamma; lam; a1; a2; a3; d1; d2; d3; B12; B13; B21; B23; B31; B32
+outputs/biological-validation/scores.csv,118320,species; area; analysis; n; dead; missing; clusters; model; pred; auc; brier; full_minus; full_minus_lo; full_minus_hi; full_minus_valid
+outputs/biological-validation/screen.csv,1890,species; training_pairs; test_baselines; used
+outputs/biological-validation/sheep.csv,549,sex; measure; young; old; young_mean; old_mean; gap; gap_lo; gap_hi; gap_valid
+outputs/biological-validation/stability.csv,8541,species; fold; pairs; success; lam; gamma
+outputs/boundary-crossings/compadre_risks.csv,1895,species; site; year; matrix; B_name; valid; p_plus; p_minus_low; p_minus_high; order
+outputs/boundary-crossings/mouse_after_entry.csv,530,age; cut; delay; entries; risk_set; events; km_risk
+outputs/boundary-crossings/mouse_age.csv,337,cut; B; cells; cohorts; difference; lower; upper
+outputs/boundary-crossings/mouse_age_relative_risk.csv,574,weight; measure; estimate; low; high; valid; draws
+outputs/boundary-crossings/mouse_brier.csv,499,cut; model; brier; delta_vs_age; lower; upper
+outputs/boundary-crossings/mouse_cross_age.csv,4807,cut; cohort; diet; n; excluded; prediction_sum; deaths
+outputs/boundary-crossings/mouse_ctmc.csv,381,n; null_loss; free_loss; difference; lower; upper; upper_rate_null; upper_rate_free; wider_limit_difference; shared_b_loss; free_minus_shared; age_b_lower; age_b_upper
+outputs/boundary-crossings/mouse_ctmc_folds.csv,17083,age; diet; cohort; n; null; at_upper_null; null_wider_limit; free; at_upper_free; free_wider_limit; model_b_per_day; shared_b
+outputs/boundary-crossings/mouse_fold_brier.csv,1698,cut; cohort; n; age; B; both
+outputs/boundary-crossings/mouse_risks.csv,1944,cut; age; n; unknown; events; fraction_B; capture_baseline; risk; n0; d0; risk0; min0; max0; n1; d1; risk1; min1; max1; hit_deaths_1; capture_1; capture_1_offset_min; capture_1_offset_max; hit_deaths_2; capture_2; capture_2_offset_min; capture_2_offset_max; hit_deaths_4; capture_4; capture_4_offset_min; capture_4_offset_max; initially_outside_deaths; later_seen_B; outside_no_followup_visit; median_detected_to_death
+outputs/boundary-crossings/mouse_risks_by_diet.csv,6227,cut; age; diet; n; unknown; events; fraction_B; capture_baseline; risk; n0; d0; risk0; min0; max0; n1; d1; risk1; min1; max1; hit_deaths_1; capture_1; capture_1_offset_min; capture_1_offset_max; hit_deaths_2; capture_2; capture_2_offset_min; capture_2_offset_max; hit_deaths_4; capture_4; capture_4_offset_min; capture_4_offset_max; initially_outside_deaths; later_seen_B; outside_no_followup_visit; median_detected_to_death
+outputs/boundary-crossings/mouse_short_intervals.csv,1650,age; diet; days; n; known; deaths; risk
+outputs/boundary-crossings/plantago_age.csv,105,B; records_with_age; paired_cells; difference
+outputs/boundary-crossings/plantago_age_coverage.csv,1020,site; year; group; n; deaths
+outputs/boundary-crossings/plantago_age_sign.csv,2322,site; year; mode; weight; pred; obs
+outputs/boundary-crossings/plantago_age_steps.csv,395,year; class; B; size; sum
+outputs/boundary-crossings/plantago_age_transfer_folds.csv,7391,site; year; mode; group; n; events; expected; flat_expected; error_B; error_flat; in_B
+outputs/boundary-crossings/plantago_age_transfer_states.csv,3363,site; year; mode; B; ndonor; n; deaths; expected
+outputs/boundary-crossings/plantago_age_transfer_summary.csv,2344,mode; group; period; n; events; forecast; observed; flat_forecast; difference; low; high; brier; flat_brier
+outputs/boundary-crossings/plantago_flow.csv,428,site; year; start; included; cut
+outputs/boundary-crossings/plantago_history_contrasts.csv,728,contrast; cells; sites; delta; low; high
+outputs/boundary-crossings/plantago_history_transfer.csv,2528,site; year; hist; n; deaths; donor_n; pred_B; pred_history; brier_B_sum; brier_history_sum
+outputs/boundary-crossings/plantago_linked_bounds.csv,678,scope; n; unknown; unknown_deaths; observed; record_low; record_high; person_low; person_high
+outputs/boundary-crossings/plantago_local_age_contrasts.csv,1567,site; year; B; ny; no; dy; do; w; weighted
+outputs/boundary-crossings/plantago_missing_age_bounds.csv,292,period; unknown_n; unknown_deaths; crude_gap_old_minus_young; lower; upper
+outputs/boundary-crossings/plantago_prior_state.csv,141,year; hist; size; sum
+outputs/boundary-crossings/plantago_risks.csv,2731,n0; d0; risk0; n1; d1; risk1; level; n; events; frac_B; capture; brier_B; brier_flat; site; year
+outputs/boundary-crossings/plantago_unknown_origin.csv,73,year; RecruitsNum; size; sum
+outputs/causes/bounds.csv,230,sample; fraction; low; high
+outputs/causes/contrasts.csv,6518,sample; cause; plots; people_or_trees; young; old; diff; lo; hi
+outputs/classification-theorem/crossover.csv,569,N; eps; theta; repair; max_survival_error
+outputs/classification-theorem/curves.csv,647311,graph; N; eps; x; t; H; h; h_limit; S; S_limit
+outputs/classification-theorem/results.csv,2299,graph; N; eps; rho; C; t0; T; median; limit_median; max_survival_error; max_relative_hazard_error; star_uniform_bound
+outputs/classification-theorem/slopes.csv,315,N; eps; rho; minimum; maximum; max_error
+outputs/colony-cohorts/calendar_bounds.csv,2672,older; younger; start; end; age_old_start; age_old_end; age_young_start; age_young_end; count_tol; old_start_min; old_start_max; old_end_min; old_end_max; old_risk_lo; old_risk_hi; young_start_min; young_start_max; young_end_min; young_end_max; young_risk_lo; young_risk_hi; diff_lo; diff_hi
+outputs/colony-cohorts/chimeras.csv,385,pair; age_left_weeks; age_right_weeks; earlier_parent; older_died_first; control_first_death_w; other_control_survived_beyond_w; n_early_controls; n_late_controls; time_first_death_in_pair_w; connected_both_died; disconnected_one_survived; initiated_pairs
+outputs/colony-cohorts/eligible.csv,14718,Un_ID; Block_plot; Herbivory_trt; Enrichment_trt; cohort; status
+outputs/colony-cohorts/matched_cells.csv,6036,Block_plot; Herbivory_trt; Enrichment_trt; analysis; weight; old_n; old_dead; old_unknown; old_risk; old_lo; old_hi; young_n; young_dead; young_unknown; young_risk; young_lo; young_hi
+outputs/colony-cohorts/matched_results.csv,763,analysis; total_eligible; cells; plots; old_n; new_n; old_dead; new_dead; unobserved; old_standardized; new_standardized; difference; bootstrap_lo; bootstrap_hi; omit_plot_min; omit_plot_max; four_blocks_lo; four_blocks_hi; missing_diff_lo; missing_diff_hi
+outputs/colony-cohorts/size_coverage.csv,48,status; count; size
+outputs/combined-damage/mouse_missing_upper_predictions.csv,92354,id; fold; event; coverage; domains; flag; possible_flag; burden; p_base; p_flag; p_burden; p_profile; age_band
+outputs/combined-damage/mouse_predictions.csv,92273,id; fold; event; coverage; domains; flag; possible_flag; burden; p_base; p_flag; p_burden; p_profile; age_band
+outputs/combined-damage/scores.csv,19561,sample; group; model; known; unresolved; events; observed; predicted; brier; gain; gain_all_lower; gain_all_upper
+outputs/combined-damage/tree_persistent_predictions.csv,80977,id; fold; event; coverage; domains; flag; possible_flag; burden; p_base; p_flag; p_burden; p_profile; persistent_proxy
+outputs/combined-damage/tree_predictions.csv,80609,id; fold; event; coverage; domains; flag; possible_flag; burden; p_base; p_flag; p_burden; p_profile; persistent_proxy
+outputs/conifer-hydraulics/chamber_environment.csv,294,Treat; VPD_kPa; window
+outputs/conifer-hydraulics/field.csv,681,species; stand_age_group; predawn_leaf_MPa; shallow_soil_MPa; observed_PLC; observed_SE; leaf_riparian; leaf_slope; leaf_average; soil_average; early_season_species_mean
+outputs/conifer-hydraulics/group_transfer.csv,707,assumed_mean; assumed_minimum; forecast_if_all_equal; lower; upper; deaths; total; day15_lower95; day15_upper95
+outputs/conifer-hydraulics/independent_lab.csv,289,species; Idaho_root_abs_P50_MPa; Idaho_CI_low; Idaho_CI_high; Idaho_fitted_PLC; Montana_riparian_PLC; Montana_slope_PLC; Montana_mean_PLC
+outputs/conifer-hydraulics/recovery.csv,1866,metric; window; Treat; n; median; minimum; maximum; at_least_70; at_least_80; at_least_90
+outputs/conifer-hydraulics/recovery_individual.csv,6003,ID; Treat; relative; days; metric; window
+outputs/conifer-hydraulics/same_day_vpd_overlap.csv,188,window; eligible_day_bins; covered_days; Mild_relative; Severe_relative
+outputs/coral-failure-attribution/heldout_curves.csv,102297,tile; model; cohort; treatment; habitat; n; day; observed; predicted; brier
+outputs/coral-failure-attribution/numbers_alive.csv,603,Cohort; Exclusion; Microhabitat; 0; 2; 6; 8; 10; 13; 15; 20; 28; 35; 84; 107; 139; 167; 338
+outputs/coral-failure-attribution/tile_scores.csv,2525,model; tile; n; risk_error; brier
+outputs/coral-grazing-media/age_environment_counts.csv,804,treatment; coral_species; recruit_age; n; deaths; recorded_removed
+outputs/coral-grazing-media/heldout_tanks.csv,10798,treatment; tank; species; age; model; n; deaths; expected; brier_sum; observed_removed
+outputs/coral-reserve-law/calendar.csv,1827,climate; tank; n; incomplete; donor_pairs1; donor_pairs2; a1; b1; a2; b2; change_constant; change_calendar; donor_demographic_change; observed_change; observed_risk1; observed_risk2
+outputs/coral-reserve-law/contrasts.csv,639,study; climate; comparison; predicted_change; observed_change; lo; hi
+outputs/coral-reserve-law/diagnostics.csv,1033,study; climate; rate_unit; birth_effective; loss_effective; pairs_n1; pairs_n2; freq_1to1; freq_2to1; ratio; implied_one_line_extinction; unmodelled_shock_needed; target_zero_then_alive
+outputs/coral-reserve-law/fits.csv,2317,study; climate; tank; omit; positive_pairs; donors; initial; a; b; q1; q2; q3
+outputs/coral-reserve-law/frozen.csv,12514,study; climate; expt; tank; disc; ind; n; F1; F2; F3
+outputs/coral-reserve-law/light.csv,362578,expt; age; climate; dose; tank; disc; ind; n; alive; tray
+outputs/coral-reserve-law/observed.csv,1377,study; climate; tank; start; end; discs; at_risk; deaths; missing; predicted; observed; lower; upper; donor_risk_reference
+outputs/coral-reserve-law/quality.csv,264,study; climate; all_rows; missing_count; mismatch; any_zero_then_alive_in_all_groups; target_any_missing
+outputs/coral-reserve-law/sediment.csv,158478,expt; age; climate; dose; tank; disc; ind; n; alive; tray
+outputs/critical-sets/connectivity_rates.csv,2658,excluded; model; intercept; width; degree; stress; stress2; span; step; damaged; local
+outputs/critical-sets/coral.csv,12894,Colony Number; Day; Category; Presence of BBD
+outputs/critical-sets/coral_outcomes.csv,102,bleached; band; size; sum; mean
+outputs/critical-sets/cuts.csv,26836,leaf; species; remaining; n; initial_pairs; failed_end; hit; time; removed; fraction; uniform_mean; uniform_hit; uniform_end; matched_mean; matched_hit; matched_end; smallest_found; largest_found
+outputs/critical-sets/delays.csv,9508,marker; strict; experiment; n; zero_age; negative; same; above_day; mean_age; mean_death; mean_lag; median_lag; mae_instant; mae_delay; mae_other
+outputs/critical-sets/edges.csv.gz,4407560,leaf; i; j
+outputs/critical-sets/graph_predictions.csv,384312,leaf; step; remaining; model; predicted; half1; half2; species; removed; retained; actual; matched; empirical; brier; reference_brier
+outputs/critical-sets/graph_sources.csv,6108,species; member; file; sha256
+outputs/critical-sets/monotone.csv,1195,model; n; deaths; errors; ceiling; majority; pairs; tied; inverse; ordered
+outputs/critical-sets/mouse_counts.csv,3604,data_type; Gait_disorders; Forelimb_grip_strength; Breathing_rate_depth; Body_condition_score; dead; n
+outputs/critical-sets/nodes.csv.gz,4281626,ori_region; v; delta; t; new_region; leaf; lower; upper
+outputs/critical-sets/observed_runs.csv,980,system; duration; hit_alive; hit_and_survived; deaths_without_recorded_run
+outputs/critical-sets/paths.csv,92284,leaf; species; remaining; step; removed; retained; actual; matched
+outputs/critical-sets/plant.csv,100638,Block; Individual; Month; Age; Competition Treatment; # Rosettes; Total Leaf #; Fv/Fm; SPAD; Mortality
+outputs/critical-sets/recovery_rates.csv,2213,system; group; fold; pairs; onset; recovery
+outputs/critical-sets/rescue.csv,14402,leaf; species; failed; smallest; solo; p; minimal_failure; upper; trials; conditional_failures; estimated_failure; multi_rescue; decisive_total; effective_count; mcse; mcse_bound
+outputs/critical-sets/run_forecasts.csv,61674,system; group; duration; time; n; dead; expected; pred; obs
+outputs/critical-sets/sync_rates.csv,654,excluded; raw; alpha; train_pairs; train_joint; train_ind; train_full
+outputs/critical-sets/witnesses.csv,665204,leaf; species; remaining; run; size; nodes_zero_based
+outputs/crown-time-transfer/audit.csv,320,fold; start; species; plots; n; good; poor; dead; alive_unscored
+outputs/crown-time-transfer/background.csv,1059,; estimate; 0.025; 0.975
+outputs/crown-time-transfer/counts_both_splits.csv,266,; n; n; good; good; poor; poor; dead; dead; alive_unscored; alive_unscored
+outputs/crown-time-transfer/panel.csv.gz,2901402,id; SPCD; cluster; MEASYEAR; MEASYEAR2; band; start; finish; alive_unscored; dt
+outputs/crown-time-transfer/results.csv,1977,; estimate; 0.025; 0.975
+outputs/damage-distribution-transfer/directions.csv,14830,species; younger; older; environments; marker_n; outcome_n; outcome_known; risk_clusters; tail_deltas; prediction; marker_clusters; strict_order_supported; tail_ci_halfwidths; delta_risk; missing_lower; missing_upper; known_ci_low; known_ci_high
+outputs/damage-distribution-transfer/forest_curves.csv,1519,scheme; species; years; baseline_eligible; evaluated; plots; known; predicted_survival; env_survival; observed_survival; survival_lower; survival_upper; brier; brier_env
+outputs/damage-distribution-transfer/forest_predictions.csv.gz,1048787,scheme; species; env; plot; tree; years; p; baseline; observed; donors
+outputs/diet-switch-clock/controls.csv,1449,genotype; n_restricted_cages; n_rich_cages; median_restricted; median_rich; c; c_at_S75; c_at_S50; c_at_S25
+outputs/diet-switch-clock/curves.csv,121632,genotype; cage; t0; days; at_first_visit; first_deaths; observed; clock; rich_same_age; stay_restricted; survival_matched
+outputs/diet-switch-clock/history_cages.csv,10422,Genotype; Cage; Treatment; Age; Diet; sum; size; entry; previous; last_dr; sum_ref; size_ref; q; q_ref; gap; extra_H; H_external; with_history
+outputs/diet-switch-clock/history_lines.csv,1842,Genotype; q; q_ref; gap; with_history; extra_H; H_external; baseline_abs_error; history_abs_error
+outputs/diet-switch-clock/horizons.csv,2425,days; genotypes; cages; undershoot; gap; observed; clock; rich_same_age; stay_restricted; survival_matched
+outputs/digitifera-independent/Clod data.csv,410,UNI; Replicate; Site; Dissolution_Rate
+outputs/digitifera-independent/Fish_Diver Surveys_Long.csv,7373,UNI; Timepoint; Site; Replicate; Observer; Date; Time; Tide; Depth; Sea state; Visibility (m); Complexity; Labridae (Scarinae); Acanthuridae; Siganidae; Balistidae; Pomacentridae; Chaetodonidae; TotalFish; Rel_Scar; Rel_Acan; Rel_Sigan; Rel_Bal; Rel_Pom; Rel_Chaeto
+outputs/digitifera-independent/Grazing.csv,18706,Site; DeviceNumber; UNI; DeviceType; PlugNumber; PlugPosition; LifeStage; Grazing; CoralSurvival
+outputs/digitifera-independent/Sediment Data.csv,815,UNI; Replicate; Site; Sed_Pod; Turf_Pod; Sed_Pod_mg
+outputs/digitifera-independent/SurvivalNew1.csv,114717,UNI; Site; DeviceNumber; DeviceType; PlugNumber; PlugPosition; LifeStage; Genotype; Timepoint; Survival
+outputs/digitifera-independent/florida_early_tissue.csv,16930,Location; Species; Method; Initial Size; Predation; 1 Week Predation %; Status 1 month; Status 3 month; Size 3 months; Status 6 month; Predation.1; 6 Month Predation %; Size 6 months
+outputs/digitifera-independent/florida_fates.csv,7547,Species; Status 1 Week; Status 1 month; Status 6 month
+outputs/digitifera-independent/heldout_sites.csv,1885,study; site; n; positive; marked; baseline; with_marker; gain
+outputs/digitifera-week-one/published_group_estimates.csv,109,protection; estimated_fraction_remaining_S5
+outputs/drido-deformations/contrasts.csv,8183,lo; hi; diet; model; reference; diff; low; high
+outputs/drido-deformations/fold_scores.csv,39774,cohort; diet; model; lo; hi; n; ibs
+outputs/drido-deformations/frailty_windows.csv,1455,sample; diet; mice; cohorts; median_first; median_last; slope_per100; c
+outputs/drido-deformations/parameters.csv,2627,cohort; diet; aft; ph; delay; median
+outputs/drido-deformations/scores.csv,2010,lo; hi; diet; aft; delay; median; ph; separate; unchanged
+outputs/drido-diet-scaling/cohort.csv,54373,MouseID; Cohort; Generation; HID; Diet; SurvDays; Died; COE
+outputs/drido-diet-scaling/results.csv,1286,diet; percent_dead; n_train; n_test; train_median; speed; speed_lo; speed_hi; predicted_days; observed_days; error_days; error_lo; error_hi; ratio; simultaneous_ratio_lo; simultaneous_ratio_hi
+outputs/drido-diet-scaling/sensitivity.csv,2189,check; diet; percent_dead; speed; predicted_days; observed_days; relative_error
+outputs/drido-diet-scaling/split.csv,59532,MouseID; Cohort; Generation; HID; Diet; SurvDays; Died; COE; split
+outputs/drido-frailty-clock/curves.csv,391794,diet; day; observed; frailty; control; median
+outputs/drido-frailty-clock/fold_rates.csv,5488,cohort; diet; slope; control_slope; c_frailty; c_median_train; n_test
+outputs/drido-frailty-clock/fold_scores.csv,34043,cohort; diet; model; lo; hi; n; ibs
+outputs/drido-frailty-clock/paired_visits.csv,70984,Cohort; Diet; HID; MouseID; age1; age2; fi1; fi2; slope
+outputs/drido-frailty-clock/physiological_rates.csv,483,diet; slope_per100days; c_all_fi; pairs; min_speed_oof; max_speed_oof; valid_folds
+outputs/drido-frailty-clock/quantiles.csv,2625,diet; model; folds; n; p; predicted; observed; error; beyond_followup
+outputs/drido-frailty-clock/scores.csv,9550,setting; lo; hi; diet; mice; folds; frailty; control; median; diff_vs_control; diff_vs_median; diff_vs_control_lo; diff_vs_control_hi; diff_vs_median_lo; diff_vs_median_hi
+outputs/drido-frailty-clock/visits.csv,85477,MouseID; measured; value; Diet; Cohort; HID
+outputs/drido-item-network/checks.csv,14554,diet; label; deleted; window; n0; deaths; rho; rho_min; rho_max; pos; kmin; kmax; slope; residual; ll_gain; regime_gain; demog_gain; cap_max; item_logloss; null_logloss
+outputs/drido-item-network/endpoint.csv,37810,MouseID; Cohort; Generation; Diet; SurvDays; Died; missing
+outputs/drido-item-network/items.csv.gz,758695,MouseID; Diet; Cohort; Y1B_Frailty_AgeInDays; Y1B_Frailty_BWTest; Y1B_Frailty_Frailty; Y1B_Frailty_FrailtyAdj; Y1B_Frailty_Alopecia; Y1B_Frailty_LossOfFurColor; Y1B_Frailty_Dermatitis; Y1B_Frailty_LossOfWhiskers; Y1B_Frailty_CoatCondition; Y1B_Frailty_Tumours; Y1B_Frailty_DistendedAbdomen; Y1B_Frailty_Kyphosis; Y1B_Frailty_TailStiffening; Y1B_Frailty_GaitDisorders; Y1B_Frailty_Tremor; Y1B_Frailty_BodyCondition; Y1B_Frailty_RightingReflex; Y1B_Frailty_VestibDisturbance; Y1B_Frailty_Cataracts; Y1B_Frailty_EyeDischargeOrSwelling; Y1B_Frailty_Microphthalmia; Y1B_Frailty_CornealOpacity; Y1B_Frailty_VisionLoss; Y1B_Frailty_MenaceReflex; Y1B_Frailty_BreathingRateDepth; Y1B_Frailty_Piloerection; Y1B_Frailty_TDA; Y1B_Frailty_Temperature; Y2A_Frailty_AgeInDays; Y2A_Frailty_BWTest; Y2A_Frailty_Frailty; Y2A_Frailty_FrailtyAdj; Y2A_Frailty_Alopecia; Y2A_Frailty_LossOfFurColor; Y2A_Frailty_Dermatitis; Y2A_Frailty_LossOfWhiskers; Y2A_Frailty_CoatCondition; Y2A_Frailty_Tumours; Y2A_Frailty_DistendedAbdomen; Y2A_Frailty_Kyphosis; Y2A_Frailty_TailStiffening; Y2A_Frailty_GaitDisorders; Y2A_Frailty_Tremor; Y2A_Frailty_BodyCondition; Y2A_Frailty_RightingReflex; Y2A_Frailty_VestibDisturbance; Y2A_Frailty_Cataracts; Y2A_Frailty_EyeDischargeOrSwelling; Y2A_Frailty_Microphthalmia; Y2A_Frailty_CornealOpacity; Y2A_Frailty_VisionLoss; Y2A_Frailty_MenaceReflex; Y2A_Frailty_BreathingRateDepth; Y2A_Frailty_Piloerection; Y2A_Frailty_TDA; Y2A_Frailty_Temperature; Y2B_Frailty_AgeInDays; Y2B_Frailty_BWTest; Y2B_Frailty_Frailty; Y2B_Frailty_FrailtyAdj; Y2B_Frailty_Alopecia; Y2B_Frailty_LossOfFurColor; Y2B_Frailty_Dermatitis; Y2B_Frailty_LossOfWhiskers; Y2B_Frailty_CoatCondition; Y2B_Frailty_Tumours; Y2B_Frailty_DistendedAbdomen; Y2B_Frailty_Kyphosis; Y2B_Frailty_TailStiffening; Y2B_Frailty_GaitDisorders; 
+outputs/drido-item-network/matrix_1D.csv.gz,308153,diet; fold; target; source; B_day; D_day; BD_day; eta1_day; eta2_day
+outputs/drido-item-network/matrix_20.csv.gz,443644,diet; fold; target; source; B_day; D_day; BD_day; eta1_day; eta2_day
+outputs/drido-item-network/matrix_2D.csv.gz,377183,diet; fold; target; source; B_day; D_day; BD_day; eta1_day; eta2_day
+outputs/drido-item-network/matrix_40.csv.gz,322812,diet; fold; target; source; B_day; D_day; BD_day; eta1_day; eta2_day
+outputs/drido-item-network/matrix_AL.csv.gz,576630,diet; fold; target; source; B_day; D_day; BD_day; eta1_day; eta2_day
+outputs/drido-item-network/nodes_1D.csv,669,diet; item; appearances; recoveries; included_full
+outputs/drido-item-network/nodes_20.csv,669,diet; item; appearances; recoveries; included_full
+outputs/drido-item-network/nodes_2D.csv,670,diet; item; appearances; recoveries; included_full
+outputs/drido-item-network/nodes_40.csv,667,diet; item; appearances; recoveries; included_full
+outputs/drido-item-network/nodes_AL.csv,669,diet; item; appearances; recoveries; included_full
+outputs/drido-item-network/pred_1D.csv,28789,diet; label; deleted; fold; pairs; mice; k; cap; edges; rho; jac; nodes; loss; n_opportunities; loss_null
+outputs/drido-item-network/pred_20.csv,33171,diet; label; deleted; fold; pairs; mice; k; cap; edges; rho; jac; nodes; loss; n_opportunities; loss_null
+outputs/drido-item-network/pred_2D.csv,30558,diet; label; deleted; fold; pairs; mice; k; cap; edges; rho; jac; nodes; loss; n_opportunities; loss_null
+outputs/drido-item-network/pred_40.csv,29037,diet; label; deleted; fold; pairs; mice; k; cap; edges; rho; jac; nodes; loss; n_opportunities; loss_null
+outputs/drido-item-network/pred_AL.csv,36185,diet; label; deleted; fold; pairs; mice; k; cap; edges; rho; jac; nodes; loss; n_opportunities; loss_null
+outputs/drido-item-network/summary.csv,2618,diet; label; deleted; window; n0; deaths; rho; rho_min; rho_max; pos; kmin; kmax; slope; residual; ll_gain; regime_gain; demog_gain; cap_max; item_logloss; null_logloss; slope_lo; slope_hi; rho_lo; rho_hi; residual_lo; residual_hi; ll_gain_lo; ll_gain_hi; regime_gain_lo; regime_gain_hi; demog_gain_lo; demog_gain_hi
+outputs/drido-markers/age_gaps.csv,22006,pair; fine; cells; coarse_cells; coarse_with_multiple_marker_bins; young; old; target_mass; period; model; kind; mean; abs_generation_diet; abs_quartile
+outputs/drido-markers/comparisons.csv,15480,period; model; metric; gain; value; fraction; lo; hi; scope
+outputs/drido-markers/coverage.csv,299,age; eligible; temp; delta_temp; rdw; both; recent; temp_lag; rdw_lag
+outputs/drido-markers/external_weight_calibration.csv,717,strain; age; horizon; n; events; auc; observed; predicted; observed_minus_predicted; intercept_offset; calibration_slope; slope_se
+outputs/drido-markers/gap_strata.csv,433133,pair; fine; cells; coarse_cells; coarse_with_multiple_marker_bins; young; old; target_mass; period; model; kind; grouping; group; mass; gap
+outputs/drido-markers/predictions_all.csv,2656277,MouseID; Generation; Diet; landmark; days; event; ratio; rate; temp; rdw; weight_p; quartile; temp_p; delta_temp_p; rdw_p; both_p; age_p; both_age_p; y; ipcw; period
+outputs/drido-markers/predictions_complete.csv,1999103,MouseID; Generation; Diet; landmark; days; event; ratio; rate; temp; rdw; weight_p; quartile; temp_p; delta_temp_p; rdw_p; both_p; age_p; both_age_p; y; ipcw; period
+outputs/drido-markers/predictions_recent_pair.csv,790454,MouseID; Generation; Diet; landmark; days; event; ratio; rate; temp; rdw; weight_p; quartile; temp_p; delta_temp_p; rdw_p; both_p; age_p; both_age_p; y; ipcw; period
+outputs/drido-markers/scores_by_age.csv,28502,scope; landmark; period; model; brier; logloss; observed; predicted; cal_error
+outputs/drido-markers/scores_by_generation.csv,184341,Generation; landmark; period; model; n; brier; logloss; observed; predicted; cal_error; scope
+outputs/drido-mixture/aft.csv,352,diet; observed; aft; difference; lower; upper
+outputs/drido-mixture/all_visit_dates.csv,32,minimum; mice_within_14
+outputs/drido-mixture/assay_overlap.csv,81,wave; paired; within14; separation
+outputs/drido-mixture/calibration_gap.csv,251,comparison; gap; lower; upper
+outputs/drido-mixture/generation_sensitivity.csv,546,diet; contrast; lo; hi; family_lo; family_hi
+outputs/drido-mixture/held_predictions.csv.gz,388936,protocol; source; target; diet; cohort; id; days; event; high; support; X2; extended
+outputs/drido-mixture/mixture.csv,1569,diet; n; first; middle; last; ceiling; contrast; se; p_one_sided; d630; c630; d810; c810; d990; c990; jack_lo; jack_hi; bonf_lo; bonf_hi; boot_lo; boot_hi; p_holm
+outputs/drido-mixture/visit_results.csv,11175,protocol; source; target; sample; group; n; diets; events; obs; residual; baseline; paired; residual_lo; residual_hi; baseline_lo; baseline_hi; paired_lo; paired_hi
+outputs/drido-mixture/visits.csv.gz,701270,MouseID; fi_day; fi; temp; day; Diet; Cohort; ratio; rate; days; event; protocol; wave; cbc_day; rdw; hb; nlr; plt
+outputs/drido-shape-transfer/calibration.csv,22701,source; target; sample; subgroup; diet; n; events; censored; obs; X1; X2; X3; X3_minus_X1; X2_minus_X1; X3_minus_X2
+outputs/drido-shape-transfer/curvature.csv,12960,diet; estimator; contrast; estimate; lo; hi; boot_se; jack_lo; jack_hi
+outputs/drido-shape-transfer/median_days_since_visit.csv,109,landmark; fi; temp; rdw
+outputs/drido-shape-transfer/panel.csv.gz,570756,MouseID; Diet; Cohort; landmark; days; event; ratio; rate; fi_day; fi; temp_day; temp; rdw_day; rdw; hb_day; hb; nlr_day; nlr; plt_day; plt
+outputs/drido-shape-transfer/penalty_sensitivity.csv,1978,source; target; sample; subgroup; diet; n; events; censored; obs; X1; X2; X3; X3_minus_X1; X2_minus_X1; X3_minus_X2
+outputs/drido-shape-transfer/predictions.csv.gz,264569,MouseID; Cohort; Diet; days; event; source; target; support; X1; X2; X3; high
+outputs/drido-shape-transfer/transfer.csv,4639,source; target; sample; subgroup; diet; n; events; censored; obs; X1; X2; X3; X3_minus_X1; X2_minus_X1; X3_minus_X2; X1_lo; X1_hi; X2_lo; X2_hi; X3_lo; X3_hi; X3_minus_X1_lo; X3_minus_X1_hi; X2_minus_X1_lo; X2_minus_X1_hi; X3_minus_X2_lo; X3_minus_X2_hi
+outputs/drought-transfer/annual_climate.csv,133349,site; year; june; ante; year_average; months_dry; event
+outputs/drought-transfer/country_scores.csv,5295,country; condition; mode; eligible; eligible_sites; forecast; known; missing; sites; cells; events; trees; failures; err_base3; err_tail3; gain3; err_freq3; outcome3; base3; tail3; freq3; pooled_gain; positive_sites; gain1; gain_without_one_site_min; gain_without_one_site_max; missing_lower; missing_upper; gain_equal_cells; boot_cell_low; boot_cell_high
+outputs/drought-transfer/legacy_climate_windows.csv,17279,site; year; june; ante; year_average; months_dry; event; author_label; offset_from_start
+outputs/drought-transfer/monthly_spei3.csv,1679279,site; cell_lon; cell_lat; month; spei3
+outputs/drought-transfer/noaa_sources.csv,4969,site; name; part; lat; lon; local; distance_su_km; country; investigators; dataset_doi; url; sha256
+outputs/drought-transfer/observations.csv,99312,eid; y1; y2; y3; outcome3; outcome1
+outputs/drought-transfer/predictions.csv,535922,site; tree; eid; year; age; part; country; cell; env; local; june; ante; x; mode; source_sites; source_events; source_trees; source_steps; source_list; freq3; base1; tail1; base3; tail3
+outputs/drought-transfer/references_noaa.csv,4223,site; investigators; dataset_doi; title; noaa; publication; publication_doi; retrieved
+outputs/drought-transfer/scores.csv,4800,part; mode; minimum_source_sites; eligible; eligible_sites; forecast; known; missing; sites; cells; events; trees; failures; err_base3; err_tail3; gain3; err_freq3; outcome3; base3; tail3; freq3; pooled_gain; positive_sites; gain1; gain_without_one_site_min; gain_without_one_site_max; missing_lower; missing_upper; gain_equal_cells; boot_cell_low; boot_cell_high
+outputs/drought-transfer/site_registry.csv,6454,site; name; part; lat; lon; local; distance_su_km; country; investigators; dataset_doi; url; sha256; ix; iy; cell_lon; cell_lat; rock_code; env; stable_5km
+outputs/drought-transfer/site_scores.csv,17570,part; mode; site; country; eligible; eligible_sites; forecast; known; missing; sites; cells; events; trees; failures; err_base3; err_tail3; gain3; err_freq3; outcome3; base3; tail3; freq3; pooled_gain; positive_sites; gain1; gain_without_one_site_min; gain_without_one_site_max; missing_lower; missing_upper; gain_equal_cells
+outputs/drought-transfer/unassigned_cores.csv,406,site; series
+outputs/drought-transfer/within_event.csv,592,mode; part; model; within_event_gain
+outputs/dynamic-reserve/queries.csv,1595,База; Запрос или работа для поиска цитирований; Число записей
+outputs/dynamic-reserve/records.csv,483230,База; Выдача; ID; DOI; Заглавие; Ключ заглавия; Совпадения по заглавию и доступным ключам аннотации OpenAlex
+outputs/dynamic-reserve/sources.csv,28502,№; Тема; Авторы; Год; Название; DOI; Проверенный материал или место в работе; Вывод и границы
+outputs/early-site-transfer/error_differences.csv,270,source; cluster; n_clusters; diff_lower; diff_upper; quantile025; quantile975
+outputs/early-site-transfer/individual_sites.csv,119605,site; region; feature_half; donor_mode; states; donor_sites; cut; early_local_rows; donor_early_rows; MAT_pre; MAP_pre; MAT_2013; MAP_2013; MAT_2014; MAP_2014; n0; n1; d0; d1_known; lost; q0; q1_low; q1_high; obs_low; obs_high; observed; unc_low; unc_high; local; external; selection; zero; status
+outputs/early-site-transfer/matrix_exclusions.csv,3410,species; site; reason; db; study; country; eco; habitat; year
+outputs/early-site-transfer/matrix_sites.csv,19006,db; species; study; site; country; eco; habitat; year; start_id; donor_ids; donor_sites; test_ids; stages; start; local; external; selection; zero; q0; q1; observed; stage_component; period_component; all_columns_valid; coarse_low; coarse_high
+outputs/early-site-transfer/scores.csv,60195,group; tolerance; model; n; signed_n; correct; flat_forecast_on_signed; up; down; level; unknown; sign_accuracy; balanced_sign; three_class; exact_n; mae_points_exact; mae_lower; mae_upper
+outputs/early-site-transfer/year_decomposition.csv,3391,species; site; eco; habitat; year; observed; stage_component; period_component
+outputs/eat2-components/curves.csv.gz,1524837,train; test; scanner; spec; model; n; clock; time; pred; obs
+outputs/eat2-components/folds.csv,53771,train; test; scanner; spec; model; n; D_mae; R_mae; R_brier; S20_from15; obs20; landmark_error
+outputs/eat2-components/input.csv.gz,243387,batch; line; scanner; plate; e_wrm; B; D
+outputs/eat2-components/matched-risks.csv,1198,batch; age; duration_lo; scanners; n_WT; n_eat2; risk_WT; risk_eat2; difference
+outputs/eat2-components/paired-external.csv,339,lhs; rhs; n; mean_pp; lo; hi; positive
+outputs/eat2-components/rate-cells.csv,9990,batch; scanner; line; width; age_band; lag_band; exposure; events; rate
+outputs/eat2-components/rate-contrast-summary.csv,807,batch; width; term; n; mean; lo; hi
+outputs/eat2-components/rate-contrasts-scanners.csv,1168,batch; scanner; width; level; age; duration
+outputs/eat2-components/standardized-risks.csv,3711,batch; spec; age; duration; WT; eat2
+outputs/eat2-components/summary.csv,7216,train; test; spec; model; D_mae; R_mae; R_brier; landmark_error
+outputs/eat2-components/wildtype.csv,44900,train; test; scanner; spec; model; n; D_mae; R_mae; R_brier; S20_from15; obs20; landmark_error
+outputs/echinacea-selection/cohorts.csv,902,cohort; n0; n1; n2; n3; q0; q1; q2; lower; upper; observed
+outputs/echinacea-selection/data.csv,547707,slingCd; newLD; slingYr; year; site; distMat1; max.fl; lwd
+outputs/echinacea-selection/heldout/conditional.csv,1607,cohort; sites; site_age_pairs; ref_n2; ref_deaths2; ref_n3; ref_deaths3; n0; n1; n2; n3; k32; k32_lo; k32_hi; cap; observed; excess; excess_lo; excess_hi; valid_boot
+outputs/echinacea-selection/heldout/donor_counts.csv,4289,site; age; sum0; size0; sum1; size1; heldout; end_year
+outputs/echinacea-selection/heldout/leave_site_out.csv,2531,cohort; omitted; ratio; excess
+outputs/echinacea-selection/heldout/three_years.csv,778,cohort; status; sites; n0; n1; n2; n3; k21; k32; lower; upper; observed
+outputs/echinacea-selection/matched.csv,83,age_step; risk
+outputs/echinacea-selection/site_year_age.csv,3239,site; end_year; age_step; sum; size
+outputs/echinacea-selection/uncertainty.csv,2068,cohort; constraint; margin; se_site; lower_sim; upper_sim
+outputs/echinacea-selection/weather_mm.csv,214,september_end_year; douglas; grant
+outputs/family-traits/animal_growth_audit.csv,10910,species; growth; kind; maturity_value; maturity_label; maturity_ref; upper_value; upper_label; upper_ref
+outputs/family-traits/cells.csv,210481,db; species; family; study; Country; MatrixPopulation; Lat; Lon; StudiedSex; environment; qs; matrices; matrix_ids; air_temperature; total_precipitation; buds; growth; label; segment; tolerance; Renal; Lymph; growthdet; n_young; n_old; n_trait; plots; deaths_early; deaths_late; years_early; years_late
+outputs/family-traits/family_scores.csv,27646,segment; tolerance; family; environment; environment+traits; environment+traits+interactions; frequency; traits; added_traits_minus_environment
+outputs/family-traits/geum.csv,959,db; species; family; study; Country; MatrixPopulation; Lat; Lon; StudiedSex; environment; qs; matrices; matrix_ids; air_temperature; total_precipitation; buds; growth; label; segment; tolerance; Renal; Lymph; growthdet; n_young; n_old; n_trait; plots; deaths_early; deaths_late; years_early; years_late
+outputs/family-traits/plant_age_audit.csv,60048,species; id; study; classes
+outputs/family-traits/predictions.csv,584188,segment; tolerance; family; species; study; environment; label; model; forecast; p_down; p_level; p_up; brier
+outputs/family-traits/primate_anatomy_matches.csv,60,sci_name; Renal; Lymph
+outputs/family-traits/scores.csv,11972,segment; tolerance; model; families; species; cells; brier; accuracy; balanced; level; down; up
+outputs/fi-change-180/flow_by_cohort.csv,279,fold; first_visit_source; two_attended; landmarks; inconsistent_death_dates
+outputs/fi-change-180/held_out_cohorts.csv,14181,fold; withheld; n; cases; controls; unknown; estimated_risk; largest_ipcw; brier_baseline; auc_baseline; predicted_baseline; brier_rate; auc_rate; predicted_rate; rate_coefficient_standardized; brier_gain; auc_gain; brier_gain_lower; brier_gain_upper; analysis
+outputs/fi-change-180/landmarks.csv,63563,id; fold; previous_visit; visit; previous_age; age_assess; gap; n_items; fi_previous; fi_current; rate; facility; diet; sex; strain; event; days
+outputs/fi-change-180/predictions.csv,247198,id; fold; known_status; ipcw; p_baseline; p_rate; analysis
+outputs/fi-change-180/refitted_jackknife.csv,433,omitted; brier_gain; auc_gain
+outputs/fi-change-180/summary.csv,1917,analysis; horizon; cohorts; auc_cohorts; mice; deaths; alive; unknown; cohorts_brier_improved; cohorts_auc_improved; brier_baseline; brier_rate; brier_gain; auc_baseline; auc_rate; auc_gain; brier_gain_lower; brier_gain_upper; predicted_baseline; predicted_rate; estimated_risk; animal_weighted_brier_gain; brier_gain_low95; brier_gain_high95; auc_gain_low95; auc_gain_high95
+outputs/fi-stop-test/cohorts.csv,17042,fold; horizon; model; n; deaths; alive; unknown; brier; auc; mean_risk
+outputs/fi-stop-test/contrasts.csv,3378,horizon; baseline; expanded; metric; gain; cohorts; improved; low95; high95
+outputs/fi-stop-test/drido_cohorts.csv,3877,fold; endpoint; model; n; events; unknown; brier; auc; auc_within_diet
+outputs/fi-stop-test/drido_contrasts.csv,1359,endpoint; metric; gain; baseline; low95; high95
+outputs/fi-stop-test/drido_predictions.csv,425102,id; fold; diet; endpoint; model; outcome; ipcw; probability
+outputs/fi-stop-test/drido_scores.csv,681,endpoint; model; n; events; unknown; auc; brier; auc_within_diet
+outputs/fi-stop-test/jackknife.csv,24026,horizon; baseline; expanded; metric; gain; cohorts; improved; omitted
+outputs/fi-stop-test/predictions.csv,709633,id; fold; horizon; model; outcome; ipcw; probability
+outputs/fi-stop-test/scores.csv,1743,horizon; model; n; deaths; alive; unknown; auc_cohorts; auc; brier; mean_predicted
+outputs/first-loss-spread/followup.csv,125,age; history; at_risk; deaths; first_losses
+outputs/first-loss-spread/followup_cells.csv,1571,expt; age; climate; tank; history; at_risk; deaths; first_losses
+outputs/first-loss-spread/incidence.csv,72,age; at_risk; deaths; first_losses
+outputs/first-loss-spread/incidence_cells.csv,964,expt; age; climate; tank; at_risk; deaths; first_losses
+outputs/first-loss-spread/matched.csv,2003,analysis; restriction; age; cells; tanks; n_new; n_none; deaths_new; deaths_none; new; none; estimate; lo; hi; bootstrap_valid
+outputs/first-loss-spread/predictions.csv,161306,expt; tank; disc; ind; age; climate; n; prev_n; death; history; first_loss; size_bin; donors_bin; donors_bin_history; base; p2; p5; p10; bs_base; bs_p2; bs_p5; bs_p10; difference; cases
+outputs/first-loss-spread/scores.csv,1346,analysis; age; n; tanks; deaths; empty_bin; empty_history; tank_average; bs_base; bs_p2; bs_p5; bs_p10; estimate; lo; hi; bootstrap_valid
+outputs/first-loss-spread/shared_cells.csv,5703,expt; tank; climate; age; n; size_new; size_none; sum_new; sum_none; weight; event_new; event_none; contrast
+outputs/first-loss-spread/trace_audit.csv,128,analysis; traces; baseline_invalid; flagged; included; missing_followup
+outputs/five-criteria/animal_contrasts.csv,2134,strain; mother; n; plates; n_start1; d1; n_start2; d2; risk_week1; risk_week2; difference; leave_plate_min; leave_plate_max; conditional_lo; conditional_hi; difference_if_ambiguous_zero_is_death
+outputs/five-criteria/mathematical_check.csv,248,model; risk_first_quarter; risk_second_quarter; difference
+outputs/five-criteria/plant_contrasts.csv,712,match; use_duration_for_missing_date; cells; plants; blocks; young_visits; old_visits; young_deaths; old_deaths; risk_young; risk_old; difference; leave_block_min; leave_block_max
+outputs/fly-reserve/per_line.csv,4209,line; stock; marker; n_cages; age_min; age_max; weight_AL; weight_DR; TG_per_mg_AL; TG_per_mg_DR; hazard_ratio; low; high; obs_gap; pred_gap; q_ref; q_switch; sign_ok; inside
+outputs/function-duration/fly_groups.tsv,667,line; flow; hours; age_days; pct_low; pct_high; source
+outputs/function-duration/plant_blocks.tsv,698,block; competition; entry_age_years; known_next_status; missing_leaf_count; deaths_missing_leaf_count; assessed; warnings; deaths; warned_deaths; months; mean_month_warning_pct; mean_month_death_pct
+outputs/function-duration/plant_year.tsv,255,block; competition; entry_age_years; plants; deaths_at_12_months
+outputs/function-episodes/contrasts.csv,7321,sample; threshold; returned_at; metric; match_initial_depth; strata; clusters; n_early; n_late; difference_late_minus_early; bootstrap_lo; bootstrap_hi
+outputs/function-episodes/counts.csv,2322,sample; threshold; returned_at; group; n; individuals; clusters; mean_level; median_level; low; recovery_known; recovered; median_visit_among_returns; recurrence_known; recurrence
+outputs/function-episodes/environment.csv,11981,SiteID; Year; Type; habitat; regolith_water_loss_rate; spei_min; spei_max; spei_values; start_year; end_year; duration_years; intervening_years_since_previous_catalogued_event
+outputs/function-episodes/next_drought.csv,113,group; pairs; individuals; sites; declines; median_years_to_drought
+outputs/function-episodes/timing.csv,487,sample; group; elapsed; n; returned_by; unknown
+outputs/functional-dependence/field_oak.csv,230,age_years; n; alive_acorn; alive_removed; spring_risk; reported_boar_fraction; spring_residual; late_summer_risk
+outputs/functional-dependence/oak.csv,654,species; shoot_cm; alive; examined; dead
+outputs/functional-dependence/worm_contrasts.csv,708,series; excess_day1; excess_day11; early_minus_late; bootstrap_lo95; bootstrap_hi95; censor_outer_lo; censor_outer_hi; standard_age_difference; bootstrap_valid
+outputs/functional-dependence/worm_day21.csv,294,series; by_day21_early; by_day21_late; early_minus_late
+outputs/functional-dependence/worm_windows.csv,1771,series; arm; day; n; dead; cens; km; lower; upper
+outputs/functional-state-transfer/holothuria_pair_bounds.csv,289,species; both; only_a; only_p; neither; rd; lo95; hi95; mcnemar_exact
+outputs/functional-state-transfer/holothuria_table1.csv,162,species; half; n; alive; recovery_min; recovery_mean; recovery_max
+outputs/functional-state-transfer/holothuria_transfer.csv,9911,half; day; rule; pred_low; pred_high; obs_low; obs_high; sensitivity_pred_low; sensitivity_pred_high; sensitivity_obs_low; sensitivity_obs_high
+outputs/functional-state-transfer/maple_matched.csv,448,year; outcome; pairs; root_events; stem_events; root_minus_stem; lo95; hi95; all_match_min; all_match_max
+outputs/functional-state-transfer/oak_predictions.csv,6104,rule; tree; year; outcome; source_n; source_ids; pred; observed
+outputs/functional-state-transfer/oak_transfer.csv,4613,rule; scope; year; outcome; supported; eligible; distinct_source_trees; pred; observed; count; obs_lo95; obs_hi95; error; all_pred_low; all_pred_high; all_observed
+outputs/functional-state-transfer/tree_landmarks.csv,10072,id; species; arm; secondary_injury; strip; can_90; crown; basp; trsp; brsp; episode; survival_1993; survival_1994; survival_1995; recovery_1993; recovery_1994; recovery_1995; confirmed_alive_1993; confirmed_alive_1994; confirmed_alive_1995; green_after_event_by_1997
+outputs/functional-state-transfer/tree_pairs.csv,84,root_tree; stem_tree
+outputs/genotype-scalar/between.csv,19209,source; target; base; fold; n; model; D_mae; R_mae; R_brier
+outputs/genotype-scalar/early-marker-fit.csv,432,label; theta_after_1; marker; n_wt; stopped_wt; n_mutant; stopped_mutant
+outputs/genotype-scalar/early-marker-test.csv,4754,label; scanner; n; method; theta; R_mae
+outputs/genotype-scalar/mouse-coverage.csv,279,line; delta; n; at_least_4; hit; evaluable_recovery; recovered; median_lead; median_sampling_gap
+outputs/genotype-scalar/mouse-individuals.csv,11853,line; animal; delta; visits; enough; hit; later_visits; recovery; lead; typical_gap
+outputs/genotype-scalar/new-genotype.csv,10585,label; model; theta; fold; n; D_mae; R_mae; R_brier
+outputs/genotype-scalar/parameters.csv,1087,label; wt; mutant; theta; delta; log_CV_ratio; log_mean_ratio; theta_0; theta_1; theta_2; events_0; events_1; events_2
+outputs/genotype-scalar/quantile-calibration.csv,1696,source; scanner; n; nominal; observed
+outputs/genotype-scalar/sensitivity.csv,4470,spec; source; target; scanner; theta; D_mae; R_mae; R_brier
+outputs/genotype-scalar/temperatures.csv.gz,37528,mice; date_expe; BT; DOD; line
+outputs/genotype-scalar/uncertainty.csv,164,label; devices; theta; lo; hi
+outputs/genotype-scalar/within.csv,23026,design; label; fold; unit; n; model; theta_train; D_mae; R_mae; R_brier
+outputs/genotype-scalar/worms.csv.gz,534254,label; mutant; scanner; plate; e_wrm; B; M; D
+outputs/gompertz-graph-review-2026-12-07/claims.csv,8890,claim_id; section; claim_kind; claim_text_sha256; evidence_ids; verification_status; uncertainty; analysis_intent
+outputs/gompertz-local-stability-2026-12-02/claims.before-illustrations.csv,9101,claim_id; section; claim_text_sha256; evidence_ids; verification_status; claim_kind; uncertainty; analysis_intent
+outputs/gompertz-local-stability-2026-12-02/claims.csv,9656,claim_id; section; claim_text_sha256; evidence_ids; verification_status; claim_kind; uncertainty; analysis_intent
+outputs/gompertz-local-stability-2026-12-02/project/report/claims.csv,9656,claim_id; section; claim_text_sha256; evidence_ids; verification_status; claim_kind; uncertainty; analysis_intent
+outputs/gompertz-quantitative-2026-12-02/claims.csv,23930,claim_id; section; claim_kind; claim_text_sha256; evidence_ids; verification_status; uncertainty; analysis_intent
+outputs/gompertz-synthesis-2026-12-02/claims.csv,14203,claim_id; section; claim_text_sha256; evidence_ids; verification_status; claim_kind; uncertainty; analysis_intent
+outputs/gompertz-technical-report-2026-12-02/claims.csv,11296,claim_id; section; claim_kind; claim_text_sha256; evidence_ids; verification_status; uncertainty; analysis_intent
+outputs/gompertz-technical-report/evidence-table.csv,14458,id; authors; year; title; doi; url; locator; summary_ru; qualification_ru; assessment
+outputs/gompertz-technical-report/figures/gompertz-regimes.csv,75330,t; gompertz_h; logistic_h; gamma_gompertz_h; gompertz_b_eff; logistic_b_eff; gamma_gompertz_b_eff
+outputs/gompertz-universality-v2/evidence-table.csv,17306,id; authors; year; title; doi; url; locator; summary_ru; qualification_ru; assessment
+outputs/gompertz-universality-v2/figures/gompertz-regimes.csv,75330,t; gompertz_h; logistic_h; gamma_gompertz_h; gompertz_b_eff; logistic_b_eff; gamma_gompertz_b_eff
+outputs/graded-heat-barrier/cell_audit.csv,16274,temp; lvl; time; sex; treatment_sex_id; surv; prod; awake; median_coma_minutes; dose; p; empirical_p; no_temperature_p; coma; mortality; raw_n; raw_dead
+outputs/graded-heat-barrier/coefficients.csv,143,sex; n; a; b; sigma
+outputs/graded-heat-barrier/field_exposures.csv,14335,location; period; start; sex; temperature; humidity; fraction_below34; fraction_above38; model; dose; p
+outputs/graded-heat-barrier/field_summary.csv,989,period; sex; model; windows; failure; T_C; RH; below34; above38; functional_survival
+outputs/graded-heat-barrier/individual_outcomes.csv,384,selection; temp; n; alive; dead
+outputs/graded-heat-barrier/ordered_doses.csv,441,sex; pair_order; temp; minutes; dose; death_proportion; coma_proportion; individual_n; individual_dead; minimax_error
+outputs/graded-heat-barrier/predictions.csv,14567,temp; lvl; time; sex; treatment_sex_id; surv; prod; awake; median_coma_minutes; dose; p; empirical_p; no_temperature_p; coma; mortality
+outputs/graded-heat-barrier/scores.csv,4277,temp; endpoint; model; ngroups; predicted; observed; mae; bias; rmse
+outputs/graded-heat-barrier/second_species_curves.csv,3485,diet; landmark; horizon; median_projected_days; predicted_conditional_S; observed_conditional_S; read_start_S; read_end_S
+outputs/graded-heat-barrier/second_species_ranks.csv,176,diet; n_lines; spearman; lo; hi
+outputs/graph-passage/checks.csv,5774,regime; graph; time; y; power; K; exact; leading; relative_error
+outputs/growing-networks/convergence.csv,140847,case; n; t; finite; limit
+outputs/growing-networks/extrapolation.csv,2882,group; age; H; Gompertz; Makeham; later
+outputs/growing-networks/observed.csv,869,group; age; q; rounding_half_width
+outputs/growing-networks/triples.csv,8622,group; x; y; z; ratio; ratio_upper; factor; factor_rounding
+outputs/gut-event-coverage/summary.csv,459,chol_g_l; days; at_risk; deaths_lower; censored; signals; bypass_lower; bypass_lower_fraction
+outputs/gut-event-coverage/vials.csv,1994,chol_g_l; vial; days; at_risk; deaths_lower; censored; signals; bypass_lower
+outputs/heat-coma-closure/cells.csv,13180,temp; sex; lvl; n; deaths; time; p; obs; before_lo; before_hi; after_lo; after_hi; pred_B
+outputs/heat-coma-closure/dose_by_temperature_and_sex.csv,207,temp; sex; low_n; low_alive; high_n; high_alive
+outputs/heat-coma-closure/night.csv,555,period; sex; model; windows; failure; T_C; RH; below34; above38; functional_survival; reported_dead_approx; max_thermal_death_if_coma_required
+outputs/heat-coma-closure/recovery_by_dose.csv,203,dose_bin; n; dead; alive; fraction_alive; ci95_lo; ci95_hi
+outputs/heat-coma-closure/split.csv,37579,id; temp; sex; lvl; pilot
+outputs/heat-coma-closure/summary.csv,2203,group; cells; flies; deaths; raw_death; observed; obs_lo; obs_hi; before_lo; before_hi; after_lo; after_hi; width_before; width_after; shrinkage; pred_A; pred_B; mae_A; mae_B; observed_inside; unresolved_bypass_lo; unresolved_bypass_hi
+outputs/heterogeneous-law/additional.csv,2647,group; age; q; rounding_half_width
+outputs/heterogeneous-law/birth.csv,104,group; age; q; rounding_half_width
+outputs/heterogeneous-law/birth_checks.csv,952,group; tolerance; upper_R; feasible_factor; observed_birth_H; original_birth_H; anchored_birth_H; last_age; anchored_last_H; anchored_age_one_H
+outputs/heterogeneous-law/birth_witnesses.csv,1888,group; tolerance; k; beta; weight
+outputs/heterogeneous-law/bounds.csv,660,group; tolerance; lower_R; upper_R; terms; rejection_factor; feasible_factor
+outputs/heterogeneous-law/checks_by_age.csv,2794,group; tolerance; subset; fit; n; geometric_error_factor; max_error_factor
+outputs/heterogeneous-law/lower_witnesses.csv,749,group; tolerance; R; start_index; stride; coefficients
+outputs/heterogeneous-law/observed.csv,869,group; age; q; rounding_half_width
+outputs/heterogeneous-law/predictions.csv,52546,group; tolerance; age; subset; table_H; model_H; baseline_H
+outputs/heterogeneous-law/spread.csv,203,group; x; y; z; max_ratio; minimum_slope_range
+outputs/heterogeneous-law/upper_witnesses.csv,3496,group; tolerance; k; beta; weight
+outputs/hydraulic-test/am_inversions.csv,472,smaller_margin; larger_margin; gap_MPa; risk1; risk2; separated
+outputs/hydraulic-test/cr_inversions.csv,5226,smaller_margin; larger_margin; gap_MPa; risk1; risk2; separated
+outputs/hydraulic-test/denominators.csv,216,year; n; n_dead; n_plot; n_dead_plot
+outputs/hydraulic-test/diameter.csv,487,ratio; pairs; plots; species; old; young; diff; lo; hi
+outputs/hydraulic-test/pairs.csv,2380,group; mode; mult; pairs; units; clusters; old; young; diff; lo; hi; equal_cluster; max_share
+outputs/hydraulic-test/scores.csv,8939,sample; score; n; pairs; correct; ties; C; lo; hi; M_minus; diff_lo; diff_hi; omit_lo; omit_hi
+outputs/hydraulic-test/sites.csv,756,Site; Cluster; Census_L; HSM_p50; HSM_p88; p50; Psi_min; q
+outputs/hydraulic-test/species.csv,3714,species; name; n; sum; q; lo; hi; HSM_MPa; P50_MPa; TLP_MPa; base_n; base_n_dead; dry_n; dry_n_dead; base; dry; change
+outputs/inverse-methods-review-2026-12-16/coral-design.csv,397,site; 1196; CVFD; Coopers; Govt Cut; Grounding; Jons; Miami Beach; Site 211; Stephs; Struggle Bus
+outputs/joint-failure/branches.csv,6351,Coral; Total; Total nv; nv_to_nv; nv_to_nh; nv_to_hy; Impact; Size; Site; Year
+outputs/joint-failure/connectivity.csv,244094,species; leaf; model; step; stress; initial_component; remaining; actual_fraction; actual; pred; simulations
+outputs/joint-failure/connectivity_rates.csv,2658,excluded; model; intercept; width; degree; stress; stress2; span; step; damaged; local
+outputs/joint-failure/coral_pairs.csv,871,rule; by; rows; colonies; branch_intervals; events; pairs; joint; expected; ratio
+outputs/joint-failure/coral_scores.csv,97961,rule; colony; year; n; k; level; actual; independent; shared; matched_mean; rho
+outputs/joint-failure/curves.csv,28198,species; model; retention; group; mode; time; n; dead; obs; pred; bias; brier; low; all_pred; step_obs; step_pred
+outputs/joint-failure/edges.csv.gz,4407560,leaf; i; j
+outputs/joint-failure/gate_rates.csv,7879,species; model; fold; retention; n; a; b; p; ok; ties; edge; spread
+outputs/joint-failure/graph_sources.csv,6108,species; member; file; sha256
+outputs/joint-failure/groups.csv,82368,species; model; retention; group; mode; bin; n; dead; obs; pred; bias; brier; low; all_pred
+outputs/joint-failure/leaf_pairs.csv,9622,species; leaf; variant; n; events; edges; joint; expected; near; expected_near; p; outside
+outputs/joint-failure/leaf_scores.csv,22958,variant; species; leaf; model; n; observed; pred; auc; brier
+outputs/joint-failure/nodes.csv.gz,4281626,ori_region; v; delta; t; new_region; leaf; lower; upper
+outputs/joint-failure/old_curves.csv,20656,species; model; group; time; total; n; dead; observed; pred; diff; brier; auc; alternative; years; age; size; all_pred; min_risk; max_risk; step_obs; step_pred
+outputs/joint-failure/old_groups.csv,43930,species; model; group; bin; total; n; dead; observed; pred; diff; brier; auc; alternative; years; age; size; all_pred; min_risk; max_risk
+outputs/joint-failure/old_rates.csv,6285,species; model; method; fold; power; n; a; b; converged; boundary; near_opt
+outputs/joint-failure/old_scores.csv,13470,species; model; group; total; n; dead; observed; pred; diff; brier; auc; alternative; years; age; size; all_pred; min_risk; max_risk; horizon; lo; hi; clusters
+outputs/joint-failure/sync.csv,207729,species; leaf; model; step; remaining; actual; pred; first; second; simulations
+outputs/joint-failure/sync_pairs.csv,3834,species; leaf; exposed; obs; ind; shared
+outputs/joint-failure/sync_rates.csv,654,excluded; raw; alpha; train_pairs; train_joint; train_ind; train_full
+outputs/joint-failure/systems.csv,20952,species; model; retention; group; mode; n; dead; obs; pred; bias; brier; low; all_pred
+outputs/joint-failure/threshold_scores.csv,1516,remaining; species; leaves; ind; shared; empirical
+outputs/joint-failure/total.csv,3515,model; retention; group; mode; n; obs; pred; brier; mae; same_sign; below
+outputs/joint-failure/transition_scores.csv,11206,species; model; fold; retention; mode; n; ll
+outputs/kitagawa-growth/age_cells.csv,4719,species; stratum; weight; old; sign; n; determinate; p; q; q_low; q_high
+outputs/kitagawa-growth/age_panel.csv.gz,1845141,site; tree; state; SPCD; age; sign; t; end; status; deathyear; agent; lo; hi; all_lo; all_hi; division; dry_old; dry_recent; dry_follow
+outputs/kitagawa-growth/age_support.csv,329,species; stratum; eligible; trees
+outputs/kitagawa-growth/all_causes_frozen_coefficients.csv,2550,model; term; train_mean; train_sd; coefficient
+outputs/kitagawa-growth/all_causes_score_differences.csv,3435,group; before; after; gain; sample_lo; sample_hi; ident_lo; ident_hi
+outputs/kitagawa-growth/all_causes_validation.csv,2991,group; model; n_all; plots_all; n; plots; events; mean_pred; observed; brier; auc
+outputs/kitagawa-growth/cores.csv.gz,4359491,site; state; tree; SPCD; t; end; age; diameter; ELEV; prior; recent; slow; status; deathyear; agent; lo; hi; all_lo; all_hi; division; dry_old; dry_recent; dry_follow; previous_site
+outputs/kitagawa-growth/frozen_coefficients.csv,2547,model; term; train_mean; train_sd; coefficient
+outputs/kitagawa-growth/kitagawa.csv,1585,species; component; estimate; sample_lo; sample_hi; ident_lo; ident_hi; trees; sites; total_eligible; strata; unresolved
+outputs/kitagawa-growth/score_differences.csv,3447,group; before; after; gain; sample_lo; sample_hi; ident_lo; ident_hi
+outputs/kitagawa-growth/validation.csv,3007,group; model; n_all; plots_all; n; plots; events; mean_pred; observed; brier; auc
+outputs/kitagawa-growth/validation_predictions.csv.gz,2211115,site; state; tree; SPCD; t; end; age; diameter; ELEV; prior; recent; slow; status; deathyear; agent; lo; hi; all_lo; all_hi; division; dry_old; dry_recent; dry_follow; previous_site; known; pred_base; pred_recent; pred_change; pred_threshold
+outputs/known-species-forecasts/predictions.csv,1100145,source; species; setting; target; donors; origin; time; unit; predicted; observed; lower; upper; target_n; donor_n; error_pp; distance_to_bounds_pp
+outputs/known-species-forecasts/reference_only_or_pooled.csv,1575140,source; species; setting; origin; time; unit; reference_survival; source_groups
+outputs/known-species-forecasts/species.csv,45175,source; species; heldout_points; target_groups; mean_error_pp; within_5pp; reference_rows
+outputs/last-reserve/plant_cells.csv,7895,block; env; month; age; n; lo; hi; obslo; obshi; deaths; unknown_status; old_fails; young_fails
+outputs/last-reserve/plant_contrasts.csv,10733,block; env; month; age_o; n_o; lo_o; hi_o; obslo_o; obshi_o; deaths_o; unknown_status_o; old_fails_o; young_fails_o; age_y; n_y; lo_y; hi_y; obslo_y; obshi_y; deaths_y; unknown_status_y; old_fails_y; young_fails_y; delta_lo; delta_hi; obs_lo; obs_hi; old_fails_delta; young_fails_delta
+outputs/last-reserve/plant_summary.csv,230,env; delta_lo; delta_hi; obs_lo; obs_hi; old_fails_delta; young_fails_delta; cells
+outputs/last-reserve/plant_transitions.csv,572,env; Age; k; destination; visits
+outputs/last-reserve/plant_zero.csv,164,Individual; Age; env; block; Month; rosettes; Total Leaf #; next_status; following_count; future_positive
+outputs/last-reserve/worm_reversibility.csv,103,threshold; animals; ever_low; no_later_pair; returned; both_returned
+outputs/last-reserve/worm_transfer.csv,2679,food; temp; experiment; test_n; donors; donor_names; same_last; lag_gt_1; lag_negative; status; n6; n18; pred6; pred18; obs6; obs18; residual_only6; residual_only18; pred_delta; pred_lo; pred_hi; pred_label; obs_delta; obs_lo; obs_hi; obs_label
+outputs/lesion-intervention-transfer/bladder1.csv,10387,rownames; id; treatment; number; size; recur; start; stop; status; rtumor; rsize; enum
+outputs/lesion-intervention-transfer/clinical-curves.csv,47142,mode; reversed_split; month; placebo; training_survival; prediction; observed; error_lo; error_hi; target_AUC_difference; training_AUC_difference; target_at_risk; target_events
+outputs/lesion-intervention-transfer/clinical-summary.csv,2228,mode; reversed_split; k; k_lo; k_hi; denominator; numerator; numerator_lo; numerator_hi; denominator_lo; denominator_hi; mean_abs_error_24; baseline_abs_error_24; max_prediction_24; increasing_months_24; n_target
+outputs/lesion-intervention-transfer/mouse-predictions.csv.gz,521504,MouseID; Generation; Cohort; Diet; age; exposure; y; wave; constant; age_only; fi; score; age_fi; age_score
+outputs/lesion-intervention-transfer/mouse-score-changes.csv,1054,diet; wave; n; drift_per180; effective_increment_variance
+outputs/lesion-intervention-transfer/mouse-summary.csv,3563,diet; visits; mice; events_in_windows; risk180_KM; loss_constant; pred180_constant; loss_age_only; pred180_age_only; loss_fi; pred180_fi; loss_score; pred180_score; loss_age_fi; pred180_age_fi; loss_age_score; pred180_age_score; n_all; age_slope_all_constant; age_slope_all_score; age_slope_all_age_score; n_late; age_slope_late_constant; age_slope_late_score; age_slope_late_age_score; gain_score_over_age_fi; gain_age_over_score; gain_score_over_age_fi_lo; gain_score_over_age_fi_hi; gain_age_over_score_lo; gain_age_over_score_hi; age_slope_all_score_lo; age_slope_all_score_hi; age_slope_late_score_lo; age_slope_late_score_hi
+outputs/lesion-intervention-transfer/mouse-weights.csv,10678,cohort; item; weight
+outputs/lesion-intervention-transfer/simulation-check.csv,366,time; at_risk; deaths; printed_residual; true_hidden_hazard; true_total_hazard; observed_rate; observed_lo; observed_hi
+outputs/lesion-intervention-transfer/visits.csv,5670,subject; time; count; number; size; pyridoxine; thiotepa; count2
+outputs/lethal-combinations/combinations.csv,22772,region; species; variant; mask; combination; support; full; A_living_followup_with_combo; exposed_records; exposed_subjects; died; survived; surviving_subjects; unknown; matched_cells; risk_with; risk_without; pred_joint; pred_ind; transition_shape
+outputs/lethal-combinations/curves.csv,125907,region; species; variant; mask; combination; full; band; median_age; nA; joint; independent; raw_joint; at_risk; B_deaths_after_combo; B_survivals_after_combo; B_unknown_after_combo; transitions_observed; new_observed; onset_given_followup; endpoint_min; endpoint_max; joint_low; joint_high
+outputs/lethal-combinations/environment.csv,92968,region; species; variant; cell; w
+outputs/lethal-combinations/fir_ages.csv,528,band; source_state; joint; independent; risk; joint_class; independent_class; observed_class; confirmed; min_per_band; cells
+outputs/lethal-combinations/fir_validation.csv,189,sample; split; n; both; deaths; survivors; missing; plots; survivor_plots
+outputs/lethal-combinations/tests.csv,28477,region; species; variant; support; min_per_band; groups; env_cells; joint_class; independent_class; transition_class; joint_resampling_agreement; joint_error; independent_error; B_subjects; B_units; B_records; B_known; deaths; obs; confirmed; complete_cells; risk1; known1; deaths1; worst_low1; worst_high1; risk2; known2; deaths2; worst_low2; worst_high2; risk3; known3; deaths3; worst_low3; worst_high3; risk4; known4; deaths4; worst_low4; worst_high4; RR; RRlo; RRhi; RR_missing_min; RR_missing_max
+outputs/lethal-combinations/timing.csv,1030,conditions; controls_total; positive_markers; nA; nB; cells; joint_class; ind_class; residual_class; vigorous_class; death_class; alive_after_one_day; ordered_reversed; tied; lag_median; same_last
+outputs/lethal-combinations/timing_curves.csv,10543,conditions; marker; point; confirmed; units; n; RR; RRlo; RRhi; age; probability
+outputs/lethal-combinations/zero_sensitivity.csv,1805,species; region; groups; primary; zero_safe; independent; observed
+outputs/marker-scaling/associations.csv,1521,species; property; subset; markers; rho; lo; hi; valid; omit_low; omit_high; MAE; baseline_MAE
+outputs/marker-scaling/calibration.csv,2016,model; metric; estimate; lo; hi
+outputs/marker-scaling/calibration_folds.csv,2272,fold; model; predicted; observed; brier; logloss; K; k1; k2; k3
+outputs/marker-scaling/cause_breadth.csv,1239,marker; quantity; estimate; lo; hi; valid
+outputs/marker-scaling/cause_spread.csv,2494,marker; cause; events; estimate; lo; hi; valid
+outputs/marker-scaling/flow.csv,105,species; individuals; records; events; time
+outputs/marker-scaling/held_marker.csv,7443,species; property; subset; marker; alpha; pred; baseline
+outputs/marker-scaling/human_flow.csv,116,fold; eligible; complete; crp; diagnoses
+outputs/marker-scaling/human_signal.csv,1771,marker; quantity; estimate; lo; hi; valid
+outputs/marker-scaling/intermediate.csv,1225,age; metric; estimate; lo; hi; species
+outputs/marker-scaling/intermediate_folds.csv,1743,fold; age; n; events; position; bg; affine; observed; error; additive; proportional; species
+outputs/marker-scaling/map.csv,30746,species; marker; model; quantity; estimate; lo; hi; valid
+outputs/marker-scaling/mouse_panel.csv,908560,MouseID; Generation; Diet; landmark; days; event; ratio; rate; temp; rdw; weight_p; quartile; age_p; rdw_p; rdw_age_p; both_p; both_age_p; cbc_p; cbc_age_p; cbc_temp_p; cbc_temp_age_p; y; ipcw; period; Hb; Hb_day; NLR; NLR_day; platelets; platelets_day; RDW; RDW_day; temperature; temperature_day; id; entry; fold; wt; weight
+outputs/marker-scaling/properties.csv,884,species; marker; cross_R2; strict_R2; repeat_r; pairs; median_days
+outputs/marker-scaling/residual.csv,170642,id; residual
+outputs/marker-scaling/sources.csv,2807,name; url; bytes; sha256
+outputs/mobility-landmark/contrast.csv,4016,group; age; eligible; n; plates; scanners; short; long; difference; jack_lo; jack_hi; p; short_median_u; long_median_u; positive_scanners
+outputs/mobility-landmark/external.csv,2258,experiment; mutant; scanner; n; donor_n; different_scanner; control_scaled_mean; mutant_scaled_mean; ks_distance; mae_raw; mae_scaled
+outputs/mobility-landmark/fixed-ages.csv,1181,group; type; S10; S15; S20; m1; m2; ratio
+outputs/mobility-landmark/fixed-duration.csv,2724,group; days_since_B; eligible; n; plates; scanners; younger; older; difference; jack_lo; jack_hi; p; younger_median_age; older_median_age; positive_scanners
+outputs/mobility-landmark/input.csv.gz,935617,Experiment; group; plate; scanner; e_wrm; B; M; D
+outputs/mobility-landmark/out-of-scanner.csv,27218,group; age; scanner; model; n; brier; observed; predicted
+outputs/mobility-landmark/phase-bound.csv,1877,group; start; n0; n2; n4; h1; h2; ratio; ceiling; diff; lo; hi
+outputs/mobility-landmark/plate-counts.csv,50444,group; age; scanner; plate; short; long; n; n0; n1; d0; d1
+outputs/mobility-landmark/second-marker.csv,261,group; n; M_before_B; M_after_D; M_equals_D; M_lead_at_least_2d; median_D_minus_M
+outputs/mobility-landmark/survival-windows.csv,13102,group; scanner; window; type; n; t1; t2; t3; s1; s2; s3; m1; m2; ratio
+outputs/model-comparison/diagnostics.csv,591,eta; t90; t50; t10; grid80_160; grid160_320; age160_320; frozen_vs_true; gompertz_vs_true; secant_slope; frozen_slope_start; frozen_slope_end
+outputs/model-comparison/limits.csv,934,model; parameter; ratio; hazard_error; survival_error
+outputs/multi-age/cat_all_rates.csv,874,group; cohort; nonCV; CV; all; cancer; renal; GI_syndrome; other; unknown
+outputs/multi-age/cat_cardiac_rates.csv,962,group; cohort; CHF; ATE; sudden; CV
+outputs/multi-age/cat_cause_directions.csv,973,cause; transition; source_difference; target_difference; same_direction
+outputs/multi-age/cat_cause_shares.csv,392,reported_category; deaths; share_of_653
+outputs/multi-age/cat_complication_transfer.csv,256,train; test; training_fraction; forecast; observed; sensitivity_min; sensitivity_max
+outputs/multi-age/cat_history_bounds.csv,324,recorded_history; cases; cardiac_deaths_min; cardiac_deaths_max; share_all_deaths_min; share_all_deaths_max
+outputs/multi-age/cat_rate_transfer.csv,265,group; healthy_nonCV; healthy_all; target_all; target_CV
+outputs/multi-age/panel.csv.gz,2434778,state; site; tree; SPCD; age; year; year1; year2; CR; CRb; MIST_CL_CD; MIST_CL_CDb; AGENTCDb; MORTYRb; HTCD; HTCDb; HTCDc; first; last; restored; AGENTCDc; MORTYRc; ageband
+outputs/multi-age/tree_age_test.csv,4892,species; target; horizon; model; cells; pred_low; pred_high; obs_low; obs_high; obs95_low; obs95_high; boot_valid
+outputs/multi-age/tree_cause_transfer.csv,7248,horizon; species; age; cause; n; predicted; observed
+outputs/multi-age/tree_causes.csv,4882,SPCD; ageband; pattern; cause; n
+outputs/multi-age/tree_lags.csv,5054,SPCD; ageband; pattern; cause; n; median_lag_low; median_lag_high
+outputs/multi-age/tree_onsets.csv,331,SPCD; ageband; n; recorded; top; crown; mistletoe; any
+outputs/multi-age/tree_score_differences.csv,387,target; base; n; difference; low95; high95
+outputs/multi-age/tree_scores.csv,1914,horizon; target; model; mode; n; n_clear; Brier
+outputs/multi-age/tree_validation_cells.csv.gz,10497493,SPCD; state; dry1; dry2; ageband; site; low; high; pl; ph; n; model; mode; horizon; target; training_sites
+outputs/multi-age/worm_age_rates.csv,632,cut; organ; visit_day; assessed_at_risk; new
+outputs/multi-age/worm_contrast_uncertainty.csv,120,transition; lo95; hi95
+outputs/multi-age/worm_events.csv,6086,animal; organ; cut; last_below; registered; death; registered_delay; held
+outputs/multi-age/worm_individuals.csv,977,animal; death; held; Pharynx; Gonad; Tumor
+outputs/multi-age/worm_validation.csv,2136,cut; model; day0; day1; train; test; available; dead; observed; predicted; paired; reference; donor_coverage
+outputs/network-dynamics/additional.csv,30918,database; tag; title; doi; year; id
+outputs/network-dynamics/candidates.csv,111767,database; tag; title; doi; year; id
+outputs/network-dynamics/references.csv,6509,key; doi; year; first_authors_up_to_three; title; record
+outputs/network-dynamics/wiring.csv,27199,t; mixed; A; h; S
+outputs/network-law/model_checks.csv,541,N; S_N(6); h_N(6); h_limit(6); relative_error
+outputs/new-coral-recovery/conditions.csv,371,Treat; Group; fragments; any_loss; lost_all; max_percent
+outputs/observed-renewal/age_comparison.csv,3638,species; quartile; n; hit3_net; specific; y; alt
+outputs/observed-renewal/age_rates.csv,8187,species; quartile; n; converged; gain_vs_common; d1; d2; d3; s1; s2; s3; B12; B13; B21; B23; B31; B32
+outputs/observed-renewal/counts.csv,4371,species; kingdom; base; known; missing; clusters; deaths; bad_baseline; alive_bad_next; from_better; observed; alternative; alternative_n; worst_low; worst_high; transition_lo; transition_hi
+outputs/observed-renewal/horizons.csv,2812,species; days; model; n; known; observed; pred_known; pred_all; possible_lo; possible_hi; outside; obs_outside; pred_outside
+outputs/observed-renewal/intervals.csv,26803,species; parameter; estimate; lo; hi; clusters; repeats; failed; positive_fraction
+outputs/observed-renewal/matched.csv,11175,species; match; outcome; n; strata; clusters; young; old; gap; lo; hi
+outputs/observed-renewal/matrices.csv,8726,species; target; sign; d; s; B_i1; B_i2; B_i3; max_recovery
+outputs/observed-renewal/paired.csv,18320,species; model; reference; gain; lo; hi
+outputs/observed-renewal/profiles.csv,35393,species; quartile; n; age_min; age_max; mean_age; years; observed; lo; hi; hit3_net; hit3_ind; hit2_net; hit2_ind; species_net; species_ind; species_scale; species_age; kingdom_net; kingdom_ind; kingdom_scale; kingdom_age
+outputs/observed-renewal/rates.csv,12922,species; clusters; train; test; median_gap; fit; fit_ind; held; held_ind; gain; converged; near_limit; wider_shift; wide_loss; lambda_if_s_zero; all_bad_end; d1; d2; d3; s1; s2; s3; B12; B13; B21; B23; B31; B32; ind_d1; ind_d2; ind_d3; ind_s1; ind_s2; ind_s3
+outputs/observed-renewal/scores.csv,83293,species; kingdom; model; n; obs; pred; error; lo; hi; brier; eligible; eligible_pred; eligible_obs; eligible_brier; alt_error; obs_gap; pred_gap
+outputs/observed-renewal/screen.csv,1890,species; training_pairs; test_baselines; used
+outputs/observed-renewal/shape.csv,38021,species; target; kind; loss; criterion; intercept; slope; age_scale; converged; delta
+outputs/observed-renewal/states.csv,4446,species; state; baseline
+outputs/observed-renewal/transfer_parameters.csv,59744,target; mode; model; logc; b; n_donors; donors; train_loss
+outputs/onset-cause/dog_intervals.csv,218,dog; t1; t2; t3; lag; prediction; baseline
+outputs/onset-cause/dog_sources.csv,521,dog; stage; week; accession
+outputs/onset-cause/fly_age_cells.csv,20173,population; sex; dye; lo; hi; n_at_risk; first; at_risk_days; positive_before_death; median_lag; mean_lag
+outputs/onset-cause/fly_contrasts.csv,1361,population; observed; lo95; external_prior_with_all_cause_survival; hi95; external_all; external_prior; external_paired_all; external_paired_prior; update_all; update_prior; external_all_cause_reference
+outputs/onset-cause/fly_forecasts.csv,8903,population; test_n; lo; hi; observed; external_prior_with_all_cause_survival; external_all; external_prior; external_paired_all; external_paired_prior; update_all; update_prior; external_all_cause_reference
+outputs/onset-cause/fly_registered_delays.csv,1344,smurf; lag; size
+outputs/onset-cause/tree_after_break.csv,1782,state; SPCD; ageband; dry1; dry2; n; dead2; known_natural2; human2; unknown_agent2; unk2; restored
+outputs/onset-cause/tree_age_forecast.csv,442,species; age; cells; n; forecast_lower; forecast_upper; observed_lower; observed_upper
+outputs/onset-cause/tree_contrast_uncertainty.csv,161,species; clusters; replicates; diff_low95; diff_high95
+outputs/onset-cause/tree_heldout.csv,3455,state; SPCD; ageband; dry1; dry2; n; new; dead2; known_natural2; unk2; unknown_agent2; observed_path; q_low; q_high; p_low; p_high
+outputs/onset-cause/tree_incidence_strata.csv,2392,state; SPCD; ageband; dry1; dry2; n; new; dead1; unk1
+outputs/onset-cause/tree_lag_bounds.csv,8145,tree; state; SPCD; ageband; AGENTCDc; MORTYRc; lag_low; lag_high
+outputs/onset-cause/tree_panel.csv.gz,2105944,state; site; tree; SPCD; age; year; year1; year2; HTCD; HTCDb; HTCDc; first; last; restored; AGENTCDc; MORTYRc; ageband
+outputs/onset-cause/worm_crossings.csv,2836,trace; cut; status; necropsy; last_negative; first_above; final_image; days_to_final_image; later_below
+outputs/onset-cause/worm_trajectories.csv,3354,trace; day; area_um2; necropsy
+outputs/ordered-state-check/all_common_strata.csv,3099,sample; landmark; contrast; k; n1; n0; overlap; diff; p
+outputs/ordered-state-check/contrasts.csv,6025,sample; landmark; contrast; k; eligible1; eligible0; pairs; complete; events1; events0; discord1; discord0; diff; lo95; hi95; p; any_pair_min; any_pair_max; holm_primary
+outputs/ordered-state-check/matched.csv,36636,sample; landmark; contrast; can_90; strip; injury; copy; id_1; next_1; id_0; next_0; past; pattern; data_type; facility; diet; sex; strain; visit; age_band; gap_1; gap_0; age_assess; gap
+outputs/ordered-state-check/state_counts.csv,4185,sample; landmark; contrast; arm; next_state; count; total_complete
+outputs/ordered-state-check/still_green.csv,781,sample; landmark; contrast; pairs; both_still_green; one_zone_1; one_zone_0
+outputs/ordinary-reserve/animal_reserve_forecasts.csv,143108,target; site; donor; phase; year; subject; x; actual; pred; season_only; error; persistence; correct; season_error
+outputs/ordinary-reserve/animal_reserve_scores.csv,1442,target; site; donor; phase; error; persistence; correct; season_error; pairs; subjects
+outputs/ordinary-reserve/common_age_6_5.csv,24264,site; offset; snow_group; years; n; at_risk; pred; obs; ci_low; ci_high
+outputs/ordinary-reserve/deer_age_curve.csv,104645,support; donor; offset; age; entry_year; years; n; at_risk; deaths; pred; obs; ci_low; ci_high; obs_all_deaths
+outputs/ordinary-reserve/deer_annual_predictions.csv,311122,id; year; site; age; x; offset; p0; p1; p2; p3; p4; p5; p6; p7; p8; p9; p10; p11; p12
+outputs/ordinary-reserve/deer_coverage.csv,14506,rid; year; decfat; age; death
+outputs/ordinary-reserve/matched_stem_forecasts.csv,19210,site; species; tree; year; month; measured; pred; error; persistence
+outputs/ordinary-reserve/seasonal_pairs.csv,74353,species; site; subject; phase; startyear; endyear; x; y; delta; startkey; endkey
+outputs/ordinary-reserve/tree_forecasts.csv,18257,species; tree; site; start; end; initial; actual; pred; pct_error; pct_persistence; kg_error; kg_persistence; sign_correct; direction
+outputs/ordinary-reserve/tree_species.csv,585,species; pct_error; pct_persistence; kg_error; kg_persistence; sign_correct; n_trees
+outputs/ordinary-reserve/trees_from_june.csv,7494,species; tree; month; june; actual; pred; min_prediction; pct_error; pct_baseline
+outputs/ordinary-reserve/uncertainty.csv,1229,target; site; donor; phase; effect; low; high
+outputs/ordinary-reserve/winter_predictions.csv,53839,id; year; age; duration; event; p28; p56; p84; target; site; donor; band; p30; p60; p90
+outputs/ordinary-reserve/winter_site_year.csv,4223,target; site; donor; year; days; n; events; observed; pred
+outputs/ordinary-reserve/winter_survival.csv,6088,target; site; donor; age_band; days; n; nrisk; deaths; pred; observed
+outputs/organism-history/predictions.csv,493652,id; fold; env; time; y; p_base; p_history; design
+outputs/organism-history/scores.csv,6424,design; group; value; n; individuals; deaths; base; history; gain; lo; hi; log_gain
+outputs/overlap-law/bounds.csv,394,group; x; y; z; R_upper; factor_positive; a; b; ratio_lower; ratio_cap; factor_nonpositive
+outputs/overlap-law/curves.csv,111103,mu; n; t; finite; limit; weak_overlap; survival
+outputs/overlap-law/example_curves.csv,25224,t; L1; L10; L100
+outputs/overlap-law/graphs.csv,773,case; n; score; survival_at_one; limit
+outputs/overlap-law/observed.csv,869,group; age; q; rounding_half_width
+outputs/paired-depletion/bee_curves.csv,531,sp; hours; pred; observed; reference
+outputs/paired-depletion/bee_individuals.csv,7602,sp; id; initial; hour1; final; death; reserve; rate; pred_remaining; obs_remaining
+outputs/paired-depletion/bee_summary.csv,592,sp; n; donor_n; critical_mass_fraction; mae; mae_reference; mae_median_speed; difference_boot_low; difference_boot_high; positive_speed; pred_q25; pred_q50; pred_q75; obs_q25; obs_q50; obs_q75
+outputs/paired-depletion/plant_coverage.csv,825,Species; Treatment; alive; pairs; independent
+outputs/paired-depletion/plant_curves.csv,230,sp; environment; days; pred; observed; reference
+outputs/paired-depletion/plant_pairs.csv,2991,Species; Treatment; id; early_day; last_day; early_psi; last_psi; p50; reserve; rate; pred_remaining
+outputs/paired-depletion/plant_summary.csv,223,sp; environment; npair; ntest; nonpositive_rate; mae; mae_reference; pred_q25; pred_q50; pred_q75; obs_q25; obs_q50; obs_q75
+outputs/paired-reserve/annual-risks.csv,400,measure; exact; probability
+outputs/paired-reserve/cats-table3.csv,516,cat; age_at_surgery_years; status; days
+outputs/part-host/contrasts.csv,9546,setting; independent_basis; prediction_or_intervention; observed; limits; basis_url; outcome_url
+outputs/phase-ceilings/citp.csv.gz,459043,event; Censor; time; cluster; Strain; Species; site; Compound; Condition; death_id; plate_id; experiment_id; dataset_name; experiment_type
+outputs/phase-ceilings/citp_automated.csv.gz,94793,event; Censor; time; cluster; Strain; Species; site; Compound; Condition; death_id; plate_id; experiment_id; dataset_name; experiment_type
+outputs/phase-ceilings/drido.csv.gz,30110,MouseID; time; event; site; cluster; Generation
+outputs/phase-ceilings/earlier_origin.csv,1023,site; sex; K; cap; B; lo; hi
+outputs/phase-ceilings/early_fi.csv.gz,52576,MouseID; Y1B_Frailty_Frailty; Y2A_Frailty_Frailty; Y1B_Frailty_AgeInDays; Y2A_Frailty_AgeInDays
+outputs/phase-ceilings/gompertz_contrasts.csv,10282,study; site; sex; start; width; ref_start; ref_width; delta_log_slope; lo; hi
+outputs/phase-ceilings/itp.csv.gz,207551,id; site; sex; cluster; event; time
+outputs/phase-ceilings/marker.csv,1465,diet; train; test; n_train; n_test; beta; beta_lo; beta_hi; B; B_lo; B_hi; sign_match
+outputs/phase-ceilings/mouse_replication.csv,2198,site; sex; birth_cohorts; start; width; n; clusters; ratio; b2; lo2; hi2; b3; lo3; hi3
+outputs/phase-ceilings/start_shift.csv,479,site; sex; late_minus_early; lo; hi
+outputs/phase-ceilings/timing.csv,3694,protocol; site; start; width; n; clusters; ratio; b2; lo2; hi2; b3; lo3; hi3
+outputs/phase-ceilings/windows.csv,61339,study; site; sex; start; width; clusters; n; m0; m1; m2; ratio; n_mid; n_last; d_mid; d_last; cens_mid; cens_last; ratio_lo; ratio_hi; K2_cap; K2; K2_lo; K2_hi; K2_adjlo; K2_adjhi; K3_cap; K3; K3_lo; K3_hi; K3_adjlo; K3_adjhi; from_origin_K2_cap; from_origin_K2; from_origin_K2_lo; from_origin_K2_hi; from_origin_K2_adjlo; from_origin_K2_adjhi; from_origin_K3_cap; from_origin_K3; from_origin_K3_lo; from_origin_K3_hi; from_origin_K3_adjlo; from_origin_K3_adjhi
+outputs/phase-law-new/Bee_Life_History_Traits_RSOS.csv,329198,beeID;experiment;month;Date_intro;site;treatment;AFE;AFF;LSP;flightspan.nb;flightspan.dur;foraging.nb;foraging.dur
+outputs/phase-law-new/bmt.csv,8355,rownames; group; t1; t2; d1; d2; d3; ta; da; tc; dc; tp; dp; z1; z2; z3; z4; z5; z6; z7; z8; z9; z10
+outputs/phase-law-new/bound_summary.csv,322,study; midpoint_mae; central_mean_width; central_outside
+outputs/phase-law-new/bounds.csv,407649,study; block; day; low; high
+outputs/phase-law-new/coefficients.csv,13534,study; block; env; target_n; alpha; beta; gamma; donor_n; donor_transitions
+outputs/phase-law-new/curves.csv,693090,study; block; day; observed; constant; renewal; donor
+outputs/phase-law-new/folds.csv,4874,study; block; n; constant_ibs; constant_mae; renewal_ibs; renewal_mae; donor_ibs; donor_mae
+outputs/phase-law-new/phenology.csv,23500,Strains; Group; Cohorts; Replicates; Seeding date; Bolting date; Flowering initiation date; Flowering terminaton date; Whole plant senescence date
+outputs/phase-law-new/recovery_centers.csv,501,center; enrolled; n; observed100; constant100; donor100; constant_mae; donor_mae
+outputs/phase-law-new/recovery_coefficients.csv,614,center; disease; prophylaxis; train; n; alpha; beta; gamma
+outputs/phase-law-new/snail_Sheet1.csv,6343,fam; mate; food; AFR; ALR; AD
+outputs/phase-law-new/summary.csv,678,study; n; blocks; constant_ibs; constant_mae; renewal_ibs; renewal_mae; donor_ibs; donor_mae; constant_wins; renewal_wins
+outputs/ponderosa-threshold/calibration-cells-expanded.csv,3914,split; state; weather; cell; n; certain; possible; low; high; L95; U95
+outputs/ponderosa-threshold/calibration-cells.csv,7437,split; state; weather; cell; n; certain; possible; low; high; L95; U95
+outputs/ponderosa-threshold/excluded-plots.csv.gz,28464,unit
+outputs/ponderosa-threshold/forecasts-expanded.csv,5218,split; state; weather; N_C; counties_C; n00; q00_lo; q00_hi; n10; q10_lo; q10_hi; n01; q01_lo; q01_hi; n11; q11_lo; q11_hi; u_lo; u_hi; v_lo; v_hi; K_lo; K_hi; fixed_lo; fixed_hi; forecast; u_95_lo; u_95_hi; v_95_lo; v_95_hi; K_95_lo; K_95_hi; fixed_95_lo; fixed_95_hi; forecast_95; leave_C_K_lo; leave_C_K_hi; leave_C_valid; leave_C_total
+outputs/ponderosa-threshold/forecasts.csv,9715,split; state; weather; N_C; counties_C; n00; q00_lo; q00_hi; n10; q10_lo; q10_hi; n01; q01_lo; q01_hi; n11; q11_lo; q11_hi; u_lo; u_hi; v_lo; v_hi; K_lo; K_hi; fixed_lo; fixed_hi; forecast; u_95_lo; u_95_hi; v_95_lo; v_95_hi; K_95_lo; K_95_hi; fixed_95_lo; fixed_95_hi; forecast_95; leave_C_K_lo; leave_C_K_hi; leave_C_valid; leave_C_total
+outputs/ponderosa-threshold/panel-expanded.csv.gz,448291,unit; county; state; weather; date; date2; BHAGE; DIA; CR; old; cell; lo; hi; status; by_cell; by_age; geo; site
+outputs/ponderosa-threshold/panel.csv.gz,330339,unit; county; state; weather; date; date2; BHAGE; DIA; CR; old; cell; lo; hi; status; geo; site
+outputs/ponderosa-threshold/results-expanded.csv,10052,split; state; weather; N_C; counties_C; n00; q00_lo; q00_hi; n10; q10_lo; q10_hi; n01; q01_lo; q01_hi; n11; q11_lo; q11_hi; u_lo; u_hi; v_lo; v_hi; K_lo; K_hi; fixed_lo; fixed_hi; forecast; u_95_lo; u_95_hi; v_95_lo; v_95_hi; K_95_lo; K_95_hi; fixed_95_lo; fixed_95_hi; forecast_95; leave_C_K_lo; leave_C_K_hi; leave_C_valid; leave_C_total; N_V; counties_V; n_young; young_certain; young_possible; risk_young_lo; risk_young_hi; n_old; old_certain; old_possible; risk_old_lo; risk_old_hi; observed_lo; observed_hi; observed_95_lo; observed_95_hi; observed_sign; observed_sign_95; leave_V_delta_lo; leave_V_delta_hi; leave_V_valid; leave_V_total; delta_p00; delta_p10; delta_p01; delta_p11; delta_A; delta_B; delta_both; local_composition_lo; local_composition_hi; eligible
+outputs/ponderosa-threshold/results.csv,18802,split; state; weather; N_C; counties_C; n00; q00_lo; q00_hi; n10; q10_lo; q10_hi; n01; q01_lo; q01_hi; n11; q11_lo; q11_hi; u_lo; u_hi; v_lo; v_hi; K_lo; K_hi; fixed_lo; fixed_hi; forecast; u_95_lo; u_95_hi; v_95_lo; v_95_hi; K_95_lo; K_95_hi; fixed_95_lo; fixed_95_hi; forecast_95; leave_C_K_lo; leave_C_K_hi; leave_C_valid; leave_C_total; N_V; counties_V; n_young; young_certain; young_possible; risk_young_lo; risk_young_hi; n_old; old_certain; old_possible; risk_old_lo; risk_old_hi; observed_lo; observed_hi; observed_95_lo; observed_95_hi; observed_sign; observed_sign_95; leave_V_delta_lo; leave_V_delta_hi; leave_V_valid; leave_V_total; delta_p00; delta_p10; delta_p01; delta_p11; delta_A; delta_B; delta_both; local_composition_lo; local_composition_hi; eligible
+outputs/post-mobility/diagnostics.csv,1347,group; n; ties; reverse; mean_B; mean_R; covariance; corr; within_plate_corr; plate_slope; early_R; late_R; varD; indep_var; ratio_observed; ratio_occupancy; effective_r1; effective_r2
+outputs/post-mobility/ordered-pairs-diagnostics.csv,1340,group; n; ties; reverse; mean_B; mean_R; covariance; corr; within_plate_corr; plate_slope; early_R; late_R; varD; indep_var; ratio_observed; ratio_occupancy; effective_r1; effective_r2
+outputs/post-mobility/ordered-pairs-folds.csv,13382,src; dst; scanner; n; model; mae; ibs; s10; s15; s20; obs20; forecast20_from15
+outputs/post-mobility/permutation.csv,218,group; stat; p_mc; repetitions
+outputs/post-mobility/predictions.csv,49212,src; dst; scanner; n; model; mae; ibs; s10; s15; s20; obs20; forecast20_from15
+outputs/post-mobility/residual-hazards.csv,1044,group; lo; hi; n_start; deaths; exposure; hazard
+outputs/post-mobility/scanner-diagnostics.csv,5278,group; scanner; n; ties; reverse; mean_B; mean_R; covariance; corr; within_plate_corr; plate_slope; early_R; late_R; varD; indep_var; ratio_observed; ratio_occupancy; effective_r1; effective_r2
+outputs/post-mobility/transfer-summary.csv,3985,src; dst; model; mae; ibs
+outputs/post-mobility/window-by-scanner.csv,5680,dst; scanner; model; observed; predicted; match
+outputs/post-mobility/window-predictions.csv,1697,group; model; ratio; s10; s15; s20
+outputs/post-mobility/within-curves.csv,728725,src; dst; scanner; n; model; day; observed; predicted
+outputs/post-mobility/within-summary.csv,1437,dst; model; mae; ibs; err_20_from15
+outputs/protected-states/alternatives.csv,1281,model; t; H; risk; required_J; required_rest; lossA
+outputs/protected-states/bands.csv,27576,sample; t; u; mode; kind; L; U; incompatible; check_lo; check_hi; covers_point; overlap_check
+outputs/protected-states/benchmarks.csv,693,sample; mae_cal; mae_direct; mae_zero; invalid_cal; invalid_zero; first_min; first_max; last_min; last_max
+outputs/protected-states/check_change.csv,48,plates; lo; hi
+outputs/protected-states/classes.csv,24511,sample; mode; kind; f; G; W; flat; inconsistent; outside_witness
+outputs/protected-states/counts.csv,22216,sample; t; u; part; marker_missing; j_n; j_known; j_deaths; j_clusters; j_risk; j_min; j_max; rest_n; rest_known; rest_deaths; rest_clusters; rest_risk; rest_min; rest_max
+outputs/protected-states/endpoint_check.csv,321,sample; clusters; diff; lo; hi; radius; G; W; flat
+outputs/protected-states/hydraulic.csv,893,species; HSM_MPa; genus; specific_epithet; size; sum
+outputs/protected-states/marker_sensitivity.csv,224,measure; point; lo; hi; valid
+outputs/protected-states/movement_only.csv,2148,donor; t; pred_J; check_J; n_A_active; n_B_active_end; pred; pred_lo; pred_hi; pred_valid; check; check_lo; check_hi; check_valid; difference; difference_lo; difference_hi; difference_valid
+outputs/protected-states/screen.csv,15040,species; part; dt_years; j_n; j_known; j_deaths; j_clusters; j_risk; j_min; j_max; rest_n; rest_known; rest_deaths; rest_clusters; rest_risk; rest_min; rest_max; observed_clusters; gap_se
+outputs/protected-states/second_classes.csv,467,sample; f; G; W; flat; inconsistent; outside_witness
+outputs/protected-states/second_marker.csv,412,t; u; active; stop; exceptions; cap; R; L; U
+outputs/protected-states/stop_order.csv,72,sample; n; reverse; tie
+outputs/protected-states/transfer.csv,6100,sample; t; u; nA; nJ; nB; nC; deathA_J; lossA_J; start_share; surv_share; R; estimate_raw; check_C; check_J; C_j_n; C_j_deaths
+outputs/protected-states/two_laws.csv,1093,t; u; active; stop; exceptions; cap; R; L; U; HG; HW; qG; qW; qC; qlo; qhi; inside
+outputs/protected-states/worm_order.csv,122,sample; n; plates; reversed; tied; before
+outputs/rdw-asymmetry/drift_prediction.csv,611,species; sample; property; n; rho; MAE; null_MAE
+outputs/rdw-asymmetry/drifts.csv,874,species; marker; age_drift; age_R2; alpha
+outputs/rdw-asymmetry/heterogeneity.csv,1486,species; model; sample; k; df; Q; p; I2; I2_lo; I2_hi; common; MAE; null_mean; null_lo; null_hi; null_p; condition
+outputs/rdw-asymmetry/omit_marker.csv,4016,species; sample; omitted; k; df; Q; p; I2; I2_lo; I2_hi; common; MAE; null_mean; null_lo; null_hi; null_p; condition
+outputs/rdw-asymmetry/weak_scale.csv,317,species; model; sample; k; df; common; Q; p
+outputs/rdw-mechanisms/absolute_contrasts.csv,653,contrast; estimate; lo; hi
+outputs/rdw-mechanisms/cause_full_person_time.csv,1168,cause; metric; estimate; lo; hi; events; months; n; cycles
+outputs/rdw-mechanisms/forecast_folds.csv,24761,fold; rule; source; n; events; ref_n; K; sd_ratio; HR_young; HR_old; brier; logloss; observed; predicted; species; analysis
+outputs/rdw-mechanisms/forecast_results.csv,33290,source; rule; metric; estimate; lo; hi; species; analysis; horizon
+outputs/rdw-mechanisms/frailty_fit.csv,178,window; mice; events; theta; profile_lo; profile_hi; omit_gen_min; omit_gen_max; LR_vs_zero
+outputs/rdw-mechanisms/frailty_fixed_marker.csv,703,window; diet; H_450; H_900; individual_R; hypothetical_fixed_marker_HR900
+outputs/rdw-mechanisms/frailty_profile.csv,369,window; theta; twice_loglik_loss
+outputs/rdw-mechanisms/history_HR.csv,412,current_RDW_adjusted; contrast; HR; lo; hi
+outputs/rdw-mechanisms/history_counts.csv,114,history; mice; events; exposure_days
+outputs/rdw-mechanisms/human_cause_folds.csv,7615,cycle; model; cause; events; predicted; observed; brier; logloss; months
+outputs/rdw-mechanisms/human_causes.csv,5419,cause; metric; quantity; estimate; lo; hi; events; months; n; cycles
+outputs/rdw-mechanisms/human_intensity.csv,1126,months; model; contrast; HR; lo; hi; n; events; events_exam40_59; person_years; censored_before_h
+outputs/rdw-mechanisms/late_observed.csv,1486,fold; log_HR; HR; species; analysis
+outputs/rdw-mechanisms/scale_summary.csv,1113,scale; quantity; estimate; lo; hi
+outputs/rdw-mechanisms/scaled_HR_ratios.csv,227,model; estimate; lo; hi
+outputs/rdw-mechanisms/transfer_joint_intervals.csv,2930,rule; metric; estimate; lo; hi; df
+outputs/recipient-age/evidence.csv,3645,study; group; recipient_age; age_unit; endpoint; horizon; value; unit; location; source
+outputs/recovery-survival-rank/contrasts.csv,5025,population; outcome; first; second; lower; upper; observed_diff; simultaneous_low; simultaneous_high
+outputs/recovery-survival-rank/leave_one_stratum_out.csv,1818,population; outcome; first; second; lower; upper; observed_diff
+outputs/recovery-survival-rank/observations.csv,26730,data_type; facility; diet; sex; strain; visit; age_band; stratum; profile; id; age_assess; stratum_weight; weight; nominal; observed_gap; last_follow_days; death_days; death_sched; recovery_lo; recovery_hi; original_sign_lo; original_sign_hi; rmst180_lo; rmst180_hi; rmst365_lo; rmst365_hi; rmst540_lo; rmst540_hi; population
+outputs/recovery-survival-rank/permutation_survival.csv,171,first; second; observed_days; assignments; p; p_holm
+outputs/recovery-survival-rank/profiles.csv,5106,population; profile; outcome; rows; mice; strata; known; lower; upper; observed_mean; observed_recovered; death_by_horizon
+outputs/reliability-bounds/bands.csv,180761,task; mode; model; n; events; obs; pred; ratio; channel; chan_pred; loss; binary; gain; gain2; species_name; band; age0; age1; dt
+outputs/reliability-bounds/criteria.csv,1394,species; model; level; bands; direction
+outputs/reliability-bounds/exact_checks.csv,994026,case; n; graph; t; low; h; high; error; dh; dlo; dhi; sign
+outputs/reliability-bounds/example.csv,11193,t; low; high; exact
+outputs/reliability-bounds/gompertz.csv,36428,n; t; exact; low; high; log_error_bound
+outputs/reliability-bounds/juniper_states.csv,224,state; band; n; dead; fire_land; biotic
+outputs/reliability-bounds/pairs.csv,4716,lower; higher; groups; plots; pressure_gap; bio_lo; bio_hi; bio_l; bio_u; weather_lo; weather_hi; weather_l; weather_u; y_lo; y_hi; y_l; y_u
+outputs/reliability-bounds/replication.csv,1886,sample; sp; band; n; events; risk; external; biotic; other; dt
+outputs/reliability-bounds/replication_diff.csv,1994,sample; sp; measure; young_minus_old; low; high
+outputs/reliability-bounds/scores.csv,7944,task; mode; model; n; events; obs; pred; ratio; channel; chan_pred; loss; binary; gain; gain2; plots; species; macro; lo; hi; lo2; hi2
+outputs/reliability-bounds/species.csv,59583,task; mode; model; n; events; obs; pred; ratio; channel; chan_pred; loss; binary; gain; gain2; species_name; coef; training
+outputs/reliability-bounds/states.csv,21828,task; mode; model; n; events; obs; pred; ratio; channel; chan_pred; loss; binary; gain; gain2; state
+outputs/reliability-bounds/traits.csv,333,sp; species; stem; root
+outputs/reliability-extension/curves.csv,15853,t; S_fixed; h_fixed; g; h_over_g; S_mixed; h_mixed; h_shared_gate
+outputs/remaining-risk/classes.csv,6436,species; environment; quantity; id1; ci1; id2; ci2; id5; ci5
+outputs/remaining-risk/cohorts.csv.gz,579010,unit; species; environment; age; arm; certain_dead; possible_dead; focus_lo; focus_hi; other_lo; other_hi
+outputs/remaining-risk/contrasts.csv,34313,species; environment; quantity; start; end; supported; lo; hi; ci_lo; ci_hi; id1; ci1; id2; ci2; id5; ci5
+outputs/remaining-risk/county_classes.csv,5398,species; environment; quantity; id1; ci1; id2; ci2; id5; ci5
+outputs/remaining-risk/county_contrasts.csv,28609,species; environment; quantity; start; end; supported; lo; hi; ci_lo; ci_hi; id1; ci1; id2; ci2; id5; ci5
+outputs/remaining-risk/county_sizes.csv,942,species; environment; arm; counties; plots
+outputs/remaining-risk/donana.csv,1599,assumption; young_boar; old_boar; young_other; old_other; delta_other; delta_total
+outputs/remaining-risk/hoel.csv,6092,rownames; trt; days; outcome; id
+outputs/remaining-risk/paired_sensitivity.csv,8570,species; environment; quantity; start; end; lo; hi; decision; valid
+outputs/remaining-risk/risks.csv,20428,species; environment; age; quantity; n_A; n_B; n_V; lo; hi; ci_lo; ci_hi
+outputs/remodelling-law/heterogeneous.csv,23850,n; x; M1; M2; hazard; limitHazard; S; limitS
+outputs/remodelling-law/independent.csv,156,tag; D; J; S; h; ratio
+outputs/remodelling-law/memory.csv,35112,c; t; h; S; E
+outputs/remodelling-law/paths.csv,51874,graph; t; mean; M; Sbase; E; lo; S; seS; h; seH; raw; joint0; expectedJoint0
+outputs/renal-reserve-survival/curves.csv,13285,environment; hour; pred_low; pred_mid; pred_high; obs_low; obs_high; sham_surv
+outputs/renal-reserve-survival/groups.csv,242,experiment; role; environment; n; mean_h; se_h; min_h; max_h
+outputs/renewable-reserve/basins.csv,123853,start; t; x; r
+outputs/renewable-reserve/boundary.csv,24747,x; r
+outputs/renewable-reserve/bridge.csv,267,M; S; limit; error
+outputs/renewable-reserve/feedback_curves.csv,844689,j; h; s; x; r; S; target
+outputs/renewable-reserve/feedback_summary.csv,1300,j; C; h; limit_median; max_grid_error; S1
+outputs/renewable-reserve/finite.csv,985,j; M; replicates; mean_final_size; simulated; se; lower; overflow; fluid
+outputs/renewable-reserve/regimes.csv,690,a; b; lam; t_first; t_last; max_grid_error
+outputs/renewable-reserve/topology.csv,354194,graph; C; h; s; S; target; projected_damage; limit_damage; mean_damage; reserve
+outputs/renewal-fpt/curves.csv,449684,graph; t; R; h; S; Rlo; Rhi
+outputs/repair-law/bulk.csv,334,graph; live; stages; maxK; floor; deathCap; growthCap
+outputs/repair-law/catalogue.csv,136790,cuts; orbit; regime; fail; repair; r; relevant; plateau; Binf; lowerInf; maxGap
+outputs/repair-law/curves.csv,219226,graph; repair; x; t; h; S; equilibrium; lower; B
+outputs/repair-law/examples.csv,1636,graph; cuts; repair; plateau; Binf; lowerInf; death5; h5; eq0
+outputs/repair-law/intervention.csv,243,target; lowerAfter; plateau; upper; k
+outputs/repair-law/limits.csv,64212,n; regime; M; A; center; scale; x; time; S; limitS; hazardX; limitHazardX
+outputs/repair-law/stages.csv,1527,graph; stage; brokenMasks; generatorColumn; transitionColumn
+outputs/replacement-history/acacia_panel.csv,43683,Unnamed: 0; Cohort; Code; Block; Subplot; Position; Fire; Drought; Herbivory; identity; density; Acacia; Date_Time_for_Excavation; Ultimate_Fate; burn_unit; Date_Time_for_Fire_Treatment; Date_Time_for_Herbivory_Treatment; Date_Time_for_Drought_Treatment; burn; age_days; Appears Topkilled by Fire in Photo; Date_for_GS_GL; Topkill_from_photo_and_data; Species; Stem_Diameter_mm; Date_Time_for_SD; log_diameter; WeekNo; visit; day; sprout; raw_sprout; live_root; live_stem; dig_date; dead_exam; dead_expanded; peak_C; dry; clip
+outputs/replacement-history/external_oak.csv,1174,stand; age; elevation; slope; n; alive_sprout; series; observed; prob_environment; brier_environment; prob_age; brier_age; prob_environment_age; brier_environment_age
+outputs/replacement-history/followup_after_loss.csv,289,Code; index_date; late_date; day2; late
+outputs/replacement-history/heldout.csv,31051,Code; Block; Subplot; dry; Cohort; pattern; outcome; endpoint; base; early; late_only; history
+outputs/replacement-history/holm_oak.csv,80,age_group; n; sprouted_third
+outputs/replacement-history/oak_followup.csv,1756,stand; age; elevation; slope; n; alive_sprout; series; observed; prob_environment; brier_environment; prob_age; brier_age; prob_environment_age; brier_environment_age; first_season; next_if_early; second_min; second_max; second_gain_low; second_gain_high; first_prediction_env; first_brier_env; first_prediction_age; first_brier_age; first_prediction_env_age; first_brier_env_age
+outputs/replacement-history/oak_tama.csv,197,age_since_previous_cut; all; ever; first_autumn_alive; second_autumn_alive; donor_persistence; observed_persistence; predicted_count
+outputs/replacement-history/scores.csv,3816,endpoint; group; value; n; base; early; late_only; history; gain_vs_early; gain_vs_late; gain_all_low; gain_all_high
+outputs/replacement-history/transition_counts.csv,2501,group; value; history; n; examined; dead; alive; unknown; risk_low; risk_high
+outputs/replacement-history/two_visits.csv,46902,Unnamed: 0; Cohort; Code; Block; Subplot; Position; Fire; Drought; Herbivory; identity; density; Acacia; Date_Time_for_Excavation; Ultimate_Fate; burn_unit; Date_Time_for_Fire_Treatment; Date_Time_for_Herbivory_Treatment; Date_Time_for_Drought_Treatment; burn; age_days; Appears Topkilled by Fire in Photo; Date_for_GS_GL; Topkill_from_photo_and_data; Species; Stem_Diameter_mm; Date_Time_for_SD; log_diameter; WeekNo; visit; day; sprout; raw_sprout; live_root; live_stem; dig_date; dead_exam; dead_expanded; peak_C; dry; clip; day2; late_date; late; late_week; history; root_dead
+outputs/replacement-test/comparisons.csv,975,test; n0; positive0; unknown0; n1; positive1; unknown1; difference; individual_lo; individual_hi
+outputs/replacement-test/harvard_cohort.csv,9308,id; species; manip_dam; dbh; fold; marker; outcome; crown
+outputs/replacement-test/oak_season1.csv,942,id; fold; age; elevation; slope; year; weight; pct1; pct2; pct3; positive; outcome; older
+outputs/replacement-test/oak_season3.csv,713,id; fold; age; elevation; slope; year; weight; pct1; pct2; pct3; positive; outcome; older
+outputs/replacement-test/predictions.csv,71008,id; fold; outcome; weight; p0; p1; test
+outputs/replacement-test/validation.csv,2817,test; fold; n; base; plus; gain
+outputs/reserve-forecast/comparisons.csv,1674,part; model; reference; n; known; improvement; site_boot_lo; site_boot_hi; leave_site_out_min; leave_site_out_max; sites_improved; sites_observed; missing_bound_lo; missing_bound_hi
+outputs/reserve-forecast/observed.csv,3446,id; status; outcome
+outputs/reserve-forecast/predictions.csv,30283,id; part; site; age; env; year; x; margin; rate_key; loss; gain; own_loss; own_gain; dynamics; personal; frequency; reserve_only
+outputs/reserve-forecast/rates.csv,418,key; steps; trees; loss; gain
+outputs/reserve-forecast/scores.csv,9335,part; group; model; n; known; sites; failed; recovered; neither; predicted_all; predicted_known; observed; brier; auc
+outputs/reserve-heldout/absolute-risks.csv,8703,kind; group; start; year; n_baseline; train_rows; pred_low; pred_high; obs_low; obs_high; error_min; error_max
+outputs/reserve-heldout/counts.csv,850,kind; model; pred; obs; n
+outputs/reserve-heldout/plant-site-sensitivity.csv,50522,omit; kind; group; start; model; n; n_train; n_base; p; q1_pred_lo; q1_pred_hi; first_deaths; second_deaths; through_two; unresolved; pred_lo; pred_hi; pred; obs_lo; obs_hi; obs; obs_ci_lo; obs_ci_hi; min_age; max_age
+outputs/reserve-heldout/results.csv,23989,kind; group; start; model; n; n_train; n_base; p; q1_pred_lo; q1_pred_hi; first_deaths; second_deaths; through_two; unresolved; pred_lo; pred_hi; pred; obs_lo; obs_hi; obs; obs_ci_lo; obs_ci_hi; min_age; max_age
+outputs/reserve-heldout/scope-audit.csv,7422,kind; group; start; n_initial; n_certain_at_anniversary; n_measured; n_obs_min; n_obs_max; any_mix_lo; any_mix_hi; measured_lo; measured_hi; any_mix_gap; measured_gap; any_mix_conf_lo; any_mix_conf_hi; obs_conf_lo; obs_conf_hi; confidence_gap; p_above; p_below; p_above_holm; p_below_holm; obs_low; obs_high; error_min
+outputs/reserve-location-time/matching_bounds.tsv,1625,taxon; matching; subgroup; endpoint; pairs; in_shared_cells_A; in_shared_cells_B; min_difference; max_difference
+outputs/reserve-location-time/mouse_primary_pairs.tsv,3588,data_type; facility; diet; sex; strain; agebin; gapbin; severity; Gait_disorders; Forelimb_grip_strength; Vestibular_disturbance; episode; rep; id_A; endpoint_A; id_B; endpoint_B
+outputs/reserve-location-time/mouse_stricter_pairs.tsv,3215,data_type; facility; diet; sex; strain; agebin; gapbin; severity; Gait_disorders; Forelimb_grip_strength; Vestibular_disturbance; episode; age_assess; gapexact; rep; id_A; endpoint_A; id_B; endpoint_B
+outputs/reserve-location-time/results.tsv,2531,taxon; matching; subgroup; endpoint; eligible_A; eligible_B; pairs; complete; events_A; events_B; only_A; only_B; difference; low95; high95; missing_bound_low; missing_bound_high
+outputs/reserve-location-time/tree_primary_pairs.tsv,616,species; can_90; strip; crown; basp; trsp; brsp; episode; rep; id_A; endpoint_A; persistent_A; id_B; endpoint_B; persistent_B
+outputs/reserve-location-time/tree_reserve_amount_sensitivity_pairs.tsv,216,species; can_90; strip; crown; basp; trsp; brsp; episode; dbhbin; basp_code; trsp_code; rep; id_A; endpoint_A; persistent_A; id_B; endpoint_B; persistent_B
+outputs/reserve-location-time/tree_stricter_pairs.tsv,588,species; can_90; strip; crown; basp; trsp; brsp; episode; dbhbin; rep; id_A; endpoint_A; persistent_A; id_B; endpoint_B; persistent_B
+outputs/reserve-selection-balance/folds.csv,216435,species; variant; cluster; t; env; cut; n; d1; n1; d2; n2; unknown1; unknown2; p; after_selection; p_next; risk_healthy; risk_depleted; loss; recovery; dynamics; selection; period; fixed; adjusted; environment_only; zero; observed_p_next; oracle_state; missing_next_test; observed; obs_lo; obs_hi; fixed_missing_lo; fixed_missing_hi; ref_survivors; ref_missing_state
+outputs/reserve-selection-balance/mouse_panel.csv.gz,187641,id; cluster; env; t; current; next; y; ynext; age
+outputs/reserve-selection-balance/performance.csv,1744,species; variant; model; cells; mae; mae_minus_null; conditional_ci_low; conditional_ci_high; class_matches
+outputs/reserve-selection-balance/plant_panel.csv.gz,28923,id; cluster; env; t; current; next; y; ynext; age
+outputs/reserve-selection-balance/summary.csv,4230,species; variant; t; folds; n; deaths1; deaths2; ci_lo; ci_hi; positive_gap; cells; observed; fixed; adjusted; selection; dynamics; period; environment_only; obs_lo; obs_hi; fixed_missing_lo; fixed_missing_hi; oracle_state
+outputs/reserve-tail/comparisons.csv,4105,part; group; years; reference; gain; site_boot_lo; site_boot_hi; omit_test_min; omit_test_max; sites_improved; sites; unknown_lo; unknown_hi
+outputs/reserve-tail/equal_environment.csv,352,part; years; reference; gain
+outputs/reserve-tail/outcomes.csv,2774,id; outcome1; outcome3
+outputs/reserve-tail/predictions.csv,158008,id; part; site; env; age; year; x; drop_train_site; reserve; steps; old1; tail1; old3; tail3; reserve3; frequency3
+outputs/reserve-tail/scores.csv,3597,part; group; years; model; n; known; failed; observed; predicted; brier; auc
+outputs/reserve-tail/source_sensitivity.csv,3110,part; group; years; omitted_source_site; predicted_trees; known; gain
+outputs/reserve-tail/support.csv,705,env; age60plus; steps; trees; sites; declines; reserve; exhausts; actual_exits
+outputs/reserve-test/bounds.csv,8886,window; species; proxy; n; clusters; young_max; old_min; n_young; n_old; young_pct; old_pct; observed; observed_se; lower; upper; direction; rank_shift; rank_correct; outside; gap; radius; excess_lower
+outputs/reserve-test/coefficients.csv,6237,window; species; model; n_train; intercept; log_age; log_diameter; crown; standing
+outputs/reserve-test/cohorts.csv,1082,sample; model; young; old; delta; brier
+outputs/reserve-test/contributions.csv,1277,species; diameter; crown; standing; duration; predicted; observed
+outputs/reserve-test/flow.csv,199,state; baseline_rows; eligible_trees
+outputs/reserve-test/folds.csv,332,sample; fold; n; events
+outputs/reserve-test/forecasts.csv,7762,window; species; states; n; plots; events; observed; young_max; old_min; young_n; young_risk; young_years; old_n; old_risk; old_years; delta; lo; hi; constant_delta; constant_risk; constant_loss; age_delta; age_risk; age_loss; reserve_delta; reserve_risk; reserve_loss; environment_delta; environment_risk; environment_loss
+outputs/reserve-test/mammals.csv,1093,window; species; proxy; n; clusters; young_max; old_min; n_young; n_old; young_pct; old_pct; observed; observed_se; lower; upper; direction; rank_shift; rank_correct; outside; gap; radius; excess_lower
+outputs/reserve-test/profiles.csv,4758,species; age_min; age_max; mean_age; n; events; years; predicted_pct; observed_pct
+outputs/reserve-test/replication.csv,29065,window; species; states; n; plots; events; observed; young_max; old_min; young_n; young_risk; young_years; old_n; old_risk; old_years; delta; lo; hi; constant_delta; constant_risk; constant_loss; age_delta; age_risk; age_loss; reserve_delta; reserve_risk; reserve_loss; environment_delta; environment_risk; environment_loss
+outputs/reserve-test/replication_coefficients.csv,20154,window; species; model; n_train; intercept; log_age; log_diameter; crown; standing
+outputs/reserve-test/replication_scores.csv,15280,metric; estimate; lo; hi; window
+outputs/reserve-test/scores.csv,3941,metric; estimate; lo; hi; window
+outputs/reserve-test/shared_contributions.csv,1277,species; diameter; crown; standing; duration; predicted; observed
+outputs/reserve-test/shared_profiles.csv,4754,species; age_min; age_max; mean_age; n; events; years; predicted_pct; observed_pct
+outputs/reserve-test/transfer.csv,8776,transfer; species; model; theta; n; events_extremes; predicted_share; observed_share; predicted_ratio; observed_young; observed_old; max_mean; observed_mean; loss
+outputs/resource-law/bounds.csv,1379,N; zero; upperExit; first; second; varianceBound; Smin; lowerRatio; upperRatio
+outputs/resource-law/catalogue.csv,55935,arcs; source; stock; pieces; deadline
+outputs/resource-law/curves.csv,60326,graph; t; x; y; delivered; hazard; cumulative; survival
+outputs/resource-law/cuts.csv,576,graph; region; stock; influx; rate
+outputs/resource-law/examples.csv,102,graph; renewable; storeA; storeB; deadline
+outputs/resource-law/finite.csv,29280,N; t; S; h; hFluid; ratio; coupling; absError
+outputs/root-replacement/acacia_panel.csv,43683,Unnamed: 0; Cohort; Code; Block; Subplot; Position; Fire; Drought; Herbivory; identity; density; Acacia; Date_Time_for_Excavation; Ultimate_Fate; burn_unit; Date_Time_for_Fire_Treatment; Date_Time_for_Herbivory_Treatment; Date_Time_for_Drought_Treatment; burn; age_days; Appears Topkilled by Fire in Photo; Date_for_GS_GL; Topkill_from_photo_and_data; Species; Stem_Diameter_mm; Date_Time_for_SD; log_diameter; WeekNo; visit; day; sprout; raw_sprout; live_root; live_stem; dig_date; dead_exam; dead_expanded; peak_C; dry; clip
+outputs/root-replacement/acacia_scores.csv,1401,outcome; group; value; n; base; with_sprout; gain
+outputs/root-replacement/age_decomposition.csv,1327,dry; clip; weight; outcome; n_old; n_young; sprout_old; sprout_young; risk_old; risk_young; delta; composition; within
+outputs/root-replacement/external_oak.csv,1174,stand; age; elevation; slope; n; alive_sprout; series; observed; prob_environment; brier_environment; prob_age; brier_age; prob_environment_age; brier_environment_age
+outputs/root-replacement/heldout_acacia.csv,18434,Code; Block; Subplot; dry; Cohort; sprout; dead; outcome; base; with_sprout
+outputs/root-replacement/heldout_missing_bounds.csv,16707,Code; Block; Subplot; dry; Cohort; sprout; dead; outcome; base; with_sprout; gain_low; gain_high
+outputs/root-replacement/marker_missing_bounds.csv,215,dry; clip; weight; lower; upper
+outputs/root-replacement/missing_bounds.csv,272,dry; clip; weight; lower; upper
+outputs/rule-test/all_rules.csv,46393,species; rule; ceiling; target; rate; brier; ratio; selected
+outputs/rule-test/comparison.csv,4542,species; n; t1; obsratio; obsratio_lo; obsratio_hi; fitratio; count; min; max; rule; ratio
+outputs/rule-test/results_ru.csv,2407,Вид;Основные 17 древесных видов;Число особей;Наблюдаемое отношение интенсивностей II к I;Нижняя граница 95%;Верхняя граница 95%;Прежняя модель;Совместимых правил из 18;Минимум по правилам;Максимум по правилам;Правило с наименьшей ошибкой обучения
+outputs/second-coral-transfer/age.csv,3686,treatment; young; old; weights; p; size_pred; young_lo; young_hi; old_lo; old_hi; pred_lo; pred_hi; any_p_lo; any_p_hi; young_deaths; young_n; old_deaths; old_n; q_young; q_old; observed; boot_lo; boot_hi
+outputs/second-coral-transfer/dates.csv,742,Week; Date; parsed; window28
+outputs/second-coral-transfer/environment.csv,236,age; tank; variable; valid_days; mean; minimum; maximum
+outputs/second-coral-transfer/forecast.csv,2245,treatment; young; old; weights; p; size_pred; young_lo; young_hi; old_lo; old_hi; pred_lo; pred_hi; any_p_lo; any_p_hi
+outputs/second-coral-transfer/singletons.csv,324,treatment; predicted; weeks; week_labels; n1; n2; d1; d2; plugs1; plugs2; trays; observed; conditional_ci_lo; conditional_ci_hi
+outputs/second-coral-transfer/size_bounds.csv,1017,treatment; predicted; scope; n1; n2; deaths; coverage; d2_min; d2_max; obs_min; obs_max; outer_lo; outer_hi; bootstrap_support; fit_trays
+outputs/six-criteria/leaf_dates.csv,3030,half; start; early_n; early_events; later_n; later_events; difference
+outputs/six-criteria/leaf_summary.csv,952,split; half; require_calendar_visits; dates; early_events; early_n; later_events; later_n; early_risk; later_risk; difference; leave_year_min; leave_year_max
+outputs/six-criteria/mouse_summary.csv,440,group; threshold_db; age0; age1; eligible; new_bilateral
+outputs/source-options/history_hits.csv,5467,match; previous_file
+outputs/stage-risk-transfer/absolute_errors.csv,123,source; stage_mae; flat_mae
+outputs/stage-risk-transfer/binomial_counts.csv,29360,Region; Site; Year; stage; n; surv; d; temp; rain
+outputs/stage-risk-transfer/conditional_score.csv,2486,site; year; n; deaths; cells; gain_log
+outputs/stage-risk-transfer/contrasts.csv,82238,source; species; site; year; horizon; a; b; pa; pb; oa; ob; pred; obs; interior; pred_log; obs_log; min_n
+outputs/stage-risk-transfer/decomposition.csv,4326,species; site; sym_period; sym_comp; orig_period; orig_comp; observed; forecast
+outputs/stage-risk-transfer/gradient_scores.csv,1359,source; subset; sites; pairs; separated; correct; no_call; balanced_sites; gradient_mae; zero_gradient_mae; log_pairs; log_mae; zero_log_mae
+outputs/stage-risk-transfer/hierarchy.csv,1826,variant; rows; cells; sites; years; nll; start_spread; binomial_rms_se; stage_fixed_sd; site; year; site_year; stage_site; stage_year; stage_site_year; coefficient_stage_0; coefficient_stage_1; coefficient_stage_2; coefficient_stage_3; ref_share_stage; ref_share_site; ref_share_year; ref_share_site_year; ref_share_stage_site; ref_share_stage_year; ref_share_stage_site_year; ref_share_binomial; size_cut
+outputs/stage-risk-transfer/levels.csv,37450,source; species; site; year; horizon; name; pred; obs; n0; n1
+outputs/stage-risk-transfer/order_certificates.csv,25003,species; site; mode; gap; lower; upper; certificate; observed_composition; total
+outputs/stage-risk-transfer/within_year.csv,441,period; match_size; groups; sites; n0; n1; d0; d1; difference; lower; upper
+outputs/stage-risk-transfer/within_year_cells.csv,1881,site; year; large; n0; d0; n1; d1; weight; difference; num
+outputs/stage-transfer/bounds.csv,1292,tag; db; N; species; multi; multiSpecies; both; pure; anySpecies; down; up; flat; medianFraction
+outputs/stage-transfer/comparison.csv,747014,id; species; form; db; mode; eps; gLow; gHigh; wLow; wHigh; label
+outputs/stage-transfer/matrices.csv,6055919,db; id; kind; species; family; form; study; authors; year; journal; doi; n; dim; excess; stages; t; minS; q0; delta; first; lo; hi; pureLo; pureHi; mixLo; mixHi; survival
+outputs/stage-transfer/predictions.csv,83287,tag; species; family; form; y; base; full; gain; lastCoef
+outputs/stage-transfer/scores.csv,2617,tag; n; families; studies; trees; base; full; target; mae0; mae1; gain; low; high; medCoef; zero; rmse0; rmse1
+outputs/stage-transfer/shape.csv,508416,id; db; species; form; eps; minRatio; maxRatio; compatible; constant; requiresGrowth; fast; exampleMonotone; opposite; allUp; allDown; errConstant; errDoubling5
+outputs/stage-transfer/species.csv,24760,species; q0; delta; first; family; form; hasBud; hasDepth
+outputs/state-audit/contrasts.csv,39113,sample; h; contrast; outcome; baseline_rows; eligible0; eligible1; overlap_rows; bound_low; bound_high; ids; strata; risk1; risk0; diff; n0; events0; n1; events1; boot_valid; lo95; hi95
+outputs/state-audit/fixed_pair_bounds.csv,185,rule; gait_low; gait_high; grip_low; grip_high; diff_low; diff_high
+outputs/state-audit/forest_coding.csv,339,year; cond; signal; tags
+outputs/state-audit/mouse_attrition.csv,2365,pair; group; id; visit; next; age_assess; future_age; nominal; death; last; future_D; status; death_sched; death90
+outputs/state-audit/power.csv,327,test; p1; p2; rho; pairs; power
+outputs/state-audit/profile_coverage.csv,814,panel; profile; ids; rows
+outputs/state-audit/three_way_common.csv,472,profile; outcome; rows; ids; events; strata; standardized_risk
+outputs/structural-balance/dog-predictions.csv,460,group; young; old; delta_A; delta_B; delta_both; delta_either; cardiac_structure; cardiac_structure_95; total_prediction
+outputs/structural-balance/dog-results.csv,1613,group; young; old; delta_A; delta_B; delta_both; delta_either; cardiac_structure; cardiac_structure_95; total_prediction; focal_young_certain; focal_young_possible; focal_old_certain; focal_old_possible; focal_min; focal_max; focal_L95; focal_U95; rest_young_certain; rest_young_possible; rest_old_certain; rest_old_possible; rest_min; rest_max; rest_L95; rest_U95; total_young_certain; total_young_possible; total_old_certain; total_old_possible; total_min; total_max; total_L95; total_U95; eligible
+outputs/structural-balance/predictions.csv,8225,species; group; D_young; D_old; delta_A; L_A; U_A; delta_B; L_B; U_B; delta_both; L_both; U_both; delta_either; L_either; U_either; direction; direction_95; min_delta_q; max_delta_q; v_over_u_at_zero
+outputs/structural-balance/results.csv,13346,species; group; D_young; D_old; delta_A; L_A; U_A; delta_B; L_B; U_B; delta_both; L_both; U_both; delta_either; L_either; U_either; direction; direction_95; min_delta_q; max_delta_q; v_over_u_at_zero; V_young; V_old; total_young_certain; total_young_possible; total_old_certain; total_old_possible; total_min; total_max; total_L95; total_U95; focal_young_certain; focal_young_possible; focal_old_certain; focal_old_possible; focal_min; focal_max; focal_L95; focal_U95; rest_young_certain; rest_young_possible; rest_old_certain; rest_old_possible; rest_min; rest_max; rest_L95; rest_U95; eligible
+outputs/structural-balance/structure.csv.gz,107472,species; group; unit; old; arm; A; B
+outputs/structural-balance/validation.csv.gz,124867,species; group; unit; old; arm; total_lo; total_hi; focal_lo; focal_hi; rest_lo; rest_hi
+outputs/structural-criteria/blocks.csv,220367,n; mu; s; h_scaled; limit; relative_error
+outputs/structural-criteria/counts.csv,350,graph; k; alive; B_sum; B2_sum; D_sum; R_sum
+outputs/structural-criteria/curves.csv,101614,graph; t; S; h; h_prime; E_D; E_R; var_B
+outputs/structural-criteria/initial.csv,410,graph; H; h; E_D; E_R; var_B; h_prime; mu_critical
+outputs/structural-law/overlap_gompertz.csv,535,n; M; S_at_birth; max_relative_rate_error; max_absolute_survival_error
+outputs/structural-law/topology.csv,566,M; chain_median; star_median; chain_error; star_error
+outputs/structural-rates/architecture.csv,558,model; Age; n; k; pred; observed; brier
+outputs/structural-rates/architecture_rates.csv,882,model; block; n; b10; d10; s; j; test; loglik
+outputs/structural-rates/bounds.csv,331,strata; overlap; old_deaths; null_expected; p_two; observed_gap; TV; monotone_bound
+outputs/structural-rates/change.csv,3315,species; model; n; sse; persistence; rmse_ratio
+outputs/structural-rates/checks.csv,993,test; a; b; n; max_error
+outputs/structural-rates/curves.csv,20656,species; model; group; time; total; n; dead; observed; pred; diff; brier; auc; alternative; years; age; size; all_pred; min_risk; max_risk; step_obs; step_pred
+outputs/structural-rates/groups.csv,43930,species; model; group; bin; total; n; dead; observed; pred; diff; brier; auc; alternative; years; age; size; all_pred; min_risk; max_risk
+outputs/structural-rates/growth.csv,4410,species; model; fold; n; sse; persistence
+outputs/structural-rates/rates.csv,6285,species; model; method; fold; power; n; a; b; converged; boundary; near_opt
+outputs/structural-rates/rosettes.csv,429,band; x; size; sum; mean
+outputs/structural-rates/scores.csv,13470,species; model; group; total; n; dead; observed; pred; diff; brier; auc; alternative; years; age; size; all_pred; min_risk; max_risk; horizon; lo; hi; clusters
+outputs/structural-rates/screen.csv,1304,species; train; test
+outputs/structural-rates/sensitivity.csv,11897,species; model; band; n; observed; pred; brier
+outputs/structural-rates/sensitivity_rates.csv,11702,species; model; fold; band; n; a; b; converged; boundary; near_opt
+outputs/structural-rates/strata.csv,20727,species; model; group; fold; total; n; dead; observed; pred; diff; brier; auc; alternative; years; age; size; all_pred; min_risk; max_risk
+outputs/sunflower-water/daylight_episodes_2015.tsv,888,colour_cutoff; mean_window_h; cutoff; final_ratio; final_observed_episode_h_approx
+outputs/sunflower-water/flow_2015.tsv,559,colour_cutoff; wet_23_to_24_W; dry_23_to_24_W; wet_47_to_48_W; dry_47_to_48_W; wet_fraction_final; total_ratio; wet_over_reference_total
+outputs/sunflower-water/recovery_2026.tsv,100,rank_in_panel_A; percent_of_control_approx
+outputs/sunflower-water/sources.tsv,3538,Источник; Режим и единица наблюдения; Что подтверждено и чего не хватает для внешней проверки; Ссылка
+outputs/survivor-stage-order/flowering_sign.csv,14209,site; unit; year; sample; model; certificate; observed; low; high; young; older; lost
+outputs/survivor-stage-order/geum_certificates.csv,1649,site; threshold; model; certificate; observed_composition; total
+outputs/survivor-stage-order/geum_inputs.csv,1464,site; threshold; stage; dynamic; future_risk; initial; future_mix
+outputs/survivor-stage-order/matrix_support.csv,9809,species; site; year; weight; eligible_stages; status
+outputs/survivor-stage-order/rank_scores.csv,189411,site; unit; year; model; sample; weight; records; auc; resolved; tau; stages
+outputs/survivor-stage-order/rank_summary.csv,4899,sample; weight; model; sites; clusters; intervals; delta; low; high; auc; tau; resolved
+outputs/survivor-stage-order/sign_summary.csv,1106,species; model; comparisons; directional; coverage; matched; opposite; empirical_ties; unknown; invariant_risk_composition
+outputs/survivor-stage-order/tagged_inputs.csv,7774,site; stage; cut; dynamic; next_logsize; donor; early_survivors
+outputs/survivor-stage-order/tree_sign.csv,134901,sample; species; state; site; year; end; model; certificate; observed; low; high; young; older; lost
+outputs/survivor-stage-order/tree_support.csv,21076,sample; species; state; site; year; end; train; records; missing; all_dynamic
+outputs/terminal-lag/animal_curves.csv,102242,species; rotation; env; method; age; risk; risk_lo; risk_hi; n_validation_at_risk; deaths_validation
+outputs/terminal-lag/coverage.csv,595,species; rotation; n_total; env_total; n_analyzed; env_included; nA; nM; nV; detected; no_marker; strictly_before; same_day_or_time; after; median_lag_nonneg; p90_lag_nonneg
+outputs/terminal-lag/environment.csv,8465,species; rotation; env; eligible; nA; nM; nV; n_markers_A; n_markers_M
+outputs/terminal-lag/leaf_censuses.csv,4754,Age; Competition Treatment; block; Month; n; dead; leaves_measured; deaths_with_leaf_count; zero_leaves; dead_next_when_zero
+outputs/terminal-lag/leaf_transfer.csv,663,block; competition; age; n_months; pred; observed
+outputs/terminal-lag/manual_classes.csv,2627,species; rotation; env; method; window; point; interval_class; at_risk_min; mae; mae_minus_immediate_lo; mae_minus_immediate_hi
+outputs/terminal-lag/manual_counts.csv,68,match; cells; nA; nM; nV; lag_median; negative
+outputs/terminal-lag/manual_curves.csv,8286,species; rotation; env; method; age; risk; risk_lo; risk_hi; n_validation_at_risk; deaths_validation
+outputs/terminal-lag/performance.csv,39191,species; rotation; env; method; window; point; interval_class; at_risk_min; mae; mae_minus_immediate_lo; mae_minus_immediate_hi
+outputs/terminal-lag/plant_coverage.csv,885,scope; n; readings; with_reading; hits; deaths; death_with_reading; last_read_within_1m; last_read_within_2m; min_F; age; competition; block
+outputs/terminal-lag/plant_lag_bounds.csv,365,age; competition; conditional_lag_bound_months; n
+outputs/terminal-lag/plant_visits.csv,2977,age; competition; block; month; readings; minimum; mean; threshold_hits
+outputs/terminal-lag/tree_conditions.csv,4026,Subplot; Family; arm; mortality; n
+outputs/terminal-lag/tree_times.csv,181,anchor; n; registered_deaths; end_alive; median_detection_day; first_detection_day
+outputs/terminal-lag/tree_transfer.csv,2554,anchor; arm; start_day; risk; low; high; point; interval_class; n_arm
+outputs/three-adult-traits/animal_comparison.csv,2684,env; j; signs; pred; alt; G; R; P; n0; n1; D0; D1; E0; E1; earlier; later; effect; lo; hi; direction; window_days
+outputs/three-adult-traits/animal_predictions.csv,1099,env; j; signs; pred; alt; G; R; P
+outputs/three-adult-traits/animal_traits.csv,1322,env; j; G; R; P; nG; nR; nP
+outputs/three-adult-traits/plant_comparison.csv,482,env; j; signs; pred; alt; G; R; P; n0; n1; D0; D1; E0; E1; earlier; later; effect; lo; hi; direction
+outputs/three-adult-traits/plant_predictions.csv,192,env; j; signs; pred; alt; G; R; P
+outputs/three-adult-traits/plant_traits.csv,290,env; j; G; R; P; nG; nR; nP
+outputs/three-adult-traits/swap_animal_comparison.csv,2529,env; j; signs; pred; alt; G; R; P; n0; n1; D0; D1; E0; E1; earlier; later; effect; lo; hi; direction; window_days
+outputs/three-adult-traits/swap_animal_predictions.csv,1060,env; j; signs; pred; alt; G; R; P
+outputs/three-adult-traits/swap_animal_traits.csv,1309,env; j; G; R; P; nG; nR; nP
+outputs/three-adult-traits/swap_plant_comparison.csv,448,env; j; signs; pred; alt; G; R; P; n0; n1; D0; D1; E0; E1; earlier; later; effect; lo; hi; direction
+outputs/three-adult-traits/swap_plant_predictions.csv,190,env; j; signs; pred; alt; G; R; P
+outputs/three-adult-traits/swap_plant_traits.csv,324,env; j; G; R; P; nG; nR; nP
+outputs/three-criteria/comparison.csv,43170,variant; species; groups; screen_A; screen_B; supported; full; reserve; eps01; eps05; cells; all_bad; any_bad; state_only; c12; c23; c34; c14; c24; B_subjects; B_units; B_records; B_known; deaths; obs; confirmed; complete_cells; risk1; known1; deaths1; worst_low1; worst_high1; risk2; known2; deaths2; worst_low2; worst_high2; risk3; known3; deaths3; worst_low3; worst_high3; risk4; known4; deaths4; worst_low4; worst_high4; RR; RRlo; RRhi; RR_missing_min; RR_missing_max
+outputs/three-criteria/competition/comparison.csv,34325,variant; species; groups; screen_A; screen_B; supported; full; reserve; eps01; eps05; cells; all_bad; any_bad; state_only; c12; c23; c34; c14; c24; B_subjects; B_units; B_records; B_known; deaths; obs; confirmed; complete_cells; risk1; known1; deaths1; worst_low1; worst_high1; risk2; known2; deaths2; worst_low2; worst_high2; risk3; known3; deaths3; worst_low3; worst_high3; risk4; known4; deaths4; worst_low4; worst_high4; RR; RRlo; RRhi; RR_missing_min; RR_missing_max
+outputs/three-criteria/competition/environment.csv,103526,variant; species; cell; w
+outputs/three-criteria/competition/predictions.csv,9993,variant; species; groups; screen_A; screen_B; supported; full; reserve; eps01; eps05; cells; all_bad; any_bad; state_only; c12; c23; c34; c14; c24
+outputs/three-criteria/competition/profiles.csv,24583,variant; species; band; age_min; age_median; age_max; R; D; G; nA; trans; nB
+outputs/three-criteria/competition/risk_ratios.csv,22664,variant; species; contrast; RR; lo; hi
+outputs/three-criteria/environment.csv,87866,variant; species; cell; w
+outputs/three-criteria/predictions.csv,11521,variant; species; groups; screen_A; screen_B; supported; full; reserve; eps01; eps05; cells; all_bad; any_bad; state_only; c12; c23; c34; c14; c24
+outputs/three-criteria/profiles.csv,33056,variant; species; band; age_min; age_median; age_max; R; D; G; nA; trans; nB
+outputs/three-criteria/risk_ratios.csv,30078,variant; species; contrast; RR; lo; hi
+outputs/three-wave-reserve/coverage.csv,1322,measure; diet; enrolled; at_wave0; complete; t0; t1; t2; t2max; dt01; dt12
+outputs/three-wave-reserve/diffusion-counterexample.csv,211,Pe; mean; ratio
+outputs/three-wave-reserve/drift.csv,28504,measure; diet; block; parameter; value; lo; hi
+outputs/three-wave-reserve/fi-input.csv.gz,115991,MouseID; Y1B_Frailty_AgeInDays; Y1B_Frailty_Frailty; Y2A_Frailty_AgeInDays; Y2A_Frailty_Frailty; Y2B_Frailty_AgeInDays; Y2B_Frailty_Frailty; Y3A_Frailty_AgeInDays; Y3A_Frailty_Frailty; Y3B_Frailty_AgeInDays; Y3B_Frailty_Frailty; Y1A_Frailty_AgeInDays; Y1A_Frailty_Frailty
+outputs/three-wave-reserve/growth-input.csv.gz,14655,UMN; Site; Sex; Rx; W42d; W90d; W120d; W6mo; W12mo; W18mo; W24mo; Cohort
+outputs/three-wave-reserve/itp-growth.csv,1111,site; start; end; n; geom_pct; median_pct; median_pct_30days
+outputs/three-wave-reserve/itp-limits.csv,1301,site; origin; ratio; lo; hi; min_point; min_conf; cap4; cap5
+outputs/three-wave-reserve/measurements.csv.gz,266435,MouseID; y0; t0; y1; t1; y2; t2; measure; time; event; site; cluster; Generation
+outputs/three-wave-reserve/mouse_holdout.csv,4423,measure; diet; train; test; n_train; n_target; start; first_scored; cov3; cov2; B; B_lo; B_hi; match_lag; match_naive
+outputs/three-wave-reserve/paired-worms.csv.gz,660532,Experiment; group; temperature; food; Device; Plate.Name; e_wrm; slow_age; expansion; unobserved_period
+outputs/three-wave-reserve/worm_holdout.csv,2441,experiment; group; holdout; n; train_invcv; B; test_ratio; risk_excess; alive_at20; risk_match; d1; d2; match
+outputs/three-wave-reserve/worm_results.csv,4690,experiment; group; food; temperature; n; devices; origin; plates; ties; reverse; d1; d2; invcv; mean_vmc; sd_vmc; before; m1; m2; ratio; B; risk_excess; invcv_nom_lo; invcv_nom_hi; invcv_adj_lo; invcv_adj_hi; B_nom_lo; B_nom_hi; B_adj_lo; B_adj_hi; ratio_nom_lo; ratio_nom_hi; ratio_adj_lo; ratio_adj_hi; risk_excess_nom_lo; risk_excess_nom_hi; risk_excess_adj_lo; risk_excess_adj_hi
+outputs/trajectory-transfer/flow.csv,493,group; window; total; reference; crossed; lived_to_landmark; complete
+outputs/trajectory-transfer/gap_check.csv,58142,window; mode; group; model; gap; n; brier; mae
+outputs/trajectory-transfer/predictions.csv,8036361,window; mode; genotype; column_id; landmark_age; residual; model; S1; S2; S3; S4; S5; S6; S7
+outputs/trajectory-transfer/scores.csv,41508,window; mode; group; model; n; brier; curve_mae; obs_7; pred_7
+outputs/trees-animals/bands.csv,4669,tag; domain; model; band; n; age0; age1; obs; pred; ratio; state1
+outputs/trees-animals/counts.csv,1376,tag; domain; band; state; visits; deaths; pairs; to1; gap
+outputs/trees-animals/fits.csv,53733,tag; domain; held; model; band; damage; repair; k0; k1; m0; m1; objective; start_gap; bound
+outputs/trees-animals/folds.csv,7813,tag; domain; held; model; n; events; obs; pred; loss
+outputs/trees-animals/observed.csv,3338,name; age0; age1; events; exposure; h; n; q
+outputs/trees-animals/profiles.csv,3463,name; model; age0; age1; ref; rate; beta; low; high; k; negative_loglik; events
+outputs/trees-animals/scores.csv,2185,tag; domain; model; n; units; pairs; obs; pred; ratio; loss; brier; rlo; rhi; dlo; dhi; glo; ghi
+outputs/trees-animals/uk_counts.csv,4338,table; age; dead; alive
+outputs/two-approaches/results.csv,661800,db; id; species; study; single_n; phase1; single1; phase2; single2; phase5; single5; q0; q1; q2; q3; q4; q5; n_stage; evo_status; evo1; first1; zero1; variable1; evo2; first2; zero2; variable2; evo5; first5; zero5; variable5
+outputs/two-approaches/selection.csv,684674,db; id; species; study; SpeciesAccepted; Family; MatrixComposite; MatrixPopulation; S5; q0; q1; q2; q3; q4; q5
+outputs/two-approaches/stages.csv,235062,db; id; stage; X; q
+outputs/two-approaches/summary.csv,1368,db; test; pp; matrices; incompatible; names; names_any_fail; names_all_fail; studies
+outputs/two-assays/dog_detection.csv,391,group; n; marker; missed; upper95_one_sided
+outputs/two-assays/forest_calibrated.csv,9733,species; rotation; outcome; method; age; risk
+outputs/two-assays/forest_causes.csv,519,species; cause_label; deaths; A; B; either; negative_both
+outputs/two-assays/forest_cells.csv,7702,species; env; age; arm; n; n_outcome; deaths; a; b; union; alive_both_positive; deaths_a_positive; deaths_b_positive; deaths_union_positive
+outputs/two-assays/forest_ordering.csv,1174,species; rotation; env; younger_group; any_difference; both_difference
+outputs/two-assays/forest_scores.csv,952,species; rotation; test; n_env; sites; forecast_shape; observed_point_shape; mae
+outputs/two-assays/forest_validation.csv,5607,species; rotation; test; age; envs; marker_n; validation_n; validation_known; validation_deaths; plots; prediction; mortality; mortality_missing_lower; mortality_missing_upper; mortality_fire_or_management; mortality_insects_or_disease; mortality_unknown
+outputs/two-assays/human_coverage.csv,379,threshold; cycle; outcome; n; events; cr_positive; cys_positive; either; missed_both; both
+outputs/two-assays/human_ordering.csv,3020,threshold; donor; env; younger_group; any_difference; both_difference; dominates
+outputs/two-assays/human_transfer.csv,6929,threshold; donor; outcome; method; age; rate; validation_n; validation_events
+outputs/two-assays/human_uncertainty.csv,649,contrast; estimate; low; high; df
+outputs/two-day-law/age_contrasts.csv,12893,species; cluster; setting; observed; donor_all; anchor_only; cross_age_specific; cross_frozen; missing_lo; missing_hi; n_young; n_old; events_young; events_old
+outputs/two-day-law/coverage.csv,262,species; rows; individuals; retained; no_age; no_measure; unknown_outcome; sha256
+outputs/two-day-law/forecasts.csv,211322,species; cluster; setting; age; id; D; y; n_anchor; cut; donor_all; anchor_only; cross_age_specific; cross_frozen
+outputs/two-day-law/group_uncertainty.csv,991,species; variable; mean; lo; hi
+outputs/two-day-law/scores.csv,1707,species; model; groups; clusters; at_risk; n_individuals; events; young_n; old_n; mean_predicted_change; mean_observed_change; mae; difference_mae; diff_lo; diff_hi; brier; correct_classes; raw_increase; raw_decrease; raw_flat
+outputs/two-day-law/sharp_bounds.csv,1997,species; environment; D_young; D_old; q_young; q_old; old_min_fixed; old_max_fixed; excess_above; excess_below; above_lo; above_hi; below_lo; below_hi
+outputs/two-day-law/source_odds.csv,192,species; odds_ratio; numerator; denominator; informative_strata
+outputs/universal-test/bands.csv,15780,tag; domain; model; band; age0; age1; n; events; obs; pred; ratio; duration; z
+outputs/universal-test/by_state.csv,830,sp; group; band; n; y
+outputs/universal-test/causes.csv,1649,sp; band; n; risk; dia; c10; c20; c30; c40; c50; c60; c70; c80
+outputs/universal-test/channel_bands.csv,16670,mode; sp; model; band; obs; pred; fire_land; biotic; other
+outputs/universal-test/channel_scores.csv,15436,mode; sp; model; held; n; obs; pred; loss
+outputs/universal-test/coeff.csv,6667,tag; domain; model; one; a; z; held
+outputs/universal-test/coexist.csv,7031,sp; lower; match20; measure; plots; pairs; juniper; pine; diff; lo; hi
+outputs/universal-test/criteria.csv,141,domain; calibration; beats_age; matches_local; direction
+outputs/universal-test/matched.csv,732,sp; match; n; young; old; diff; lo; hi
+outputs/universal-test/paired.csv,971,sp; band; n; surv; paired; selection; missing; within; net
+outputs/universal-test/scores.csv,5070,tag; domain; model; n; units; clusters; events; obs; pred; ratio; logloss; brier
+outputs/universal-test/sensitivity.csv,1072,sp; filter; young; old; diff; lo; hi
+outputs/universal-test/species.csv,5780,sp; model; held; n; obs; pred; ratio; logloss
+outputs/universal-test/tree_bands.csv,5255,sp; model; band; n; events; age0; age1; age; dt; cr; obs; pred
+outputs/universal-test/tree_coeff.csv,3673,sp; model; held; one; a; c; a2; diam
+outputs/universal-test/uncertainty.csv,440,domain; ratio_lo; ratio_hi; local_lo; local_hi; age_lo; age_hi
+outputs/universality-audit-2026-12-15/botryllus_pairs.csv,624,id; lifespan_2022; age_first_fission_2022; ramet1_2023; ramet2_2023; earlier_record_2023; later_record_2023; gap_days_2023; later_minus_lifespan
+outputs/universality-criteria/modes.csv,270914,db; id; species; n; form; min_final; excess; pattern; pure_up; masked; lo; hi; max_fall
+outputs/universality-criteria/projections.csv.gz,948439,db; id; species; family; form; study; authors; year; journal; doi; n; dim; excess; stages; survival
+outputs/universality-criteria/summary.csv,1443,sample; db; eps; n; species; up; down; flat; other; masked; eligible; gompertz_band; passing_species
+outputs/universality-methods/counts.csv,477,db; tolerance; all_matrices; all_pairs; close1_pairs; different_by5_pairs; close1_matrices; different_by5_matrices; close1_studies; different_by5_studies; close1_species; different_by5_species
+outputs/universality-methods/risk-direction.csv,120,db; pairs; opposite; matrices; opposite_matrices; studies; opposite_studies
+outputs/universality-methods/stage-pairs.csv.gz,2781100,db; id; species; study; i; j; stage_i; stage_j; S1i; S1j; S5i; S5j; first; max5; change_i; change_j
+outputs/viability/anchors.csv,53692,key; year; authors_preview; title; doi; url; type; metadata_source
+outputs/viability/bridges.csv,123357,database; tag; title; doi; year; id
+outputs/viability/catalogue.csv,10399694,key; topic; evidence; year; authors_preview; title; doi; url; note; databases; tags; cites_n; cites_keys; files
+outputs/viability/chains.csv,1434858,database; tag; title; doi; year; id
+outputs/viability/complex_cites.csv,13742,database; tag; title; doi; year; id
+outputs/viability/complexity.csv,3115,key; doi; year; authors_first_three; title; record; retracted; type; backward; forward
+outputs/viability/coverage.csv,533,file; calls; with_error; empty_returns; rows
+outputs/viability/enrich.csv,86428,database; tag; title; doi; year; id
+outputs/viability/expanded.csv,1769853,database; tag; title; doi; year; id
+outputs/viability/extra_refs.csv,557972,database; tag; title; doi; year; id
+outputs/viability/finch.csv,811,key; doi; year; authors_first_three; title; record; retracted; type; backward; forward
+outputs/viability/finch_cites.csv,1748,database; tag; title; doi; year; id
+outputs/viability/finch_files.csv,157,file; bytes; digest; version
+outputs/viability/finch_followup.csv,5273,year; title; doi; url; note
+outputs/viability/finch_inventory.csv,566,source; file; sha256; rows; column; nonempty; distinct
+outputs/viability/finch_meta.csv,24994,database; tag; title; doi; year; id
+outputs/viability/finch_refs.csv,10020,database; tag; title; doi; year; id
+outputs/viability/focus_cites.csv,181268,database; tag; title; doi; year; id
+outputs/viability/focused.csv,6876,key; doi; year; authors_first_three; title; record; retracted; type; backward; forward
+outputs/viability/follow.csv,2621,key; doi; year; authors_first_three; title; record; retracted; type; backward; forward
+outputs/viability/follow_cites.csv,16082,database; tag; title; doi; year; id
+outputs/viability/forward.csv,720534,database; tag; title; doi; year; id
+outputs/viability/horizons.csv,4432889,database; tag; title; doi; year; id
+outputs/viability/metadata.csv,77124,database; tag; title; doi; year; id
+outputs/viability/metric_cites.csv,6853,database; tag; title; doi; year; id
+outputs/viability/metric_meta.csv,16734,database; tag; title; doi; year; id
+outputs/viability/metrics.csv,2305,key; doi; year; authors_first_three; title; record; retracted; type; backward; forward
+outputs/viability/more.csv,7135,key; doi; year; authors_first_three; title; record; retracted; type; backward; forward
+outputs/viability/next.csv,172605,database; tag; title; doi; year; id
+outputs/viability/priority.csv,182284,database; tag; title; doi; year; id
+outputs/viability/reading.csv,85550,key; topic; evidence; year; authors_preview; title; doi; url; type; note
+outputs/viability/records.csv,595797,database; tag; title; doi; year; id
+outputs/viability/recovered.csv,217110,database; tag; title; doi; year; id
+outputs/viability/references.csv,23564,key; doi; year; authors_first_three; title; record; retracted; type; backward; forward
+outputs/viability/retry.csv,73158,database; tag; title; doi; year; id
+outputs/viability/unique.csv,553662,database; tag; title; doi; year; id
+outputs/weight-aging/coverage.csv,491,landmark; horizon; at_risk; assessed; events; censored; min_n_peak; median_n_peak
+outputs/weight-aging/day600_180_contrasts.csv,1070,comparison; metric; value; lo; hi
+outputs/weight-aging/day600_180_predictions.csv,144203,MouseID; Generation; Diet; landmark; days; event; state_ratio; rate; outcome; ipcw; controls; age; absolute; absolute_diet; ratio; dynamic; dynamic_age; early; early_dynamic; horizon
+outputs/weight-aging/day600_180_scores.csv,3312,generation; landmark; model; horizon; brier; auc; within
+outputs/weight-aging/day600_30_contrasts.csv,1064,comparison; metric; value; lo; hi
+outputs/weight-aging/day600_30_predictions.csv,147509,MouseID; Generation; Diet; landmark; days; event; state_ratio; rate; outcome; ipcw; controls; age; absolute; absolute_diet; ratio; dynamic; dynamic_age; early; early_dynamic; horizon
+outputs/weight-aging/day600_30_scores.csv,3236,generation; landmark; model; horizon; brier; auc; within
+outputs/weight-aging/day600_60_contrasts.csv,1060,comparison; metric; value; lo; hi
+outputs/weight-aging/day600_60_predictions.csv,148595,MouseID; Generation; Diet; landmark; days; event; state_ratio; rate; outcome; ipcw; controls; age; absolute; absolute_diet; ratio; dynamic; dynamic_age; early; early_dynamic; horizon
+outputs/weight-aging/day600_60_scores.csv,3302,generation; landmark; model; horizon; brier; auc; within
+outputs/weight-aging/external_coverage.csv,244,strain; landmark; under_observation; comparable; raw_mice
+outputs/weight-aging/external_predictions.csv,9902,MouseID; landmark; days; ratio; rate; Generation; observed; horizon; p_controls; p_absolute_diet; p_ratio; p_dynamic; p_dynamic_age
+outputs/weight-aging/external_scores.csv,1550,strain; age; horizon; model; n; events; observed; observed_lo; observed_hi; pred; auc; brier
+outputs/weight-aging/followup_akr_auc.csv,232,score; cases; controls; auc; lo; hi
+outputs/weight-aging/followup_external120.csv,652,strain; landmark; horizon; n; events; observed; lo; hi; predicted; auc; brier; median_weights_120d
+outputs/weight-aging/followup_intervals.csv,947,start; end; n300; events300; inc300; cond300; mean_hazard300; n900; events900; inc900; cond900; mean_hazard900; gap; radius; peak
+outputs/weight-aging/followup_peaks.csv,219,peak; risk300; risk900; gap; lo; hi; cells; n300; n900
+outputs/weight-aging/followup_prior_to_death.csv,147,age; known_deaths; had_post_weight; documented_drop; median_days_last_weight_to_exit; last_weighing_within_8_days
+outputs/weight-aging/followup_weight_change.csv,256,age; day; baseline; alive_observed; measured; mean_change_pct
+outputs/weight-aging/pooled_180_contrasts.csv,2171,comparison; metric; value; lo; hi
+outputs/weight-aging/pooled_180_diet_cells.csv,21502,generation; landmark; diet; n; observed; controls; age; absolute; absolute_diet; ratio; dynamic; dynamic_age; early; early_dynamic
+outputs/weight-aging/pooled_180_natural_mix.csv,769,landmark; observed; controls; age; absolute; absolute_diet; ratio; dynamic; dynamic_age; early; early_dynamic
+outputs/weight-aging/pooled_180_overlap.csv,199,cells; overlap_mass; n300; risk300; ratio300; rate300; n900; risk900; ratio900; rate900; difference
+outputs/weight-aging/pooled_180_predictions.csv,659061,MouseID; Generation; Diet; landmark; days; event; state_ratio; rate; outcome; ipcw; controls; age; absolute; absolute_diet; ratio; dynamic; dynamic_age; early; early_dynamic; horizon
+outputs/weight-aging/pooled_180_profile.csv,772,landmark; observed; controls; age; absolute; absolute_diet; ratio; dynamic; dynamic_age; early; early_dynamic
+outputs/weight-aging/pooled_180_scores.csv,16399,generation; landmark; model; horizon; brier; auc; within
+outputs/weight-aging/pooled_30_contrasts.csv,2244,comparison; metric; value; lo; hi
+outputs/weight-aging/pooled_30_diet_cells.csv,22133,generation; landmark; diet; n; observed; controls; age; absolute; absolute_diet; ratio; dynamic; dynamic_age; early; early_dynamic
+outputs/weight-aging/pooled_30_natural_mix.csv,822,landmark; observed; controls; age; absolute; absolute_diet; ratio; dynamic; dynamic_age; early; early_dynamic
+outputs/weight-aging/pooled_30_overlap.csv,201,cells; overlap_mass; n300; risk300; ratio300; rate300; n900; risk900; ratio900; rate900; difference
+outputs/weight-aging/pooled_30_predictions.csv,671647,MouseID; Generation; Diet; landmark; days; event; state_ratio; rate; outcome; ipcw; controls; age; absolute; absolute_diet; ratio; dynamic; dynamic_age; early; early_dynamic; horizon
+outputs/weight-aging/pooled_30_profile.csv,823,landmark; observed; controls; age; absolute; absolute_diet; ratio; dynamic; dynamic_age; early; early_dynamic
+outputs/weight-aging/pooled_30_scores.csv,15627,generation; landmark; model; horizon; brier; auc; within
+outputs/weight-aging/pooled_60_contrasts.csv,2220,comparison; metric; value; lo; hi
+outputs/weight-aging/pooled_60_diet_cells.csv,22452,generation; landmark; diet; n; observed; controls; age; absolute; absolute_diet; ratio; dynamic; dynamic_age; early; early_dynamic
+outputs/weight-aging/pooled_60_natural_mix.csv,818,landmark; observed; controls; age; absolute; absolute_diet; ratio; dynamic; dynamic_age; early; early_dynamic
+outputs/weight-aging/pooled_60_overlap.csv,200,cells; overlap_mass; n300; risk300; ratio300; rate300; n900; risk900; ratio900; rate900; difference
+outputs/weight-aging/pooled_60_predictions.csv,676987,MouseID; Generation; Diet; landmark; days; event; state_ratio; rate; outcome; ipcw; controls; age; absolute; absolute_diet; ratio; dynamic; dynamic_age; early; early_dynamic; horizon
+outputs/weight-aging/pooled_60_profile.csv,823,landmark; observed; controls; age; absolute; absolute_diet; ratio; dynamic; dynamic_age; early; early_dynamic
+outputs/weight-aging/pooled_60_scores.csv,15996,generation; landmark; model; horizon; brier; auc; within
+outputs/weight-aging/weaker_penalty_180_contrasts.csv,1273,comparison; metric; value
+outputs/weight-aging/weaker_penalty_180_diet_cells.csv,21534,generation; landmark; diet; n; observed; controls; age; absolute; absolute_diet; ratio; dynamic; dynamic_age; early; early_dynamic
+outputs/weight-aging/weaker_penalty_180_natural_mix.csv,773,landmark; observed; controls; age; absolute; absolute_diet; ratio; dynamic; dynamic_age; early; early_dynamic
+outputs/weight-aging/weaker_penalty_180_overlap.csv,199,cells; overlap_mass; n300; risk300; ratio300; rate300; n900; risk900; ratio900; rate900; difference
+outputs/weight-aging/weaker_penalty_180_predictions.csv,660522,MouseID; Generation; Diet; landmark; days; event; state_ratio; rate; outcome; ipcw; controls; age; absolute; absolute_diet; ratio; dynamic; dynamic_age; early; early_dynamic; horizon
+outputs/weight-aging/weaker_penalty_180_profile.csv,771,landmark; observed; controls; age; absolute; absolute_diet; ratio; dynamic; dynamic_age; early; early_dynamic
+outputs/weight-aging/weaker_penalty_180_scores.csv,16422,generation; landmark; model; horizon; brier; auc; within
+outputs/whole-organism-clock/canopy_coverage.csv,226,env; eligible_species
+outputs/whole-organism-clock/canopy_predictions.csv,128,series; sp; env; visit; t; obs; lo; hi; n; known; clock; unity; scale_only; environment; environment_max; environment_min; clock_max; clock_min
+outputs/whole-organism-clock/environment_errors.csv,1152,series; env; clock; environment; unity; scale_only; within5; best_possible_error; worst_possible_error
+outputs/whole-organism-clock/observations.csv,99330,series; env; sp; visit; t; lo; hi; obs; usable; n; known
+outputs/whole-organism-clock/parameters.csv,7336,series; sp; env; n_trait; n_test; clock_geom_years; log_size_sd; kappa; median_pred; q75_over_q25; donors; kappa_at_search_edge
+outputs/whole-organism-clock/physiology.csv,23719,series; env; sp; n_test; n_trait; m; s; raw_size_iq_ratio; v; eligible; lt
+outputs/whole-organism-clock/predictions.csv,29726,series; sp; env; visit; t; obs; lo; hi; n; known; clock; unity; scale_only; environment
+outputs/whole-organism-clock/quantiles.csv,29922,series; env; sp; prob; ql; qu; n_trait; n_test; clock_geom_years; log_size_sd; kappa; median_pred; q75_over_q25; donors; kappa_at_search_edge; predicted
+outputs/whole-organism-clock/shape_check.csv,7973,series; env; sp; iq_ratio_model; iq_ratio_lower; iq_ratio_upper; model_too_narrow; median_lower; median_upper; median_model; raw_size_iq_ratio; raw_size_too_narrow
+outputs/whole-organism-clock/species_errors.csv,3834,series; sp; clock; environment; unity; scale_only; within5; best_possible_error; worst_possible_error
+outputs/whole-organism-clock/summary.csv,634,series; clock; environment; unity; scale_only; within5; best_possible_error; worst_possible_error; species; wins; cells; rows; tested_individuals; trait_individuals
+outputs/yeast-two-paths/author_bounds.csv,423,genotype; no_srp40; no_heme; neither_min; neither_max; neither_min_with_3px_each
+outputs/yeast-two-paths/drift.csv,2690,channel; lag; bin; low; high; slices; pairs; mean_increment
+outputs/yeast-two-paths/early_state_check.csv,597,setting; first; second; tv_distance; observed_gap_at_20; minimum_max_error
+outputs/yeast-two-paths/forecast.csv,44347,setting; genotype; divisions; forecast; observed; wt_survival
+outputs/yeast-two-paths/scores.csv,4214,setting; genotype; landmark_slices; upper; lower; wt_early_heme_median; high_early_heme_share; endpoint_agreement_within_one; no_signal; srp40_signal; srp40_return; heme_signal; heme_return; mae; baseline_mae

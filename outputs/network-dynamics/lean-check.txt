@@ -1,0 +1,7 @@
+Lean and mathlib v4.24.0
+SHA256 7fdd846983de29b7959f2037860c405b80918d21f80129a83ee12fdba831950f
+Exit 0
+'Allocation.ratio_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Allocation.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Allocation.falling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Allocation.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]

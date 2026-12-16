@@ -1,0 +1,12 @@
+{
+  "sha256": "b9bda8e2b154a5c0c753586ff3cc3ba30dd0956590c0cb5a157efd8024cf0681",
+  "theorems": [
+    "energy_sublevel",
+    "centered_clip_identity",
+    "local_lyapunov_solutions"
+  ],
+  "count": 3,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T14:40:23.289929"
+}

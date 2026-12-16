@@ -1,0 +1,56 @@
+Question and decisions fixed before computing these multi-age outcomes. Previous
+day-600 DRiDO analyses of absolute weight and its rate are known. Independent
+biological replication is a separate question.
+
+DRiDO female mice at days 300, 450, 600, 750, 900 with exit strictly later.
+One row per mouse and landmark. Primary endpoint is a registered study death
+in the next 180 days; code Missing (MSG) is right-censored at exit regardless
+of Died. Secondary horizons 30, 60. Use actual measurement dates. Current
+weight = latest in preceding 14 days including the landmark; slope = signed
+grams/30 days using measurement nearest 30 days before the current one (gap
+23–37 days, ties earlier). Peak = highest recorded weight between day 180 and
+the current visit inclusive, requiring at least 3 distinct measurement ages.
+This peak is available before prediction and is distinct from a lifetime peak
+or an innate set point. Prespecified alternative: ratio to median measured
+on days 120–179, requiring 3 dates. Use identical subjects for main comparisons.
+
+Single day-600 comparison and pooled landmarks. Fixed logistic ridge (0.1
+on mean loss as before); sensitivity 0.01 for the pooled 180-day fit. No
+tuning using held-out data. Hold out each whole breeding generation, including
+all visits and mice. IPCW reverse-KM by generation and landmark (not pooled
+across repeated visits); held-out outcomes used only for scoring. Controls:
+diet, log gap, measurement lag. Absolute-weight model includes W, W squared
+and diet-specific linear weight interactions (center and scale on training).
+Analogous relative-weight models have r, r squared and diet-specific linear
+interactions. Add the common signed rate to the latter. Repeat for the early
+reference as a sensitivity. Also compare the raw mass models with/without
+the interactions; performance alone does not establish a Simpson reversal.
+
+Compare age-free risk with same model plus indicators for age landmarks.
+Equal evaluation weight for each generation and landmark; AUC within age
+and generation, including within-diet ranking. At each landmark standardize
+curves to equal weights of five diets and six generations; show natural
+survivor mixture separately. Observed curve uses Kaplan–Meier within each
+stratum, predicted curve averages model probabilities over the corresponding
+survivors. These are h-day risks, not instantaneous hazard rates. Report
+observed versus predicted difference between last and first landmark. Measure
+fraction of the Brier gain from adding age accounted for by the state as
+1 − (remaining gain with state)/(gain without state), only if denominator
+is positive. It describes predictive scores, not a causal fraction of ageing.
+
+Direct overlap check at 300 and 900: same generation, diet, 0.05-wide bins of
+relative weight (r=1 included in top bin), and 1 g/30-day bins of recent rate.
+Use both ages only in occupied common cells, standardize to weights proportional
+to the smaller cell count. For this descriptive check estimate events by IPCW
+using generation-age weights and normalize by observed weights within each
+cell. Report coverage, remaining difference and limits of approximate matching.
+Approximate nominal 95% delete-generation jackknife intervals by refitting
+all training sets. Six clusters, overlapping windows, no rowwise inference.
+Assess diet as recorded; other exposures and informative censoring may remain.
+
+External check, if compatible: apply the frozen DRiDO coefficients and training
+transformations to measured gram weights in independently studied adult female
+mice on unrestricted feed using the AL level. Require same peak, dates and
+landmark definitions; give eligible counts/coverage. If the external record
+starts after day 180, an observed peak over a much shorter history is a different
+measurement and must be flagged; do not silently substitute a lifetime peak.

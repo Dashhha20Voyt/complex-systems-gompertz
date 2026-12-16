@@ -1,0 +1,25 @@
+taxon	matching	subgroup	endpoint	pairs	in_shared_cells_A	in_shared_cells_B	min_difference	max_difference
+tree	primary	all	endpoint	8	8	14	-0.125000	0.000000
+tree	primary	all	persistent	8	8	14	0.000000	0.125000
+tree	primary	current_deficit	endpoint	8	8	14	-0.125000	0.000000
+tree	primary	current_deficit	persistent	8	8	14	0.000000	0.125000
+tree	primary	no_current_deficit	endpoint	0	0	0		
+tree	primary	no_current_deficit	persistent	0	0	0		
+tree	stricter	all	endpoint	7	7	12	-0.142857	0.000000
+tree	stricter	all	persistent	7	7	12	0.000000	0.142857
+tree	stricter	current_deficit	endpoint	7	7	12	-0.142857	0.000000
+tree	stricter	current_deficit	persistent	7	7	12	0.000000	0.142857
+tree	stricter	no_current_deficit	endpoint	0	0	0		
+tree	stricter	no_current_deficit	persistent	0	0	0		
+tree	reserve_amount_sensitivity	all	endpoint	1	1	2	0.000000	0.000000
+tree	reserve_amount_sensitivity	all	persistent	1	1	2	0.000000	0.000000
+tree	reserve_amount_sensitivity	current_deficit	endpoint	1	1	2	0.000000	0.000000
+tree	reserve_amount_sensitivity	current_deficit	persistent	1	1	2	0.000000	0.000000
+tree	reserve_amount_sensitivity	no_current_deficit	endpoint	0	0	0		
+tree	reserve_amount_sensitivity	no_current_deficit	persistent	0	0	0		
+mouse	primary	all	endpoint	34	80	61	-0.352941	0.294118
+mouse	primary	current_deficit	endpoint	1	1	1	0.000000	0.000000
+mouse	primary	no_current_deficit	endpoint	33	79	60	-0.363636	0.303030
+mouse	stricter	all	endpoint	27	72	46	-0.407407	0.370370
+mouse	stricter	current_deficit	endpoint	1	1	1	0.000000	0.000000
+mouse	stricter	no_current_deficit	endpoint	26	71	45	-0.423077	0.384615

@@ -1,0 +1,44 @@
+Retrospective extension of the three-profile comparison in outputs/state-audit.
+Specified before calculating remaining lifetimes by profile. Previously known:
+the short-term ordering and the coarse counts of available death dates.
+
+Anchor: one mild (0.5) rating and two zeros in the fixed set of gait, forelimb
+grip and coat. Other clinical deficits are allowed. A next visit must be on
+the cohort schedule; attendance is not an eligibility criterion. Reuse the
+source, assessment ordering, conditions and data-quality rules of state-audit.
+Primary population: cohorts that submit at least one usable date of death
+in the archive, and baseline strata with all three profiles, irrespective
+of individual outcomes. Exact strata: study cohort, laboratory, diet, sex,
+strain, visit label and 28-day age band. Among anchors in overlapping strata,
+keep the earliest per mouse, then require three-way overlap again. The minimum
+of the three baseline sample sizes in each stratum determines its weight. Use
+identical weights for recovery and RMST, frozen before outcome inspection.
+Characterize the larger population including cohorts without death records and
+the previous all-visits design as sensitivities.
+
+Recovery = alive on the nominal next visit day with all three clinical scores
+zero at the actual visit within seven days of that date. A death by the
+nominal visit precludes this endpoint. Handle absence of a timely usable
+examination or uncertain vital status explicitly. Nominal gap is the cohort
+and visit-specific median observed interval in the original protocol.
+Long-term survival = days alive in the first 365 days after the anchor (RMST).
+Sensitivity horizons: 180 and 540 days, using the same baseline observations.
+For unknown death times use the observed days from anchor to last known live
+exam as a lower bound, and the horizon as an upper bound. Score unknown
+recovery both ways. Standardize the resulting intervals as well as mean
+outcomes when they are identified. Do not select mice by their date of death.
+For comparison also standardize available-outcome means wherever every cell
+has support; these estimates assume observed subjects represent their cells.
+
+Compare all three pairs on both outcomes; better recovery and longer RMST
+point in the same direction. Report simultaneous conservative 95% confidence
+intervals on these six primary mean contrasts using bounded outcomes,
+Hoeffding's inequality, and Bonferroni over twelve one-sided tails. This
+assumes independent mice conditional on baseline strata and their counts.
+Missing outcomes enter the lower and upper contrasts at their respective
+extremes. A statistically supported reversal requires opposite signed
+intervals for a single pair. A sample reversal is only descriptive.
+Also check sensitivity to leaving out one baseline stratum and to defining
+recovery by disappearance of the original clinical sign alone. This is a
+prognostic comparison: measured conditions are controlled, assignment of a
+deficit was not random. These data do not establish an age law of mortality.

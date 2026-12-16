@@ -1,0 +1,229 @@
+species,site,mode,gap,lower,upper,certificate,observed_composition,total
+Asplenium adulterinum,Forest 1,forecast,0.0,0.0,0.019607653979171996,nondecreasing,-0.000439633957556,0.026690366042444
+Asplenium adulterinum,Forest 1,forecast,0.01,0.0,0.019607653979171996,nondecreasing,-0.000439633957556,0.026690366042444
+Asplenium adulterinum,Forest 1,forecast,0.05,0.0,0.019607653979171996,nondecreasing,-0.000439633957556,0.026690366042444
+Asplenium adulterinum,Forest 1,observed_mix,0.0,2.0816681711721685e-17,0.0202702634222083,nondecreasing,-0.000439633957556,0.026690366042444
+Asplenium adulterinum,Forest 1,observed_mix,0.01,2.0816681711721685e-17,0.0202702634222083,nondecreasing,-0.000439633957556,0.026690366042444
+Asplenium adulterinum,Forest 1,observed_mix,0.05,0.0,0.0202702634222083,nondecreasing,-0.000439633957556,0.026690366042444
+Asplenium adulterinum,Forest 2,forecast,0.0,0.0,-0.0,zero,0.0002589733740898,-0.0230740266259101
+Asplenium adulterinum,Forest 2,forecast,0.01,0.0,-0.0,zero,0.0002589733740898,-0.0230740266259101
+Asplenium adulterinum,Forest 2,forecast,0.05,0.0,-0.0,zero,0.0002589733740898,-0.0230740266259101
+Asplenium adulterinum,Forest 2,observed_mix,0.0,0.0,0.028021356209682588,nondecreasing,0.0002589733740898,-0.0230740266259101
+Asplenium adulterinum,Forest 2,observed_mix,0.01,0.0,0.028021356209682588,nondecreasing,0.0002589733740898,-0.0230740266259101
+Asplenium adulterinum,Forest 2,observed_mix,0.05,-0.028021356209682602,0.028021356209682588,ambiguous,0.0002589733740898,-0.0230740266259101
+Asplenium cuneifolium,Forest 2,forecast,0.0,0.0,-0.0,zero,0.0006878993665654,0.0119238993665655
+Asplenium cuneifolium,Forest 2,forecast,0.01,0.0,-0.0,zero,0.0006878993665654,0.0119238993665655
+Asplenium cuneifolium,Forest 2,forecast,0.05,0.0,-0.0,zero,0.0006878993665654,0.0119238993665655
+Asplenium cuneifolium,Forest 2,observed_mix,0.0,-0.011494299907521821,0.01149429990752183,ambiguous,0.0006878993665654,0.0119238993665655
+Asplenium cuneifolium,Forest 2,observed_mix,0.01,-0.011494299907521821,0.01149429990752183,ambiguous,0.0006878993665654,0.0119238993665655
+Asplenium cuneifolium,Forest 2,observed_mix,0.05,-0.011494299907521821,0.01149429990752183,ambiguous,0.0006878993665654,0.0119238993665655
+Asplenium cuneifolium,Forest 3,forecast,0.0,0.0,-0.0,zero,0.000226920408,0.049245920408
+Asplenium cuneifolium,Forest 3,forecast,0.01,0.0,-0.0,zero,0.000226920408,0.049245920408
+Asplenium cuneifolium,Forest 3,forecast,0.05,0.0,-0.0,zero,0.000226920408,0.049245920408
+Asplenium cuneifolium,Forest 3,observed_mix,0.0,-0.015873000000000026,0.015873,ambiguous,0.000226920408,0.049245920408
+Asplenium cuneifolium,Forest 3,observed_mix,0.01,-0.015873000000000026,0.015873,ambiguous,0.000226920408,0.049245920408
+Asplenium cuneifolium,Forest 3,observed_mix,0.05,-0.015873000000000026,0.015873,ambiguous,0.000226920408,0.049245920408
+Astragalus scaphoides,Haynes Creek,forecast,0.0,-0.2221444405553611,2.7755575615628914e-17,nonincreasing,-0.0252662559348857,0.0410337440651141
+Astragalus scaphoides,Haynes Creek,forecast,0.01,-0.2221444405553611,0.11107222027768056,ambiguous,-0.0252662559348857,0.0410337440651141
+Astragalus scaphoides,Haynes Creek,forecast,0.05,-0.2221444405553611,0.16660833041652084,ambiguous,-0.0252662559348857,0.0410337440651141
+Astragalus scaphoides,Haynes Creek,observed_mix,0.0,-0.3478408320144698,-0.0,nonincreasing,-0.0252662559348857,0.0410337440651141
+Astragalus scaphoides,Haynes Creek,observed_mix,0.01,-0.3478408320144698,0.0869319466425503,ambiguous,-0.0252662559348857,0.0410337440651141
+Astragalus scaphoides,Haynes Creek,observed_mix,0.05,-0.3478408320144698,0.13045444268595974,ambiguous,-0.0252662559348857,0.0410337440651141
+Astragalus scaphoides,McDevitt Creek,forecast,0.0,-0.2727173557325189,-5.551115123125783e-17,nonincreasing,0.0180239999999999,-0.113476
+Astragalus scaphoides,McDevitt Creek,forecast,0.01,-0.2727173557325189,-5.551115123125783e-17,nonincreasing,0.0180239999999999,-0.113476
+Astragalus scaphoides,McDevitt Creek,forecast,0.05,-0.2727173557325189,0.09086942293007529,ambiguous,0.0180239999999999,-0.113476
+Astragalus scaphoides,McDevitt Creek,observed_mix,0.0,-0.72,-0.0,nonincreasing,0.0180239999999999,-0.113476
+Astragalus scaphoides,McDevitt Creek,observed_mix,0.01,-0.72,-0.0,nonincreasing,0.0180239999999999,-0.113476
+Astragalus scaphoides,McDevitt Creek,observed_mix,0.05,-0.72,0.24,ambiguous,0.0180239999999999,-0.113476
+Astragalus scaphoides,Sheep Corral Gulch,forecast,0.0,-0.4034915439170758,0.3719585379159847,ambiguous,-0.0059188881111888,0.0775811118888111
+Astragalus scaphoides,Sheep Corral Gulch,forecast,0.01,-0.4034915439170758,0.3719585379159847,ambiguous,-0.0059188881111888,0.0775811118888111
+Astragalus scaphoides,Sheep Corral Gulch,forecast,0.05,-0.6,0.3719585379159847,ambiguous,-0.0059188881111888,0.0775811118888111
+Astragalus scaphoides,Sheep Corral Gulch,observed_mix,0.0,-0.37496250374962503,0.4687531246875313,ambiguous,-0.0059188881111888,0.0775811118888111
+Astragalus scaphoides,Sheep Corral Gulch,observed_mix,0.01,-0.37496250374962503,0.4687531246875313,ambiguous,-0.0059188881111888,0.0775811118888111
+Astragalus scaphoides,Sheep Corral Gulch,observed_mix,0.05,-0.624937506249375,0.4687531246875313,ambiguous,-0.0059188881111888,0.0775811118888111
+Geum rivale,C,forecast,0.0,-0.3336663336663337,-5.551115123125783e-17,nonincreasing,0.023127,0.0521269999999999
+Geum rivale,C,forecast,0.01,-0.3336663336663337,-5.551115123125783e-17,nonincreasing,0.023127,0.0521269999999999
+Geum rivale,C,forecast,0.05,-0.3336663336663337,-5.551115123125783e-17,nonincreasing,0.023127,0.0521269999999999
+Geum rivale,C,observed_mix,0.0,-0.21699999999999997,2.7755575615628914e-17,nonincreasing,0.023127,0.0521269999999999
+Geum rivale,C,observed_mix,0.01,-0.21699999999999997,2.7755575615628914e-17,nonincreasing,0.023127,0.0521269999999999
+Geum rivale,C,observed_mix,0.05,-0.21699999999999997,2.7755575615628914e-17,nonincreasing,0.023127,0.0521269999999999
+Geum rivale,D,forecast,0.0,-0.75,0.75,ambiguous,-0.0175714285714285,0.0934285714285714
+Geum rivale,D,forecast,0.01,-0.75,0.75,ambiguous,-0.0175714285714285,0.0934285714285714
+Geum rivale,D,forecast,0.05,-0.75,0.75,ambiguous,-0.0175714285714285,0.0934285714285714
+Geum rivale,D,observed_mix,0.0,-0.5714285714285714,0.5714285714285714,ambiguous,-0.0175714285714285,0.0934285714285714
+Geum rivale,D,observed_mix,0.01,-0.5714285714285714,0.5714285714285714,ambiguous,-0.0175714285714285,0.0934285714285714
+Geum rivale,D,observed_mix,0.05,-0.5714285714285714,0.5714285714285714,ambiguous,-0.0175714285714285,0.0934285714285714
+Linum flavum,LF1,forecast,0.0,0.0,-0.0,zero,0.0,0.0799999999999999
+Linum flavum,LF1,forecast,0.01,0.0,-0.0,zero,0.0,0.0799999999999999
+Linum flavum,LF1,forecast,0.05,0.0,-0.0,zero,0.0,0.0799999999999999
+Linum flavum,LF1,observed_mix,0.0,0.0,-0.0,zero,0.0,0.0799999999999999
+Linum flavum,LF1,observed_mix,0.01,0.0,-0.0,zero,0.0,0.0799999999999999
+Linum flavum,LF1,observed_mix,0.05,0.0,-0.0,zero,0.0,0.0799999999999999
+Linum flavum,LF2,forecast,0.0,0.0,-0.0,zero,0.0,-0.12
+Linum flavum,LF2,forecast,0.01,0.0,-0.0,zero,0.0,-0.12
+Linum flavum,LF2,forecast,0.05,0.0,-0.0,zero,0.0,-0.12
+Linum flavum,LF2,observed_mix,0.0,0.0,-0.0,zero,0.0,-0.12
+Linum flavum,LF2,observed_mix,0.01,0.0,-0.0,zero,0.0,-0.12
+Linum flavum,LF2,observed_mix,0.05,0.0,-0.0,zero,0.0,-0.12
+Linum flavum,LF3,forecast,0.0,0.0,-0.0,zero,0.0,0.1
+Linum flavum,LF3,forecast,0.01,0.0,-0.0,zero,0.0,0.1
+Linum flavum,LF3,forecast,0.05,0.0,-0.0,zero,0.0,0.1
+Linum flavum,LF3,observed_mix,0.0,0.0,-0.0,zero,0.0,0.1
+Linum flavum,LF3,observed_mix,0.01,0.0,-0.0,zero,0.0,0.1
+Linum flavum,LF3,observed_mix,0.05,0.0,-0.0,zero,0.0,0.1
+Linum tenuifolium,LF1,forecast,0.0,-0.2405063291139241,0.24050632911392403,ambiguous,0.06375,0.0737500000000001
+Linum tenuifolium,LF1,forecast,0.01,-0.2405063291139241,0.24050632911392403,ambiguous,0.06375,0.0737500000000001
+Linum tenuifolium,LF1,forecast,0.05,-0.2405063291139241,0.24050632911392403,ambiguous,0.06375,0.0737500000000001
+Linum tenuifolium,LF1,observed_mix,0.0,-0.375,0.37499999999999994,ambiguous,0.06375,0.0737500000000001
+Linum tenuifolium,LF1,observed_mix,0.01,-0.375,0.37499999999999994,ambiguous,0.06375,0.0737500000000001
+Linum tenuifolium,LF1,observed_mix,0.05,-0.375,0.37499999999999994,ambiguous,0.06375,0.0737500000000001
+Linum tenuifolium,LF2,forecast,0.0,-0.1298701298701298,8.326672684688674e-17,nonincreasing,0.0047826086956521,0.1847826086956521
+Linum tenuifolium,LF2,forecast,0.01,-0.1298701298701298,8.326672684688674e-17,nonincreasing,0.0047826086956521,0.1847826086956521
+Linum tenuifolium,LF2,forecast,0.05,-0.1298701298701298,0.12987012987012989,ambiguous,0.0047826086956521,0.1847826086956521
+Linum tenuifolium,LF2,observed_mix,0.0,-0.1594202898550725,-2.7755575615628914e-17,nonincreasing,0.0047826086956521,0.1847826086956521
+Linum tenuifolium,LF2,observed_mix,0.01,-0.1594202898550725,-2.7755575615628914e-17,nonincreasing,0.0047826086956521,0.1847826086956521
+Linum tenuifolium,LF2,observed_mix,0.05,-0.1594202898550725,0.15942028985507248,ambiguous,0.0047826086956521,0.1847826086956521
+Linum tenuifolium,LF3,forecast,0.0,-0.12698412698412698,-0.0,nonincreasing,0.1945098039215686,-0.2354901960784314
+Linum tenuifolium,LF3,forecast,0.01,-0.12698412698412698,0.12698412698412698,ambiguous,0.1945098039215686,-0.2354901960784314
+Linum tenuifolium,LF3,forecast,0.05,-0.12698412698412698,0.12698412698412698,ambiguous,0.1945098039215686,-0.2354901960784314
+Linum tenuifolium,LF3,observed_mix,0.0,-0.607843137254902,-1.1102230246251565e-16,nonincreasing,0.1945098039215686,-0.2354901960784314
+Linum tenuifolium,LF3,observed_mix,0.01,-0.607843137254902,0.6078431372549019,ambiguous,0.1945098039215686,-0.2354901960784314
+Linum tenuifolium,LF3,observed_mix,0.05,-0.607843137254902,0.6078431372549019,ambiguous,0.1945098039215686,-0.2354901960784314
+Mimulus cardinalis,Buck Meadows,forecast,0.0,0.0,0.23481518331108375,nondecreasing,0.0064726350189198,0.0419726350189197
+Mimulus cardinalis,Buck Meadows,forecast,0.01,0.0,0.23481518331108375,nondecreasing,0.0064726350189198,0.0419726350189197
+Mimulus cardinalis,Buck Meadows,forecast,0.05,0.0,0.23481518331108375,nondecreasing,0.0064726350189198,0.0419726350189197
+Mimulus cardinalis,Buck Meadows,observed_mix,0.0,1.9081958235744878e-17,0.012985896112831094,nondecreasing,0.0064726350189198,0.0419726350189197
+Mimulus cardinalis,Buck Meadows,observed_mix,0.01,1.9081958235744878e-17,0.012985896112831094,nondecreasing,0.0064726350189198,0.0419726350189197
+Mimulus cardinalis,Buck Meadows,observed_mix,0.05,1.9081958235744878e-17,0.012985896112831094,nondecreasing,0.0064726350189198,0.0419726350189197
+Mimulus cardinalis,Carlon,forecast,0.0,-0.26916828675738247,-0.0,nonincreasing,-0.2503783170607823,-0.1076449837274489
+Mimulus cardinalis,Carlon,forecast,0.01,-0.26916828675738247,-0.0,nonincreasing,-0.2503783170607823,-0.1076449837274489
+Mimulus cardinalis,Carlon,forecast,0.05,-0.26916828675738247,-0.0,nonincreasing,-0.2503783170607823,-0.1076449837274489
+Mimulus cardinalis,Carlon,observed_mix,0.0,-0.30214270933273135,-0.0,nonincreasing,-0.2503783170607823,-0.1076449837274489
+Mimulus cardinalis,Carlon,observed_mix,0.01,-0.30214270933273135,-0.0,nonincreasing,-0.2503783170607823,-0.1076449837274489
+Mimulus cardinalis,Carlon,observed_mix,0.05,-0.30214270933273135,-0.0,nonincreasing,-0.2503783170607823,-0.1076449837274489
+Mimulus cardinalis,Rainbow,forecast,0.0,0.0,0.12205775079299833,nondecreasing,0.0115846554070279,0.196134655407028
+Mimulus cardinalis,Rainbow,forecast,0.01,0.0,0.12205775079299833,nondecreasing,0.0115846554070279,0.196134655407028
+Mimulus cardinalis,Rainbow,forecast,0.05,0.0,0.12205775079299833,nondecreasing,0.0115846554070279,0.196134655407028
+Mimulus cardinalis,Rainbow,observed_mix,0.0,-2.7755575615628914e-17,0.024693828543984636,nondecreasing,0.0115846554070279,0.196134655407028
+Mimulus cardinalis,Rainbow,observed_mix,0.01,-2.7755575615628914e-17,0.024693828543984636,nondecreasing,0.0115846554070279,0.196134655407028
+Mimulus cardinalis,Rainbow,observed_mix,0.05,-2.7755575615628914e-17,0.024693828543984636,nondecreasing,0.0115846554070279,0.196134655407028
+Mimulus cardinalis,Wawona,forecast,0.0,-0.31367835748173073,-0.0,nonincreasing,-0.1513447108896501,-0.1393113775563168
+Mimulus cardinalis,Wawona,forecast,0.01,-0.31367835748173073,-0.0,nonincreasing,-0.1513447108896501,-0.1393113775563168
+Mimulus cardinalis,Wawona,forecast,0.05,-0.31367835748173073,-0.0,nonincreasing,-0.1513447108896501,-0.1393113775563168
+Mimulus cardinalis,Wawona,observed_mix,0.0,-0.28030727706841063,-0.0,nonincreasing,-0.1513447108896501,-0.1393113775563168
+Mimulus cardinalis,Wawona,observed_mix,0.01,-0.28030727706841063,-0.0,nonincreasing,-0.1513447108896501,-0.1393113775563168
+Mimulus cardinalis,Wawona,observed_mix,0.05,-0.28030727706841063,-0.0,nonincreasing,-0.1513447108896501,-0.1393113775563168
+Mimulus lewisii,Carlon,forecast,0.0,-0.30751033816290874,5.551115123125783e-17,nonincreasing,-0.095198519586008,0.0284681470806584
+Mimulus lewisii,Carlon,forecast,0.01,-0.30751033816290874,5.551115123125783e-17,nonincreasing,-0.095198519586008,0.0284681470806584
+Mimulus lewisii,Carlon,forecast,0.05,-0.30751033816290874,5.551115123125783e-17,nonincreasing,-0.095198519586008,0.0284681470806584
+Mimulus lewisii,Carlon,observed_mix,0.0,-0.3021529324424647,1.1102230246251565e-16,nonincreasing,-0.095198519586008,0.0284681470806584
+Mimulus lewisii,Carlon,observed_mix,0.01,-0.3021529324424647,1.1102230246251565e-16,nonincreasing,-0.095198519586008,0.0284681470806584
+Mimulus lewisii,Carlon,observed_mix,0.05,-0.3021529324424647,1.1102230246251565e-16,nonincreasing,-0.095198519586008,0.0284681470806584
+Mimulus lewisii,May Lake,forecast,0.0,-0.1563185585214997,0.028406707160096318,ambiguous,-0.0220736223045088,0.018926377695491
+Mimulus lewisii,May Lake,forecast,0.01,-0.1563185585214997,0.028406707160096318,ambiguous,-0.0220736223045088,0.018926377695491
+Mimulus lewisii,May Lake,forecast,0.05,-0.1563185585214997,0.028406707160096318,ambiguous,-0.0220736223045088,0.018926377695491
+Mimulus lewisii,May Lake,observed_mix,0.0,-0.15328904378131125,-0.0,nonincreasing,-0.0220736223045088,0.018926377695491
+Mimulus lewisii,May Lake,observed_mix,0.01,-0.15328904378131125,-0.0,nonincreasing,-0.0220736223045088,0.018926377695491
+Mimulus lewisii,May Lake,observed_mix,0.05,-0.15328904378131125,-0.0,nonincreasing,-0.0220736223045088,0.018926377695491
+Mimulus lewisii,Warren Fork,forecast,0.0,-0.07063639205688389,0.049991971433104784,ambiguous,-0.0113590462381182,0.0631909537618816
+Mimulus lewisii,Warren Fork,forecast,0.01,-0.07063639205688389,0.049991971433104784,ambiguous,-0.0113590462381182,0.0631909537618816
+Mimulus lewisii,Warren Fork,forecast,0.05,-0.07063639205688389,0.049991971433104784,ambiguous,-0.0113590462381182,0.0631909537618816
+Mimulus lewisii,Warren Fork,observed_mix,0.0,-0.12612104613071257,0.018527468986628003,ambiguous,-0.0113590462381182,0.0631909537618816
+Mimulus lewisii,Warren Fork,observed_mix,0.01,-0.12612104613071257,0.018527468986628003,ambiguous,-0.0113590462381182,0.0631909537618816
+Mimulus lewisii,Warren Fork,observed_mix,0.05,-0.12612104613071257,0.018527468986628003,ambiguous,-0.0113590462381182,0.0631909537618816
+Mimulus lewisii,Wawona,forecast,0.0,0.0,0.06671466282697383,nondecreasing,0.0666822211852543,-0.2904177788147457
+Mimulus lewisii,Wawona,forecast,0.01,0.0,0.06671466282697383,nondecreasing,0.0666822211852543,-0.2904177788147457
+Mimulus lewisii,Wawona,forecast,0.05,0.0,0.06671466282697383,nondecreasing,0.0666822211852543,-0.2904177788147457
+Mimulus lewisii,Wawona,observed_mix,0.0,0.0,0.2222740706175144,nondecreasing,0.0666822211852543,-0.2904177788147457
+Mimulus lewisii,Wawona,observed_mix,0.01,0.0,0.2222740706175144,nondecreasing,0.0666822211852543,-0.2904177788147457
+Mimulus lewisii,Wawona,observed_mix,0.05,0.0,0.2222740706175144,nondecreasing,0.0666822211852543,-0.2904177788147457
+Orchis purpurea,Light Environment 1,forecast,0.0,-0.18200000000000005,-5.551115123125783e-17,nonincreasing,0.0,0.058
+Orchis purpurea,Light Environment 1,forecast,0.01,-0.18200000000000005,0.182,ambiguous,0.0,0.058
+Orchis purpurea,Light Environment 1,forecast,0.05,-0.18200000000000005,0.182,ambiguous,0.0,0.058
+Orchis purpurea,Light Environment 1,observed_mix,0.0,-0.10199999999999998,1.3877787807814457e-17,nonincreasing,0.0,0.058
+Orchis purpurea,Light Environment 1,observed_mix,0.01,-0.10199999999999998,0.102,ambiguous,0.0,0.058
+Orchis purpurea,Light Environment 1,observed_mix,0.05,-0.10199999999999998,0.102,ambiguous,0.0,0.058
+Orchis purpurea,Light Environment 2,forecast,0.0,0.0,0.21099999999999997,nondecreasing,0.0,0.0
+Orchis purpurea,Light Environment 2,forecast,0.01,0.0,0.21099999999999997,nondecreasing,0.0,0.0
+Orchis purpurea,Light Environment 2,forecast,0.05,-0.21099999999999997,0.21099999999999997,ambiguous,0.0,0.0
+Orchis purpurea,Light Environment 2,observed_mix,0.0,0.0,0.219,nondecreasing,0.0,0.0
+Orchis purpurea,Light Environment 2,observed_mix,0.01,0.0,0.219,nondecreasing,0.0,0.0
+Orchis purpurea,Light Environment 2,observed_mix,0.05,-0.21899999999999997,0.219,ambiguous,0.0,0.0
+Orchis purpurea,Light Environment 3,forecast,0.0,0.0,0.286,nondecreasing,0.0,0.0
+Orchis purpurea,Light Environment 3,forecast,0.01,-0.28600000000000003,0.286,ambiguous,0.0,0.0
+Orchis purpurea,Light Environment 3,forecast,0.05,-0.28600000000000003,0.286,ambiguous,0.0,0.0
+Orchis purpurea,Light Environment 3,observed_mix,0.0,0.0,0.235,nondecreasing,0.0,0.0
+Orchis purpurea,Light Environment 3,observed_mix,0.01,-0.235,0.235,ambiguous,0.0,0.0
+Orchis purpurea,Light Environment 3,observed_mix,0.05,-0.235,0.235,ambiguous,0.0,0.0
+Orchis purpurea,Shaded site 1,forecast,0.0,-0.625,0.625,ambiguous,-0.128423,0.038577
+Orchis purpurea,Shaded site 1,forecast,0.01,-0.625,0.625,ambiguous,-0.128423,0.038577
+Orchis purpurea,Shaded site 1,forecast,0.05,-0.625,0.625,ambiguous,-0.128423,0.038577
+Orchis purpurea,Shaded site 1,observed_mix,0.0,-0.769,0.769,ambiguous,-0.128423,0.038577
+Orchis purpurea,Shaded site 1,observed_mix,0.01,-0.769,0.769,ambiguous,-0.128423,0.038577
+Orchis purpurea,Shaded site 1,observed_mix,0.05,-0.769,0.769,ambiguous,-0.128423,0.038577
+Orchis purpurea,Shaded site 2,forecast,0.0,-0.375,0.375,ambiguous,0.016,-0.014
+Orchis purpurea,Shaded site 2,forecast,0.01,-0.375,0.375,ambiguous,0.016,-0.014
+Orchis purpurea,Shaded site 2,forecast,0.05,-0.375,0.375,ambiguous,0.016,-0.014
+Orchis purpurea,Shaded site 2,observed_mix,0.0,-0.5,0.5,ambiguous,0.016,-0.014
+Orchis purpurea,Shaded site 2,observed_mix,0.01,-0.5,0.5,ambiguous,0.016,-0.014
+Orchis purpurea,Shaded site 2,observed_mix,0.05,-0.5,0.5,ambiguous,0.016,-0.014
+Orchis purpurea,Shaded site 3,forecast,0.0,-0.45499999999999996,0.455,ambiguous,0.028,0.028
+Orchis purpurea,Shaded site 3,forecast,0.01,-0.45499999999999996,0.455,ambiguous,0.028,0.028
+Orchis purpurea,Shaded site 3,forecast,0.05,-0.45499999999999996,0.455,ambiguous,0.028,0.028
+Orchis purpurea,Shaded site 3,observed_mix,0.0,-0.5,0.5,ambiguous,0.028,0.028
+Orchis purpurea,Shaded site 3,observed_mix,0.01,-0.5,0.5,ambiguous,0.028,0.028
+Orchis purpurea,Shaded site 3,observed_mix,0.05,-0.5,0.5,ambiguous,0.028,0.028
+Trillium grandiflorum,Denny Run,forecast,0.0,-0.145833,0.145833,ambiguous,0.0,0.0
+Trillium grandiflorum,Denny Run,forecast,0.01,-0.145833,0.145833,ambiguous,0.0,0.0
+Trillium grandiflorum,Denny Run,forecast,0.05,-0.145833,0.145833,ambiguous,0.0,0.0
+Trillium grandiflorum,Denny Run,observed_mix,0.0,-0.09433999999999998,0.09434,ambiguous,0.0,0.0
+Trillium grandiflorum,Denny Run,observed_mix,0.01,-0.09433999999999998,0.09434,ambiguous,0.0,0.0
+Trillium grandiflorum,Denny Run,observed_mix,0.05,-0.09433999999999998,0.09434,ambiguous,0.0,0.0
+Trillium grandiflorum,Dibble Hill,forecast,0.0,-0.19230800000000003,0.192308,ambiguous,-4.8572257327350605e-17,-4.8572257327350605e-17
+Trillium grandiflorum,Dibble Hill,forecast,0.01,-0.19230800000000003,0.192308,ambiguous,-4.8572257327350605e-17,-4.8572257327350605e-17
+Trillium grandiflorum,Dibble Hill,forecast,0.05,-0.19230800000000003,0.192308,ambiguous,-4.8572257327350605e-17,-4.8572257327350605e-17
+Trillium grandiflorum,Dibble Hill,observed_mix,0.0,-0.21875,0.21875,ambiguous,-4.8572257327350605e-17,-4.8572257327350605e-17
+Trillium grandiflorum,Dibble Hill,observed_mix,0.01,-0.21875,0.21875,ambiguous,-4.8572257327350605e-17,-4.8572257327350605e-17
+Trillium grandiflorum,Dibble Hill,observed_mix,0.05,-0.21875,0.21875,ambiguous,-4.8572257327350605e-17,-4.8572257327350605e-17
+Trillium grandiflorum,Fox Road,forecast,0.0,-0.14634100000000005,0.146341,ambiguous,0.0,0.0
+Trillium grandiflorum,Fox Road,forecast,0.01,-0.14634100000000005,0.146341,ambiguous,0.0,0.0
+Trillium grandiflorum,Fox Road,forecast,0.05,-0.14634100000000005,0.146341,ambiguous,0.0,0.0
+Trillium grandiflorum,Fox Road,observed_mix,0.0,-0.5625,0.5625,ambiguous,0.0,0.0
+Trillium grandiflorum,Fox Road,observed_mix,0.01,-0.5625,0.5625,ambiguous,0.0,0.0
+Trillium grandiflorum,Fox Road,observed_mix,0.05,-0.5625,0.5625,ambiguous,0.0,0.0
+Trillium grandiflorum,R. Higgens property,forecast,0.0,-0.277108,0.277108,ambiguous,0.0,0.0
+Trillium grandiflorum,R. Higgens property,forecast,0.01,-0.277108,0.277108,ambiguous,0.0,0.0
+Trillium grandiflorum,R. Higgens property,forecast,0.05,-0.277108,0.277108,ambiguous,0.0,0.0
+Trillium grandiflorum,R. Higgens property,observed_mix,0.0,-0.31343299999999996,0.313433,ambiguous,0.0,0.0
+Trillium grandiflorum,R. Higgens property,observed_mix,0.01,-0.31343299999999996,0.313433,ambiguous,0.0,0.0
+Trillium grandiflorum,R. Higgens property,observed_mix,0.05,-0.31343299999999996,0.313433,ambiguous,0.0,0.0
+Trillium grandiflorum,Raymilton,forecast,0.0,-0.11538499999999996,0.115385,ambiguous,0.0,0.0
+Trillium grandiflorum,Raymilton,forecast,0.01,-0.11538499999999996,0.115385,ambiguous,0.0,0.0
+Trillium grandiflorum,Raymilton,forecast,0.05,-0.11538499999999996,0.115385,ambiguous,0.0,0.0
+Trillium grandiflorum,Raymilton,observed_mix,0.0,-0.391304,0.391304,ambiguous,0.0,0.0
+Trillium grandiflorum,Raymilton,observed_mix,0.01,-0.391304,0.391304,ambiguous,0.0,0.0
+Trillium grandiflorum,Raymilton,observed_mix,0.05,-0.391304,0.391304,ambiguous,0.0,0.0
+Trillium grandiflorum,Tryon Webber Woods,forecast,0.0,-0.5,0.5,ambiguous,0.0,0.0
+Trillium grandiflorum,Tryon Webber Woods,forecast,0.01,-0.5,0.5,ambiguous,0.0,0.0
+Trillium grandiflorum,Tryon Webber Woods,forecast,0.05,-0.5,0.5,ambiguous,0.0,0.0
+Trillium grandiflorum,Tryon Webber Woods,observed_mix,0.0,-0.74,0.74,ambiguous,0.0,0.0
+Trillium grandiflorum,Tryon Webber Woods,observed_mix,0.01,-0.74,0.74,ambiguous,0.0,0.0
+Trillium grandiflorum,Tryon Webber Woods,observed_mix,0.05,-0.74,0.74,ambiguous,0.0,0.0
+Trillium grandiflorum,Whitehill Road,forecast,0.0,-0.25,0.25,ambiguous,0.0,0.0
+Trillium grandiflorum,Whitehill Road,forecast,0.01,-0.25,0.25,ambiguous,0.0,0.0
+Trillium grandiflorum,Whitehill Road,forecast,0.05,-0.25,0.25,ambiguous,0.0,0.0
+Trillium grandiflorum,Whitehill Road,observed_mix,0.0,-0.796296,0.796296,ambiguous,0.0,0.0
+Trillium grandiflorum,Whitehill Road,observed_mix,0.01,-0.796296,0.796296,ambiguous,0.0,0.0
+Trillium grandiflorum,Whitehill Road,observed_mix,0.05,-0.796296,0.796296,ambiguous,0.0,0.0
+Trillium grandiflorum,Woodcock Lake,forecast,0.0,-0.18000000000000005,0.18,ambiguous,2.886579864025407e-17,2.886579864025407e-17
+Trillium grandiflorum,Woodcock Lake,forecast,0.01,-0.18000000000000005,0.18,ambiguous,2.886579864025407e-17,2.886579864025407e-17
+Trillium grandiflorum,Woodcock Lake,forecast,0.05,-0.18000000000000005,0.18,ambiguous,2.886579864025407e-17,2.886579864025407e-17
+Trillium grandiflorum,Woodcock Lake,observed_mix,0.0,-0.26,0.26,ambiguous,2.886579864025407e-17,2.886579864025407e-17
+Trillium grandiflorum,Woodcock Lake,observed_mix,0.01,-0.26,0.26,ambiguous,2.886579864025407e-17,2.886579864025407e-17
+Trillium grandiflorum,Woodcock Lake,observed_mix,0.05,-0.26,0.26,ambiguous,2.886579864025407e-17,2.886579864025407e-17
+Trollius europaeus,Rödengrund (RDGm),forecast,0.0,0.0,0.31334512845136736,nondecreasing,0.0337530186608123,0.0492530186608122
+Trollius europaeus,Rödengrund (RDGm),forecast,0.01,0.0,0.31334512845136736,nondecreasing,0.0337530186608123,0.0492530186608122
+Trollius europaeus,Rödengrund (RDGm),forecast,0.05,-5.551115123125783e-17,0.31334512845136736,nondecreasing,0.0337530186608123,0.0492530186608122
+Trollius europaeus,Rödengrund (RDGm),observed_mix,0.0,-0.006586169045005502,0.3040614709110867,ambiguous,0.0337530186608123,0.0492530186608122
+Trollius europaeus,Rödengrund (RDGm),observed_mix,0.01,-0.006586169045005502,0.3040614709110867,ambiguous,0.0337530186608123,0.0492530186608122
+Trollius europaeus,Rödengrund (RDGm),observed_mix,0.05,-0.04720087815587268,0.31064763995609224,ambiguous,0.0337530186608123,0.0492530186608122

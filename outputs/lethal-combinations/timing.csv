@@ -1,0 +1,9 @@
+conditions,controls_total,positive_markers,nA,nB,cells,joint_class,ind_class,residual_class,vigorous_class,death_class,alive_after_one_day,ordered_reversed,tied,lag_median,same_last
+all,8535,8527,2877,2686,9,rising,rising,rising,unclear,rising,965,47,1074,0.3888999999999996,2686
+AMP100_Dosage_Series/UV/20,8535,8527,124,84,1,unclear,unclear,unclear,unclear,unclear,54,1,7,1.7777499999999993,84
+CA1200_AMP100_dosage/UV/20,8535,8527,95,80,1,unclear,unclear,unclear,unclear,unclear,67,0,8,3.81945,80
+ant_dosage_3/UV/20,8535,8527,201,160,1,unclear,unclear,unclear,rising,unclear,52,17,52,0.16669999999999874,160
+eat2/Live/20,8535,8527,500,491,1,rising,rising,rising,rising,rising,123,1,220,0.27780000000000094,491
+eat2_wt_20c=2/UV/20,8535,8527,302,313,1,rising,rising,rising,rising,unclear,139,7,107,0.875,313
+four_temp_scaling/UV/20,8535,8527,750,691,1,rising,rising,rising,rising,rising,407,3,152,1.3333000000000013,691
+nuo6_hif1_21_to_27C/UV/20,8535,8527,160,168,1,unclear,unclear,unclear,rising,unclear,49,1,77,0.25,168

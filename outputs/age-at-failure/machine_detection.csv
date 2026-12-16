@@ -1,0 +1,683 @@
+cell,grid,left,right,manual_events,same_bin,machine_earlier,machine_later,no_machine_event,machine_only_in_bin
+pooled_descriptive,days,0,1,0,0,0,0,0,0
+pooled_descriptive,days,1,2,0,0,0,0,0,0
+pooled_descriptive,days,2,3,0,0,0,0,0,0
+pooled_descriptive,days,3,4,0,0,0,0,0,0
+pooled_descriptive,days,4,5,1,1,0,0,0,1
+pooled_descriptive,days,5,6,2,0,1,1,0,1
+pooled_descriptive,days,6,7,2,1,0,1,0,1
+pooled_descriptive,days,7,8,7,5,0,2,0,5
+pooled_descriptive,days,8,9,12,4,2,6,0,2
+pooled_descriptive,days,9,10,8,3,2,3,0,3
+pooled_descriptive,days,10,11,17,10,1,6,0,11
+pooled_descriptive,days,11,12,10,4,4,2,0,12
+pooled_descriptive,days,12,13,13,5,6,2,0,11
+pooled_descriptive,days,13,14,26,16,5,5,0,4
+pooled_descriptive,days,14,15,20,15,4,1,0,10
+pooled_descriptive,days,15,16,20,12,5,2,1,6
+pooled_descriptive,days,16,17,21,12,6,3,0,9
+pooled_descriptive,days,17,18,11,3,6,2,0,10
+pooled_descriptive,days,18,19,12,4,3,5,0,7
+pooled_descriptive,days,19,20,14,8,5,1,0,12
+pooled_descriptive,days,20,21,19,6,11,2,0,9
+pooled_descriptive,days,21,22,16,7,8,1,0,18
+pooled_descriptive,days,22,23,19,10,8,1,0,28
+pooled_descriptive,days,23,24,43,14,26,3,0,21
+pooled_descriptive,days,24,25,32,6,22,4,0,19
+pooled_descriptive,days,25,26,25,5,15,5,0,17
+pooled_descriptive,days,26,27,24,9,15,0,0,16
+pooled_descriptive,days,27,28,24,10,13,1,0,12
+pooled_descriptive,days,28,29,9,0,9,0,0,6
+pooled_descriptive,days,29,30,16,5,11,0,0,6
+pooled_descriptive,days,30,31,12,3,8,1,0,2
+pooled_descriptive,days,31,32,7,3,2,2,0,5
+pooled_descriptive,days,32,33,8,4,3,1,0,4
+pooled_descriptive,days,33,34,5,1,4,0,0,3
+pooled_descriptive,days,34,35,4,2,2,0,0,2
+pooled_descriptive,days,35,36,2,1,1,0,0,0
+pooled_descriptive,days,36,37,1,0,1,0,0,0
+pooled_descriptive,days,37,38,1,0,1,0,0,0
+pooled_descriptive,days,38,39,0,0,0,0,0,0
+pooled_descriptive,days,39,40,0,0,0,0,0,0
+pooled_descriptive,days,40,41,0,0,0,0,0,0
+pooled_descriptive,days,41,42,0,0,0,0,0,0
+pooled_descriptive,days,42,43,0,0,0,0,0,0
+pooled_descriptive,days,43,44,0,0,0,0,0,0
+pooled_descriptive,days,44,45,0,0,0,0,0,0
+pooled_descriptive,days,45,46,0,0,0,0,0,0
+pooled_descriptive,days,46,47,0,0,0,0,0,0
+pooled_descriptive,days,47,48,0,0,0,0,0,0
+pooled_descriptive,days,48,49,0,0,0,0,0,0
+pooled_descriptive,days,49,50,0,0,0,0,0,0
+pooled_descriptive,bands,0,6,3,2,0,1,0,1
+pooled_descriptive,bands,6,10,29,20,1,8,0,4
+pooled_descriptive,bands,10,14,66,57,3,6,0,16
+pooled_descriptive,bands,14,18,72,61,8,2,1,16
+pooled_descriptive,bands,18,22,61,49,9,3,0,22
+pooled_descriptive,bands,22,26,119,91,21,7,0,29
+pooled_descriptive,bands,26,30,73,46,26,1,0,18
+pooled_descriptive,bands,30,34,32,20,12,0,0,5
+pooled_descriptive,bands,34,38,8,5,3,0,0,0
+pooled_descriptive,bands,38,42,0,0,0,0,0,0
+pooled_descriptive,bands,42,46,0,0,0,0,0,0
+pooled_descriptive,bands,46,50,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,0,1,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,1,2,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,2,3,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,3,4,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,4,5,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,5,6,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,6,7,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,7,8,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,8,9,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,9,10,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,10,11,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,11,12,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,12,13,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,13,14,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,14,15,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,15,16,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,16,17,1,1,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,17,18,1,0,0,1,0,1
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,18,19,1,0,1,0,0,1
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,19,20,1,1,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,20,21,0,0,0,0,0,1
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,21,22,1,0,1,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,22,23,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,23,24,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,24,25,0,0,0,0,0,1
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,25,26,1,0,1,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,26,27,0,0,0,0,0,1
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,27,28,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,28,29,0,0,0,0,0,1
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,29,30,0,0,0,0,0,2
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,30,31,1,0,1,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,31,32,3,2,1,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,32,33,2,0,2,0,0,1
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,33,34,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,34,35,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,35,36,2,1,1,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,36,37,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,37,38,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,38,39,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,39,40,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,40,41,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,41,42,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,42,43,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,43,44,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,44,45,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,45,46,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,46,47,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,47,48,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,48,49,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,days,49,50,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,bands,0,6,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,bands,6,10,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,bands,10,14,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,bands,14,18,2,1,0,1,0,1
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,bands,18,22,3,2,1,0,0,1
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,bands,22,26,1,1,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,bands,26,30,0,0,0,0,0,4
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,bands,30,34,6,2,4,0,0,1
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,bands,34,38,2,1,1,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,bands,38,42,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,bands,42,46,0,0,0,0,0,0
+AMP100_Dosage_Series/AMP100-0mM-Less than 50 worms-HMM Wildtype,bands,46,50,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,0,1,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,1,2,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,2,3,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,3,4,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,4,5,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,5,6,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,6,7,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,7,8,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,8,9,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,9,10,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,10,11,0,0,0,0,0,1
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,11,12,0,0,0,0,0,1
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,12,13,0,0,0,0,0,1
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,13,14,2,0,1,1,0,1
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,14,15,1,0,1,0,0,1
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,15,16,3,1,2,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,16,17,1,1,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,17,18,1,1,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,18,19,0,0,0,0,0,1
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,19,20,1,0,1,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,20,21,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,21,22,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,22,23,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,23,24,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,24,25,0,0,0,0,0,1
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,25,26,1,1,0,0,0,1
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,26,27,1,0,1,0,0,3
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,27,28,2,0,2,0,0,1
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,28,29,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,29,30,1,0,1,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,30,31,2,0,2,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,31,32,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,32,33,1,1,0,0,0,1
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,33,34,1,0,1,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,34,35,1,1,0,0,0,2
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,35,36,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,36,37,1,0,1,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,37,38,1,0,1,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,38,39,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,39,40,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,40,41,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,41,42,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,42,43,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,43,44,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,44,45,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,45,46,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,46,47,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,47,48,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,48,49,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,days,49,50,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,bands,0,6,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,bands,6,10,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,bands,10,14,2,1,0,1,0,3
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,bands,14,18,6,3,3,0,0,1
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,bands,18,22,1,1,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,bands,22,26,1,1,0,0,0,2
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,bands,26,30,4,2,2,0,0,2
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,bands,30,34,4,2,2,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,bands,34,38,3,3,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,bands,38,42,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,bands,42,46,0,0,0,0,0,0
+AMP100_Dosage_Series/QZ0-0mM-Less than 50 worms-HMM Wildtype,bands,46,50,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,0,1,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,1,2,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,2,3,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,3,4,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,4,5,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,5,6,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,6,7,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,7,8,0,0,0,0,0,1
+adl_hr1/QZ0-HMM Wildtype,days,8,9,0,0,0,0,0,1
+adl_hr1/QZ0-HMM Wildtype,days,9,10,1,1,0,0,0,1
+adl_hr1/QZ0-HMM Wildtype,days,10,11,3,2,1,0,0,1
+adl_hr1/QZ0-HMM Wildtype,days,11,12,2,0,2,0,0,2
+adl_hr1/QZ0-HMM Wildtype,days,12,13,4,1,3,0,0,1
+adl_hr1/QZ0-HMM Wildtype,days,13,14,3,2,1,0,0,2
+adl_hr1/QZ0-HMM Wildtype,days,14,15,7,5,2,0,0,3
+adl_hr1/QZ0-HMM Wildtype,days,15,16,7,4,2,0,1,2
+adl_hr1/QZ0-HMM Wildtype,days,16,17,8,5,3,0,0,3
+adl_hr1/QZ0-HMM Wildtype,days,17,18,4,1,3,0,0,2
+adl_hr1/QZ0-HMM Wildtype,days,18,19,4,2,2,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,19,20,2,2,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,20,21,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,21,22,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,22,23,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,23,24,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,24,25,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,25,26,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,26,27,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,27,28,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,28,29,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,29,30,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,30,31,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,31,32,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,32,33,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,33,34,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,34,35,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,35,36,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,36,37,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,37,38,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,38,39,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,39,40,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,40,41,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,41,42,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,42,43,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,43,44,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,44,45,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,45,46,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,46,47,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,47,48,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,48,49,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,days,49,50,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,bands,0,6,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,bands,6,10,1,1,0,0,0,3
+adl_hr1/QZ0-HMM Wildtype,bands,10,14,12,9,3,0,0,2
+adl_hr1/QZ0-HMM Wildtype,bands,14,18,26,23,2,0,1,2
+adl_hr1/QZ0-HMM Wildtype,bands,18,22,6,4,2,0,0,0
+adl_hr1/QZ0-HMM Wildtype,bands,22,26,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,bands,26,30,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,bands,30,34,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,bands,34,38,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,bands,38,42,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,bands,42,46,0,0,0,0,0,0
+adl_hr1/QZ0-HMM Wildtype,bands,46,50,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,0,1,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,1,2,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,2,3,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,3,4,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,4,5,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,5,6,0,0,0,0,0,1
+adl_hr1/QZ0-started starving-HMM Wildtype,days,6,7,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,7,8,2,2,0,0,0,3
+adl_hr1/QZ0-started starving-HMM Wildtype,days,8,9,3,1,2,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,9,10,2,0,2,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,10,11,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,11,12,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,12,13,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,13,14,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,14,15,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,15,16,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,16,17,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,17,18,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,18,19,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,19,20,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,20,21,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,21,22,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,22,23,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,23,24,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,24,25,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,25,26,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,26,27,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,27,28,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,28,29,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,29,30,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,30,31,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,31,32,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,32,33,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,33,34,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,34,35,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,35,36,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,36,37,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,37,38,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,38,39,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,39,40,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,40,41,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,41,42,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,42,43,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,43,44,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,44,45,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,45,46,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,46,47,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,47,48,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,48,49,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,days,49,50,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,bands,0,6,0,0,0,0,0,1
+adl_hr1/QZ0-started starving-HMM Wildtype,bands,6,10,7,6,1,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,bands,10,14,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,bands,14,18,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,bands,18,22,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,bands,22,26,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,bands,26,30,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,bands,30,34,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,bands,34,38,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,bands,38,42,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,bands,42,46,0,0,0,0,0,0
+adl_hr1/QZ0-started starving-HMM Wildtype,bands,46,50,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,0,1,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,1,2,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,2,3,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,3,4,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,4,5,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,5,6,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,6,7,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,7,8,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,8,9,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,9,10,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,10,11,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,11,12,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,12,13,0,0,0,0,0,1
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,13,14,2,1,0,1,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,14,15,2,1,0,1,0,2
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,15,16,2,1,1,0,0,2
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,16,17,1,0,1,0,0,3
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,17,18,2,0,2,0,0,2
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,18,19,2,0,0,2,0,2
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,19,20,3,2,1,0,0,7
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,20,21,12,4,7,1,0,7
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,21,22,11,4,7,0,0,14
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,22,23,16,8,8,0,0,23
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,23,24,35,12,21,2,0,20
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,24,25,27,6,20,1,0,15
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,25,26,23,4,14,5,0,11
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,26,27,22,9,13,0,0,10
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,27,28,20,8,11,1,0,9
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,28,29,5,0,5,0,0,4
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,29,30,11,3,8,0,0,4
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,30,31,5,1,4,0,0,2
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,31,32,3,1,1,1,0,4
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,32,33,5,3,1,1,0,1
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,33,34,4,1,3,0,0,3
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,34,35,3,1,2,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,35,36,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,36,37,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,37,38,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,38,39,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,39,40,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,40,41,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,41,42,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,42,43,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,43,44,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,44,45,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,45,46,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,46,47,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,47,48,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,48,49,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,days,49,50,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,bands,0,6,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,bands,6,10,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,bands,10,14,2,1,0,1,0,1
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,bands,14,18,7,6,1,0,0,5
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,bands,18,22,28,25,3,0,0,15
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,bands,22,26,101,79,16,6,0,20
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,bands,26,30,58,37,20,1,0,10
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,bands,30,34,17,12,5,0,0,4
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,bands,34,38,3,1,2,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,bands,38,42,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,bands,42,46,0,0,0,0,0,0
+ant_dosage_3/qz0-0-HMM Wildtype-20C-uv nec-control,bands,46,50,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,0,1,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,1,2,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,2,3,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,3,4,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,4,5,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,5,6,1,0,0,1,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,6,7,1,0,0,1,0,1
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,7,8,2,0,0,2,0,1
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,8,9,6,0,0,6,0,1
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,9,10,1,0,0,1,0,2
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,10,11,6,3,0,3,0,6
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,11,12,1,1,0,0,0,3
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,12,13,2,1,0,1,0,1
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,13,14,6,5,1,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,14,15,6,6,0,0,0,1
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,15,16,5,5,0,0,0,1
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,16,17,3,2,1,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,17,18,1,1,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,18,19,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,19,20,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,20,21,1,1,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,21,22,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,22,23,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,23,24,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,24,25,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,25,26,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,26,27,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,27,28,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,28,29,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,29,30,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,30,31,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,31,32,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,32,33,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,33,34,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,34,35,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,35,36,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,36,37,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,37,38,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,38,39,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,39,40,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,40,41,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,41,42,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,42,43,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,43,44,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,44,45,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,45,46,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,46,47,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,47,48,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,48,49,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,days,49,50,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,bands,0,6,1,0,0,1,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,bands,6,10,10,4,0,6,0,1
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,bands,10,14,15,14,0,1,0,6
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,bands,14,18,15,15,0,0,0,1
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,bands,18,22,1,1,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,bands,22,26,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,bands,26,30,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,bands,30,34,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,bands,34,38,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,bands,38,42,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,bands,42,46,0,0,0,0,0,0
+eat2_wt_20c/QZ0-Live-HMM Wildtype-Live,bands,46,50,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,0,1,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,1,2,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,2,3,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,3,4,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,4,5,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,5,6,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,6,7,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,7,8,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,8,9,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,9,10,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,10,11,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,11,12,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,12,13,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,13,14,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,14,15,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,15,16,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,16,17,1,1,0,0,0,1
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,17,18,0,0,0,0,0,1
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,18,19,2,1,0,1,0,2
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,19,20,5,2,2,1,0,2
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,20,21,4,0,3,1,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,21,22,4,3,0,1,0,3
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,22,23,2,1,0,1,0,3
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,23,24,2,1,1,0,0,1
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,24,25,2,0,2,0,0,1
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,25,26,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,26,27,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,27,28,1,1,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,28,29,0,0,0,0,0,1
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,29,30,3,2,1,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,30,31,3,1,1,1,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,31,32,1,0,0,1,0,1
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,32,33,0,0,0,0,0,1
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,33,34,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,34,35,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,35,36,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,36,37,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,37,38,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,38,39,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,39,40,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,40,41,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,41,42,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,42,43,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,43,44,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,44,45,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,45,46,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,46,47,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,47,48,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,48,49,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,49,50,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,0,6,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,6,10,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,10,14,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,14,18,1,1,0,0,0,2
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,18,22,15,10,2,3,0,3
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,22,26,6,3,3,0,0,4
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,26,30,4,3,1,0,0,1
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,30,34,4,3,1,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,34,38,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,38,42,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,42,46,0,0,0,0,0,0
+eat2_wt_20c/QZ0-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,46,50,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,0,1,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,1,2,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,2,3,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,3,4,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,4,5,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,5,6,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,6,7,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,7,8,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,8,9,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,9,10,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,10,11,1,1,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,11,12,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,12,13,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,13,14,2,2,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,14,15,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,15,16,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,16,17,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,17,18,0,0,0,0,0,1
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,18,19,1,0,0,1,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,19,20,2,1,1,0,0,2
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,20,21,2,1,1,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,21,22,0,0,0,0,0,1
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,22,23,1,1,0,0,0,2
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,23,24,3,0,3,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,24,25,1,0,0,1,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,25,26,0,0,0,0,0,3
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,26,27,1,0,1,0,0,1
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,27,28,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,28,29,2,0,2,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,29,30,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,30,31,1,1,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,31,32,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,32,33,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,33,34,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,34,35,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,35,36,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,36,37,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,37,38,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,38,39,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,39,40,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,40,41,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,41,42,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,42,43,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,43,44,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,44,45,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,45,46,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,46,47,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,47,48,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,48,49,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,days,49,50,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,bands,0,6,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,bands,6,10,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,bands,10,14,3,3,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,bands,14,18,0,0,0,0,0,1
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,bands,18,22,5,4,1,0,0,1
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,bands,22,26,5,4,1,0,0,2
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,bands,26,30,3,1,2,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,bands,30,34,1,1,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,bands,34,38,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,bands,38,42,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,bands,42,46,0,0,0,0,0,0
+eat2_wt_20c/QZ414-Live-HMM Wildtype-Live,bands,46,50,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,0,1,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,1,2,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,2,3,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,3,4,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,4,5,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,5,6,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,6,7,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,7,8,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,8,9,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,9,10,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,10,11,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,11,12,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,12,13,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,13,14,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,14,15,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,15,16,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,16,17,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,17,18,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,18,19,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,19,20,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,20,21,0,0,0,0,0,1
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,21,22,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,22,23,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,23,24,2,1,1,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,24,25,2,0,0,2,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,25,26,0,0,0,0,0,2
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,26,27,0,0,0,0,0,1
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,27,28,1,1,0,0,0,2
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,28,29,2,0,2,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,29,30,1,0,1,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,30,31,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,31,32,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,32,33,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,33,34,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,34,35,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,35,36,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,36,37,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,37,38,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,38,39,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,39,40,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,40,41,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,41,42,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,42,43,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,43,44,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,44,45,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,45,46,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,46,47,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,47,48,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,48,49,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,days,49,50,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,0,6,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,6,10,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,10,14,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,14,18,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,18,22,0,0,0,0,0,1
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,22,26,4,2,1,1,0,1
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,26,30,4,3,1,0,0,1
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,30,34,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,34,38,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,38,42,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,42,46,0,0,0,0,0,0
+eat2_wt_20c/QZ414-UV-Inactivated-HMM Wildtype-UV-Inactivated,bands,46,50,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,0,1,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,1,2,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,2,3,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,3,4,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,4,5,1,1,0,0,0,1
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,5,6,1,0,1,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,6,7,1,1,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,7,8,3,3,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,8,9,3,3,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,9,10,4,2,0,2,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,10,11,7,4,0,3,0,3
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,11,12,7,3,2,2,0,6
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,12,13,7,3,3,1,0,7
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,13,14,11,6,2,3,0,1
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,14,15,4,3,1,0,0,3
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,15,16,3,1,0,2,0,1
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,16,17,6,2,1,3,0,2
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,17,18,2,0,1,1,0,3
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,18,19,2,1,0,1,0,1
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,19,20,0,0,0,0,0,1
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,20,21,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,21,22,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,22,23,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,23,24,1,0,0,1,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,24,25,0,0,0,0,0,1
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,25,26,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,26,27,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,27,28,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,28,29,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,29,30,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,30,31,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,31,32,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,32,33,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,33,34,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,34,35,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,35,36,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,36,37,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,37,38,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,38,39,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,39,40,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,40,41,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,41,42,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,42,43,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,43,44,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,44,45,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,45,46,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,46,47,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,47,48,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,48,49,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,days,49,50,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,bands,0,6,2,2,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,bands,6,10,11,9,0,2,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,bands,10,14,32,29,0,3,0,4
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,bands,14,18,15,12,2,1,0,3
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,bands,18,22,2,2,0,0,0,1
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,bands,22,26,1,1,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,bands,26,30,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,bands,30,34,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,bands,34,38,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,bands,38,42,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,bands,42,46,0,0,0,0,0,0
+worm_zoo_25C/QZ0-Hermaphrodite-HMM Wildtype-1,bands,46,50,0,0,0,0,0,0

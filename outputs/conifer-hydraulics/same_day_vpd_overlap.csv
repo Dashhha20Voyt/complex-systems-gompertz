@@ -1,0 +1,4 @@
+window,eligible_day_bins,covered_days,Mild_relative,Severe_relative
+end_drought,0,0,,
+week_2,2,2,0.4041555390412169,0.7176538442743732
+week_4,7,6,0.4473235904386482,0.9521874607286974

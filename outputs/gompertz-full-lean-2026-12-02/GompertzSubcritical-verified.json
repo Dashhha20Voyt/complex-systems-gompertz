@@ -1,0 +1,11 @@
+{
+  "sha256": "fd445da07baab2daa3c2025467a9a541f9e24e187b7d71042b1f0b085e1f5b9e",
+  "theorems": [
+    "bounded_stable_forcing",
+    "stable_budget_damage_bound"
+  ],
+  "count": 2,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T14:05:38.579035"
+}

@@ -1,0 +1,5 @@
+species,half,n,alive,recovery_min,recovery_mean,recovery_max
+tubulosa,A,10,8,45,52.5,60
+tubulosa,P,10,9,50,55,60
+polii,A,10,7,50,60,70
+polii,P,10,8,47,56,65

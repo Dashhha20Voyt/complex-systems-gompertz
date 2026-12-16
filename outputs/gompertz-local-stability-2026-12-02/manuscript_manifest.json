@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "document_id": "gompertz-local-stability-2026-12-02",
+  "study_design": "mathematical_technical_report",
+  "draft_status": "draft",
+  "submission_ready": false,
+  "registries": {
+    "source_manifest": "source_manifest.json",
+    "claim_evidence": "claims.csv",
+    "consistency_manifest": "consistency_manifest.json",
+    "authorship_manifest": "authorship.json",
+    "reporting_coverage": "reporting_coverage.json"
+  },
+  "reporting_guidelines": [],
+  "human_verification": {
+    "completed": false,
+    "verified_by": "",
+    "verified_on": ""
+  },
+  "confidentiality_review": {
+    "completed": false,
+    "verified_by": "",
+    "verified_on": "",
+    "external_services_authorized": false,
+    "policy_checked": false
+  },
+  "required_statements": {
+    "ai_disclosure": "draft",
+    "author_contributions": "missing",
+    "code_availability": "draft",
+    "conflicts": "missing",
+    "consent": "not_applicable",
+    "data_availability": "draft",
+    "ethics": "not_applicable",
+    "funding": "missing"
+  }
+}

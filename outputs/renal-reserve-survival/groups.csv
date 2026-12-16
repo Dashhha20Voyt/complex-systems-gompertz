@@ -1,0 +1,7 @@
+experiment,role,environment,n,mean_h,se_h,min_h,max_h
+I,donor,GF,4,122,3.7,113,130
+I,donor,CONV,4,89,5.2,75,100
+II,validation,GF,7,132,5.8,108,151
+II,validation,CONV,6,68,6.2,48,84
+II,sham,GF,6,355,9.8,317,386
+II,sham,CONV,7,526,25.6,468,552

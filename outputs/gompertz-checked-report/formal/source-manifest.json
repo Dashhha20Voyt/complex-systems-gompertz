@@ -1,0 +1,17 @@
+[
+  {
+    "file": "FirstPassageGompertz.lean",
+    "sha256": "7a902ee595c92b97e2f52ae44edcd4f14b03f62f60b1d823430d59eedffa7f21",
+    "theorems": 32
+  },
+  {
+    "file": "GompertzUniversality.lean",
+    "sha256": "dd2700fed8614f52ebbbe23e8b31c57ebef1540af65b19d29fdc5250bf13d950",
+    "theorems": 16
+  },
+  {
+    "file": "GompertzAudit.lean",
+    "sha256": "aa1f8caeaf11494f0825f317a943005dccb93a3d228051a5951df60a34885e8d",
+    "theorems": 13
+  }
+]

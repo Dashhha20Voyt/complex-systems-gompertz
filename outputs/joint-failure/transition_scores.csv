@@ -1,0 +1,187 @@
+species,model,fold,retention,mode,n,ll
+Plantago,rosettes,1,0.5,base,464,-1324.936918229911
+Plantago,rosettes,1,0.5,individual,464,-1326.9980800917358
+Plantago,rosettes,1,0.5,shared,464,-1323.9161881074078
+Plantago,rosettes,1,0.1,base,464,-1324.936918229911
+Plantago,rosettes,1,0.1,individual,464,-1325.4688784383143
+Plantago,rosettes,1,0.1,shared,464,-1325.658431043296
+Plantago,rosettes,2,0.5,base,689,-1756.9604093562884
+Plantago,rosettes,2,0.5,individual,689,-1756.1535114535536
+Plantago,rosettes,2,0.5,shared,689,-1756.5465243318026
+Plantago,rosettes,2,0.1,base,689,-1756.9604093562884
+Plantago,rosettes,2,0.1,individual,689,-1756.9604097547085
+Plantago,rosettes,2,0.1,shared,689,-1756.9604097547085
+Plantago,rosettes,3,0.5,base,607,-1485.0705145100442
+Plantago,rosettes,3,0.5,individual,607,-1483.5659108673074
+Plantago,rosettes,3,0.5,shared,607,-1484.328056064551
+Plantago,rosettes,3,0.1,base,607,-1485.0705145100442
+Plantago,rosettes,3,0.1,individual,607,-1485.0705151579302
+Plantago,rosettes,3,0.1,shared,607,-1485.0705151579302
+Pocillopora,area,FR132,0.5,base,561,-3073.312153349934
+Pocillopora,area,FR132,0.5,individual,561,-3137.1452539572456
+Pocillopora,area,FR132,0.5,shared,561,-3040.826663640959
+Pocillopora,area,FR132,0.1,base,561,-3073.312153349934
+Pocillopora,area,FR132,0.1,individual,561,-3126.637035027434
+Pocillopora,area,FR132,0.1,shared,561,-3021.163601353276
+Pocillopora,area,FR14,0.5,base,628,-3415.5844747089063
+Pocillopora,area,FR14,0.5,individual,628,-3469.6109065569726
+Pocillopora,area,FR14,0.5,shared,628,-3378.229787985678
+Pocillopora,area,FR14,0.1,base,628,-3415.5844747089063
+Pocillopora,area,FR14,0.1,individual,628,-3461.199004963794
+Pocillopora,area,FR14,0.1,shared,628,-3347.2864329362046
+Pocillopora,area,FR36,0.5,base,876,-4623.59334461497
+Pocillopora,area,FR36,0.5,individual,876,-4678.138547321803
+Pocillopora,area,FR36,0.5,shared,876,-4576.465710892782
+Pocillopora,area,FR36,0.1,base,876,-4623.59334461497
+Pocillopora,area,FR36,0.1,individual,876,-4679.184574743431
+Pocillopora,area,FR36,0.1,shared,876,-4586.778810335989
+Pocillopora,area,FR39,0.5,base,1087,-5791.831117087195
+Pocillopora,area,FR39,0.5,individual,1087,-5810.041955302026
+Pocillopora,area,FR39,0.5,shared,1087,-5733.900104682421
+Pocillopora,area,FR39,0.1,base,1087,-5791.831117087195
+Pocillopora,area,FR39,0.1,individual,1087,-5805.7276531521675
+Pocillopora,area,FR39,0.1,shared,1087,-5712.268307380338
+Pocillopora,area,FR40,0.5,base,741,-4023.507657618664
+Pocillopora,area,FR40,0.5,individual,741,-4058.4432937754673
+Pocillopora,area,FR40,0.5,shared,741,-3980.6263214304468
+Pocillopora,area,FR40,0.1,base,741,-4023.507657618664
+Pocillopora,area,FR40,0.1,individual,741,-4052.6866808268837
+Pocillopora,area,FR40,0.1,shared,741,-3947.3268774105964
+Pocillopora,area,FR69,0.5,base,598,-3349.550192922401
+Pocillopora,area,FR69,0.5,individual,598,-3360.5174822307054
+Pocillopora,area,FR69,0.5,shared,598,-3310.688497518413
+Pocillopora,area,FR69,0.1,base,598,-3349.550192922401
+Pocillopora,area,FR69,0.1,individual,598,-3359.2790524768666
+Pocillopora,area,FR69,0.1,shared,598,-3318.0147680501686
+Pocillopora,area,FR8,0.5,base,523,-3003.7929428712314
+Pocillopora,area,FR8,0.5,individual,523,-3051.1039086220558
+Pocillopora,area,FR8,0.5,shared,523,-2957.7886046375793
+Pocillopora,area,FR8,0.1,base,523,-3003.7929428712314
+Pocillopora,area,FR8,0.1,individual,523,-3049.270758627368
+Pocillopora,area,FR8,0.1,shared,523,-2969.4122932336227
+Pogonomyrmex,volume,0,0.5,base,376,-4332.006732087909
+Pogonomyrmex,volume,0,0.5,individual,376,-4349.220265461418
+Pogonomyrmex,volume,0,0.5,shared,376,-4304.312220004673
+Pogonomyrmex,volume,0,0.1,base,376,-4332.006732087909
+Pogonomyrmex,volume,0,0.1,individual,376,-4340.309492509183
+Pogonomyrmex,volume,0,0.1,shared,376,-4291.84250707555
+Pogonomyrmex,volume,1,0.5,base,433,-4888.838704249284
+Pogonomyrmex,volume,1,0.5,individual,433,-4886.997736036513
+Pogonomyrmex,volume,1,0.5,shared,433,-4880.618946079741
+Pogonomyrmex,volume,1,0.1,base,433,-4888.838704249284
+Pogonomyrmex,volume,1,0.1,individual,433,-4886.948753754605
+Pogonomyrmex,volume,1,0.1,shared,433,-4881.477062796084
+Pogonomyrmex,volume,2,0.5,base,404,-4571.190743684878
+Pogonomyrmex,volume,2,0.5,individual,404,-4575.421420393337
+Pogonomyrmex,volume,2,0.5,shared,404,-4559.750151865468
+Pogonomyrmex,volume,2,0.1,base,404,-4571.190743684878
+Pogonomyrmex,volume,2,0.1,individual,404,-4572.355297371905
+Pogonomyrmex,volume,2,0.1,shared,404,-4557.081469820052
+Pogonomyrmex,volume,3,0.5,base,444,-4996.826054174638
+Pogonomyrmex,volume,3,0.5,individual,444,-5000.821512006376
+Pogonomyrmex,volume,3,0.5,shared,444,-4981.6810094316415
+Pogonomyrmex,volume,3,0.1,base,444,-4996.826054174638
+Pogonomyrmex,volume,3,0.1,individual,444,-4998.659388837337
+Pogonomyrmex,volume,3,0.1,shared,444,-4983.637529728236
+Pogonomyrmex,volume,4,0.5,base,395,-4443.627114782329
+Pogonomyrmex,volume,4,0.5,individual,395,-4441.501305138032
+Pogonomyrmex,volume,4,0.5,shared,395,-4435.3345928016015
+Pogonomyrmex,volume,4,0.1,base,395,-4443.627114782329
+Pogonomyrmex,volume,4,0.1,individual,395,-4441.718314841652
+Pogonomyrmex,volume,4,0.1,shared,395,-4441.019385733226
+Abies amabilis,crown,WA,0.5,base,3434,-12302.450721505837
+Abies amabilis,crown,WA,0.5,individual,3434,-12433.037783303544
+Abies amabilis,crown,WA,0.5,shared,3434,-12197.515562451787
+Abies amabilis,crown,WA,0.1,base,3434,-12302.450721505837
+Abies amabilis,crown,WA,0.1,individual,3434,-12324.388748309888
+Abies amabilis,crown,WA,0.1,shared,3434,-12244.921777487383
+Abies grandis,crown,WA,0.5,base,1725,-6589.659708873807
+Abies grandis,crown,WA,0.5,individual,1725,-6663.068788846983
+Abies grandis,crown,WA,0.5,shared,1725,-6555.8751717752675
+Abies grandis,crown,WA,0.1,base,1725,-6589.659708873807
+Abies grandis,crown,WA,0.1,individual,1725,-6606.620582744926
+Abies grandis,crown,WA,0.1,shared,1725,-6563.992966893594
+Abies lasiocarpa,crown,WA,0.5,base,1664,-5869.129797757698
+Abies lasiocarpa,crown,WA,0.5,individual,1664,-5860.544079984578
+Abies lasiocarpa,crown,WA,0.5,shared,1664,-5785.9387221177785
+Abies lasiocarpa,crown,WA,0.1,base,1664,-5869.129797757698
+Abies lasiocarpa,crown,WA,0.1,individual,1664,-5850.818516777834
+Abies lasiocarpa,crown,WA,0.1,shared,1664,-5812.101201011983
+Abies procera,crown,WA,0.5,base,512,-1998.3692683766694
+Abies procera,crown,WA,0.5,individual,512,-2006.3277786990939
+Abies procera,crown,WA,0.5,shared,512,-1997.5923056695656
+Abies procera,crown,WA,0.1,base,512,-1998.3692683766694
+Abies procera,crown,WA,0.1,individual,512,-2001.8485436773194
+Abies procera,crown,WA,0.1,shared,512,-2002.4869901583024
+Alnus rubra,crown,WA,0.5,base,1067,-4035.2830550886697
+Alnus rubra,crown,WA,0.5,individual,1067,-4027.818048756578
+Alnus rubra,crown,WA,0.5,shared,1067,-4024.971240602863
+Alnus rubra,crown,WA,0.1,base,1067,-4035.2830550886697
+Alnus rubra,crown,WA,0.1,individual,1067,-4027.372285499562
+Alnus rubra,crown,WA,0.1,shared,1067,-4029.70599250956
+Larix occidentalis,crown,WA,0.5,base,1345,-5135.718237199986
+Larix occidentalis,crown,WA,0.5,individual,1345,-5152.863106260852
+Larix occidentalis,crown,WA,0.5,shared,1345,-5114.679206232831
+Larix occidentalis,crown,WA,0.1,base,1345,-5135.718237199986
+Larix occidentalis,crown,WA,0.1,individual,1345,-5137.554769042568
+Larix occidentalis,crown,WA,0.1,shared,1345,-5117.348621887441
+Picea engelmannii,crown,WA,0.5,base,1009,-3851.100379277238
+Picea engelmannii,crown,WA,0.5,individual,1009,-3864.330569154094
+Picea engelmannii,crown,WA,0.5,shared,1009,-3842.3410106905903
+Picea engelmannii,crown,WA,0.1,base,1009,-3851.100379277238
+Picea engelmannii,crown,WA,0.1,individual,1009,-3859.2337296576834
+Picea engelmannii,crown,WA,0.1,shared,1009,-3849.583391528163
+Picea sitchensis,crown,WA,0.5,base,246,-1047.9260785378774
+Picea sitchensis,crown,WA,0.5,individual,246,-1058.5400611036116
+Picea sitchensis,crown,WA,0.5,shared,246,-1043.272175719703
+Picea sitchensis,crown,WA,0.1,base,246,-1047.9260785378774
+Picea sitchensis,crown,WA,0.1,individual,246,-1047.926076472333
+Picea sitchensis,crown,WA,0.1,shared,246,-1047.926076472333
+Pinus albicaulis,crown,WA,0.5,base,106,-329.65253347463977
+Pinus albicaulis,crown,WA,0.5,individual,106,-329.65253347463977
+Pinus albicaulis,crown,WA,0.5,shared,106,-329.65253347463977
+Pinus albicaulis,crown,WA,0.1,base,106,-329.65253347463977
+Pinus albicaulis,crown,WA,0.1,individual,106,-329.6525330615854
+Pinus albicaulis,crown,WA,0.1,shared,106,-329.6525330615854
+Pinus contorta,crown,WA,0.5,base,1292,-4409.599189023181
+Pinus contorta,crown,WA,0.5,individual,1292,-4434.723201292554
+Pinus contorta,crown,WA,0.5,shared,1292,-4403.080147364525
+Pinus contorta,crown,WA,0.1,base,1292,-4409.599189023181
+Pinus contorta,crown,WA,0.1,individual,1292,-4417.7089264428
+Pinus contorta,crown,WA,0.1,shared,1292,-4404.787683567591
+Pinus monticola,crown,WA,0.5,base,262,-1062.2537673663933
+Pinus monticola,crown,WA,0.5,individual,262,-1071.024124316965
+Pinus monticola,crown,WA,0.5,shared,262,-1039.5603555134596
+Pinus monticola,crown,WA,0.1,base,262,-1062.2537673663933
+Pinus monticola,crown,WA,0.1,individual,262,-1066.6480520705736
+Pinus monticola,crown,WA,0.1,shared,262,-1028.0919915665818
+Pinus ponderosa,crown,WA,0.5,base,2225,-8386.84032951821
+Pinus ponderosa,crown,WA,0.5,individual,2225,-8454.699243951649
+Pinus ponderosa,crown,WA,0.5,shared,2225,-8336.955481992725
+Pinus ponderosa,crown,WA,0.1,base,2225,-8386.84032951821
+Pinus ponderosa,crown,WA,0.1,individual,2225,-8415.625989042057
+Pinus ponderosa,crown,WA,0.1,shared,2225,-8346.922300409564
+Pseudotsuga menziesii,crown,WA,0.5,base,12065,-46700.568794051214
+Pseudotsuga menziesii,crown,WA,0.5,individual,12065,-46732.53613474609
+Pseudotsuga menziesii,crown,WA,0.5,shared,12065,-46521.48982057579
+Pseudotsuga menziesii,crown,WA,0.1,base,12065,-46700.568794051214
+Pseudotsuga menziesii,crown,WA,0.1,individual,12065,-46704.797847651615
+Pseudotsuga menziesii,crown,WA,0.1,shared,12065,-46526.89889253152
+Thuja plicata,crown,WA,0.5,base,2558,-9692.78035810798
+Thuja plicata,crown,WA,0.5,individual,2558,-9690.957763908704
+Thuja plicata,crown,WA,0.5,shared,2558,-9650.897027997085
+Thuja plicata,crown,WA,0.1,base,2558,-9692.78035810798
+Thuja plicata,crown,WA,0.1,individual,2558,-9690.013285915982
+Thuja plicata,crown,WA,0.1,shared,2558,-9661.53818068853
+Tsuga heterophylla,crown,WA,0.5,base,5842,-22377.314599086953
+Tsuga heterophylla,crown,WA,0.5,individual,5842,-22342.333552746673
+Tsuga heterophylla,crown,WA,0.5,shared,5842,-22261.728714701203
+Tsuga heterophylla,crown,WA,0.1,base,5842,-22377.314599086953
+Tsuga heterophylla,crown,WA,0.1,individual,5842,-22352.440716671
+Tsuga heterophylla,crown,WA,0.1,shared,5842,-22296.8248084991
+Tsuga mertensiana,crown,WA,0.5,base,1051,-3785.6976920308334
+Tsuga mertensiana,crown,WA,0.5,individual,1051,-3828.9212697759376
+Tsuga mertensiana,crown,WA,0.5,shared,1051,-3760.521025949908
+Tsuga mertensiana,crown,WA,0.1,base,1051,-3785.6976920308334
+Tsuga mertensiana,crown,WA,0.1,individual,1051,-3806.0747241634754
+Tsuga mertensiana,crown,WA,0.1,shared,1051,-3756.3535105466044

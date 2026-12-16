@@ -1,0 +1,22 @@
+{
+  "remaining_gap_closed": true,
+  "public_theorem": "GompertzC1RepairStability.c1_repair_local_stability",
+  "meaning": "nonlinear local exponential stability, including existence and every nearby solution",
+  "assumptions": [
+    "J : R^2 -> R is C1",
+    "xe > 0",
+    "k > 0",
+    "both equilibrium equations",
+    "deriv Phi(xe) > 0",
+    "-s/xe - mu - c*k*xe + partial_R J(xe,Re) < 0"
+  ],
+  "conclusion": "exists delta,K,alpha>0: norm(z0)<delta implies global forward existence and norm(z(t))^2 <= K*norm(z0)^2*exp(-alpha*t) for every forward solution",
+  "not_claimed": [
+    "necessity for nonlinear asymptotic stability",
+    "classification of marginal cases",
+    "global basin of attraction",
+    "empirical universality or scientific priority"
+  ],
+  "new_theorems": 25,
+  "total_theorems": 218
+}

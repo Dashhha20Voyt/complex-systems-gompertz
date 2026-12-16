@@ -1,0 +1,14 @@
+complexity 10.1016/j.jtbi.2024.111958
+competition 10.1073/pnas.1618854114
+response 10.1073/pnas.1719479115
+fission 10.7554/eLife.20340
+pombe 10.1371/journal.pbio.2001109
+synthetic 10.1038/s41598-020-76827-3
+variation 10.1134/S0006297917120070
+vein 10.1093/aobpla/plad002
+ontogeny 10.1007/s12080-023-00565-1
+bayes 10.3390/electronics11193001
+recapture 10.1002/ecy.2877
+correction 10.1111/j.1461-0248.2009.01338.x
+dryant 10.5061/dryad.brv15dvqd
+drycoral 10.5281/zenodo.7517462

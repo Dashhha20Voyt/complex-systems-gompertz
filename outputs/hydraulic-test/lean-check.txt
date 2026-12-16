@@ -1,0 +1,5 @@
+Lean and mathlib v4.24.0
+SHA256 c6ccab3ca352b87d203f8c6eed2c7184211b9563ab8c5c0eb288be2e2e54865e
+Exit 0
+'ReserveOrder.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReserveOrder.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]

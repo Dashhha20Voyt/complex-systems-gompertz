@@ -1,0 +1,11 @@
+{
+  "sha256": "85e508cebef521b884bd2fe5d139bb5979d40b67213090c921ba38e78d9605b2",
+  "theorems": [
+    "limiting_hazard_power",
+    "finite_hazard_power"
+  ],
+  "count": 2,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T14:18:51.232979"
+}

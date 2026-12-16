@@ -1,0 +1,25 @@
+{
+  "unexpected_errors": [],
+  "native_equations": 8,
+  "native_citations": 17,
+  "links_match": true,
+  "enumerated_architectures": 3,
+  "gompertz_scaling_limit_checked": true,
+  "human_verification": "pending",
+  "new_Lean_formalization": false,
+  "publication_ready": false,
+  "issue_codes": {
+    "references": {
+      "NO_IDENTIFIER_TO_CHECK": 1,
+      "NO_SOURCE_IDENTIFIER": 1
+    },
+    "claims": {
+      "CLAIM_NOT_VERIFIED": 45,
+      "UNVERIFIED_CITATION_MARKER": 72,
+      "UNVERIFIED_CLAIM_EVIDENCE": 72
+    },
+    "consistency": {},
+    "manifest": {}
+  },
+  "docx_sha256": "dcc78f6c998daba4945dbcc3d32be771886d7861cdc352663a306a69afabb723"
+}

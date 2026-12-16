@@ -1,0 +1,7 @@
+study,climate,all_rows,missing_count,mismatch,any_zero_then_alive_in_all_groups,target_any_missing
+sediment,Current,292,0,0,0,0
+sediment,High,224,0,0,0,0
+sediment,Medium,396,0,0,0,0
+light,Current,1149,0,0,3,0
+light,High,633,0,1,2,0
+light,Medium,626,0,0,1,0

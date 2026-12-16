@@ -1,0 +1,18 @@
+{
+  "deliverable": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-28\\hf\\outputs\\gompertz-checked-report\\gompertz-checked-report.ru.docx",
+  "sha256": "e68cd69daad9119bd92fa2f956352a6a57dae789583e264b8a5536e3e2899e8f",
+  "pages": 7,
+  "native_word_math_objects": 178,
+  "lean_theorems": 61,
+  "new_audit_theorems": 13,
+  "all_file_and_module_gates_passed": true,
+  "all_61_axiom_dependencies_checked": true,
+  "only_standard_axioms": true,
+  "old_source_bytes_unchanged": true,
+  "symbolic_checks": 36,
+  "bibliography_sources": 11,
+  "doi_registrations_confirmed": 11,
+  "arxiv_metadata_checked_separately": 3,
+  "visual_qa": "All seven page images inspected; final unchanged pages matched by SHA256.",
+  "scope_limit": "Global ODE classification, CTMC path construction, real-power inverse asymptotics, and empirical applicability are not all Lean-formalized."
+}

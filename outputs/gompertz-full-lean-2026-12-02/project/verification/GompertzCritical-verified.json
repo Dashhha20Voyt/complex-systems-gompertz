@@ -1,0 +1,14 @@
+{
+  "sha256": "c1b383f4e29f77fb979b1d74de2316e2cc2bc8618bff23ecd3ef04dd413de6a3",
+  "theorems": [
+    "resourcePotential_nonneg",
+    "criticalEnergy_hasDerivWithinAt",
+    "criticalEnergy_le_initial",
+    "budget_coordinate_bound",
+    "critical_coordinate_derivatives"
+  ],
+  "count": 5,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T11:56:39.556752"
+}

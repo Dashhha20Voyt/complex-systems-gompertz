@@ -1,0 +1,9 @@
+8 plateau M 7629 center 2.0794 scale 0.125 max abs S error 0.046679
+8 middle M 6.104e+04 center 2.0794 scale 1.0 max abs S error 0.013149
+8 growth M 1.004e+06 center 1.3864 scale 2.3329 max abs S error 0.208491
+32 plateau M 2.842e+19 center 3.4657 scale 0.0312 max abs S error 0.015471
+32 middle M 9.095e+20 center 3.4657 scale 1.0 max abs S error 0.00305
+32 growth M 6.651e+25 center 1.3857 scale 10.3418 max abs S error 0.068934
+128 plateau M 2.242e+85 center 4.852 scale 0.0078 max abs S error 0.004219
+128 middle M 2.87e+87 center 4.852 scale 1.0 max abs S error 0.000752
+128 growth M 8.208e+106 center 1.2879 scale 48.3747 max abs S error 0.017402

@@ -1,0 +1,10 @@
+{
+  "sha256": "75d814deef187884de34f7c57758a32da86f0f2b8f07ac969d867d08a3d25c19",
+  "theorems": [
+    "derivative_cesaro"
+  ],
+  "count": 1,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T13:26:11.492142"
+}

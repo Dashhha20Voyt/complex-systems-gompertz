@@ -1,0 +1,35 @@
+DRiDO: prospective specification for this retrospective split analysis
+Source: Figshare 24600255, Data_v2.zip, AllData_20240509.RDS, definitive
+937 females. Study endpoint Died and SurvDays, including protocol-defined
+deaths and right censoring. Primary nominal origin age 180 days per the
+companion primary study (https://elifesciences.org/articles/64329).
+Sensitivity: age 182 instead, retaining the same assigned mice.
+
+Split original housing pens (HID), within each Cohort x Diet pair of pens:
+sort by SHA256 of "DRiDO-diet-scaling-v1|{Cohort}|{Diet}|{HID}" in hex;
+first pen trains, second tests. Freeze this choice independent of outcomes.
+Use original cohort balance; no deletion by biomarkers or cause of death.
+One row per mouse. Check unique IDs and disjoint pens in training and testing.
+
+Kaplan-Meier quantiles = first observed event time at which survival reaches
+or falls below 1-p, including events before concurrent censoring. No interpolation.
+Speed c_d = AL training median / diet training median. Predict validation
+Q25 and Q75 by AL training Q25 and Q75 divided by c_d. AL has c=1 and
+serves as a check of sampling variation. Error = forecast minus observed.
+
+Bootstrap 20,000 matched replicates resampling the 12 enrollment cohort
+blocks, keeping all arms, both split halves and entire cages together.
+Refit all training quantities for each draw. Provide pointwise percentile
+intervals in days and approximate simultaneous 95% intervals on the log
+ratio forecast/observed across 4 interventions x 2 target quantiles via
+the 95th percentile of the max absolute centered deviation standardized
+by the bootstrap standard error. These are exploratory finite-cluster bands.
+Working practical tolerance 0.90 to 1.10 (relative to observed quantile).
+Require the two simultaneous intervals inside the tolerance to establish
+practical accuracy at these quantiles; otherwise distinguish incompatible
+from unresolved. This margin is an analytical choice, not a biological constant.
+Sensitivity checks: reverse training and held-out pens without selecting a
+preferred split; compare all cohorts pooled for shape as a descriptive check
+only. Assess the effect of regarding exits labelled missing as censored if
+the primary source flags some of them as deaths. State scope, including use of
+the study endpoint, two quantiles, one sex, one population and one laboratory.

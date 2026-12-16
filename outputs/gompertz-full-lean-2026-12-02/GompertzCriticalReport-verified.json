@@ -1,0 +1,12 @@
+{
+  "sha256": "73a9fd52ab768c7782ea7d7256c3e789a11b8e67871b5602a9df9543f1b4e68a",
+  "theorems": [
+    "resource_from_shift",
+    "sqrt_atTop",
+    "critical_affine_classification"
+  ],
+  "count": 3,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T14:01:12.923282"
+}

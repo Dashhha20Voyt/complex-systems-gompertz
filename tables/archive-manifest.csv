@@ -1,0 +1,2745 @@
+original_path,kind,release_status,bytes
+outputs/additive-transfer/additive-transfer.zip,input/package,source or duplicate package; see source and code catalog,618510
+outputs/additive-transfer/components.csv.gz,table,included,23331
+outputs/additive-transfer/curves.csv.gz,table,included,364983
+outputs/additive-transfer/figure.py,code,included,1937
+outputs/additive-transfer/folds.csv,table,included,29571
+outputs/additive-transfer/frailty.csv,table,included,355
+outputs/additive-transfer/results.ru.txt,method,included,15512
+outputs/additive-transfer/summary.csv,table,included,3931
+outputs/additive-transfer/support-and-wildtype.csv,table,included,6054
+outputs/additive-transfer/transfer.py,code,included,10928
+outputs/adult-root-check/analyze.py,code,included,3893
+outputs/adult-root-check/quebec.csv,table,included,289
+outputs/adult-root-check/saitama.csv,table,included,596
+outputs/adult-root-check/saitama_bounds.csv,table,included,487
+outputs/adult-root-check/tama.csv,table,included,271
+outputs/adult-root-check/tama_bounds.csv,table,included,107
+outputs/age-at-failure/README.txt,method,included,7017
+outputs/age-at-failure/analysis.py,code,included,21407
+outputs/age-at-failure/animal_age_bands.csv,table,included,52880
+outputs/age-at-failure/animal_daily.csv,table,included,467405
+outputs/age-at-failure/check.py,code,included,3503
+outputs/age-at-failure/fly_bounds.csv,table,included,1445
+outputs/age-at-failure/fly_compatible_profiles.csv,table,included,4339
+outputs/age-at-failure/forecasts.csv,table,included,403660
+outputs/age-at-failure/machine_algorithms.csv,table,included,990
+outputs/age-at-failure/machine_detection.csv,table,included,47989
+outputs/age-at-failure/performance.csv,table,included,12798
+outputs/age-at-failure/plant_age_by_visit.csv,table,included,14823
+outputs/age-at-failure/plant_age_summary.csv,table,included,672
+outputs/age-at-failure/plant_transfer.csv,table,included,668
+outputs/age-at-failure/report.py,code,included,27674
+outputs/age-at-failure/study.zip,input/package,source or duplicate package; see source and code catalog,4615508
+outputs/age-at-failure/test_groups.csv,table,included,9211
+outputs/age-blood/age_calibration_fresh_pair.csv,table,included,1738
+outputs/age-blood/age_calibration_post_cbc.csv,table,included,3360
+outputs/age-blood/age_calibration_post_cbc_weak_penalty.csv,table,included,3388
+outputs/age-blood/estimates_fresh_pair.csv,table,included,6437
+outputs/age-blood/estimates_post_cbc.csv,table,included,6361
+outputs/age-blood/estimates_post_cbc_weak_penalty.csv,table,included,3763
+outputs/age-blood/intermediate_overlap.csv,table,included,5110
+outputs/age-blood/loss_fresh_pair.csv,table,included,380
+outputs/age-blood/loss_post_cbc.csv,table,included,378
+outputs/age-blood/loss_post_cbc_weak_penalty.csv,table,included,382
+outputs/age-blood/mouse.py,code,included,6456
+outputs/age-blood/mouse_coverage.csv,table,included,201
+outputs/age-blood/mouse_predictions_fresh_pair.csv,table,included,366815
+outputs/age-blood/mouse_predictions_post_cbc.csv,table,included,634136
+outputs/age-blood/mouse_predictions_post_cbc_weak_penalty.csv,table,included,634842
+outputs/age-blood/nhanes.py,code,included,7911
+outputs/age-blood/nhanes_coverage.csv,table,included,266
+outputs/age-blood/nhanes_estimates.csv,table,included,6162
+outputs/age-blood/nhanes_predictions.csv,table,upstream participant records; retrieve through source,2024995
+outputs/age-blood/nhanes_scores.csv,table,included,14140
+outputs/age-blood/nhanes_sources.csv,table,included,4841
+outputs/age-blood/nhanes_sources.py,code,included,1897
+outputs/age-blood/nhanes_support.csv,table,included,691
+outputs/age-blood/original_factorial.csv,table,included,754
+outputs/age-blood/protocol.txt,method,included,3468
+outputs/age-blood/ranks_fresh_pair.csv,table,included,5288
+outputs/age-blood/ranks_post_cbc.csv,table,included,10557
+outputs/age-blood/ranks_post_cbc_weak_penalty.csv,table,included,10559
+outputs/age-blood/report.py,code,included,17291
+outputs/age-regeneration/README.txt,method,included,4803
+outputs/age-regeneration/age.csv,table,included,265
+outputs/age-regeneration/age_env.csv,table,included,655
+outputs/age-regeneration/heldout_environment.csv,table,included,875
+outputs/age-regeneration/heldout_same_species.csv,table,included,2350
+outputs/age-regeneration/protocol.txt,method,included,4197
+outputs/age-regeneration/reproduce.py,code,included,4811
+outputs/age-regeneration/same_fire_species.csv,table,included,80
+outputs/age-regeneration/speed.csv,table,included,182
+outputs/age-regeneration/speed_env.csv,table,included,466
+outputs/age-regeneration/within_age.csv,table,included,136
+outputs/age-vulnerability/cause_age_gaps.csv,table,included,3869
+outputs/age-vulnerability/cause_counts.csv,table,included,169
+outputs/age-vulnerability/cause_effects.csv,table,included,5636
+outputs/age-vulnerability/cause_fold_scores.csv,table,included,16113
+outputs/age-vulnerability/cause_sensitivity.csv,table,included,7290
+outputs/age-vulnerability/cause_support.csv,table,included,1114
+outputs/age-vulnerability/causes.py,code,included,5971
+outputs/age-vulnerability/cbc_sampling.csv,table,included,295
+outputs/age-vulnerability/dynamic_coverage.csv,table,included,81
+outputs/age-vulnerability/dynamic_estimates.csv,table,included,13618
+outputs/age-vulnerability/dynamic_fold_scores.csv,table,included,33568
+outputs/age-vulnerability/dynamics.py,code,included,6555
+outputs/age-vulnerability/freshness.csv,table,included,1381
+outputs/age-vulnerability/freshness.py,code,included,2901
+outputs/age-vulnerability/group_slopes.csv,table,included,1983
+outputs/age-vulnerability/hazard.py,code,included,10270
+outputs/age-vulnerability/heldout_intensity.csv,table,included,631
+outputs/age-vulnerability/intensity_coverage.csv,table,included,199
+outputs/age-vulnerability/interactions.csv,table,included,1532
+outputs/age-vulnerability/joint_tests.csv,table,included,346
+outputs/age-vulnerability/protocol.txt,method,included,3893
+outputs/age-vulnerability/report.py,code,included,23912
+outputs/age-vulnerability/slope_dispersion.csv,table,included,302
+outputs/age-vulnerability/trajectory_age_summary.csv,table,included,364
+outputs/aging-axes/audit_controls.csv,table,included,1257
+outputs/aging-axes/audit_controls.py,code,included,2242
+outputs/aging-axes/cv_folds.csv,table,included,6153
+outputs/aging-axes/cv_nested.csv,table,included,452
+outputs/aging-axes/cv_predictions.csv,table,included,106847
+outputs/aging-axes/cv_summary.csv,table,included,995
+outputs/aging-axes/cv_weights.csv,table,included,73854
+outputs/aging-axes/design.txt,method,included,3226
+outputs/aging-axes/figure.R,code,included,3384
+outputs/aging-axes/full_life_36.csv,table,included,211
+outputs/aging-axes/full_life_tests.csv,table,included,166
+outputs/aging-axes/item_history.csv,table,included,5282
+outputs/aging-axes/item_screen.csv,table,included,2684
+outputs/aging-axes/item_swaps.csv,table,included,49898
+outputs/aging-axes/rank.py,code,included,9182
+outputs/aging-axes/result.ru.txt,method,included,16322
+outputs/aging-axes/screen.py,code,included,9785
+outputs/aging-axes/tree_1991.csv,table,included,1493
+outputs/aging-law-audit/butterfly_check.csv,table,included,5001
+outputs/aging-law-audit/butterfly_predictions.csv,table,included,43327
+outputs/aging-law-audit/butterfly_training.csv,table,included,2304
+outputs/aging-law-audit/forecast.py,code,included,3461
+outputs/architecture-test/README.txt,method,included,15278
+outputs/architecture-test/Reserve.lean,code,included,5149
+outputs/architecture-test/age_contrasts.csv,table,included,6684
+outputs/architecture-test/analysis.py,code,included,6196
+outputs/architecture-test/architecture-study.zip,input/package,source or duplicate package; see source and code catalog,4399147
+outputs/architecture-test/coefficients.csv,table,included,61174
+outputs/architecture-test/exact.csv,table,included,666387
+outputs/architecture-test/exact.py,code,included,6621
+outputs/architecture-test/exact_pairs.csv,table,included,2531724
+outputs/architecture-test/examples.csv,table,included,2262621
+outputs/architecture-test/extra.py,code,included,4100
+outputs/architecture-test/extrapolation.csv,table,included,6322859
+outputs/architecture-test/fetch.py,code,included,957
+outputs/architecture-test/fixed_coordinates.csv,table,included,370260
+outputs/architecture-test/folds.csv,table,included,32217
+outputs/architecture-test/forest.py,code,included,3747
+outputs/architecture-test/forest_flow.csv,table,included,373
+outputs/architecture-test/horizons.py,code,included,4344
+outputs/architecture-test/layout.py,code,included,3018
+outputs/architecture-test/lean-check.txt,method,included,283
+outputs/architecture-test/mammals.py,code,included,4493
+outputs/architecture-test/matrix_check.csv,table,included,431944
+outputs/architecture-test/matrix_selection.csv,table,included,386398
+outputs/architecture-test/matrix_test.py,code,included,4471
+outputs/architecture-test/plan.txt,method,included,5615
+outputs/architecture-test/random_groups.csv,table,included,14662
+outputs/architecture-test/report.py,code,included,37008
+outputs/architecture-test/requirements.txt,code,included,79
+outputs/architecture-test/rising_errors.csv,table,included,62937
+outputs/architecture-test/scores.csv,table,included,4683
+outputs/architecture-test/sensitivity.csv,table,included,4096
+outputs/architecture-test/sources.json,method,included,4421
+outputs/architecture-test/species.csv,table,included,28572
+outputs/architecture-test/species.py,code,included,944
+outputs/architecture-test/species_errors.csv,table,included,123529
+outputs/architecture-test/stage_curves.csv,table,included,2437931
+outputs/architecture-test/verify.py,code,included,2971
+outputs/atlas/247375.csv,table,included,284
+outputs/atlas/249922.csv,table,included,139
+outputs/atlas/README.txt,method,included,5942
+outputs/atlas/atlas.py,code,included,5062
+outputs/atlas/catalog.csv,table,included,236622
+outputs/atlas/catalog.py,code,included,10502
+outputs/atlas/forest.csv,table,included,8261
+outputs/atlas/forest.py,code,included,1911
+outputs/atlas/heldout.csv,table,included,70247
+outputs/atlas/matrices.csv,table,included,6621756
+outputs/atlas/report.py,code,included,19147
+outputs/atlas/requirements.txt,code,included,96
+outputs/atlas/research.zip,input/package,source or duplicate package; see source and code catalog,2929010
+outputs/atlas/sources.json,method,included,507
+outputs/atlas/species.csv,table,included,334584
+outputs/atlas/test.py,code,included,2093
+outputs/barrier-miss-bound/estimate.py,code,included,3923
+outputs/barrier-miss-bound/report.md,method,included,9464
+outputs/barrier-miss-bound/savola_by_protein.csv,table,included,237
+outputs/barrier-miss-bound/transferred_bounds.csv,table,included,615
+outputs/bernard/README.txt,method,included,7460
+outputs/bernard/audit.csv,table,included,5925
+outputs/bernard/audit.py,code,included,4621
+outputs/bernard/baseline.csv,table,included,5273
+outputs/bernard/bernard.zip,input/package,source or duplicate package; see source and code catalog,337246
+outputs/bernard/categories.csv,table,included,106
+outputs/bernard/compare.py,code,included,3172
+outputs/bernard/discussion.py,code,included,21084
+outputs/bernard/endotherms.csv,table,included,1982
+outputs/bernard/extra.csv,table,included,1726
+outputs/bernard/extra.py,code,included,1555
+outputs/bernard/indices.csv,table,included,1123
+outputs/bernard/layout.py,code,included,2945
+outputs/bernard/links.csv,table,included,4217
+outputs/bernard/matched.csv,table,included,1785
+outputs/bernard/reinke.py,code,included,786
+outputs/bernard/reinke_files.csv,table,included,446
+outputs/bernard/related.csv,table,included,1448
+outputs/bernard/report.py,code,included,16817
+outputs/bernard/retry.csv,table,included,1166
+outputs/bernard/review.csv,table,included,16816
+outputs/bernard/review_order.txt,method,included,621
+outputs/bernard/sensitivity.csv,table,included,164
+outputs/bernard/texts.csv,table,third-party text; see source register,4444
+outputs/bernard/texts.py,code,included,2326
+outputs/bernard/traits.py,code,included,1018
+outputs/biological-basis/README.md,method,included,7166
+outputs/biological-basis/basis.md,method,included,44184
+outputs/biological-basis/biology.zip,input/package,source or duplicate package; see source and code catalog,654298
+outputs/biological-basis/check_state.py,code,included,2740
+outputs/biological-basis/contrasts.csv,table,included,16741
+outputs/biological-basis/input_hashes.json,method,included,170
+outputs/biological-basis/make_report.py,code,included,4638
+outputs/biological-basis/plan.md,method,included,3397
+outputs/biological-basis/size.csv,table,included,1759
+outputs/biological-basis/size_check.py,code,included,2280
+outputs/biological-basis/transfer.csv,table,included,1567
+outputs/biological-basis/transfer.py,code,included,734
+outputs/biological-basis/upstream/geography.py,code,upstream input or cache,920
+outputs/biological-basis/upstream/geography_sources.json,method,upstream input or cache,2883
+outputs/biological-basis/upstream/inputs.py,code,upstream input or cache,1620
+outputs/biological-basis/upstream/panels.py,code,upstream input or cache,4097
+outputs/biological-basis/upstream/source23.py,code,upstream input or cache,5572
+outputs/biological-basis/upstream/sources.json,method,upstream input or cache,1215
+outputs/biological-basis/used_hashes.json,method,included,257
+outputs/biological-basis/verify.py,code,included,1347
+outputs/biological-coefficients/calculations.zip,input/package,source or duplicate package; see source and code catalog,165196
+outputs/biological-coefficients/cells.csv,table,included,40039
+outputs/biological-coefficients/direction.csv,table,included,11995
+outputs/biological-coefficients/estimate.py,code,included,8391
+outputs/biological-coefficients/fits.csv,table,included,21582
+outputs/biological-coefficients/lophelia_oxygen.csv,table,included,692
+outputs/biological-coefficients/lophelia_temp.csv,table,included,1196
+outputs/biological-coefficients/oxygen_check.csv,table,included,74
+outputs/biological-coefficients/pair_bounds.csv,table,included,1028
+outputs/biological-coefficients/pair_holdout.csv,table,included,814
+outputs/biological-coefficients/pair_moments.csv,table,included,492
+outputs/biological-coefficients/paired_polyps.py,code,included,5673
+outputs/biological-coefficients/scores.csv,table,included,796
+outputs/biological-coefficients/strata.csv,table,included,7486
+outputs/biological-coefficients/survival.py,code,included,4682
+outputs/biological-coefficients/survival_heldout.csv,table,included,3570
+outputs/biological-test/README.txt,method,included,8085
+outputs/biological-test/base.py,code,included,4194
+outputs/biological-test/convex.csv,table,included,2962
+outputs/biological-test/demography.csv,table,included,918723
+outputs/biological-test/dogs.py,code,included,2403
+outputs/biological-test/evidence.zip,input/package,source or duplicate package; see source and code catalog,605612
+outputs/biological-test/extract_dogs.py,code,included,1345
+outputs/biological-test/plants.py,code,included,2056
+outputs/biological-test/predictions.csv,table,included,14646
+outputs/biological-test/protocol.txt,method,included,2640
+outputs/biological-test/report.py,code,included,31886
+outputs/biological-test/requirements.txt,code,included,88
+outputs/biological-test/scores.csv,table,included,1133
+outputs/biological-test/shorter.csv,table,included,2516
+outputs/biological-test/slopes.csv,table,included,9406
+outputs/biological-test/source.py,code,included,946
+outputs/biological-test/sources.json,method,included,1587
+outputs/biological-test/tail_check.py,code,included,602
+outputs/biological-test/uk_counts.csv,table,included,4338
+outputs/biological-test/us_e.csv,table,included,9437
+outputs/biological-test/verify.py,code,included,1375
+outputs/biological-universality/README.txt,method,included,6084
+outputs/biological-universality/analysis.py,code,included,6197
+outputs/biological-universality/analysis_plan.txt,method,included,3037
+outputs/biological-universality/contrasts.csv,table,included,1065
+outputs/biological-universality/errors.csv,table,included,2669
+outputs/biological-universality/fetch.py,code,included,1045
+outputs/biological-universality/finish.py,code,included,12536
+outputs/biological-universality/forest.py,code,included,2038
+outputs/biological-universality/intervals.csv,table,included,440
+outputs/biological-universality/layout.py,code,included,3020
+outputs/biological-universality/mortality.csv,table,included,2809
+outputs/biological-universality/physiology.csv,table,included,1657
+outputs/biological-universality/physiology_sensitivity.csv,table,included,800
+outputs/biological-universality/plan.txt,method,included,2820
+outputs/biological-universality/predictions.csv,table,included,25920
+outputs/biological-universality/report.py,code,included,14739
+outputs/biological-universality/reserve.csv,table,included,569
+outputs/biological-universality/sources.json,method,included,1644
+outputs/biological-universality/study.zip,input/package,source or duplicate package; see source and code catalog,215441
+outputs/biological-universality/two_species.csv,table,included,166
+outputs/biological-universality/uncertainty.py,code,included,3210
+outputs/biological-universality/verify.py,code,included,1928
+outputs/biological-validation/README.txt,method,included,8733
+outputs/biological-validation/calibration.csv,table,included,10493
+outputs/biological-validation/check.py,code,included,5513
+outputs/biological-validation/design.txt,method,included,3010
+outputs/biological-validation/diagnose.py,code,included,2008
+outputs/biological-validation/evidence.py,code,included,12682
+outputs/biological-validation/fetch.py,code,included,718
+outputs/biological-validation/fit.py,code,included,1604
+outputs/biological-validation/follow.csv,table,included,12691
+outputs/biological-validation/gaps.csv,table,included,46526
+outputs/biological-validation/geography.py,code,included,920
+outputs/biological-validation/geography_sources.json,method,included,2883
+outputs/biological-validation/get_sheep.py,code,included,688
+outputs/biological-validation/inputs.py,code,included,1620
+outputs/biological-validation/layout.py,code,included,2912
+outputs/biological-validation/longtrees.py,code,included,1847
+outputs/biological-validation/model.py,code,included,4757
+outputs/biological-validation/panels.py,code,included,4097
+outputs/biological-validation/plant_groups.csv,table,included,187
+outputs/biological-validation/plant_test.csv,table,included,244
+outputs/biological-validation/publish.py,code,included,10635
+outputs/biological-validation/rates.csv,table,included,22369
+outputs/biological-validation/report.py,code,included,12652
+outputs/biological-validation/scores.csv,table,included,118320
+outputs/biological-validation/screen.csv,table,included,1890
+outputs/biological-validation/sheep.csv,table,included,549
+outputs/biological-validation/source23.py,code,included,5572
+outputs/biological-validation/sources.json,method,included,1215
+outputs/biological-validation/stability.csv,table,included,8541
+outputs/biological-validation/stability.py,code,included,1400
+outputs/biological-validation/validation.zip,input/package,source or duplicate package; see source and code catalog,338782
+outputs/boundary-crossings/age_transfer.py,code,included,8389
+outputs/boundary-crossings/age_transfer.ru.txt,method,included,8966
+outputs/boundary-crossings/compadre_risks.csv,table,included,1895
+outputs/boundary-crossings/mouse_after_entry.csv,table,included,530
+outputs/boundary-crossings/mouse_age.csv,table,included,337
+outputs/boundary-crossings/mouse_age_relative_risk.csv,table,included,574
+outputs/boundary-crossings/mouse_boundary.py,code,included,12531
+outputs/boundary-crossings/mouse_brier.csv,table,included,499
+outputs/boundary-crossings/mouse_cross_age.csv,table,included,4807
+outputs/boundary-crossings/mouse_ctmc.csv,table,included,381
+outputs/boundary-crossings/mouse_ctmc_folds.csv,table,included,17083
+outputs/boundary-crossings/mouse_fold_brier.csv,table,included,1698
+outputs/boundary-crossings/mouse_risks.csv,table,included,1944
+outputs/boundary-crossings/mouse_risks_by_diet.csv,table,included,6227
+outputs/boundary-crossings/mouse_short_intervals.csv,table,included,1650
+outputs/boundary-crossings/plantago_age.csv,table,included,105
+outputs/boundary-crossings/plantago_age_coverage.csv,table,included,1020
+outputs/boundary-crossings/plantago_age_sign.csv,table,included,2322
+outputs/boundary-crossings/plantago_age_steps.csv,table,included,395
+outputs/boundary-crossings/plantago_age_transfer_folds.csv,table,included,7391
+outputs/boundary-crossings/plantago_age_transfer_states.csv,table,included,3363
+outputs/boundary-crossings/plantago_age_transfer_summary.csv,table,included,2344
+outputs/boundary-crossings/plantago_flow.csv,table,included,428
+outputs/boundary-crossings/plantago_history.py,code,included,6766
+outputs/boundary-crossings/plantago_history.ru.txt,method,included,8735
+outputs/boundary-crossings/plantago_history_contrasts.csv,table,included,728
+outputs/boundary-crossings/plantago_history_transfer.csv,table,included,2528
+outputs/boundary-crossings/plantago_linked_bounds.csv,table,included,678
+outputs/boundary-crossings/plantago_local_age_contrasts.csv,table,included,1567
+outputs/boundary-crossings/plantago_missing_age_bounds.csv,table,included,292
+outputs/boundary-crossings/plantago_prior_state.csv,table,included,141
+outputs/boundary-crossings/plantago_risks.csv,table,included,2731
+outputs/boundary-crossings/plantago_unknown_origin.csv,table,included,73
+outputs/boundary-crossings/plants.py,code,included,4882
+outputs/boundary-crossings/protocol.txt,method,included,7030
+outputs/boundary-crossings/result.ru.txt,method,included,14149
+outputs/causes/README.txt,method,included,4761
+outputs/causes/analysis.py,code,included,3234
+outputs/causes/bounds.csv,table,included,230
+outputs/causes/contrasts.csv,table,included,6518
+outputs/causes/fetch.py,code,included,718
+outputs/causes/layout.py,code,included,3021
+outputs/causes/prepare.py,code,included,2701
+outputs/causes/report.py,code,included,17785
+outputs/causes/sources.json,method,included,1101
+outputs/causes/study.zip,input/package,source or duplicate package; see source and code catalog,154165
+outputs/classification-theorem/README.txt,method,included,6114
+outputs/classification-theorem/crossover.csv,table,included,569
+outputs/classification-theorem/curves.csv,table,included,647311
+outputs/classification-theorem/experiment.py,code,included,4211
+outputs/classification-theorem/figures.py,code,included,4363
+outputs/classification-theorem/layout.py,code,included,2912
+outputs/classification-theorem/report.py,code,included,37408
+outputs/classification-theorem/results.csv,table,included,2299
+outputs/classification-theorem/slopes.csv,table,included,315
+outputs/classification-theorem/theorem.zip,input/package,source or duplicate package; see source and code catalog,585136
+outputs/classification-theorem/verify.py,code,included,4329
+outputs/coherent-system-aging/verify.py,code,included,3932
+outputs/colony-cohorts/botryllus.py,code,included,2946
+outputs/colony-cohorts/calendar_bounds.csv,table,included,2672
+outputs/colony-cohorts/chimeras.csv,table,included,385
+outputs/colony-cohorts/chimeras.py,code,included,1641
+outputs/colony-cohorts/colony-cohorts.zip,input/package,source or duplicate package; see source and code catalog,69408
+outputs/colony-cohorts/design.ru.txt,method,included,3896
+outputs/colony-cohorts/eligible.csv,table,included,14718
+outputs/colony-cohorts/matched_cells.csv,table,included,6036
+outputs/colony-cohorts/matched_results.csv,table,included,763
+outputs/colony-cohorts/moorea.py,code,included,4800
+outputs/colony-cohorts/result.ru.txt,method,included,18788
+outputs/colony-cohorts/size_coverage.csv,table,included,48
+outputs/colony-cohorts/verify.py,code,included,975
+outputs/combined-damage/method.txt,method,included,8246
+outputs/combined-damage/mouse_missing_upper_predictions.csv,table,included,92354
+outputs/combined-damage/mouse_predictions.csv,table,included,92273
+outputs/combined-damage/scores.csv,table,included,19561
+outputs/combined-damage/test_damage.py,code,included,11242
+outputs/combined-damage/tree_persistent_predictions.csv,table,included,80977
+outputs/combined-damage/tree_predictions.csv,table,included,80609
+outputs/conifer-hydraulics/README.txt,method,included,6180
+outputs/conifer-hydraulics/chamber_environment.csv,table,included,294
+outputs/conifer-hydraulics/field.csv,table,included,681
+outputs/conifer-hydraulics/field.py,code,included,3009
+outputs/conifer-hydraulics/group_transfer.csv,table,included,707
+outputs/conifer-hydraulics/group_transfer.py,code,included,2276
+outputs/conifer-hydraulics/independent_lab.csv,table,included,289
+outputs/conifer-hydraulics/recovery.csv,table,included,1866
+outputs/conifer-hydraulics/recovery.py,code,included,4080
+outputs/conifer-hydraulics/recovery_individual.csv,table,included,6003
+outputs/conifer-hydraulics/same_day_vpd_overlap.csv,table,included,188
+outputs/coral-failure-attribution/Doropoulos.xlsx,input/package,intermediate file,469022
+outputs/coral-failure-attribution/check_survival.py,code,included,4368
+outputs/coral-failure-attribution/heldout_curves.csv,table,included,102297
+outputs/coral-failure-attribution/numbers_alive.csv,table,included,603
+outputs/coral-failure-attribution/tile_scores.csv,table,included,2525
+outputs/coral-grazing-media/age_environment_counts.csv,table,included,804
+outputs/coral-grazing-media/check.py,code,included,5653
+outputs/coral-grazing-media/heldout_tanks.csv,table,included,10798
+outputs/coral-reserve-law/analysis.py,code,included,8542
+outputs/coral-reserve-law/calendar.csv,table,included,1827
+outputs/coral-reserve-law/calendar_check.py,code,included,2470
+outputs/coral-reserve-law/contrasts.csv,table,included,639
+outputs/coral-reserve-law/coral-reserve-law.zip,input/package,source or duplicate package; see source and code catalog,146449
+outputs/coral-reserve-law/diagnose.py,code,included,2280
+outputs/coral-reserve-law/diagnostics.csv,table,included,1033
+outputs/coral-reserve-law/fits.csv,table,included,2317
+outputs/coral-reserve-law/frozen.csv,table,included,12514
+outputs/coral-reserve-law/light.csv,table,included,362578
+outputs/coral-reserve-law/observed.csv,table,included,1377
+outputs/coral-reserve-law/plot.py,code,included,1537
+outputs/coral-reserve-law/prepare.py,code,included,921
+outputs/coral-reserve-law/protocol.ru.txt,method,included,8519
+outputs/coral-reserve-law/quality.csv,table,included,264
+outputs/coral-reserve-law/report.ru.txt,method,included,18440
+outputs/coral-reserve-law/sediment.csv,table,included,158478
+outputs/coral-reserve-law/verify.py,code,included,1283
+outputs/criteria-identifiability/check.py,code,included,2905
+outputs/critical-sets/README.txt,method,included,12462
+outputs/critical-sets/biology.py,code,included,7135
+outputs/critical-sets/check.py,code,included,2617
+outputs/critical-sets/connectivity.py,code,included,1820
+outputs/critical-sets/connectivity_rates.csv,table,included,2658
+outputs/critical-sets/coral.csv,table,included,12894
+outputs/critical-sets/coral_outcomes.csv,table,included,102
+outputs/critical-sets/critical.zip,input/package,source or duplicate package; see source and code catalog,1470565
+outputs/critical-sets/cut.py,code,included,5092
+outputs/critical-sets/cuts.csv,table,included,26836
+outputs/critical-sets/delays.csv,table,included,9508
+outputs/critical-sets/design.txt,method,included,1963
+outputs/critical-sets/edges.csv.gz,table,included,451851
+outputs/critical-sets/extract.py,code,included,1109
+outputs/critical-sets/fetch.py,code,included,1516
+outputs/critical-sets/graph_predictions.csv,table,included,384312
+outputs/critical-sets/graph_sources.csv,table,included,6108
+outputs/critical-sets/graphs.py,code,included,2143
+outputs/critical-sets/joint_leaf.py,code,included,2935
+outputs/critical-sets/layout.py,code,included,2912
+outputs/critical-sets/leaf_data.py,code,included,1878
+outputs/critical-sets/monotone.csv,table,included,1195
+outputs/critical-sets/mouse_counts.csv,table,included,3604
+outputs/critical-sets/nodes.csv.gz,table,included,521448
+outputs/critical-sets/observed_runs.csv,table,included,980
+outputs/critical-sets/paths.csv,table,included,92284
+outputs/critical-sets/plant.csv,table,included,100638
+outputs/critical-sets/predict_graph.py,code,included,3483
+outputs/critical-sets/prepare.py,code,included,1762
+outputs/critical-sets/recovery_rates.csv,table,included,2213
+outputs/critical-sets/report.py,code,included,40798
+outputs/critical-sets/rescue.csv,table,included,14402
+outputs/critical-sets/rescue.py,code,included,3067
+outputs/critical-sets/run_forecasts.csv,table,included,61674
+outputs/critical-sets/sync_rates.csv,table,included,654
+outputs/critical-sets/witnesses.csv,table,included,665204
+outputs/critical-sets/worm.py,code,included,2218
+outputs/crown-time-transfer/audit.csv,table,included,320
+outputs/crown-time-transfer/background.csv,table,included,1059
+outputs/crown-time-transfer/background.py,code,included,3215
+outputs/crown-time-transfer/counts_both_splits.csv,table,included,266
+outputs/crown-time-transfer/panel.csv.gz,table,included,308820
+outputs/crown-time-transfer/prepare.py,code,included,1037
+outputs/crown-time-transfer/protocol.txt,method,included,3358
+outputs/crown-time-transfer/results.csv,table,included,1977
+outputs/crown-time-transfer/test.py,code,included,6964
+outputs/damage-distribution-transfer/check.py,code,included,8234
+outputs/damage-distribution-transfer/directions.csv,table,included,14830
+outputs/damage-distribution-transfer/forest_curves.csv,table,included,1519
+outputs/damage-distribution-transfer/forest_predictions.csv.gz,table,included,64316
+outputs/damage-distribution-transfer/methods.txt,method,included,7421
+outputs/diet-switch-clock/controls.csv,table,included,1449
+outputs/diet-switch-clock/curves.csv,table,included,121632
+outputs/diet-switch-clock/history.py,code,included,3347
+outputs/diet-switch-clock/history_cages.csv,table,included,10422
+outputs/diet-switch-clock/history_lines.csv,table,included,1842
+outputs/diet-switch-clock/horizons.csv,table,included,2425
+outputs/diet-switch-clock/result.ru.txt,method,included,11797
+outputs/diet-switch-clock/test-and-data.zip,input/package,source or duplicate package; see source and code catalog,156216
+outputs/diet-switch-clock/test.py,code,included,5866
+outputs/digitifera-independent/Clod data.csv,table,included,410
+outputs/digitifera-independent/Fish_Diver Surveys_Long.csv,table,included,7373
+outputs/digitifera-independent/Grazing.csv,table,included,18706
+outputs/digitifera-independent/Sediment Data.csv,table,included,815
+outputs/digitifera-independent/SurvivalNew1.csv,table,included,114717
+outputs/digitifera-independent/florida_early_tissue.csv,table,included,16930
+outputs/digitifera-independent/florida_fates.csv,table,included,7547
+outputs/digitifera-independent/heldout_sites.csv,table,included,1885
+outputs/digitifera-independent/peerj-08-9978-s004.xlsx,input/package,intermediate file,36702
+outputs/digitifera-independent/test_reefs.py,code,included,6832
+outputs/digitifera-week-one/data_request.txt,method,included,1333
+outputs/digitifera-week-one/measure.py,code,included,5844
+outputs/digitifera-week-one/published_group_estimates.csv,table,included,109
+outputs/digitifera-week-one/validate_transects.py,code,included,6590
+outputs/drido-deformations/compare.py,code,included,5361
+outputs/drido-deformations/contrasts.csv,table,included,8183
+outputs/drido-deformations/fold_scores.csv,table,included,39774
+outputs/drido-deformations/frailty_windows.csv,table,included,1455
+outputs/drido-deformations/parameters.csv,table,included,2627
+outputs/drido-deformations/protocol.txt,method,included,1791
+outputs/drido-deformations/scores.csv,table,included,2010
+outputs/drido-deformations/wide_frailty.py,code,included,2136
+outputs/drido-diet-scaling/analyze.py,code,included,5552
+outputs/drido-diet-scaling/cohort.csv,table,included,54373
+outputs/drido-diet-scaling/protocol.txt,method,included,2377
+outputs/drido-diet-scaling/results.csv,table,included,1286
+outputs/drido-diet-scaling/sensitivity.csv,table,included,2189
+outputs/drido-diet-scaling/split.csv,table,included,59532
+outputs/drido-frailty-clock/curves.csv,table,included,391794
+outputs/drido-frailty-clock/extract.py,code,included,641
+outputs/drido-frailty-clock/fold_rates.csv,table,included,5488
+outputs/drido-frailty-clock/fold_scores.csv,table,included,34043
+outputs/drido-frailty-clock/paired_visits.csv,table,included,70984
+outputs/drido-frailty-clock/physiological_rates.csv,table,included,483
+outputs/drido-frailty-clock/plot_curves.py,code,included,2323
+outputs/drido-frailty-clock/protocol.txt,method,included,3729
+outputs/drido-frailty-clock/quantiles.csv,table,included,2625
+outputs/drido-frailty-clock/scores.csv,table,included,9550
+outputs/drido-frailty-clock/validate.py,code,included,9594
+outputs/drido-frailty-clock/visits.csv,table,included,85477
+outputs/drido-item-network/README.txt,method,included,6937
+outputs/drido-item-network/checks.csv,table,included,14554
+outputs/drido-item-network/endpoint.csv,table,included,37810
+outputs/drido-item-network/extract.py,code,included,1156
+outputs/drido-item-network/figure.py,code,included,1539
+outputs/drido-item-network/fits.py,code,included,3140
+outputs/drido-item-network/items.csv.gz,table,included,153916
+outputs/drido-item-network/matrix_1D.csv.gz,table,included,34362
+outputs/drido-item-network/matrix_20.csv.gz,table,included,48724
+outputs/drido-item-network/matrix_2D.csv.gz,table,included,41825
+outputs/drido-item-network/matrix_40.csv.gz,table,included,37537
+outputs/drido-item-network/matrix_AL.csv.gz,table,included,61711
+outputs/drido-item-network/mortality.py,code,included,4822
+outputs/drido-item-network/network.py,code,included,5251
+outputs/drido-item-network/nodes_1D.csv,table,included,669
+outputs/drido-item-network/nodes_20.csv,table,included,669
+outputs/drido-item-network/nodes_2D.csv,table,included,670
+outputs/drido-item-network/nodes_40.csv,table,included,667
+outputs/drido-item-network/nodes_AL.csv,table,included,669
+outputs/drido-item-network/pred_1D.csv,table,included,28789
+outputs/drido-item-network/pred_20.csv,table,included,33171
+outputs/drido-item-network/pred_2D.csv,table,included,30558
+outputs/drido-item-network/pred_40.csv,table,included,29037
+outputs/drido-item-network/pred_AL.csv,table,included,36185
+outputs/drido-item-network/protocol.txt,method,included,5676
+outputs/drido-item-network/summary.csv,table,included,2618
+outputs/drido-item-network/validate.py,code,included,1768
+outputs/drido-markers/age_gaps.csv,table,included,22006
+outputs/drido-markers/comparisons.csv,table,included,15480
+outputs/drido-markers/coverage.csv,table,included,299
+outputs/drido-markers/external_calibration.py,code,included,2425
+outputs/drido-markers/external_weight_calibration.csv,table,included,717
+outputs/drido-markers/gap_strata.csv,table,included,433133
+outputs/drido-markers/markers.py,code,included,13018
+outputs/drido-markers/predictions_all.csv,table,included,2656277
+outputs/drido-markers/predictions_complete.csv,table,included,1999103
+outputs/drido-markers/predictions_recent_pair.csv,table,included,790454
+outputs/drido-markers/protocol.txt,method,included,3539
+outputs/drido-markers/report.py,code,included,16160
+outputs/drido-markers/scores_by_age.csv,table,included,28502
+outputs/drido-markers/scores_by_generation.csv,table,included,184341
+outputs/drido-mixture/aft.csv,table,included,352
+outputs/drido-mixture/aft_check.py,code,included,2078
+outputs/drido-mixture/all_visit_dates.csv,table,included,32
+outputs/drido-mixture/assay_overlap.csv,table,included,81
+outputs/drido-mixture/calibration_gap.csv,table,included,251
+outputs/drido-mixture/generation_sensitivity.csv,table,included,546
+outputs/drido-mixture/held_predictions.csv.gz,table,included,106934
+outputs/drido-mixture/mixture.csv,table,included,1569
+outputs/drido-mixture/mixture_test.py,code,included,2414
+outputs/drido-mixture/notes.ru.txt,method,included,14764
+outputs/drido-mixture/prepare_visits.py,code,included,3547
+outputs/drido-mixture/replication.zip,input/package,source or duplicate package; see source and code catalog,559407
+outputs/drido-mixture/verify_bound.py,code,included,1086
+outputs/drido-mixture/visit_results.csv,table,included,11175
+outputs/drido-mixture/visit_transfer.py,code,included,5242
+outputs/drido-mixture/visits.csv.gz,table,included,206018
+outputs/drido-shape-transfer/calibration.csv,table,included,22701
+outputs/drido-shape-transfer/curvature.csv,table,included,12960
+outputs/drido-shape-transfer/median_days_since_visit.csv,table,included,109
+outputs/drido-shape-transfer/method.ru.txt,method,included,12723
+outputs/drido-shape-transfer/panel.csv.gz,table,included,186698
+outputs/drido-shape-transfer/penalty_sensitivity.csv,table,included,1978
+outputs/drido-shape-transfer/predictions.csv.gz,table,included,68587
+outputs/drido-shape-transfer/prepare.py,code,included,2043
+outputs/drido-shape-transfer/replication.zip,input/package,source or duplicate package; see source and code catalog,320014
+outputs/drido-shape-transfer/shape.py,code,included,2906
+outputs/drido-shape-transfer/transfer.csv,table,included,4639
+outputs/drido-shape-transfer/transfer.py,code,included,6664
+outputs/drido-shape-transfer/verify_math.py,code,included,2054
+outputs/drought-transfer/README.txt,method,included,7208
+outputs/drought-transfer/annual_climate.csv,table,included,133349
+outputs/drought-transfer/checks.json,method,included,339
+outputs/drought-transfer/country_scores.csv,table,included,5295
+outputs/drought-transfer/diagnostics.py,code,included,2364
+outputs/drought-transfer/fetch.py,code,included,4406
+outputs/drought-transfer/forecast.py,code,included,4631
+outputs/drought-transfer/freeze.json,method,included,169
+outputs/drought-transfer/geology.py,code,included,1773
+outputs/drought-transfer/legacy_climate_windows.csv,table,included,17279
+outputs/drought-transfer/map_download.py,code,included,682
+outputs/drought-transfer/monthly_spei3.csv,table,included,1679279
+outputs/drought-transfer/noaa_sources.csv,table,included,4969
+outputs/drought-transfer/observations.csv,table,included,99312
+outputs/drought-transfer/panel.py,code,included,4538
+outputs/drought-transfer/predictions.csv,table,included,535922
+outputs/drought-transfer/protocol.txt,method,included,6377
+outputs/drought-transfer/references_noaa.csv,table,included,4223
+outputs/drought-transfer/report.py,code,included,20154
+outputs/drought-transfer/score.py,code,included,4557
+outputs/drought-transfer/scores.csv,table,included,4800
+outputs/drought-transfer/site_registry.csv,table,included,6454
+outputs/drought-transfer/site_scores.csv,table,included,17570
+outputs/drought-transfer/unassigned_cores.csv,table,included,406
+outputs/drought-transfer/verify.py,code,included,4465
+outputs/drought-transfer/within_event.csv,table,included,592
+outputs/dynamic-reserve/materials.zip,input/package,source or duplicate package; see source and code catalog,622869
+outputs/dynamic-reserve/queries.csv,table,included,1595
+outputs/dynamic-reserve/records.csv,table,included,483230
+outputs/dynamic-reserve/sources.csv,table,included,28502
+outputs/early-site-transfer/README.txt,method,included,14749
+outputs/early-site-transfer/common.py,code,included,749
+outputs/early-site-transfer/dryad_sources.json,method,included,1340
+outputs/early-site-transfer/error_differences.csv,table,included,270
+outputs/early-site-transfer/fetch.py,code,included,1528
+outputs/early-site-transfer/individual_sites.csv,table,included,119605
+outputs/early-site-transfer/individuals.py,code,included,5280
+outputs/early-site-transfer/matrices.py,code,included,6743
+outputs/early-site-transfer/matrix_exclusions.csv,table,included,3410
+outputs/early-site-transfer/matrix_sites.csv,table,included,19006
+outputs/early-site-transfer/protocol.txt,method,included,6515
+outputs/early-site-transfer/score.py,code,included,4696
+outputs/early-site-transfer/scores.csv,table,included,60195
+outputs/early-site-transfer/year_decomposition.csv,table,included,3391
+outputs/eat2-components/check.py,code,included,10668
+outputs/eat2-components/curves.csv.gz,table,included,278381
+outputs/eat2-components/eat2-components.zip,input/package,source or duplicate package; see source and code catalog,452953
+outputs/eat2-components/figure.py,code,included,1913
+outputs/eat2-components/folds.csv,table,included,53771
+outputs/eat2-components/input.csv.gz,table,included,29960
+outputs/eat2-components/matched-risks.csv,table,included,1198
+outputs/eat2-components/paired-external.csv,table,included,339
+outputs/eat2-components/rate-cells.csv,table,included,9990
+outputs/eat2-components/rate-contrast-summary.csv,table,included,807
+outputs/eat2-components/rate-contrasts-scanners.csv,table,included,1168
+outputs/eat2-components/rate_contrasts.py,code,included,2244
+outputs/eat2-components/results.ru.txt,method,included,16166
+outputs/eat2-components/standardized-risks.csv,table,included,3711
+outputs/eat2-components/summary.csv,table,included,7216
+outputs/eat2-components/wildtype.csv,table,included,44900
+outputs/echinacea-selection/check.py,code,included,5857
+outputs/echinacea-selection/cohorts.csv,table,included,902
+outputs/echinacea-selection/data.csv,table,included,547707
+outputs/echinacea-selection/heldout/conditional.csv,table,included,1607
+outputs/echinacea-selection/heldout/donor_counts.csv,table,included,4289
+outputs/echinacea-selection/heldout/leave_site_out.csv,table,included,2531
+outputs/echinacea-selection/heldout/replication.zip,input/package,source or duplicate package; see source and code catalog,53019
+outputs/echinacea-selection/heldout/three_years.csv,table,included,778
+outputs/echinacea-selection/heldout_environment.py,code,included,7547
+outputs/echinacea-selection/matched.csv,table,included,83
+outputs/echinacea-selection/replication.zip,input/package,source or duplicate package; see source and code catalog,51893
+outputs/echinacea-selection/site_year_age.csv,table,included,3239
+outputs/echinacea-selection/uncertainty.csv,table,included,2068
+outputs/echinacea-selection/weather_mm.csv,table,included,214
+outputs/family-traits/README.txt,method,included,16983
+outputs/family-traits/animal_growth_audit.csv,table,included,10910
+outputs/family-traits/audit.py,code,included,3208
+outputs/family-traits/cells.csv,table,included,210481
+outputs/family-traits/family_scores.csv,table,included,27646
+outputs/family-traits/fetch.py,code,included,3469
+outputs/family-traits/geum.csv,table,included,959
+outputs/family-traits/known_age.py,code,included,3777
+outputs/family-traits/plant_age_audit.csv,table,included,60048
+outputs/family-traits/predictions.csv,table,included,584188
+outputs/family-traits/primate_anatomy_matches.csv,table,included,60
+outputs/family-traits/scores.csv,table,included,11972
+outputs/family-traits/test.py,code,included,13474
+outputs/fi-change-180/fi_landmark.py,code,included,11133
+outputs/fi-change-180/flow_by_cohort.csv,table,included,279
+outputs/fi-change-180/held_out_cohorts.csv,table,included,14181
+outputs/fi-change-180/landmarks.csv,table,included,63563
+outputs/fi-change-180/predictions.csv,table,included,247198
+outputs/fi-change-180/protocol.txt,method,included,2763
+outputs/fi-change-180/refitted_jackknife.csv,table,included,433
+outputs/fi-change-180/result.ru.txt,method,included,9290
+outputs/fi-change-180/summary.csv,table,included,1917
+outputs/fi-stop-test/cohorts.csv,table,included,17042
+outputs/fi-stop-test/contrasts.csv,table,included,3378
+outputs/fi-stop-test/drido_cohorts.csv,table,included,3877
+outputs/fi-stop-test/drido_contrasts.csv,table,included,1359
+outputs/fi-stop-test/drido_predictions.csv,table,included,425102
+outputs/fi-stop-test/drido_protocol.txt,method,included,2153
+outputs/fi-stop-test/drido_scores.csv,table,included,681
+outputs/fi-stop-test/drido_weight.py,code,included,6841
+outputs/fi-stop-test/jackknife.csv,table,included,24026
+outputs/fi-stop-test/predictions.csv,table,included,709633
+outputs/fi-stop-test/protocol.txt,method,included,2146
+outputs/fi-stop-test/result.ru.txt,method,included,12204
+outputs/fi-stop-test/scores.csv,table,included,1743
+outputs/fi-stop-test/test_index.py,code,included,6995
+outputs/first-loss-spread/analysis.py,code,included,7763
+outputs/first-loss-spread/design.ru.txt,method,included,4930
+outputs/first-loss-spread/first-loss-spread.zip,input/package,source or duplicate package; see source and code catalog,76775
+outputs/first-loss-spread/followup.csv,table,included,125
+outputs/first-loss-spread/followup_cells.csv,table,included,1571
+outputs/first-loss-spread/incidence.csv,table,included,72
+outputs/first-loss-spread/incidence_cells.csv,table,included,964
+outputs/first-loss-spread/matched.csv,table,included,2003
+outputs/first-loss-spread/predictions.csv,table,included,161306
+outputs/first-loss-spread/result.ru.txt,method,included,10060
+outputs/first-loss-spread/scores.csv,table,included,1346
+outputs/first-loss-spread/shared_cells.csv,table,included,5703
+outputs/first-loss-spread/trace_audit.csv,table,included,128
+outputs/first-loss-spread/verify.py,code,included,2963
+outputs/five-criteria/animal_contrasts.csv,table,included,2134
+outputs/five-criteria/check.py,code,included,9148
+outputs/five-criteria/inputs/arabidopsis_environment.csv,table,upstream input or cache,4331862
+outputs/five-criteria/inputs/arabidopsis_individuals.csv,table,upstream input or cache,48950
+outputs/five-criteria/inputs/rotifer_README.md,method,upstream input or cache,1560
+outputs/five-criteria/inputs/rotifer_neonates.csv,table,upstream input or cache,92471
+outputs/five-criteria/inputs/rotifer_rep_period.csv,table,upstream input or cache,92468
+outputs/five-criteria/inputs/rotifer_survival.csv,table,upstream input or cache,79115
+outputs/five-criteria/mathematical_check.csv,table,included,248
+outputs/five-criteria/plant_contrasts.csv,table,included,712
+outputs/five-criteria/protocol.txt,method,included,6017
+outputs/five-criteria/result.ru.txt,method,included,16112
+outputs/fly-reserve/compare.py,code,included,4259
+outputs/fly-reserve/per_line.csv,table,included,4209
+outputs/function-duration/check.py,code,included,6591
+outputs/function-duration/fly_groups.tsv,table,included,667
+outputs/function-duration/plant_blocks.tsv,table,included,698
+outputs/function-duration/plant_year.tsv,table,included,255
+outputs/function-episodes/analyze.py,code,included,13041
+outputs/function-episodes/contrasts.csv,table,included,7321
+outputs/function-episodes/counts.csv,table,included,2322
+outputs/function-episodes/environment.csv,table,included,11981
+outputs/function-episodes/next_drought.csv,table,included,113
+outputs/function-episodes/prepare.py,code,included,1626
+outputs/function-episodes/report.py,code,included,20594
+outputs/function-episodes/timing.csv,table,included,487
+outputs/function-episodes/verify.py,code,included,3087
+outputs/functional-dependence/check.py,code,included,7830
+outputs/functional-dependence/field_oak.csv,table,included,230
+outputs/functional-dependence/oak.csv,table,included,654
+outputs/functional-dependence/worm_contrasts.csv,table,included,708
+outputs/functional-dependence/worm_day21.csv,table,included,294
+outputs/functional-dependence/worm_windows.csv,table,included,1771
+outputs/functional-state-transfer/check.py,code,included,9278
+outputs/functional-state-transfer/holothuria_pair_bounds.csv,table,included,289
+outputs/functional-state-transfer/holothuria_table1.csv,table,included,162
+outputs/functional-state-transfer/holothuria_transfer.csv,table,included,9911
+outputs/functional-state-transfer/maple_matched.csv,table,included,448
+outputs/functional-state-transfer/oak_predictions.csv,table,included,6104
+outputs/functional-state-transfer/oak_transfer.csv,table,included,4613
+outputs/functional-state-transfer/plot.py,code,included,4764
+outputs/functional-state-transfer/protocol.txt,method,included,2832
+outputs/functional-state-transfer/results.ru.txt,method,included,10853
+outputs/functional-state-transfer/tree_landmarks.csv,table,included,10072
+outputs/functional-state-transfer/tree_pairs.csv,table,included,84
+outputs/genotype-scalar/between.csv,table,included,19209
+outputs/genotype-scalar/check.py,code,included,9012
+outputs/genotype-scalar/diagnostics.py,code,included,3734
+outputs/genotype-scalar/early-marker-fit.csv,table,included,432
+outputs/genotype-scalar/early-marker-test.csv,table,included,4754
+outputs/genotype-scalar/genotype-scalar.zip,input/package,source or duplicate package; see source and code catalog,198112
+outputs/genotype-scalar/mouse-coverage.csv,table,included,279
+outputs/genotype-scalar/mouse-individuals.csv,table,included,11853
+outputs/genotype-scalar/mouse.py,code,included,2051
+outputs/genotype-scalar/new-genotype.csv,table,included,10585
+outputs/genotype-scalar/parameters.csv,table,included,1087
+outputs/genotype-scalar/plot.py,code,included,1664
+outputs/genotype-scalar/quantile-calibration.csv,table,included,1696
+outputs/genotype-scalar/report.ru.txt,method,included,22864
+outputs/genotype-scalar/sensitivity.csv,table,included,4470
+outputs/genotype-scalar/temperatures.csv.gz,table,included,4938
+outputs/genotype-scalar/uncertainty.csv,table,included,164
+outputs/genotype-scalar/versions.txt,method,included,145
+outputs/genotype-scalar/within.csv,table,included,23026
+outputs/genotype-scalar/worms.csv.gz,table,included,70043
+outputs/gompertz-checked-report/README.ru.md,method,included,2740
+outputs/gompertz-checked-report/citation-checks.json,method,extended source material; sources indexed,402404
+outputs/gompertz-checked-report/formal/FirstPassageGompertz.lean,code,included,31528
+outputs/gompertz-checked-report/formal/GompertzAudit.lean,code,included,6579
+outputs/gompertz-checked-report/formal/GompertzUniversality.lean,code,included,12239
+outputs/gompertz-checked-report/formal/all-axioms.json,method,included,3564
+outputs/gompertz-checked-report/formal/source-manifest.json,method,included,464
+outputs/gompertz-checked-report/input-checks.json,method,included,504
+outputs/gompertz-checked-report/proof-audit.ru.md,method,included,26287
+outputs/gompertz-checked-report/proof-ledger.json,method,included,2172
+outputs/gompertz-checked-report/quality-check.json,method,included,882
+outputs/gompertz-checked-report/reproduce/audit_all_gompertz_axioms.py,code,included,2108
+outputs/gompertz-checked-report/reproduce/audit_gompertz_math.py,code,included,3260
+outputs/gompertz-checked-report/reproduce/build_checked_docx.py,code,included,36590
+outputs/gompertz-checked-report/reproduce/finalize_checked_report.py,code,included,10876
+outputs/gompertz-checked-report/reproduce/recheck_gompertz_proofs.py,code,included,2262
+outputs/gompertz-checked-report/source-registry.json,method,included,5350
+outputs/gompertz-checked-report/symbolic-checks.json,method,included,3382
+outputs/gompertz-explained/equations.json,method,included,17981
+outputs/gompertz-explained/quality-check.json,method,included,1496
+outputs/gompertz-full-lean-2026-12-02/GompertzAll.lean,code,included,1618
+outputs/gompertz-full-lean-2026-12-02/GompertzClippedBounds-verified.json,method,included,242
+outputs/gompertz-full-lean-2026-12-02/GompertzClippedBounds.lean,code,included,3461
+outputs/gompertz-full-lean-2026-12-02/GompertzClippedExistence-verified.json,method,included,291
+outputs/gompertz-full-lean-2026-12-02/GompertzClippedExistence.lean,code,included,2110
+outputs/gompertz-full-lean-2026-12-02/GompertzCompact-verified.json,method,included,283
+outputs/gompertz-full-lean-2026-12-02/GompertzCompact.lean,code,included,3477
+outputs/gompertz-full-lean-2026-12-02/GompertzConservativeWindow-verified.json,method,included,270
+outputs/gompertz-full-lean-2026-12-02/GompertzConservativeWindow.lean,code,included,5216
+outputs/gompertz-full-lean-2026-12-02/GompertzCritical-verified.json,method,included,398
+outputs/gompertz-full-lean-2026-12-02/GompertzCritical.lean,code,included,4837
+outputs/gompertz-full-lean-2026-12-02/GompertzCriticalClassification-verified.json,method,included,385
+outputs/gompertz-full-lean-2026-12-02/GompertzCriticalClassification.lean,code,included,7361
+outputs/gompertz-full-lean-2026-12-02/GompertzCriticalLimit-verified.json,method,included,264
+outputs/gompertz-full-lean-2026-12-02/GompertzCriticalLimit.lean,code,included,3465
+outputs/gompertz-full-lean-2026-12-02/GompertzCriticalReport-verified.json,method,included,305
+outputs/gompertz-full-lean-2026-12-02/GompertzCriticalReport.lean,code,included,5107
+outputs/gompertz-full-lean-2026-12-02/GompertzCriticalSquareRoot-verified.json,method,included,287
+outputs/gompertz-full-lean-2026-12-02/GompertzCriticalSquareRoot.lean,code,included,4354
+outputs/gompertz-full-lean-2026-12-02/GompertzCriticalTracking-verified.json,method,included,275
+outputs/gompertz-full-lean-2026-12-02/GompertzCriticalTracking.lean,code,included,5380
+outputs/gompertz-full-lean-2026-12-02/GompertzCriticalTrajectory-verified.json,method,included,334
+outputs/gompertz-full-lean-2026-12-02/GompertzCriticalTrajectory.lean,code,included,6042
+outputs/gompertz-full-lean-2026-12-02/GompertzExistence-verified.json,method,included,314
+outputs/gompertz-full-lean-2026-12-02/GompertzExistence.lean,code,included,3938
+outputs/gompertz-full-lean-2026-12-02/GompertzExposure-verified.json,method,included,243
+outputs/gompertz-full-lean-2026-12-02/GompertzExposure.lean,code,included,1125
+outputs/gompertz-full-lean-2026-12-02/GompertzFiniteHazard-verified.json,method,included,255
+outputs/gompertz-full-lean-2026-12-02/GompertzFiniteHazard.lean,code,included,1069
+outputs/gompertz-full-lean-2026-12-02/GompertzFiniteTail-verified.json,method,included,342
+outputs/gompertz-full-lean-2026-12-02/GompertzFiniteTail.lean,code,included,4049
+outputs/gompertz-full-lean-2026-12-02/GompertzForwardGlobal-verified.json,method,included,274
+outputs/gompertz-full-lean-2026-12-02/GompertzForwardGlobal.lean,code,included,3902
+outputs/gompertz-full-lean-2026-12-02/GompertzForwardWindow-verified.json,method,included,249
+outputs/gompertz-full-lean-2026-12-02/GompertzForwardWindow.lean,code,included,2700
+outputs/gompertz-full-lean-2026-12-02/GompertzGrowth-verified.json,method,included,379
+outputs/gompertz-full-lean-2026-12-02/GompertzGrowth.lean,code,included,4803
+outputs/gompertz-full-lean-2026-12-02/GompertzHittingTime-verified.json,method,included,315
+outputs/gompertz-full-lean-2026-12-02/GompertzHittingTime.lean,code,included,4361
+outputs/gompertz-full-lean-2026-12-02/GompertzLimits-verified.json,method,included,245
+outputs/gompertz-full-lean-2026-12-02/GompertzLimits.lean,code,included,2116
+outputs/gompertz-full-lean-2026-12-02/GompertzMain-verified.json,method,included,250
+outputs/gompertz-full-lean-2026-12-02/GompertzMain.lean,code,included,5810
+outputs/gompertz-full-lean-2026-12-02/GompertzNumericalCertificate-verified.json,method,included,384
+outputs/gompertz-full-lean-2026-12-02/GompertzNumericalCertificate.lean,code,included,3652
+outputs/gompertz-full-lean-2026-12-02/GompertzNumericalInterval-verified.json,method,included,286
+outputs/gompertz-full-lean-2026-12-02/GompertzNumericalInterval.lean,code,included,3252
+outputs/gompertz-full-lean-2026-12-02/GompertzODE-verified.json,method,included,459
+outputs/gompertz-full-lean-2026-12-02/GompertzODE.lean,code,included,8919
+outputs/gompertz-full-lean-2026-12-02/GompertzPoisson-verified.json,method,included,329
+outputs/gompertz-full-lean-2026-12-02/GompertzPoisson.lean,code,included,2809
+outputs/gompertz-full-lean-2026-12-02/GompertzPoissonLimit-verified.json,method,included,286
+outputs/gompertz-full-lean-2026-12-02/GompertzPoissonLimit.lean,code,included,2938
+outputs/gompertz-full-lean-2026-12-02/GompertzPositive-verified.json,method,included,310
+outputs/gompertz-full-lean-2026-12-02/GompertzPositive.lean,code,included,4201
+outputs/gompertz-full-lean-2026-12-02/GompertzPowerExposure-verified.json,method,included,246
+outputs/gompertz-full-lean-2026-12-02/GompertzPowerExposure.lean,code,included,2602
+outputs/gompertz-full-lean-2026-12-02/GompertzPowerHazard-verified.json,method,included,277
+outputs/gompertz-full-lean-2026-12-02/GompertzPowerHazard.lean,code,included,2261
+outputs/gompertz-full-lean-2026-12-02/GompertzRepair-verified.json,method,included,282
+outputs/gompertz-full-lean-2026-12-02/GompertzRepair.lean,code,included,5257
+outputs/gompertz-full-lean-2026-12-02/GompertzRepairField-verified.json,method,included,308
+outputs/gompertz-full-lean-2026-12-02/GompertzRepairField.lean,code,included,3214
+outputs/gompertz-full-lean-2026-12-02/GompertzStable-verified.json,method,included,471
+outputs/gompertz-full-lean-2026-12-02/GompertzStable.lean,code,included,10881
+outputs/gompertz-full-lean-2026-12-02/GompertzSubcritical-verified.json,method,included,285
+outputs/gompertz-full-lean-2026-12-02/GompertzSubcritical.lean,code,included,2370
+outputs/gompertz-full-lean-2026-12-02/GompertzSurvival-verified.json,method,included,347
+outputs/gompertz-full-lean-2026-12-02/GompertzSurvival.lean,code,included,4664
+outputs/gompertz-full-lean-2026-12-02/GompertzSurvivalFloor-verified.json,method,included,277
+outputs/gompertz-full-lean-2026-12-02/GompertzSurvivalFloor.lean,code,included,1805
+outputs/gompertz-full-lean-2026-12-02/GompertzSystemFPT-verified.json,method,included,312
+outputs/gompertz-full-lean-2026-12-02/GompertzSystemFPT.lean,code,included,2971
+outputs/gompertz-full-lean-2026-12-02/GompertzTracking-verified.json,method,included,319
+outputs/gompertz-full-lean-2026-12-02/GompertzTracking.lean,code,included,6816
+outputs/gompertz-full-lean-2026-12-02/GompertzTruncation-verified.json,method,included,337
+outputs/gompertz-full-lean-2026-12-02/GompertzTruncation.lean,code,included,3336
+outputs/gompertz-full-lean-2026-12-02/GompertzWeakBarrier-verified.json,method,included,257
+outputs/gompertz-full-lean-2026-12-02/GompertzWeakBarrier.lean,code,included,1645
+outputs/gompertz-full-lean-2026-12-02/GompertzWeibull-verified.json,method,included,270
+outputs/gompertz-full-lean-2026-12-02/GompertzWeibull.lean,code,included,1636
+outputs/gompertz-full-lean-2026-12-02/GompertzWindow-verified.json,method,included,311
+outputs/gompertz-full-lean-2026-12-02/GompertzWindow.lean,code,included,4007
+outputs/gompertz-full-lean-2026-12-02/gompertz-lean-193-theorems.zip,input/package,source or duplicate package; see source and code catalog,179322
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/FirstPassageGompertz.lean,code,included,31528
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzAll.lean,code,included,1618
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzAudit.lean,code,included,6579
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzClippedBounds.lean,code,included,3461
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzClippedExistence.lean,code,included,2110
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzCompact.lean,code,included,3477
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzConservativeWindow.lean,code,included,5216
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzCritical.lean,code,included,4837
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzCriticalClassification.lean,code,included,7361
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzCriticalLimit.lean,code,included,3465
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzCriticalReport.lean,code,included,5107
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzCriticalSquareRoot.lean,code,included,4354
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzCriticalTracking.lean,code,included,5380
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzCriticalTrajectory.lean,code,included,6042
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzExistence.lean,code,included,3938
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzExposure.lean,code,included,1125
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzFiniteHazard.lean,code,included,1069
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzFiniteTail.lean,code,included,4049
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzForwardGlobal.lean,code,included,3902
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzForwardWindow.lean,code,included,2700
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzGrowth.lean,code,included,4803
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzHittingTime.lean,code,included,4361
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzLimits.lean,code,included,2116
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzMain.lean,code,included,5810
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzNumericalCertificate.lean,code,included,3652
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzNumericalInterval.lean,code,included,3252
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzODE.lean,code,included,8919
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzPoisson.lean,code,included,2809
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzPoissonLimit.lean,code,included,2938
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzPositive.lean,code,included,4201
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzPowerExposure.lean,code,included,2602
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzPowerHazard.lean,code,included,2261
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzQuantitative.lean,code,included,10222
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzRepair.lean,code,included,5257
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzRepairField.lean,code,included,3214
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzStable.lean,code,included,10881
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzSubcritical.lean,code,included,2370
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzSurvival.lean,code,included,4664
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzSurvivalFloor.lean,code,included,1805
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzSystemFPT.lean,code,included,2971
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzTracking.lean,code,included,6816
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzTruncation.lean,code,included,3336
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzUniversality.lean,code,included,12239
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzWeakBarrier.lean,code,included,1645
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzWeibull.lean,code,included,1636
+outputs/gompertz-full-lean-2026-12-02/project/Mathlib/GompertzWindow.lean,code,included,4007
+outputs/gompertz-full-lean-2026-12-02/project/ProofAudit.lean,code,included,11450
+outputs/gompertz-full-lean-2026-12-02/project/README.ru.txt,method,included,6405
+outputs/gompertz-full-lean-2026-12-02/project/lean-toolchain,code,included,26
+outputs/gompertz-full-lean-2026-12-02/project/manifest.json,method,included,14920
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzClippedBounds-verified.json,method,included,242
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzClippedExistence-verified.json,method,included,291
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzCompact-verified.json,method,included,283
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzConservativeWindow-verified.json,method,included,270
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzCritical-verified.json,method,included,398
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzCriticalClassification-verified.json,method,included,385
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzCriticalLimit-verified.json,method,included,264
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzCriticalReport-verified.json,method,included,305
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzCriticalSquareRoot-verified.json,method,included,287
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzCriticalTracking-verified.json,method,included,275
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzCriticalTrajectory-verified.json,method,included,334
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzExistence-verified.json,method,included,314
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzExposure-verified.json,method,included,243
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzFiniteHazard-verified.json,method,included,255
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzFiniteTail-verified.json,method,included,342
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzForwardGlobal-verified.json,method,included,274
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzForwardWindow-verified.json,method,included,249
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzGrowth-verified.json,method,included,379
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzHittingTime-verified.json,method,included,315
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzLimits-verified.json,method,included,245
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzMain-verified.json,method,included,250
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzNumericalCertificate-verified.json,method,included,384
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzNumericalInterval-verified.json,method,included,286
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzODE-verified.json,method,included,459
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzPoisson-verified.json,method,included,329
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzPoissonLimit-verified.json,method,included,286
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzPositive-verified.json,method,included,310
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzPowerExposure-verified.json,method,included,246
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzPowerHazard-verified.json,method,included,277
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzRepair-verified.json,method,included,282
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzRepairField-verified.json,method,included,308
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzStable-verified.json,method,included,471
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzSubcritical-verified.json,method,included,285
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzSurvival-verified.json,method,included,347
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzSurvivalFloor-verified.json,method,included,277
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzSystemFPT-verified.json,method,included,312
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzTracking-verified.json,method,included,319
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzTruncation-verified.json,method,included,337
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzWeakBarrier-verified.json,method,included,257
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzWeibull-verified.json,method,included,270
+outputs/gompertz-full-lean-2026-12-02/project/verification/GompertzWindow-verified.json,method,included,311
+outputs/gompertz-full-lean-2026-12-02/project/verification/final-verification.json,method,included,431
+outputs/gompertz-full-lean-2026-12-02/project/verify.py,code,included,2505
+outputs/gompertz-graph-review-2026-12-07/claims.csv,table,included,8890
+outputs/gompertz-graph-review-2026-12-07/consistency_manifest.json,method,included,91
+outputs/gompertz-graph-review-2026-12-07/equations.json,method,included,814
+outputs/gompertz-graph-review-2026-12-07/manuscript.md,method,included,24401
+outputs/gompertz-graph-review-2026-12-07/manuscript_manifest.json,method,included,1082
+outputs/gompertz-graph-review-2026-12-07/mathematical-checks.json,method,included,516
+outputs/gompertz-graph-review-2026-12-07/rendered/readback.txt,method,upstream input or cache,28590
+outputs/gompertz-graph-review-2026-12-07/reporting_coverage.json,method,included,264
+outputs/gompertz-graph-review-2026-12-07/source_manifest.json,method,included,13375
+outputs/gompertz-graph-review-2026-12-07/validation/claims.json,method,included,23318
+outputs/gompertz-graph-review-2026-12-07/validation/consistency.json,method,included,197
+outputs/gompertz-graph-review-2026-12-07/validation/manifest.json,method,included,180
+outputs/gompertz-graph-review-2026-12-07/validation/references.json,method,included,446
+outputs/gompertz-graph-review-2026-12-07/validation/summary.json,method,included,680
+outputs/gompertz-local-stability-2026-12-02/GompertzC1RepairStability-verified.json,method,included,277
+outputs/gompertz-local-stability-2026-12-02/GompertzC1RepairStability.lean,code,included,1804
+outputs/gompertz-local-stability-2026-12-02/GompertzGeneralRepairStability-verified.json,method,included,313
+outputs/gompertz-local-stability-2026-12-02/GompertzGeneralRepairStability.lean,code,included,4465
+outputs/gompertz-local-stability-2026-12-02/GompertzLocalBootstrap-verified.json,method,included,307
+outputs/gompertz-local-stability-2026-12-02/GompertzLocalBootstrap.lean,code,included,5456
+outputs/gompertz-local-stability-2026-12-02/GompertzLocalDissipation-verified.json,method,included,338
+outputs/gompertz-local-stability-2026-12-02/GompertzLocalDissipation.lean,code,included,3604
+outputs/gompertz-local-stability-2026-12-02/GompertzLocalLinearization-verified.json,method,included,276
+outputs/gompertz-local-stability-2026-12-02/GompertzLocalLinearization.lean,code,included,2541
+outputs/gompertz-local-stability-2026-12-02/GompertzLocalQuadratic-verified.json,method,included,405
+outputs/gompertz-local-stability-2026-12-02/GompertzLocalQuadratic.lean,code,included,4177
+outputs/gompertz-local-stability-2026-12-02/GompertzLocalStability-verified.json,method,included,286
+outputs/gompertz-local-stability-2026-12-02/GompertzLocalStability.lean,code,included,4008
+outputs/gompertz-local-stability-2026-12-02/claims.before-illustrations.csv,table,included,9101
+outputs/gompertz-local-stability-2026-12-02/claims.csv,table,included,9656
+outputs/gompertz-local-stability-2026-12-02/consistency_manifest.json,method,included,455
+outputs/gompertz-local-stability-2026-12-02/equations.json,method,included,1350
+outputs/gompertz-local-stability-2026-12-02/gompertz-lean-218-theorems-illustrated.zip,input/package,source or duplicate package; see source and code catalog,1761512
+outputs/gompertz-local-stability-2026-12-02/gompertz-lean-218-theorems.zip,input/package,source or duplicate package; see source and code catalog,911950
+outputs/gompertz-local-stability-2026-12-02/illustrations/parameters.json,method,included,1370
+outputs/gompertz-local-stability-2026-12-02/manuscript.before-illustrations.md,method,included,12235
+outputs/gompertz-local-stability-2026-12-02/manuscript.md,method,included,13522
+outputs/gompertz-local-stability-2026-12-02/manuscript_manifest.json,method,included,1082
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/FirstPassageGompertz.lean,code,included,31528
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzAll.lean,code,included,1908
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzAudit.lean,code,included,6579
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzC1RepairStability.lean,code,included,1804
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzClippedBounds.lean,code,included,3461
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzClippedExistence.lean,code,included,2110
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzCompact.lean,code,included,3477
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzConservativeWindow.lean,code,included,5216
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzCritical.lean,code,included,4837
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzCriticalClassification.lean,code,included,7361
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzCriticalLimit.lean,code,included,3465
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzCriticalReport.lean,code,included,5107
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzCriticalSquareRoot.lean,code,included,4354
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzCriticalTracking.lean,code,included,5380
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzCriticalTrajectory.lean,code,included,6042
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzExistence.lean,code,included,3938
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzExposure.lean,code,included,1125
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzFiniteHazard.lean,code,included,1069
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzFiniteTail.lean,code,included,4049
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzForwardGlobal.lean,code,included,3902
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzForwardWindow.lean,code,included,2700
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzGeneralRepairStability.lean,code,included,4465
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzGrowth.lean,code,included,4803
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzHittingTime.lean,code,included,4361
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzLimits.lean,code,included,2116
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzLocalBootstrap.lean,code,included,5456
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzLocalDissipation.lean,code,included,3604
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzLocalLinearization.lean,code,included,2541
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzLocalQuadratic.lean,code,included,4177
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzLocalStability.lean,code,included,4008
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzMain.lean,code,included,5810
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzNumericalCertificate.lean,code,included,3652
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzNumericalInterval.lean,code,included,3252
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzODE.lean,code,included,8919
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzPoisson.lean,code,included,2809
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzPoissonLimit.lean,code,included,2938
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzPositive.lean,code,included,4201
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzPowerExposure.lean,code,included,2602
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzPowerHazard.lean,code,included,2261
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzQuantitative.lean,code,included,10222
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzRepair.lean,code,included,5257
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzRepairField.lean,code,included,3214
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzStable.lean,code,included,10881
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzSubcritical.lean,code,included,2370
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzSurvival.lean,code,included,4664
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzSurvivalFloor.lean,code,included,1805
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzSystemFPT.lean,code,included,2971
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzTracking.lean,code,included,6816
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzTruncation.lean,code,included,3336
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzUniversality.lean,code,included,12239
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzWeakBarrier.lean,code,included,1645
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzWeibull.lean,code,included,1636
+outputs/gompertz-local-stability-2026-12-02/project/Mathlib/GompertzWindow.lean,code,included,4007
+outputs/gompertz-local-stability-2026-12-02/project/ProofAudit.lean,code,included,12917
+outputs/gompertz-local-stability-2026-12-02/project/README.ru.txt,method,included,7312
+outputs/gompertz-local-stability-2026-12-02/project/lean-toolchain,code,included,26
+outputs/gompertz-local-stability-2026-12-02/project/manifest.json,method,included,16957
+outputs/gompertz-local-stability-2026-12-02/project/report/claims.csv,table,included,9656
+outputs/gompertz-local-stability-2026-12-02/project/report/consistency_manifest.json,method,included,455
+outputs/gompertz-local-stability-2026-12-02/project/report/illustrations/generate.py,code,included,10961
+outputs/gompertz-local-stability-2026-12-02/project/report/illustrations/parameters.json,method,included,1370
+outputs/gompertz-local-stability-2026-12-02/project/report/manuscript.md,method,included,13522
+outputs/gompertz-local-stability-2026-12-02/project/report/manuscript_manifest.json,method,included,1082
+outputs/gompertz-local-stability-2026-12-02/project/report/reporting_coverage.json,method,included,255
+outputs/gompertz-local-stability-2026-12-02/project/report/source_manifest.json,method,included,2754
+outputs/gompertz-local-stability-2026-12-02/project/report/validation/claims.json,method,included,16922
+outputs/gompertz-local-stability-2026-12-02/project/report/validation/consistency.json,method,included,195
+outputs/gompertz-local-stability-2026-12-02/project/report/validation/manifest.json,method,included,178
+outputs/gompertz-local-stability-2026-12-02/project/report/validation/references.json,method,included,695
+outputs/gompertz-local-stability-2026-12-02/project/report/validation/summary.json,method,included,586
+outputs/gompertz-local-stability-2026-12-02/project/verification/final-verification.json,method,included,431
+outputs/gompertz-local-stability-2026-12-02/project/verification/formal-coverage.json,method,included,832
+outputs/gompertz-local-stability-2026-12-02/project/verification/previous-release-summary.json,method,included,431
+outputs/gompertz-local-stability-2026-12-02/project/verify.py,code,included,2505
+outputs/gompertz-local-stability-2026-12-02/rendered-illustrated/readback.txt,method,upstream input or cache,13851
+outputs/gompertz-local-stability-2026-12-02/rendered/readback.txt,method,upstream input or cache,12037
+outputs/gompertz-local-stability-2026-12-02/report-validation/claims.json,method,included,16922
+outputs/gompertz-local-stability-2026-12-02/report-validation/consistency.json,method,included,195
+outputs/gompertz-local-stability-2026-12-02/report-validation/manifest.json,method,included,178
+outputs/gompertz-local-stability-2026-12-02/report-validation/references.json,method,included,695
+outputs/gompertz-local-stability-2026-12-02/report-validation/summary.json,method,included,586
+outputs/gompertz-local-stability-2026-12-02/reporting_coverage.json,method,included,255
+outputs/gompertz-local-stability-2026-12-02/source_manifest.json,method,included,2754
+outputs/gompertz-quantitative-2026-12-02/README.txt,method,included,3058
+outputs/gompertz-quantitative-2026-12-02/artifact-hashes.json,method,included,3617
+outputs/gompertz-quantitative-2026-12-02/audit-results.json,method,included,63081
+outputs/gompertz-quantitative-2026-12-02/claims.csv,table,included,23930
+outputs/gompertz-quantitative-2026-12-02/consistency_manifest.json,method,included,91
+outputs/gompertz-quantitative-2026-12-02/equations.json,method,included,7747
+outputs/gompertz-quantitative-2026-12-02/formal/FirstPassageGompertz.lean,code,included,31528
+outputs/gompertz-quantitative-2026-12-02/formal/GompertzAudit.lean,code,included,6579
+outputs/gompertz-quantitative-2026-12-02/formal/GompertzQuantitative.lean,code,included,10222
+outputs/gompertz-quantitative-2026-12-02/formal/GompertzUniversality.lean,code,included,12239
+outputs/gompertz-quantitative-2026-12-02/formal/README.txt,method,included,1185
+outputs/gompertz-quantitative-2026-12-02/formal/all-77-axioms.json,method,included,4402
+outputs/gompertz-quantitative-2026-12-02/formal/lean-toolchain,code,included,26
+outputs/gompertz-quantitative-2026-12-02/formal/verification.json,method,included,876
+outputs/gompertz-quantitative-2026-12-02/gompertz-proofs-and-checks.zip,input/package,source or duplicate package; see source and code catalog,155026
+outputs/gompertz-quantitative-2026-12-02/manuscript.md,method,included,36105
+outputs/gompertz-quantitative-2026-12-02/manuscript_manifest.json,method,included,1079
+outputs/gompertz-quantitative-2026-12-02/mathematical-checks.json,method,included,3274
+outputs/gompertz-quantitative-2026-12-02/proof-status.json,method,included,1818
+outputs/gompertz-quantitative-2026-12-02/quality-check.json,method,included,795
+outputs/gompertz-quantitative-2026-12-02/reporting_coverage.json,method,included,255
+outputs/gompertz-quantitative-2026-12-02/reproduce/build-quantitative.py,code,included,10458
+outputs/gompertz-quantitative-2026-12-02/reproduce/certify-window.py,code,included,1673
+outputs/gompertz-quantitative-2026-12-02/reproduce/check-quantitative.py,code,included,4145
+outputs/gompertz-quantitative-2026-12-02/reproduce/finalize-quantitative.py,code,included,9013
+outputs/gompertz-quantitative-2026-12-02/reproduce/native-math-helpers-original.py,code,included,3161
+outputs/gompertz-quantitative-2026-12-02/reproduce/package-quantitative.py,code,included,7708
+outputs/gompertz-quantitative-2026-12-02/reproduce/quantitative-content.py,code,included,34240
+outputs/gompertz-quantitative-2026-12-02/reproduce/rasterize-quantitative.py,code,included,1238
+outputs/gompertz-quantitative-2026-12-02/reproduce/verify-quantitative.py,code,included,2915
+outputs/gompertz-quantitative-2026-12-02/source_manifest.json,method,included,7590
+outputs/gompertz-quantitative-2026-12-02/window-certificate.json,method,included,674
+outputs/gompertz-synthesis-2026-12-02/claims.csv,table,included,14203
+outputs/gompertz-synthesis-2026-12-02/consistency_manifest.json,method,included,455
+outputs/gompertz-synthesis-2026-12-02/equations.json,method,included,803
+outputs/gompertz-synthesis-2026-12-02/gompertz-technical-report-materials.zip,input/package,source or duplicate package; see source and code catalog,6765651
+outputs/gompertz-synthesis-2026-12-02/illustrations/parameters.json,method,included,1370
+outputs/gompertz-synthesis-2026-12-02/manuscript.md,method,included,24688
+outputs/gompertz-synthesis-2026-12-02/manuscript_manifest.json,method,included,1076
+outputs/gompertz-synthesis-2026-12-02/rendered/readback.txt,method,upstream input or cache,22757
+outputs/gompertz-synthesis-2026-12-02/report-validation/claims.json,method,included,58173
+outputs/gompertz-synthesis-2026-12-02/report-validation/consistency.json,method,included,195
+outputs/gompertz-synthesis-2026-12-02/report-validation/manifest.json,method,included,178
+outputs/gompertz-synthesis-2026-12-02/report-validation/references.json,method,included,444
+outputs/gompertz-synthesis-2026-12-02/report-validation/summary.json,method,included,588
+outputs/gompertz-synthesis-2026-12-02/reporting_coverage.json,method,included,255
+outputs/gompertz-synthesis-2026-12-02/review-notes.ru.txt,method,included,4664
+outputs/gompertz-synthesis-2026-12-02/source_manifest.json,method,included,10789
+outputs/gompertz-technical-report-2026-12-02/audit-results.json,method,included,36911
+outputs/gompertz-technical-report-2026-12-02/claims.csv,table,included,11296
+outputs/gompertz-technical-report-2026-12-02/consistency_manifest.json,method,included,91
+outputs/gompertz-technical-report-2026-12-02/equations.json,method,included,4486
+outputs/gompertz-technical-report-2026-12-02/manuscript.md,method,included,21383
+outputs/gompertz-technical-report-2026-12-02/manuscript_manifest.json,method,included,1076
+outputs/gompertz-technical-report-2026-12-02/quality-check.json,method,included,960
+outputs/gompertz-technical-report-2026-12-02/reporting_coverage.json,method,included,322
+outputs/gompertz-technical-report-2026-12-02/source_manifest.json,method,included,7269
+outputs/gompertz-technical-report-2026-12-02/symbolic-checks.json,method,included,1794
+outputs/gompertz-technical-report/README.ru.md,method,included,7530
+outputs/gompertz-technical-report/evidence-table.csv,table,included,14458
+outputs/gompertz-technical-report/figures/gompertz-regimes.csv,table,included,75330
+outputs/gompertz-technical-report/formal/FirstPassageGompertz.lean,code,included,31528
+outputs/gompertz-technical-report/formal/lakefile.toml,code,included,243
+outputs/gompertz-technical-report/formal/lean-toolchain,code,included,25
+outputs/gompertz-technical-report/gompertz-short-technical-report.ru.md,method,included,24367
+outputs/gompertz-technical-report/quality-check.json,method,included,1014
+outputs/gompertz-technical-report/reproduce/build_gompertz_report.py,code,included,37113
+outputs/gompertz-technical-report/reproduce/finalize_gompertz_report.py,code,included,7690
+outputs/gompertz-technical-report/search-records.csv,table,third-party text; see source register,81317
+outputs/gompertz-technical-report/sources.json,method,included,19537
+outputs/gompertz-technical-report/technical-notes.ru.md,method,included,10844
+outputs/gompertz-universality-v2/README.ru.md,method,included,8431
+outputs/gompertz-universality-v2/evidence-table.csv,table,included,17306
+outputs/gompertz-universality-v2/figures/gompertz-regimes.csv,table,included,75330
+outputs/gompertz-universality-v2/formal/FirstPassageGompertz.lean,code,included,31528
+outputs/gompertz-universality-v2/formal/GompertzUniversality.lean,code,included,12239
+outputs/gompertz-universality-v2/formal/lakefile.toml,code,included,243
+outputs/gompertz-universality-v2/formal/lean-toolchain,code,included,25
+outputs/gompertz-universality-v2/gompertz-universality-report.ru.md,method,included,33446
+outputs/gompertz-universality-v2/quality-check.json,method,included,1254
+outputs/gompertz-universality-v2/reproduce/build_universality_report.py,code,included,50539
+outputs/gompertz-universality-v2/reproduce/finalize_universality_report.py,code,included,5525
+outputs/gompertz-universality-v2/reproduce/prepare_universality_report.py,code,included,18660
+outputs/gompertz-universality-v2/reproduce/verify_universality.py,code,included,1906
+outputs/gompertz-universality-v2/research/universality_new_sources_1.json,method,included,13847
+outputs/gompertz-universality-v2/search-records.csv,table,third-party text; see source register,81317
+outputs/gompertz-universality-v2/sources.json,method,included,23377
+outputs/gompertz-universality-v2/technical-notes.ru.md,method,included,10844
+outputs/gompertz-universality-v2/universality-foundation.ru.md,method,included,27581
+outputs/graded-heat-barrier/README.txt,method,included,9170
+outputs/graded-heat-barrier/cell_audit.csv,table,included,16274
+outputs/graded-heat-barrier/coefficients.csv,table,included,143
+outputs/graded-heat-barrier/field.py,code,included,3431
+outputs/graded-heat-barrier/field_exposures.csv,table,included,14335
+outputs/graded-heat-barrier/field_summary.csv,table,included,989
+outputs/graded-heat-barrier/figure.py,code,included,1654
+outputs/graded-heat-barrier/get_data.py,code,included,1391
+outputs/graded-heat-barrier/individual_outcomes.csv,table,included,384
+outputs/graded-heat-barrier/ordered_doses.csv,table,included,441
+outputs/graded-heat-barrier/predictions.csv,table,included,14567
+outputs/graded-heat-barrier/protocol.txt,method,included,5011
+outputs/graded-heat-barrier/raw/Thermal_repair_ALLDATA.xlsx,input/package,upstream input or cache,154415
+outputs/graded-heat-barrier/raw/Thermal_repair_metadata.xlsx,input/package,upstream input or cache,57266
+outputs/graded-heat-barrier/raw/all_data_long_R3.csv,table,upstream input or cache,59323
+outputs/graded-heat-barrier/raw/alltraits_summary_R3.csv,table,upstream input or cache,5540
+outputs/graded-heat-barrier/raw/bak_suppl.xlsx,input/package,upstream input or cache,130719
+outputs/graded-heat-barrier/raw/coma_proxy_alltraits.R,code,upstream input or cache,2374
+outputs/graded-heat-barrier/raw/field_S1.xlsx,input/package,upstream input or cache,99392
+outputs/graded-heat-barrier/raw/field_S2.xlsx,input/package,upstream input or cache,461044
+outputs/graded-heat-barrier/scores.csv,table,included,4277
+outputs/graded-heat-barrier/second_species.py,code,included,3906
+outputs/graded-heat-barrier/second_species_curves.csv,table,included,3485
+outputs/graded-heat-barrier/second_species_ranks.csv,table,included,176
+outputs/graded-heat-barrier/test_transfer.py,code,included,5050
+outputs/graph-passage/README.md,method,included,3615
+outputs/graph-passage/build.py,code,included,5152
+outputs/graph-passage/checks.csv,table,included,5774
+outputs/graph-passage/graph-passage.zip,input/package,source or duplicate package; see source and code catalog,698067
+outputs/graph-passage/graph_law.py,code,included,3938
+outputs/graph-passage/proof.md,method,included,47791
+outputs/graph-passage/verify_plot.py,code,included,716
+outputs/growing-networks/Growth.lean,code,included,3131
+outputs/growing-networks/calculations.txt,method,included,953
+outputs/growing-networks/check.py,code,included,4108
+outputs/growing-networks/convergence.csv,table,included,140847
+outputs/growing-networks/extrapolation.csv,table,included,2882
+outputs/growing-networks/lean-check.txt,method,included,728
+outputs/growing-networks/materials.zip,input/package,source or duplicate package; see source and code catalog,778176
+outputs/growing-networks/observed.csv,table,included,869
+outputs/growing-networks/triples.csv,table,included,8622
+outputs/gut-event-coverage/check.py,code,included,2672
+outputs/gut-event-coverage/summary.csv,table,included,459
+outputs/gut-event-coverage/vials.csv,table,included,1994
+outputs/heat-coma-closure/analyze.py,code,included,8419
+outputs/heat-coma-closure/cells.csv,table,included,13180
+outputs/heat-coma-closure/dose_by_temperature_and_sex.csv,table,included,207
+outputs/heat-coma-closure/night.csv,table,included,555
+outputs/heat-coma-closure/protocol.txt,method,included,4636
+outputs/heat-coma-closure/recovery_by_dose.csv,table,included,203
+outputs/heat-coma-closure/report.md,method,included,14226
+outputs/heat-coma-closure/split.csv,table,included,37579
+outputs/heat-coma-closure/summary.csv,table,included,2203
+outputs/heterogeneous-law/Mixtures.lean,code,included,5243
+outputs/heterogeneous-law/additional.csv,table,included,2647
+outputs/heterogeneous-law/birth.csv,table,included,104
+outputs/heterogeneous-law/birth_checks.csv,table,included,952
+outputs/heterogeneous-law/birth_witnesses.csv,table,included,1888
+outputs/heterogeneous-law/bounds.csv,table,included,660
+outputs/heterogeneous-law/checks_by_age.csv,table,included,2794
+outputs/heterogeneous-law/lean-check.txt,method,included,799
+outputs/heterogeneous-law/lower_witnesses.csv,table,included,749
+outputs/heterogeneous-law/materials.zip,input/package,source or duplicate package; see source and code catalog,1048064
+outputs/heterogeneous-law/observed.csv,table,included,869
+outputs/heterogeneous-law/predictions.csv,table,included,52546
+outputs/heterogeneous-law/search_models.py,code,included,4451
+outputs/heterogeneous-law/spread.csv,table,included,203
+outputs/heterogeneous-law/upper_witnesses.csv,table,included,3496
+outputs/heterogeneous-law/verify.py,code,included,5825
+outputs/hydraulic-hypothesis/biological_check.py,code,included,3100
+outputs/hydraulic-hypothesis/check.py,code,included,2263
+outputs/hydraulic-test/Order.lean,code,included,1892
+outputs/hydraulic-test/README.txt,method,included,6317
+outputs/hydraulic-test/am_inversions.csv,table,included,472
+outputs/hydraulic-test/amazon-plan.txt,method,included,852
+outputs/hydraulic-test/analysis.py,code,included,5624
+outputs/hydraulic-test/cr_inversions.csv,table,included,5226
+outputs/hydraulic-test/denominators.csv,table,included,216
+outputs/hydraulic-test/diameter.csv,table,included,487
+outputs/hydraulic-test/diameter.py,code,included,1014
+outputs/hydraulic-test/fetch.py,code,included,1045
+outputs/hydraulic-test/finish.py,code,included,8917
+outputs/hydraulic-test/layout.py,code,included,3021
+outputs/hydraulic-test/lean-check.txt,method,included,275
+outputs/hydraulic-test/mammals.py,code,included,4501
+outputs/hydraulic-test/order.py,code,included,2284
+outputs/hydraulic-test/pairs.csv,table,included,2380
+outputs/hydraulic-test/plan.txt,method,included,2036
+outputs/hydraulic-test/prepare.py,code,included,2905
+outputs/hydraulic-test/report.py,code,included,14686
+outputs/hydraulic-test/requirements.txt,code,included,79
+outputs/hydraulic-test/scores.csv,table,included,8939
+outputs/hydraulic-test/sites.csv,table,included,756
+outputs/hydraulic-test/sources.json,method,included,4083
+outputs/hydraulic-test/species.csv,table,included,3714
+outputs/hydraulic-test/study.zip,input/package,source or duplicate package; see source and code catalog,242213
+outputs/hydraulic-test/verify.py,code,included,1895
+outputs/inverse-methods-review-2026-12-16/coral-design.csv,table,included,397
+outputs/inverse-methods-review-2026-12-16/coral-design.json,method,included,702
+outputs/inverse-methods-review-2026-12-16/coral_design.py,code,included,2551
+outputs/inverse-methods-review-2026-12-16/index_search.py,code,included,3260
+outputs/inverse-methods-review-2026-12-16/review.md,method,included,32423
+outputs/joint-failure/OR.csv.gz,table,upstream forest input; see fetch script,881505
+outputs/joint-failure/README.txt,method,included,13594
+outputs/joint-failure/WA.csv.gz,table,upstream forest input; see fetch script,574632
+outputs/joint-failure/branches.csv,table,included,6351
+outputs/joint-failure/check.py,code,included,1986
+outputs/joint-failure/compare.py,code,included,2312
+outputs/joint-failure/connectivity.csv,table,included,244094
+outputs/joint-failure/connectivity.py,code,included,1820
+outputs/joint-failure/connectivity_rates.csv,table,included,2658
+outputs/joint-failure/coral.py,code,included,2524
+outputs/joint-failure/coral_pairs.csv,table,included,871
+outputs/joint-failure/coral_scores.csv,table,included,97961
+outputs/joint-failure/curves.csv,table,included,28198
+outputs/joint-failure/edges.csv.gz,table,included,451851
+outputs/joint-failure/extract.py,code,included,1109
+outputs/joint-failure/finish.py,code,included,16342
+outputs/joint-failure/gate_rates.csv,table,included,7879
+outputs/joint-failure/graph_sources.csv,table,included,6108
+outputs/joint-failure/graphs.py,code,included,2143
+outputs/joint-failure/groups.csv,table,included,82368
+outputs/joint-failure/inputs.zip,input/package,source or duplicate package; see source and code catalog,158610
+outputs/joint-failure/joint.zip,input/package,source or duplicate package; see source and code catalog,2948946
+outputs/joint-failure/joint_leaf.py,code,included,2935
+outputs/joint-failure/layout.py,code,included,2912
+outputs/joint-failure/leaf.py,code,included,3777
+outputs/joint-failure/leaf_data.py,code,included,1878
+outputs/joint-failure/leaf_get.py,code,included,846
+outputs/joint-failure/leaf_pairs.csv,table,included,9622
+outputs/joint-failure/leaf_scores.csv,table,included,22958
+outputs/joint-failure/models.py,code,included,2579
+outputs/joint-failure/nodes.csv.gz,table,included,521448
+outputs/joint-failure/old_curves.csv,table,included,20656
+outputs/joint-failure/old_groups.csv,table,included,43930
+outputs/joint-failure/old_rates.csv,table,included,6285
+outputs/joint-failure/old_scores.csv,table,included,13470
+outputs/joint-failure/panels.py,code,included,3527
+outputs/joint-failure/plan.txt,method,included,1560
+outputs/joint-failure/replay.py,code,included,813
+outputs/joint-failure/report.py,code,included,16670
+outputs/joint-failure/shared.py,code,included,3001
+outputs/joint-failure/sync.csv,table,included,207729
+outputs/joint-failure/sync_pairs.csv,table,included,3834
+outputs/joint-failure/sync_rates.csv,table,included,654
+outputs/joint-failure/system_test.py,code,included,1834
+outputs/joint-failure/systems.csv,table,included,20952
+outputs/joint-failure/threshold_scores.csv,table,included,1516
+outputs/joint-failure/total.csv,table,included,3515
+outputs/joint-failure/transition_scores.csv,table,included,11206
+outputs/joint-replacement/external-check.txt,method,included,3289
+outputs/kitagawa-growth/age_cells.csv,table,included,4719
+outputs/kitagawa-growth/age_panel.csv.gz,table,included,133947
+outputs/kitagawa-growth/age_support.csv,table,included,329
+outputs/kitagawa-growth/all_causes_frozen_coefficients.csv,table,included,2550
+outputs/kitagawa-growth/all_causes_score_differences.csv,table,included,3435
+outputs/kitagawa-growth/all_causes_validation.csv,table,included,2991
+outputs/kitagawa-growth/analyze.py,code,included,8790
+outputs/kitagawa-growth/cores.csv.gz,table,included,495785
+outputs/kitagawa-growth/frozen_coefficients.csv,table,included,2547
+outputs/kitagawa-growth/kitagawa.csv,table,included,1585
+outputs/kitagawa-growth/prepare.py,code,included,6682
+outputs/kitagawa-growth/report.py,code,included,20153
+outputs/kitagawa-growth/score_differences.csv,table,included,3447
+outputs/kitagawa-growth/sources.json,method,included,1046
+outputs/kitagawa-growth/validation.csv,table,included,3007
+outputs/kitagawa-growth/validation_predictions.csv.gz,table,included,519771
+outputs/known-species-forecasts/analyze.py,code,included,13449
+outputs/known-species-forecasts/get_malddaba.py,code,included,1747
+outputs/known-species-forecasts/predictions.csv,table,included,1100145
+outputs/known-species-forecasts/protocol.md,method,included,4044
+outputs/known-species-forecasts/reference_only_or_pooled.csv,table,included,1575140
+outputs/known-species-forecasts/report.py,code,included,10357
+outputs/known-species-forecasts/species.csv,table,included,45175
+outputs/last-reserve/check.py,code,included,10781
+outputs/last-reserve/plant_cells.csv,table,included,7895
+outputs/last-reserve/plant_contrasts.csv,table,included,10733
+outputs/last-reserve/plant_summary.csv,table,included,230
+outputs/last-reserve/plant_transitions.csv,table,included,572
+outputs/last-reserve/plant_zero.csv,table,included,164
+outputs/last-reserve/protocol.txt,method,included,7781
+outputs/last-reserve/worm_reversibility.csv,table,included,103
+outputs/last-reserve/worm_transfer.csv,table,included,2679
+outputs/lean-fpt/FirstPassageGompertz.lean,code,included,31528
+outputs/lean-fpt/README.md,method,included,11360
+outputs/lean-fpt/branching-proof.ru.md,method,included,6229
+outputs/lean-fpt/final-proof.ru.md,method,included,104162
+outputs/lean-fpt/lakefile.toml,code,included,243
+outputs/lean-fpt/lean-toolchain,code,included,25
+outputs/lean-fpt/proof.ru.md,method,included,3458
+outputs/lean-fpt/universality.ru.md,method,included,14027
+outputs/lesion-intervention-transfer/bladTumor.rda,input/package,intermediate file,1592
+outputs/lesion-intervention-transfer/bladder1.csv,table,included,10387
+outputs/lesion-intervention-transfer/checks.py,code,included,1420
+outputs/lesion-intervention-transfer/clinical-curves.csv,table,included,47142
+outputs/lesion-intervention-transfer/clinical-summary.csv,table,included,2228
+outputs/lesion-intervention-transfer/clinical.py,code,included,5320
+outputs/lesion-intervention-transfer/figures.R,code,included,1409
+outputs/lesion-intervention-transfer/mouse-predictions.csv.gz,table,included,102005
+outputs/lesion-intervention-transfer/mouse-score-changes.csv,table,included,1054
+outputs/lesion-intervention-transfer/mouse-summary.csv,table,included,3563
+outputs/lesion-intervention-transfer/mouse-weights.csv,table,included,10678
+outputs/lesion-intervention-transfer/mouse.py,code,included,6081
+outputs/lesion-intervention-transfer/protocol.txt,method,included,6645
+outputs/lesion-intervention-transfer/simulation-check.csv,table,included,366
+outputs/lesion-intervention-transfer/visits.csv,table,included,5670
+outputs/lethal-combinations/README.txt,method,included,5742
+outputs/lethal-combinations/analyze.py,code,included,8159
+outputs/lethal-combinations/audit.json,method,included,280
+outputs/lethal-combinations/combinations.csv,table,included,22772
+outputs/lethal-combinations/curves.csv,table,included,125907
+outputs/lethal-combinations/environment.csv,table,included,92968
+outputs/lethal-combinations/fetch.py,code,included,940
+outputs/lethal-combinations/fir.py,code,included,2028
+outputs/lethal-combinations/fir_ages.csv,table,included,528
+outputs/lethal-combinations/fir_validation.csv,table,included,189
+outputs/lethal-combinations/panels.py,code,included,1325
+outputs/lethal-combinations/protocol.txt,method,included,8066
+outputs/lethal-combinations/report.py,code,included,24775
+outputs/lethal-combinations/sensitivity.py,code,included,1608
+outputs/lethal-combinations/study.zip,input/package,source or duplicate package; see source and code catalog,1585690
+outputs/lethal-combinations/tests.csv,table,included,28477
+outputs/lethal-combinations/timing.csv,table,included,1030
+outputs/lethal-combinations/timing.py,code,included,4505
+outputs/lethal-combinations/timing_curves.csv,table,included,10543
+outputs/lethal-combinations/verify.py,code,included,3093
+outputs/lethal-combinations/zero_sensitivity.csv,table,included,1805
+outputs/marker-scaling/associations.csv,table,included,1521
+outputs/marker-scaling/associations.py,code,included,3902
+outputs/marker-scaling/calibration.csv,table,included,2016
+outputs/marker-scaling/calibration.py,code,included,1714
+outputs/marker-scaling/calibration_folds.csv,table,included,2272
+outputs/marker-scaling/cause_breadth.csv,table,included,1239
+outputs/marker-scaling/cause_spread.csv,table,included,2494
+outputs/marker-scaling/data.py,code,included,4099
+outputs/marker-scaling/fetch.py,code,included,1417
+outputs/marker-scaling/flow.csv,table,included,105
+outputs/marker-scaling/held_marker.csv,table,included,7443
+outputs/marker-scaling/human_flow.csv,table,included,116
+outputs/marker-scaling/human_panel.csv,table,upstream participant records; retrieve through source,2302845
+outputs/marker-scaling/human_signal.csv,table,included,1771
+outputs/marker-scaling/intermediate.csv,table,included,1225
+outputs/marker-scaling/intermediate.py,code,included,3795
+outputs/marker-scaling/intermediate_folds.csv,table,included,1743
+outputs/marker-scaling/joint_draws.npz,input/package,intermediate file,905662
+outputs/marker-scaling/map.csv,table,included,30746
+outputs/marker-scaling/mouse_panel.csv,table,included,908560
+outputs/marker-scaling/properties.csv,table,included,884
+outputs/marker-scaling/properties.py,code,included,3741
+outputs/marker-scaling/property_draws.npz,input/package,intermediate file,1007530
+outputs/marker-scaling/protocol.txt,method,included,2842
+outputs/marker-scaling/report.py,code,included,25820
+outputs/marker-scaling/residual.csv,table,included,170642
+outputs/marker-scaling/risk.py,code,included,8727
+outputs/marker-scaling/sources.csv,table,included,2807
+outputs/mathematical-lectures/build.py,code,included,3426
+outputs/mathematical-lectures/figures.py,code,included,8867
+outputs/mathematical-lectures/lectures-source.zip,input/package,source or duplicate package; see source and code catalog,170756
+outputs/mathematical-lectures/lectures.md,method,included,133627
+outputs/minimal-properties/layout.py,code,included,2912
+outputs/minimal-properties/note.py,code,included,17958
+outputs/mobility-landmark/analysis.py,code,included,10039
+outputs/mobility-landmark/contrast.csv,table,included,4016
+outputs/mobility-landmark/external.csv,table,included,2258
+outputs/mobility-landmark/figure.py,code,included,1780
+outputs/mobility-landmark/fixed-ages.csv,table,included,1181
+outputs/mobility-landmark/fixed-duration.csv,table,included,2724
+outputs/mobility-landmark/input.csv.gz,table,included,94066
+outputs/mobility-landmark/mobility-landmark.zip,input/package,source or duplicate package; see source and code catalog,209944
+outputs/mobility-landmark/out-of-scanner.csv,table,included,27218
+outputs/mobility-landmark/phase-bound.csv,table,included,1877
+outputs/mobility-landmark/plate-counts.csv,table,included,50444
+outputs/mobility-landmark/results.ru.txt,method,included,16702
+outputs/mobility-landmark/second-marker.csv,table,included,261
+outputs/mobility-landmark/survival-windows.csv,table,included,13102
+outputs/model-comparison/compare.py,code,included,5658
+outputs/model-comparison/diagnostics.csv,table,included,591
+outputs/model-comparison/limits.csv,table,included,934
+outputs/model-comparison/limits.py,code,included,1479
+outputs/model-comparison/results.json,method,included,76480
+outputs/multi-age/README.txt,method,included,5420
+outputs/multi-age/cat_all_rates.csv,table,included,874
+outputs/multi-age/cat_cardiac_rates.csv,table,included,962
+outputs/multi-age/cat_cause_directions.csv,table,included,973
+outputs/multi-age/cat_cause_shares.csv,table,included,392
+outputs/multi-age/cat_complication_transfer.csv,table,included,256
+outputs/multi-age/cat_history_bounds.csv,table,included,324
+outputs/multi-age/cat_rate_transfer.csv,table,included,265
+outputs/multi-age/cats.py,code,included,3627
+outputs/multi-age/climate.py,code,included,1352
+outputs/multi-age/forest_panel.py,code,included,4013
+outputs/multi-age/panel.csv.gz,table,included,223911
+outputs/multi-age/report.py,code,included,23192
+outputs/multi-age/tree_age_test.csv,table,included,4892
+outputs/multi-age/tree_agents.py,code,included,2430
+outputs/multi-age/tree_cause_transfer.csv,table,included,7248
+outputs/multi-age/tree_causes.csv,table,included,4882
+outputs/multi-age/tree_lags.csv,table,included,5054
+outputs/multi-age/tree_onsets.csv,table,included,331
+outputs/multi-age/tree_score_differences.csv,table,included,387
+outputs/multi-age/tree_scores.csv,table,included,1914
+outputs/multi-age/tree_validation_cells.csv.gz,table,included,663216
+outputs/multi-age/trees.py,code,included,9374
+outputs/multi-age/worm_age_rates.csv,table,included,632
+outputs/multi-age/worm_contrast_uncertainty.csv,table,included,120
+outputs/multi-age/worm_events.csv,table,included,6086
+outputs/multi-age/worm_individuals.csv,table,included,977
+outputs/multi-age/worm_validation.csv,table,included,2136
+outputs/multi-age/worms.py,code,included,4839
+outputs/network-dynamics/Allocation.lean,code,included,1760
+outputs/network-dynamics/README.txt,method,included,4531
+outputs/network-dynamics/additional.csv,table,included,30918
+outputs/network-dynamics/budget.py,code,included,3817
+outputs/network-dynamics/candidates.csv,table,included,111767
+outputs/network-dynamics/check.py,code,included,3226
+outputs/network-dynamics/finish.py,code,included,14536
+outputs/network-dynamics/ids.txt,method,included,1013
+outputs/network-dynamics/layout.py,code,included,3021
+outputs/network-dynamics/lean-check.txt,method,included,433
+outputs/network-dynamics/metadata.py,code,included,1528
+outputs/network-dynamics/references.csv,table,included,6509
+outputs/network-dynamics/report.py,code,included,18857
+outputs/network-dynamics/retry.py,code,included,1276
+outputs/network-dynamics/search.py,code,included,3955
+outputs/network-dynamics/study.zip,input/package,source or duplicate package; see source and code catalog,384713
+outputs/network-dynamics/theory.py,code,included,14982
+outputs/network-dynamics/web_queries.txt,method,included,4583
+outputs/network-dynamics/wiring.csv,table,included,27199
+outputs/network-law/check.py,code,included,3061
+outputs/network-law/materials.zip,input/package,source or duplicate package; see source and code catalog,279510
+outputs/network-law/model_checks.csv,table,included,541
+outputs/new-coral-recovery/check.py,code,included,1895
+outputs/new-coral-recovery/conditions.csv,table,included,371
+outputs/observed-renewal/README.txt,method,included,13236
+outputs/observed-renewal/age_comparison.csv,table,included,3638
+outputs/observed-renewal/age_rates.csv,table,included,8187
+outputs/observed-renewal/age_rates.py,code,included,2511
+outputs/observed-renewal/counts.csv,table,included,4371
+outputs/observed-renewal/diagnostics.py,code,included,4480
+outputs/observed-renewal/fetch.py,code,included,718
+outputs/observed-renewal/fit.py,code,included,1926
+outputs/observed-renewal/horizons.csv,table,included,2812
+outputs/observed-renewal/intervals.csv,table,included,26803
+outputs/observed-renewal/layout.py,code,included,3025
+outputs/observed-renewal/matched.csv,table,included,11175
+outputs/observed-renewal/matched.py,code,included,2364
+outputs/observed-renewal/matrices.csv,table,included,8726
+outputs/observed-renewal/network.py,code,included,4174
+outputs/observed-renewal/paired.csv,table,included,18320
+outputs/observed-renewal/predict.py,code,included,4241
+outputs/observed-renewal/prepare.py,code,included,5572
+outputs/observed-renewal/profiles.csv,table,included,35393
+outputs/observed-renewal/protocol.txt,method,included,3059
+outputs/observed-renewal/rates.csv,table,included,12922
+outputs/observed-renewal/report.py,code,included,31491
+outputs/observed-renewal/score.py,code,included,4317
+outputs/observed-renewal/scores.csv,table,included,83293
+outputs/observed-renewal/screen.csv,table,included,1890
+outputs/observed-renewal/shape.csv,table,included,38021
+outputs/observed-renewal/sources.json,method,included,1215
+outputs/observed-renewal/states.csv,table,included,4446
+outputs/observed-renewal/study.zip,input/package,source or duplicate package; see source and code catalog,436346
+outputs/observed-renewal/transfer_parameters.csv,table,included,59744
+outputs/observed-renewal/uncertainty.py,code,included,1470
+outputs/observed-renewal/verify.py,code,included,2461
+outputs/onset-cause/README.txt,method,included,4809
+outputs/onset-cause/dog_intervals.csv,table,included,218
+outputs/onset-cause/dog_sources.csv,table,included,521
+outputs/onset-cause/dogs.py,code,included,1006
+outputs/onset-cause/flies.py,code,included,4821
+outputs/onset-cause/fly_age_cells.csv,table,included,20173
+outputs/onset-cause/fly_contrasts.csv,table,included,1361
+outputs/onset-cause/fly_forecasts.csv,table,included,8903
+outputs/onset-cause/fly_registered_delays.csv,table,included,1344
+outputs/onset-cause/forest.py,code,included,3879
+outputs/onset-cause/report.py,code,included,23022
+outputs/onset-cause/tree_after_break.csv,table,included,1782
+outputs/onset-cause/tree_age_forecast.csv,table,included,442
+outputs/onset-cause/tree_contrast_uncertainty.csv,table,included,161
+outputs/onset-cause/tree_heldout.csv,table,included,3455
+outputs/onset-cause/tree_incidence_strata.csv,table,included,2392
+outputs/onset-cause/tree_lag_bounds.csv,table,included,8145
+outputs/onset-cause/tree_panel.csv.gz,table,included,172757
+outputs/onset-cause/tree_summary.py,code,included,6574
+outputs/onset-cause/worm_crossings.csv,table,included,2836
+outputs/onset-cause/worm_trajectories.csv,table,included,3354
+outputs/onset-cause/worms.py,code,included,2068
+outputs/ordered-state-check/all_common_strata.csv,table,included,3099
+outputs/ordered-state-check/check.py,code,included,9864
+outputs/ordered-state-check/contrasts.csv,table,included,6025
+outputs/ordered-state-check/design.txt,method,included,3669
+outputs/ordered-state-check/matched.csv,table,included,36636
+outputs/ordered-state-check/readme.ru.txt,method,included,6146
+outputs/ordered-state-check/state_counts.csv,table,included,4185
+outputs/ordered-state-check/still_green.csv,table,included,781
+outputs/ordinary-reserve/analyze.py,code,included,9802
+outputs/ordinary-reserve/animal_reserve_forecasts.csv,table,included,143108
+outputs/ordinary-reserve/animal_reserve_scores.csv,table,included,1442
+outputs/ordinary-reserve/check.py,code,included,4371
+outputs/ordinary-reserve/common.py,code,included,1714
+outputs/ordinary-reserve/common_age_6_5.csv,table,included,24264
+outputs/ordinary-reserve/deer_age_curve.csv,table,included,104645
+outputs/ordinary-reserve/deer_annual_predictions.csv,table,included,311122
+outputs/ordinary-reserve/deer_coverage.csv,table,included,14506
+outputs/ordinary-reserve/fetch.py,code,included,1971
+outputs/ordinary-reserve/matched_stem_forecasts.csv,table,included,19210
+outputs/ordinary-reserve/multiyear.py,code,included,7123
+outputs/ordinary-reserve/plot.py,code,included,1216
+outputs/ordinary-reserve/protocol.md,method,included,10366
+outputs/ordinary-reserve/report.md,method,included,19516
+outputs/ordinary-reserve/seasonal_pairs.csv,table,included,74353
+outputs/ordinary-reserve/tree_forecasts.csv,table,included,18257
+outputs/ordinary-reserve/tree_species.csv,table,included,585
+outputs/ordinary-reserve/trees_from_june.csv,table,included,7494
+outputs/ordinary-reserve/uncertainty.csv,table,included,1229
+outputs/ordinary-reserve/winter_predictions.csv,table,included,53839
+outputs/ordinary-reserve/winter_site_year.csv,table,included,4223
+outputs/ordinary-reserve/winter_survival.csv,table,included,6088
+outputs/organism-history/analyze.py,code,included,7971
+outputs/organism-history/fetch.py,code,included,1467
+outputs/organism-history/inputs/DaphniaEndpoints.csv,table,upstream input or cache,16754
+outputs/organism-history/inputs/DaphniaIndividualData.csv,table,upstream input or cache,1843519
+outputs/organism-history/inputs/Quarles_Size and Physiology Data.csv,table,upstream input or cache,162296
+outputs/organism-history/predictions.csv,table,included,493652
+outputs/organism-history/protocol.txt,method,included,5863
+outputs/organism-history/scores.csv,table,included,6424
+outputs/overlap-law/Overlap.lean,code,included,5266
+outputs/overlap-law/bounds.csv,table,included,394
+outputs/overlap-law/calculations.txt,method,included,722
+outputs/overlap-law/checks.py,code,included,5118
+outputs/overlap-law/curves.csv,table,included,111103
+outputs/overlap-law/example_curves.csv,table,included,25224
+outputs/overlap-law/examples.py,code,included,373
+outputs/overlap-law/graphs.csv,table,included,773
+outputs/overlap-law/lean-check.txt,method,included,992
+outputs/overlap-law/materials.zip,input/package,source or duplicate package; see source and code catalog,788583
+outputs/overlap-law/observed.csv,table,included,869
+outputs/paired-depletion/analyze.py,code,included,6853
+outputs/paired-depletion/bee_curves.csv,table,included,531
+outputs/paired-depletion/bee_individuals.csv,table,included,7602
+outputs/paired-depletion/bee_summary.csv,table,included,592
+outputs/paired-depletion/fetch.py,code,included,1780
+outputs/paired-depletion/plant_coverage.csv,table,included,825
+outputs/paired-depletion/plant_curves.csv,table,included,230
+outputs/paired-depletion/plant_pairs.csv,table,included,2991
+outputs/paired-depletion/plant_summary.csv,table,included,223
+outputs/paired-depletion/protocol.md,method,included,5390
+outputs/paired-depletion/report.md,method,included,9579
+outputs/paired-reserve/annual-risks.csv,table,included,400
+outputs/paired-reserve/cats-table3.csv,table,included,516
+outputs/paired-reserve/check.py,code,included,3187
+outputs/paired-reserve/paired-reserve.zip,input/package,source or duplicate package; see source and code catalog,9593
+outputs/paired-reserve/protocol.txt,method,included,3449
+outputs/part-host/contrasts.csv,table,included,9546
+outputs/part-host/readout.py,code,included,12396
+outputs/phase-ceilings/citp.csv.gz,table,included,11790
+outputs/phase-ceilings/citp_automated.csv.gz,table,included,4630
+outputs/phase-ceilings/drido.csv.gz,table,included,6427
+outputs/phase-ceilings/earlier_origin.csv,table,included,1023
+outputs/phase-ceilings/early_fi.csv.gz,table,included,5177
+outputs/phase-ceilings/figure.py,code,included,1978
+outputs/phase-ceilings/gompertz_contrasts.csv,table,included,10282
+outputs/phase-ceilings/itp.csv.gz,table,included,42873
+outputs/phase-ceilings/marker.csv,table,included,1465
+outputs/phase-ceilings/mouse_replication.csv,table,included,2198
+outputs/phase-ceilings/phase-ceilings.zip,input/package,source or duplicate package; see source and code catalog,232849
+outputs/phase-ceilings/prepare.py,code,included,2822
+outputs/phase-ceilings/proof.ru.txt,method,included,8393
+outputs/phase-ceilings/readme.ru.txt,method,included,12503
+outputs/phase-ceilings/sensitivity.py,code,included,3945
+outputs/phase-ceilings/start_shift.csv,table,included,479
+outputs/phase-ceilings/test_windows.py,code,included,4421
+outputs/phase-ceilings/theory_check.py,code,included,977
+outputs/phase-ceilings/timing.csv,table,included,3694
+outputs/phase-ceilings/windows.csv,table,included,61339
+outputs/phase-law-new/Auld Data.xlsx,input/package,intermediate file,19665
+outputs/phase-law-new/Bee_Life_History_Traits_RSOS.csv,table,included,329198
+outputs/phase-law-new/README.txt,method,included,1959
+outputs/phase-law-new/bmt.csv,table,included,8355
+outputs/phase-law-new/bound_summary.csv,table,included,322
+outputs/phase-law-new/bounds.csv,table,included,407649
+outputs/phase-law-new/bounds.py,code,included,2624
+outputs/phase-law-new/check.py,code,included,5335
+outputs/phase-law-new/coefficients.csv,table,included,13534
+outputs/phase-law-new/curves.csv,table,included,693090
+outputs/phase-law-new/folds.csv,table,included,4874
+outputs/phase-law-new/law.py,code,included,1253
+outputs/phase-law-new/phase-law.zip,input/package,source or duplicate package; see source and code catalog,1961888
+outputs/phase-law-new/phenology.csv,table,included,23500
+outputs/phase-law-new/plaa018_suppl_supplementary_dataset_tables.xlsx,input/package,intermediate file,108662
+outputs/phase-law-new/protocol.txt,method,included,1283
+outputs/phase-law-new/recovery.py,code,included,2518
+outputs/phase-law-new/recovery_centers.csv,table,included,501
+outputs/phase-law-new/recovery_coefficients.csv,table,included,614
+outputs/phase-law-new/report.py,code,included,18113
+outputs/phase-law-new/snail_Sheet1.csv,table,included,6343
+outputs/phase-law-new/sources.json,method,included,803
+outputs/phase-law-new/summary.csv,table,included,678
+outputs/physics-reliability-law/verify.py,code,included,3649
+outputs/pine-duration/check_masson_pine.py,code,included,2040
+outputs/pine-duration/check_precision.py,code,included,1592
+outputs/ponderosa-threshold/README.txt,method,included,3368
+outputs/ponderosa-threshold/calibration-cells-expanded.csv,table,included,3914
+outputs/ponderosa-threshold/calibration-cells.csv,table,included,7437
+outputs/ponderosa-threshold/coverage.txt,method,included,1374
+outputs/ponderosa-threshold/evaluate.py,code,included,5641
+outputs/ponderosa-threshold/excluded-plots.csv.gz,table,included,6743
+outputs/ponderosa-threshold/forecasts-expanded.csv,table,included,5218
+outputs/ponderosa-threshold/forecasts.csv,table,included,9715
+outputs/ponderosa-threshold/panel-expanded.csv.gz,table,included,76852
+outputs/ponderosa-threshold/panel.csv.gz,table,included,67004
+outputs/ponderosa-threshold/panel.py,code,included,6331
+outputs/ponderosa-threshold/ponderosa-threshold.zip,input/package,source or duplicate package; see source and code catalog,196943
+outputs/ponderosa-threshold/protocol.txt,method,included,7296
+outputs/ponderosa-threshold/report.py,code,included,13386
+outputs/ponderosa-threshold/results-expanded.csv,table,included,10052
+outputs/ponderosa-threshold/results.csv,table,included,18802
+outputs/ponderosa-threshold/verify.py,code,included,2507
+outputs/post-mobility/check.py,code,included,10432
+outputs/post-mobility/diagnostics.csv,table,included,1347
+outputs/post-mobility/figure.py,code,included,2521
+outputs/post-mobility/ordered-pairs-diagnostics.csv,table,included,1340
+outputs/post-mobility/ordered-pairs-folds.csv,table,included,13382
+outputs/post-mobility/permutation.csv,table,included,218
+outputs/post-mobility/post-mobility.zip,input/package,source or duplicate package; see source and code catalog,373055
+outputs/post-mobility/predictions.csv,table,included,49212
+outputs/post-mobility/residual-hazards.csv,table,included,1044
+outputs/post-mobility/results.ru.txt,method,included,16464
+outputs/post-mobility/scanner-diagnostics.csv,table,included,5278
+outputs/post-mobility/transfer-summary.csv,table,included,3985
+outputs/post-mobility/window-by-scanner.csv,table,included,5680
+outputs/post-mobility/window-predictions.csv,table,included,1697
+outputs/post-mobility/within-curves.csv,table,included,728725
+outputs/post-mobility/within-summary.csv,table,included,1437
+outputs/project-audit-2026-12-10/classification-theorem.txt,method,included,3265
+outputs/project-audit-2026-12-10/lean-audit.txt,method,included,23256
+outputs/project-audit-2026-12-10/renewable-reserve.txt,method,included,3754
+outputs/project-audit-2026-12-10/verify_examples.py,code,included,1052
+outputs/project-audit-2026-12-10/verify_lean.py,code,included,1830
+outputs/project-audit-2026-12-10/verify_tables.py,code,included,3024
+outputs/protected-states/README.txt,method,included,11940
+outputs/protected-states/alternatives.csv,table,included,1281
+outputs/protected-states/analysis.py,code,included,17723
+outputs/protected-states/bands.csv,table,included,27576
+outputs/protected-states/benchmarks.csv,table,included,693
+outputs/protected-states/check_change.csv,table,included,48
+outputs/protected-states/classes.csv,table,included,24511
+outputs/protected-states/counts.csv,table,included,22216
+outputs/protected-states/endpoint_check.csv,table,included,321
+outputs/protected-states/hashes.json,method,included,362
+outputs/protected-states/hydraulic.csv,table,included,893
+outputs/protected-states/marker_sensitivity.csv,table,included,224
+outputs/protected-states/movement_only.csv,table,included,2148
+outputs/protected-states/protected-states.zip,input/package,source or duplicate package; see source and code catalog,79228
+outputs/protected-states/protocol.md,method,included,5556
+outputs/protected-states/report.py,code,included,43371
+outputs/protected-states/screen.csv,table,included,15040
+outputs/protected-states/second_classes.csv,table,included,467
+outputs/protected-states/second_marker.csv,table,included,412
+outputs/protected-states/stop_order.csv,table,included,72
+outputs/protected-states/transfer.csv,table,included,6100
+outputs/protected-states/two_laws.csv,table,included,1093
+outputs/protected-states/worm_order.csv,table,included,122
+outputs/rdw-asymmetry/drift_prediction.csv,table,included,611
+outputs/rdw-asymmetry/drifts.csv,table,included,874
+outputs/rdw-asymmetry/heterogeneity.csv,table,included,1486
+outputs/rdw-asymmetry/heterogeneity.py,code,included,5571
+outputs/rdw-asymmetry/omit_marker.csv,table,included,4016
+outputs/rdw-asymmetry/protocol.txt,method,included,2038
+outputs/rdw-asymmetry/shared.py,code,included,612
+outputs/rdw-asymmetry/weak_scale.csv,table,included,317
+outputs/rdw-mechanisms/absolute_contrasts.csv,table,included,653
+outputs/rdw-mechanisms/cause_followup.py,code,included,3215
+outputs/rdw-mechanisms/cause_full_person_time.csv,table,included,1168
+outputs/rdw-mechanisms/common.py,code,included,934
+outputs/rdw-mechanisms/contrasts.py,code,included,5566
+outputs/rdw-mechanisms/forecast.py,code,included,6929
+outputs/rdw-mechanisms/forecast_folds.csv,table,included,24761
+outputs/rdw-mechanisms/forecast_results.csv,table,included,33290
+outputs/rdw-mechanisms/frailty.py,code,included,3113
+outputs/rdw-mechanisms/frailty_fit.csv,table,included,178
+outputs/rdw-mechanisms/frailty_fixed_marker.csv,table,included,703
+outputs/rdw-mechanisms/frailty_profile.csv,table,included,369
+outputs/rdw-mechanisms/history_HR.csv,table,included,412
+outputs/rdw-mechanisms/history_counts.csv,table,included,114
+outputs/rdw-mechanisms/human_cause_folds.csv,table,included,7615
+outputs/rdw-mechanisms/human_causes.csv,table,included,5419
+outputs/rdw-mechanisms/human_intensity.csv,table,included,1126
+outputs/rdw-mechanisms/humans.py,code,included,2335
+outputs/rdw-mechanisms/late_observed.csv,table,included,1486
+outputs/rdw-mechanisms/protocol.txt,method,included,2323
+outputs/rdw-mechanisms/report.py,code,included,22814
+outputs/rdw-mechanisms/scale_summary.csv,table,included,1113
+outputs/rdw-mechanisms/scaled_HR_ratios.csv,table,included,227
+outputs/rdw-mechanisms/transfer_interval.py,code,included,816
+outputs/rdw-mechanisms/transfer_joint_intervals.csv,table,included,2930
+outputs/recipient-age/check.py,code,included,2072
+outputs/recipient-age/evidence.csv,table,included,3645
+outputs/recovery-survival-rank/compare.py,code,included,9020
+outputs/recovery-survival-rank/contrasts.csv,table,included,5025
+outputs/recovery-survival-rank/design.txt,method,included,3061
+outputs/recovery-survival-rank/leave_one_stratum_out.csv,table,included,1818
+outputs/recovery-survival-rank/observations.csv,table,included,26730
+outputs/recovery-survival-rank/permutation_survival.csv,table,included,171
+outputs/recovery-survival-rank/profiles.csv,table,included,5106
+outputs/recovery-survival-rank/result.ru.txt,method,included,9814
+outputs/reliability-bounds/README.txt,method,included,1389
+outputs/reliability-bounds/bands.csv,table,included,180761
+outputs/reliability-bounds/bounds.py,code,included,3541
+outputs/reliability-bounds/criteria.csv,table,included,1394
+outputs/reliability-bounds/exact_checks.csv,table,included,994026
+outputs/reliability-bounds/example.csv,table,included,11193
+outputs/reliability-bounds/flow.txt,method,included,1223
+outputs/reliability-bounds/gompertz.csv,table,included,36428
+outputs/reliability-bounds/hashes.json,method,included,2243
+outputs/reliability-bounds/juniper_states.csv,table,included,224
+outputs/reliability-bounds/paired.py,code,included,1429
+outputs/reliability-bounds/pairs.csv,table,included,4716
+outputs/reliability-bounds/plan.txt,method,included,3984
+outputs/reliability-bounds/prepare.py,code,included,2312
+outputs/reliability-bounds/replicate.py,code,included,1607
+outputs/reliability-bounds/replication.csv,table,included,1886
+outputs/reliability-bounds/replication_diff.csv,table,included,1994
+outputs/reliability-bounds/report.py,code,included,42400
+outputs/reliability-bounds/requirements.txt,code,included,96
+outputs/reliability-bounds/scores.csv,table,included,7944
+outputs/reliability-bounds/species.csv,table,included,59583
+outputs/reliability-bounds/states.csv,table,included,21828
+outputs/reliability-bounds/traits.csv,table,included,333
+outputs/reliability-bounds/transfer.py,code,included,4445
+outputs/reliability-bounds/verify.py,code,included,2886
+outputs/reliability-extension/Reliability.lean,code,included,5402
+outputs/reliability-extension/checks.py,code,included,4510
+outputs/reliability-extension/curves.csv,table,included,15853
+outputs/reliability-extension/lean-check.txt,method,included,1073
+outputs/reliability-extension/proofs.zip,input/package,source or duplicate package; see source and code catalog,585974
+outputs/remaining-risk/README.txt,method,included,3256
+outputs/remaining-risk/classes.csv,table,included,6436
+outputs/remaining-risk/cohorts.csv.gz,table,included,55010
+outputs/remaining-risk/cohorts.py,code,included,6443
+outputs/remaining-risk/contrasts.csv,table,included,34313
+outputs/remaining-risk/county_check.py,code,included,996
+outputs/remaining-risk/county_classes.csv,table,included,5398
+outputs/remaining-risk/county_contrasts.csv,table,included,28609
+outputs/remaining-risk/county_sizes.csv,table,included,942
+outputs/remaining-risk/donana.csv,table,included,1599
+outputs/remaining-risk/donana.py,code,included,1103
+outputs/remaining-risk/evaluate.py,code,included,3797
+outputs/remaining-risk/hoel.csv,table,included,6092
+outputs/remaining-risk/paired_sensitivity.csv,table,included,8570
+outputs/remaining-risk/protocol.txt,method,included,7653
+outputs/remaining-risk/remaining-risk.zip,input/package,source or duplicate package; see source and code catalog,103712
+outputs/remaining-risk/report.py,code,included,20363
+outputs/remaining-risk/risks.csv,table,included,20428
+outputs/remaining-risk/sensitivity.py,code,included,2114
+outputs/remaining-risk/source_hashes.txt,method,included,580
+outputs/remodelling-law/README.txt,method,included,5756
+outputs/remodelling-law/Renewal.lean,code,included,5810
+outputs/remodelling-law/hetero.py,code,included,940
+outputs/remodelling-law/heterogeneous.csv,table,included,23850
+outputs/remodelling-law/independent.csv,table,included,156
+outputs/remodelling-law/lean-check.txt,method,included,1120
+outputs/remodelling-law/materials.zip,input/package,source or duplicate package; see source and code catalog,372824
+outputs/remodelling-law/memory.csv,table,included,35112
+outputs/remodelling-law/model.py,code,included,4084
+outputs/remodelling-law/paths.csv,table,included,51874
+outputs/remodelling-law/report.py,code,included,55460
+outputs/remodelling-law/run.txt,method,included,870
+outputs/remodelling-law/verify.py,code,included,1158
+outputs/renal-reserve-survival/calculate.py,code,included,4212
+outputs/renal-reserve-survival/curves.csv,table,included,13285
+outputs/renal-reserve-survival/design.txt,method,included,1245
+outputs/renal-reserve-survival/figure.py,code,included,4820
+outputs/renal-reserve-survival/groups.csv,table,included,242
+outputs/renal-reserve-survival/readme.ru.txt,method,included,9123
+outputs/renewable-reserve/README.txt,method,included,7791
+outputs/renewable-reserve/basins.csv,table,included,123853
+outputs/renewable-reserve/basins.py,code,included,2073
+outputs/renewable-reserve/boundary.csv,table,included,24747
+outputs/renewable-reserve/bridge.csv,table,included,267
+outputs/renewable-reserve/bridge.py,code,included,1807
+outputs/renewable-reserve/dynamics.py,code,included,3085
+outputs/renewable-reserve/feedback_curves.csv,table,included,844689
+outputs/renewable-reserve/feedback_summary.csv,table,included,1300
+outputs/renewable-reserve/figures.py,code,included,3822
+outputs/renewable-reserve/finite.csv,table,included,985
+outputs/renewable-reserve/finite.py,code,included,3291
+outputs/renewable-reserve/layout.py,code,included,2912
+outputs/renewable-reserve/regimes.csv,table,included,690
+outputs/renewable-reserve/report.py,code,included,44262
+outputs/renewable-reserve/reserve.zip,input/package,source or duplicate package; see source and code catalog,854658
+outputs/renewable-reserve/topology.csv,table,included,354194
+outputs/renewable-reserve/topology.py,code,included,1717
+outputs/renewal-fpt/README.txt,method,included,3307
+outputs/renewal-fpt/Renewal.lean,code,included,1825
+outputs/renewal-fpt/check.py,code,included,4653
+outputs/renewal-fpt/checks.txt,method,included,569
+outputs/renewal-fpt/curves.csv,table,included,449684
+outputs/renewal-fpt/layout.py,code,included,3024
+outputs/renewal-fpt/lean-check.txt,method,included,496
+outputs/renewal-fpt/report.py,code,included,46315
+outputs/renewal-fpt/study.zip,input/package,source or duplicate package; see source and code catalog,585764
+outputs/repair-law/README.txt,method,included,5377
+outputs/repair-law/Repair.lean,code,included,4895
+outputs/repair-law/bulk.csv,table,included,334
+outputs/repair-law/catalogue.csv,table,included,136790
+outputs/repair-law/curves.csv,table,included,219226
+outputs/repair-law/examples.csv,table,included,1636
+outputs/repair-law/intervention.csv,table,included,243
+outputs/repair-law/lean-check.txt,method,included,917
+outputs/repair-law/limits.csv,table,included,64212
+outputs/repair-law/limits.py,code,included,2817
+outputs/repair-law/limits.txt,method,included,662
+outputs/repair-law/materials.zip,input/package,source or duplicate package; see source and code catalog,466727
+outputs/repair-law/net.py,code,included,4813
+outputs/repair-law/report.py,code,included,56098
+outputs/repair-law/run.txt,method,included,866
+outputs/repair-law/stages.csv,table,included,1527
+outputs/repair-law/stages.py,code,included,1817
+outputs/repair-law/verify.py,code,included,879
+outputs/repair-law/verify.txt,method,included,131
+outputs/replacement-history/acacia_panel.csv,table,included,43683
+outputs/replacement-history/analyze.py,code,included,8068
+outputs/replacement-history/external_oak.csv,table,included,1174
+outputs/replacement-history/followup_after_loss.csv,table,included,289
+outputs/replacement-history/heldout.csv,table,included,31051
+outputs/replacement-history/holm_oak.csv,table,included,80
+outputs/replacement-history/inputs/acacia.zip,input/package,upstream input or cache,1454391
+outputs/replacement-history/inputs/ishikawa.csv,table,upstream input or cache,327
+outputs/replacement-history/inputs/oak_table1.csv,table,upstream input or cache,596
+outputs/replacement-history/oak_followup.csv,table,included,1756
+outputs/replacement-history/oak_tama.csv,table,included,197
+outputs/replacement-history/prior_analysis.py,code,included,11965
+outputs/replacement-history/scores.csv,table,included,3816
+outputs/replacement-history/transition_counts.csv,table,included,2501
+outputs/replacement-history/two_visits.csv,table,included,46902
+outputs/replacement-test/analyze.py,code,included,7642
+outputs/replacement-test/comparisons.csv,table,included,975
+outputs/replacement-test/harvard_cohort.csv,table,included,9308
+outputs/replacement-test/inputs/SHA256.txt,method,upstream input or cache,422
+outputs/replacement-test/inputs/hf002-02-experiment.csv,table,upstream input or cache,932587
+outputs/replacement-test/inputs/metadata.xlsx,input/package,upstream input or cache,11825
+outputs/replacement-test/inputs/oak_table1.csv,table,upstream input or cache,596
+outputs/replacement-test/inputs/stage-shift dataset.csv,table,upstream input or cache,30594
+outputs/replacement-test/oak_season1.csv,table,included,942
+outputs/replacement-test/oak_season3.csv,table,included,713
+outputs/replacement-test/predictions.csv,table,included,71008
+outputs/replacement-test/report.py,code,included,12715
+outputs/replacement-test/validation.csv,table,included,2817
+outputs/reserve-forecast/comparisons.csv,table,included,1674
+outputs/reserve-forecast/forecast.py,code,included,4001
+outputs/reserve-forecast/freeze.json,method,included,146
+outputs/reserve-forecast/observed.csv,table,included,3446
+outputs/reserve-forecast/predictions.csv,table,included,30283
+outputs/reserve-forecast/prepare.py,code,included,4214
+outputs/reserve-forecast/protocol.txt,method,included,4958
+outputs/reserve-forecast/rates.csv,table,included,418
+outputs/reserve-forecast/report.py,code,included,12979
+outputs/reserve-forecast/score.py,code,included,3801
+outputs/reserve-forecast/scores.csv,table,included,9335
+outputs/reserve-forecast/verify.py,code,included,2473
+outputs/reserve-heldout/absolute-risks.csv,table,included,8703
+outputs/reserve-heldout/absolute_risk.py,code,included,5327
+outputs/reserve-heldout/check.py,code,included,10174
+outputs/reserve-heldout/counts.csv,table,included,850
+outputs/reserve-heldout/plant-site-sensitivity.csv,table,included,50522
+outputs/reserve-heldout/protocol.txt,method,included,5802
+outputs/reserve-heldout/results.csv,table,included,23989
+outputs/reserve-heldout/scope-audit.csv,table,included,7422
+outputs/reserve-heldout/scope_audit.py,code,included,6549
+outputs/reserve-heldout/verify.py,code,included,2444
+outputs/reserve-location-time/check.py,code,included,9072
+outputs/reserve-location-time/matching_bounds.tsv,table,included,1625
+outputs/reserve-location-time/mouse_primary_pairs.tsv,table,included,3588
+outputs/reserve-location-time/mouse_stricter_pairs.tsv,table,included,3215
+outputs/reserve-location-time/protocol.txt,method,included,4391
+outputs/reserve-location-time/results.tsv,table,included,2531
+outputs/reserve-location-time/tree_primary_pairs.tsv,table,included,616
+outputs/reserve-location-time/tree_reserve_amount_sensitivity_pairs.tsv,table,included,216
+outputs/reserve-location-time/tree_stricter_pairs.tsv,table,included,588
+outputs/reserve-selection-balance/curvature.py,code,included,2052
+outputs/reserve-selection-balance/folds.csv,table,included,216435
+outputs/reserve-selection-balance/mouse_panel.csv.gz,table,included,57012
+outputs/reserve-selection-balance/performance.csv,table,included,1744
+outputs/reserve-selection-balance/plant_panel.csv.gz,table,included,5855
+outputs/reserve-selection-balance/replication.zip,input/package,source or duplicate package; see source and code catalog,132541
+outputs/reserve-selection-balance/report.ru.txt,method,included,12412
+outputs/reserve-selection-balance/summary.csv,table,included,4230
+outputs/reserve-selection-balance/test_balance.py,code,included,9643
+outputs/reserve-tail/checks.json,method,included,262
+outputs/reserve-tail/comparisons.csv,table,included,4105
+outputs/reserve-tail/equal_environment.csv,table,included,352
+outputs/reserve-tail/evaluate.py,code,included,4159
+outputs/reserve-tail/freeze.json,method,included,154
+outputs/reserve-tail/outcomes.csv,table,included,2774
+outputs/reserve-tail/predict.py,code,included,5241
+outputs/reserve-tail/predictions.csv,table,included,158008
+outputs/reserve-tail/protocol.txt,method,included,4670
+outputs/reserve-tail/report.py,code,included,12612
+outputs/reserve-tail/scores.csv,table,included,3597
+outputs/reserve-tail/source_sensitivity.csv,table,included,3110
+outputs/reserve-tail/support.csv,table,included,705
+outputs/reserve-tail/upstream/forecast.py,code,upstream input or cache,4001
+outputs/reserve-tail/upstream/prepare.py,code,upstream input or cache,4214
+outputs/reserve-tail/upstream/previous_predictions.csv,table,upstream input or cache,30283
+outputs/reserve-tail/verify.py,code,included,3835
+outputs/reserve-test/README.txt,method,included,10881
+outputs/reserve-test/bounds.csv,table,included,8886
+outputs/reserve-test/check.py,code,included,3026
+outputs/reserve-test/coefficients.csv,table,included,6237
+outputs/reserve-test/cohorts.csv,table,included,1082
+outputs/reserve-test/contributions.csv,table,included,1277
+outputs/reserve-test/diagnostics.py,code,included,4714
+outputs/reserve-test/fetch.py,code,included,1422
+outputs/reserve-test/flow.csv,table,included,199
+outputs/reserve-test/folds.csv,table,included,332
+outputs/reserve-test/forecasts.csv,table,included,7762
+outputs/reserve-test/hashes.json,method,included,584
+outputs/reserve-test/mammals.csv,table,included,1093
+outputs/reserve-test/mammals.py,code,included,2616
+outputs/reserve-test/order.py,code,included,3486
+outputs/reserve-test/predict.py,code,included,6515
+outputs/reserve-test/prepare.py,code,included,2905
+outputs/reserve-test/profiles.csv,table,included,4758
+outputs/reserve-test/protocol.txt,method,included,4800
+outputs/reserve-test/replicate.py,code,included,2517
+outputs/reserve-test/replication.csv,table,included,29065
+outputs/reserve-test/replication_coefficients.csv,table,included,20154
+outputs/reserve-test/replication_scores.csv,table,included,15280
+outputs/reserve-test/report.py,code,included,31509
+outputs/reserve-test/requirements.txt,code,included,79
+outputs/reserve-test/reserve-study.zip,input/package,source or duplicate package; see source and code catalog,311837
+outputs/reserve-test/scores.csv,table,included,3941
+outputs/reserve-test/shared_contributions.csv,table,included,1277
+outputs/reserve-test/shared_profiles.csv,table,included,4754
+outputs/reserve-test/transfer.csv,table,included,8776
+outputs/reserve-test/transfer.py,code,included,3591
+outputs/resource-law/README.txt,method,included,6126
+outputs/resource-law/Resource.lean,code,included,5421
+outputs/resource-law/bounds.csv,table,included,1379
+outputs/resource-law/catalogue.csv,table,included,55935
+outputs/resource-law/certificate.py,code,included,1667
+outputs/resource-law/certificate.txt,method,included,154
+outputs/resource-law/curves.csv,table,included,60326
+outputs/resource-law/cuts.csv,table,included,576
+outputs/resource-law/examples.csv,table,included,102
+outputs/resource-law/finite.csv,table,included,29280
+outputs/resource-law/finite.py,code,included,3411
+outputs/resource-law/flow.py,code,included,6629
+outputs/resource-law/lean-check.txt,method,included,1108
+outputs/resource-law/materials.zip,input/package,source or duplicate package; see source and code catalog,335592
+outputs/resource-law/report.py,code,included,50116
+outputs/root-replacement/acacia_panel.csv,table,included,43683
+outputs/root-replacement/acacia_scores.csv,table,included,1401
+outputs/root-replacement/age_decomposition.csv,table,included,1327
+outputs/root-replacement/analyze.py,code,included,11965
+outputs/root-replacement/external_oak.csv,table,included,1174
+outputs/root-replacement/heldout_acacia.csv,table,included,18434
+outputs/root-replacement/heldout_missing_bounds.csv,table,included,16707
+outputs/root-replacement/inputs/acacia.zip,input/package,upstream input or cache,1454391
+outputs/root-replacement/inputs/ishikawa.csv,table,upstream input or cache,327
+outputs/root-replacement/inputs/oak_table1.csv,table,upstream input or cache,596
+outputs/root-replacement/marker_missing_bounds.csv,table,included,215
+outputs/root-replacement/missing_bounds.csv,table,included,272
+outputs/root-replacement/report.py,code,included,23167
+outputs/rule-test/all_rules.csv,table,included,46393
+outputs/rule-test/comparison.csv,table,included,4542
+outputs/rule-test/results_ru.csv,table,included,2407
+outputs/rule-test/rules.py,code,included,3539
+outputs/rule-test/trees.py,code,included,2011
+outputs/second-coral-transfer/age.csv,table,included,3686
+outputs/second-coral-transfer/check.py,code,included,8823
+outputs/second-coral-transfer/dates.csv,table,included,742
+outputs/second-coral-transfer/environment.csv,table,included,236
+outputs/second-coral-transfer/forecast.csv,table,included,2245
+outputs/second-coral-transfer/galaxea-transfer.zip,input/package,source or duplicate package; see source and code catalog,61711
+outputs/second-coral-transfer/protocol.txt,method,included,7744
+outputs/second-coral-transfer/result.ru.txt,method,included,7991
+outputs/second-coral-transfer/singletons.csv,table,included,324
+outputs/second-coral-transfer/size_bounds.csv,table,included,1017
+outputs/second-coral-transfer/water_check.py,code,included,1769
+outputs/six-criteria/check.py,code,included,6714
+outputs/six-criteria/inputs/41467_2024_48814_MOESM15_ESM.zip,input/package,upstream input or cache,1223472
+outputs/six-criteria/inputs/41467_2024_48814_MOESM4_ESM.xlsx,input/package,upstream input or cache,20583
+outputs/six-criteria/leaf_dates.csv,table,included,3030
+outputs/six-criteria/leaf_summary.csv,table,included,952
+outputs/six-criteria/mouse_summary.csv,table,included,440
+outputs/six-criteria/protocol.txt,method,included,6052
+outputs/six-criteria/result.ru.txt,method,included,14832
+outputs/source-options/check_history.py,code,included,3690
+outputs/source-options/history_hits.csv,table,included,5467
+outputs/stage-risk-transfer/absolute_errors.csv,table,included,123
+outputs/stage-risk-transfer/binomial_counts.csv,table,included,29360
+outputs/stage-risk-transfer/conditional.py,code,included,1379
+outputs/stage-risk-transfer/conditional_score.csv,table,included,2486
+outputs/stage-risk-transfer/contrasts.csv,table,included,82238
+outputs/stage-risk-transfer/decomposition.csv,table,included,4326
+outputs/stage-risk-transfer/gradient_scores.csv,table,included,1359
+outputs/stage-risk-transfer/hierarchy.csv,table,included,1826
+outputs/stage-risk-transfer/hierarchy.py,code,included,5680
+outputs/stage-risk-transfer/levels.csv,table,included,37450
+outputs/stage-risk-transfer/order.py,code,included,2292
+outputs/stage-risk-transfer/order_certificates.csv,table,included,25003
+outputs/stage-risk-transfer/result.txt,method,included,17804
+outputs/stage-risk-transfer/transfer.py,code,included,5835
+outputs/stage-risk-transfer/within_year.csv,table,included,441
+outputs/stage-risk-transfer/within_year.py,code,included,2422
+outputs/stage-risk-transfer/within_year_cells.csv,table,included,1881
+outputs/stage-transfer/README.txt,method,included,10473
+outputs/stage-transfer/Stage.lean,code,included,3580
+outputs/stage-transfer/analyse.py,code,included,3642
+outputs/stage-transfer/bounds.csv,table,included,1292
+outputs/stage-transfer/compare.py,code,included,1006
+outputs/stage-transfer/comparison.csv,table,included,747014
+outputs/stage-transfer/extract.py,code,included,4652
+outputs/stage-transfer/lean-check.txt,method,included,336
+outputs/stage-transfer/matrices.csv,table,included,6055919
+outputs/stage-transfer/predictions.csv,table,included,83287
+outputs/stage-transfer/protocol.txt,method,included,2475
+outputs/stage-transfer/replay.txt,method,included,754
+outputs/stage-transfer/report.py,code,included,45598
+outputs/stage-transfer/requirements.txt,code,included,59
+outputs/stage-transfer/scores.csv,table,included,2617
+outputs/stage-transfer/shape.csv,table,included,508416
+outputs/stage-transfer/shape.py,code,included,2697
+outputs/stage-transfer/sources.json,method,included,707
+outputs/stage-transfer/species.csv,table,included,24760
+outputs/stage-transfer/stage-transfer.zip,input/package,source or duplicate package; see source and code catalog,1568738
+outputs/stage-transfer/verification.txt,method,included,264
+outputs/stage-transfer/verify.py,code,included,2155
+outputs/state-audit/audit.py,code,included,15217
+outputs/state-audit/contrasts.csv,table,included,39113
+outputs/state-audit/design.txt,method,included,3015
+outputs/state-audit/fixed_pair_bounds.csv,table,included,185
+outputs/state-audit/forest_coding.csv,table,included,339
+outputs/state-audit/mouse_attrition.csv,table,included,2365
+outputs/state-audit/power.csv,table,included,327
+outputs/state-audit/profile_coverage.csv,table,included,814
+outputs/state-audit/report.ru.txt,method,included,16333
+outputs/state-audit/three_way_common.csv,table,included,472
+outputs/structural-balance/README.txt,method,included,3193
+outputs/structural-balance/dog-predictions.csv,table,included,460
+outputs/structural-balance/dog-protocol.txt,method,included,3313
+outputs/structural-balance/dog-results.csv,table,included,1613
+outputs/structural-balance/dogs.py,code,included,3514
+outputs/structural-balance/dogs.xlsx,input/package,intermediate file,30621
+outputs/structural-balance/evaluate.py,code,included,3498
+outputs/structural-balance/predictions.csv,table,included,8225
+outputs/structural-balance/prepare.py,code,included,6262
+outputs/structural-balance/protocol.txt,method,included,6144
+outputs/structural-balance/report.py,code,included,17202
+outputs/structural-balance/results.csv,table,included,13346
+outputs/structural-balance/structural-balance.zip,input/package,source or duplicate package; see source and code catalog,86351
+outputs/structural-balance/structure.csv.gz,table,included,10137
+outputs/structural-balance/validation.csv.gz,table,included,10090
+outputs/structural-balance/verify.py,code,included,1967
+outputs/structural-criteria/GraphCheck.lean,code,included,4133
+outputs/structural-criteria/block_limit.py,code,included,1621
+outputs/structural-criteria/blocks.csv,table,included,220367
+outputs/structural-criteria/check_graphs.py,code,included,6183
+outputs/structural-criteria/counts.csv,table,included,350
+outputs/structural-criteria/curves.csv,table,included,101614
+outputs/structural-criteria/initial.csv,table,included,410
+outputs/structural-criteria/lean-check.txt,method,included,646
+outputs/structural-criteria/materials.zip,input/package,source or duplicate package; see source and code catalog,601183
+outputs/structural-law/README.txt,method,included,2166
+outputs/structural-law/build.py,code,included,5369
+outputs/structural-law/criterion.md,method,included,70257
+outputs/structural-law/curves.json,method,included,105642
+outputs/structural-law/id_build.py,code,included,2269
+outputs/structural-law/identification.md,method,included,46884
+outputs/structural-law/identification_checks.json,method,included,234
+outputs/structural-law/overlap_gompertz.csv,table,included,535
+outputs/structural-law/package.py,code,included,731
+outputs/structural-law/structural-law.zip,input/package,source or duplicate package; see source and code catalog,1022926
+outputs/structural-law/topology.csv,table,included,566
+outputs/structural-law/verify.py,code,included,3983
+outputs/structural-law/verify_identification.py,code,included,3129
+outputs/structural-rates/OR.csv.gz,table,upstream forest input; see fetch script,881505
+outputs/structural-rates/README.txt,method,included,11586
+outputs/structural-rates/WA.csv.gz,table,upstream forest input; see fetch script,574632
+outputs/structural-rates/architecture.csv,table,included,558
+outputs/structural-rates/architecture.py,code,included,2672
+outputs/structural-rates/architecture_rates.csv,table,included,882
+outputs/structural-rates/bounds.csv,table,included,331
+outputs/structural-rates/change.csv,table,included,3315
+outputs/structural-rates/checks.csv,table,included,993
+outputs/structural-rates/curves.csv,table,included,20656
+outputs/structural-rates/download.py,code,included,802
+outputs/structural-rates/end.py,code,included,8597
+outputs/structural-rates/forest.py,code,included,1729
+outputs/structural-rates/groups.csv,table,included,43930
+outputs/structural-rates/growth.csv,table,included,4410
+outputs/structural-rates/inputs.zip,input/package,source or duplicate package; see source and code catalog,158610
+outputs/structural-rates/layout.py,code,included,2946
+outputs/structural-rates/models.py,code,included,2579
+outputs/structural-rates/predict.py,code,included,5054
+outputs/structural-rates/protocol.txt,method,included,1708
+outputs/structural-rates/rates.csv,table,included,6285
+outputs/structural-rates/replay.py,code,included,795
+outputs/structural-rates/report.py,code,included,14342
+outputs/structural-rates/results.py,code,included,13977
+outputs/structural-rates/rosettes.csv,table,included,429
+outputs/structural-rates/score.py,code,included,3016
+outputs/structural-rates/scores.csv,table,included,13470
+outputs/structural-rates/screen.csv,table,included,1304
+outputs/structural-rates/sensitivity.csv,table,included,11897
+outputs/structural-rates/sensitivity.py,code,included,3576
+outputs/structural-rates/sensitivity_rates.csv,table,included,11702
+outputs/structural-rates/strata.csv,table,included,20727
+outputs/structural-rates/structural-rates.zip,input/package,source or duplicate package; see source and code catalog,1971284
+outputs/structural-rates/verify.py,code,included,2247
+outputs/sunflower-water/check.py,code,included,6075
+outputs/sunflower-water/daylight_episodes_2015.tsv,table,included,888
+outputs/sunflower-water/flow_2015.tsv,table,included,559
+outputs/sunflower-water/protocol.txt,method,included,5136
+outputs/sunflower-water/recovery_2026.tsv,table,included,100
+outputs/sunflower-water/sources.tsv,table,included,3538
+outputs/survivor-stage-order/check.py,code,included,12690
+outputs/survivor-stage-order/diagnose_orders.py,code,included,3846
+outputs/survivor-stage-order/flowering_sign.csv,table,included,14209
+outputs/survivor-stage-order/geum_certificates.csv,table,included,1649
+outputs/survivor-stage-order/geum_inputs.csv,table,included,1464
+outputs/survivor-stage-order/matrix_support.csv,table,included,9809
+outputs/survivor-stage-order/protocol.txt,method,included,6962
+outputs/survivor-stage-order/rank_scores.csv,table,included,189411
+outputs/survivor-stage-order/rank_summary.csv,table,included,4899
+outputs/survivor-stage-order/result.ru.txt,method,included,14006
+outputs/survivor-stage-order/sign_summary.csv,table,included,1106
+outputs/survivor-stage-order/tagged_inputs.csv,table,included,7774
+outputs/survivor-stage-order/tree_sign.csv,table,included,134901
+outputs/survivor-stage-order/tree_support.csv,table,included,21076
+outputs/survivor-stage-order/trees.py,code,included,3703
+outputs/terminal-lag/README.txt,method,included,5163
+outputs/terminal-lag/animal_curves.csv,table,included,102242
+outputs/terminal-lag/animals.py,code,included,8342
+outputs/terminal-lag/coverage.csv,table,included,595
+outputs/terminal-lag/environment.csv,table,included,8465
+outputs/terminal-lag/inputs.py,code,included,2399
+outputs/terminal-lag/leaf.py,code,included,2512
+outputs/terminal-lag/leaf_censuses.csv,table,included,4754
+outputs/terminal-lag/leaf_transfer.csv,table,included,663
+outputs/terminal-lag/manual.py,code,included,2140
+outputs/terminal-lag/manual_classes.csv,table,included,2627
+outputs/terminal-lag/manual_counts.csv,table,included,68
+outputs/terminal-lag/manual_curves.csv,table,included,8286
+outputs/terminal-lag/performance.csv,table,included,39191
+outputs/terminal-lag/plant_coverage.csv,table,included,885
+outputs/terminal-lag/plant_lag_bounds.csv,table,included,365
+outputs/terminal-lag/plant_visits.csv,table,included,2977
+outputs/terminal-lag/plants.py,code,included,2781
+outputs/terminal-lag/protocol.txt,method,included,7872
+outputs/terminal-lag/report.py,code,included,20674
+outputs/terminal-lag/search.py,code,included,1154
+outputs/terminal-lag/study.zip,input/package,source or duplicate package; see source and code catalog,1538174
+outputs/terminal-lag/tree_conditions.csv,table,included,4026
+outputs/terminal-lag/tree_extract.py,code,included,764
+outputs/terminal-lag/tree_times.csv,table,included,181
+outputs/terminal-lag/tree_transfer.csv,table,included,2554
+outputs/terminal-lag/trees.py,code,included,2796
+outputs/terminal-lag/verify.py,code,included,2459
+outputs/three-adult-traits/README.txt,method,included,4544
+outputs/three-adult-traits/animal_comparison.csv,table,included,2684
+outputs/three-adult-traits/animal_predictions.csv,table,included,1099
+outputs/three-adult-traits/animal_traits.csv,table,included,1322
+outputs/three-adult-traits/check.py,code,included,8256
+outputs/three-adult-traits/plant_comparison.csv,table,included,482
+outputs/three-adult-traits/plant_predictions.csv,table,included,192
+outputs/three-adult-traits/plant_traits.csv,table,included,290
+outputs/three-adult-traits/protocol.txt,method,included,7669
+outputs/three-adult-traits/swap_animal_comparison.csv,table,included,2529
+outputs/three-adult-traits/swap_animal_predictions.csv,table,included,1060
+outputs/three-adult-traits/swap_animal_traits.csv,table,included,1309
+outputs/three-adult-traits/swap_plant_comparison.csv,table,included,448
+outputs/three-adult-traits/swap_plant_predictions.csv,table,included,190
+outputs/three-adult-traits/swap_plant_traits.csv,table,included,324
+outputs/three-criteria/README.txt,method,included,5028
+outputs/three-criteria/audit.json,method,included,245
+outputs/three-criteria/audit.py,code,included,3125
+outputs/three-criteria/comparison.csv,table,included,43170
+outputs/three-criteria/competition.py,code,included,1009
+outputs/three-criteria/competition/comparison.csv,table,included,34325
+outputs/three-criteria/competition/environment.csv,table,included,103526
+outputs/three-criteria/competition/freeze.json,method,included,258
+outputs/three-criteria/competition/predictions.csv,table,included,9993
+outputs/three-criteria/competition/profiles.csv,table,included,24583
+outputs/three-criteria/competition/risk_ratios.csv,table,included,22664
+outputs/three-criteria/environment.csv,table,included,87866
+outputs/three-criteria/evaluate.py,code,included,4767
+outputs/three-criteria/freeze.json,method,included,258
+outputs/three-criteria/freeze_initial.json,method,included,258
+outputs/three-criteria/inputs.py,code,included,2029
+outputs/three-criteria/predict.py,code,included,5269
+outputs/three-criteria/predictions.csv,table,included,11521
+outputs/three-criteria/prepare.py,code,included,5881
+outputs/three-criteria/profiles.csv,table,included,33056
+outputs/three-criteria/protocol.txt,method,included,10521
+outputs/three-criteria/report.py,code,included,23291
+outputs/three-criteria/risk_ratios.csv,table,included,30078
+outputs/three-criteria/study.zip,input/package,source or duplicate package; see source and code catalog,1590795
+outputs/three-wave-reserve/coverage.csv,table,included,1322
+outputs/three-wave-reserve/diffusion-counterexample.csv,table,included,211
+outputs/three-wave-reserve/drift.csv,table,included,28504
+outputs/three-wave-reserve/fi-input.csv.gz,table,included,11684
+outputs/three-wave-reserve/growth-input.csv.gz,table,included,3500
+outputs/three-wave-reserve/growth.py,code,included,1383
+outputs/three-wave-reserve/itp-growth.csv,table,included,1111
+outputs/three-wave-reserve/itp-limits.csv,table,included,1301
+outputs/three-wave-reserve/itp_limits.py,code,included,1684
+outputs/three-wave-reserve/measurements.csv.gz,table,included,37027
+outputs/three-wave-reserve/methods.ru.txt,method,included,18035
+outputs/three-wave-reserve/mice.py,code,included,5298
+outputs/three-wave-reserve/mouse_holdout.csv,table,included,4423
+outputs/three-wave-reserve/paired-worms.csv.gz,table,included,49455
+outputs/three-wave-reserve/three-wave-reserve.zip,input/package,source or duplicate package; see source and code catalog,184104
+outputs/three-wave-reserve/worm_holdout.csv,table,included,2441
+outputs/three-wave-reserve/worm_results.csv,table,included,4690
+outputs/three-wave-reserve/worms.py,code,included,4494
+outputs/trajectory-transfer/flow.csv,table,included,493
+outputs/trajectory-transfer/gap_check.csv,table,included,58142
+outputs/trajectory-transfer/predictions.csv,table,included,8036361
+outputs/trajectory-transfer/results.ru.txt,method,included,12025
+outputs/trajectory-transfer/scores.csv,table,included,41508
+outputs/trajectory-transfer/test_movement.py,code,included,7830
+outputs/trajectory-transfer/trajectory-transfer.zip,input/package,source or duplicate package; see source and code catalog,3110361
+outputs/trajectory-transfer/verify_scores.py,code,included,1984
+outputs/trees-animals/README.txt,method,included,2014
+outputs/trees-animals/bands.csv,table,included,4669
+outputs/trees-animals/counts.csv,table,included,1376
+outputs/trees-animals/cross.py,code,included,6090
+outputs/trees-animals/fits.csv,table,included,53733
+outputs/trees-animals/folds.csv,table,included,7813
+outputs/trees-animals/hashes.json,method,included,1100
+outputs/trees-animals/observed.csv,table,included,3338
+outputs/trees-animals/plan.txt,method,included,4060
+outputs/trees-animals/prepare12.py,code,included,4758
+outputs/trees-animals/profiles.csv,table,included,3463
+outputs/trees-animals/profiles.py,code,included,3388
+outputs/trees-animals/report.py,code,included,34299
+outputs/trees-animals/requirements.txt,code,included,96
+outputs/trees-animals/rodent_sources.json,method,included,385
+outputs/trees-animals/rodents.py,code,included,452
+outputs/trees-animals/scores.csv,table,included,2185
+outputs/trees-animals/uk_counts.csv,table,included,4338
+outputs/two-approaches/checks.json,method,included,78
+outputs/two-approaches/extract.py,code,included,1211
+outputs/two-approaches/results.csv,table,included,661800
+outputs/two-approaches/selection.csv,table,included,684674
+outputs/two-approaches/sources.json,method,included,507
+outputs/two-approaches/stages.csv,table,included,235062
+outputs/two-approaches/summary.csv,table,included,1368
+outputs/two-approaches/test.py,code,included,4470
+outputs/two-approaches/verify.py,code,included,2323
+outputs/two-assays/README.txt,method,included,6448
+outputs/two-assays/check.py,code,included,2101
+outputs/two-assays/dog_detection.csv,table,included,391
+outputs/two-assays/fetch_human.py,code,included,1237
+outputs/two-assays/forest_calibrated.csv,table,included,9733
+outputs/two-assays/forest_causes.csv,table,included,519
+outputs/two-assays/forest_cells.csv,table,included,7702
+outputs/two-assays/forest_ordering.csv,table,included,1174
+outputs/two-assays/forest_scores.csv,table,included,952
+outputs/two-assays/forest_sources.json,method,included,711
+outputs/two-assays/forest_validation.csv,table,included,5607
+outputs/two-assays/human.py,code,included,7580
+outputs/two-assays/human_coverage.csv,table,included,379
+outputs/two-assays/human_ordering.csv,table,included,3020
+outputs/two-assays/human_sources.json,method,included,2017
+outputs/two-assays/human_transfer.csv,table,included,6929
+outputs/two-assays/human_uncertainty.csv,table,included,649
+outputs/two-assays/inputs/forest_panel.csv.gz,table,upstream input or cache,9503
+outputs/two-assays/inputs/human_panel.csv.gz,table,upstream input or cache,36950
+outputs/two-assays/report.py,code,included,23648
+outputs/two-assays/search.py,code,included,1976
+outputs/two-assays/study.zip,input/package,source or duplicate package; see source and code catalog,1565662
+outputs/two-assays/test.py,code,included,9713
+outputs/two-day-law/age_contrasts.csv,table,included,12893
+outputs/two-day-law/coverage.csv,table,included,262
+outputs/two-day-law/forecasts.csv,table,included,211322
+outputs/two-day-law/group_uncertainty.csv,table,included,991
+outputs/two-day-law/protocol.ru.txt,method,included,6497
+outputs/two-day-law/result.ru.txt,method,included,15088
+outputs/two-day-law/scores.csv,table,included,1707
+outputs/two-day-law/sharp_bounds.csv,table,included,1997
+outputs/two-day-law/source_odds.csv,table,included,192
+outputs/two-day-law/test.py,code,included,8355
+outputs/two-day-law/two-day-law.zip,input/package,source or duplicate package; see source and code catalog,102174
+outputs/two-day-law/verify.py,code,included,3170
+outputs/universal-test/README.txt,method,included,14606
+outputs/universal-test/bands.csv,table,included,15780
+outputs/universal-test/by_state.csv,table,included,830
+outputs/universal-test/causes.csv,table,included,1649
+outputs/universal-test/causes.py,code,included,1801
+outputs/universal-test/channel_bands.csv,table,included,16670
+outputs/universal-test/channel_scores.csv,table,included,15436
+outputs/universal-test/channels.py,code,included,2979
+outputs/universal-test/coeff.csv,table,included,6667
+outputs/universal-test/coexist.csv,table,included,7031
+outputs/universal-test/coexist.py,code,included,1056
+outputs/universal-test/criteria.csv,table,included,141
+outputs/universal-test/evidence.zip,input/package,source or duplicate package; see source and code catalog,342791
+outputs/universal-test/flow.txt,method,included,1742
+outputs/universal-test/hashes.json,method,included,1100
+outputs/universal-test/matched.csv,table,included,732
+outputs/universal-test/paired.csv,table,included,971
+outputs/universal-test/plan.txt,method,included,4784
+outputs/universal-test/prepare.py,code,included,4758
+outputs/universal-test/report.py,code,included,45921
+outputs/universal-test/requirements.txt,code,included,74
+outputs/universal-test/scores.csv,table,included,5070
+outputs/universal-test/sensitivity.csv,table,included,1072
+outputs/universal-test/species.csv,table,included,5780
+outputs/universal-test/test.py,code,included,5201
+outputs/universal-test/tree_bands.csv,table,included,5255
+outputs/universal-test/tree_coeff.csv,table,included,3673
+outputs/universal-test/uncertainty.csv,table,included,440
+outputs/universal-test/verify.py,code,included,2151
+outputs/universality-audit-2026-12-15/botryllus_pairs.csv,table,included,624
+outputs/universality-audit-2026-12-15/check_pairs.py,code,included,1969
+outputs/universality-criteria/README.txt,method,included,8423
+outputs/universality-criteria/criteria.zip,input/package,source or duplicate package; see source and code catalog,506448
+outputs/universality-criteria/layout.py,code,included,2912
+outputs/universality-criteria/modes.csv,table,included,270914
+outputs/universality-criteria/projections.csv.gz,table,included,207948
+outputs/universality-criteria/report.py,code,included,24890
+outputs/universality-criteria/summary.csv,table,included,1443
+outputs/universality-criteria/test_modes.py,code,included,4188
+outputs/universality-criteria/verify.py,code,included,1946
+outputs/universality-methods/compare.py,code,included,2529
+outputs/universality-methods/counts.csv,table,included,477
+outputs/universality-methods/risk-direction.csv,table,included,120
+outputs/universality-methods/stage-pairs.csv.gz,table,included,407383
+outputs/viability/README.txt,method,included,8498
+outputs/viability/additional.txt,method,included,1105
+outputs/viability/anchors.csv,table,included,53692
+outputs/viability/bridges.csv,table,included,123357
+outputs/viability/catalogue.csv,table,included,10399694
+outputs/viability/catalogue.py,code,included,6658
+outputs/viability/central.txt,method,included,5280
+outputs/viability/chains.csv,table,included,1434858
+outputs/viability/chains.py,code,included,3700
+outputs/viability/check_data.py,code,included,948
+outputs/viability/complex_cites.csv,table,included,13742
+outputs/viability/complexity.csv,table,included,3115
+outputs/viability/complexity.py,code,included,656
+outputs/viability/complexity.txt,method,included,475
+outputs/viability/coverage.csv,table,included,533
+outputs/viability/enrich.csv,table,included,86428
+outputs/viability/enrich.py,code,included,1844
+outputs/viability/expand.py,code,included,8486
+outputs/viability/expanded.csv,table,included,1769853
+outputs/viability/extend_refs.py,code,included,1467
+outputs/viability/extensions.txt,method,included,4447
+outputs/viability/extra_refs.csv,table,included,557972
+outputs/viability/finch.csv,table,included,811
+outputs/viability/finch.py,code,included,1386
+outputs/viability/finch_cites.csv,table,included,1748
+outputs/viability/finch_files.csv,table,included,157
+outputs/viability/finch_followup.csv,table,included,5273
+outputs/viability/finch_inventory.csv,table,included,566
+outputs/viability/finch_meta.csv,table,included,24994
+outputs/viability/finch_refs.csv,table,included,10020
+outputs/viability/focus_cites.csv,table,included,181268
+outputs/viability/focused.csv,table,included,6876
+outputs/viability/focused.py,code,included,423
+outputs/viability/focused.txt,method,included,871
+outputs/viability/follow.csv,table,included,2621
+outputs/viability/follow.py,code,included,417
+outputs/viability/follow.txt,method,included,396
+outputs/viability/follow_cites.csv,table,included,16082
+outputs/viability/forward.csv,table,included,720534
+outputs/viability/horizons.csv,table,included,4432889
+outputs/viability/horizons.py,code,included,2224
+outputs/viability/horizons.txt,method,included,6639
+outputs/viability/layout.py,code,included,3024
+outputs/viability/manual.txt,method,included,1415
+outputs/viability/metadata.csv,table,included,77124
+outputs/viability/metric_cites.csv,table,included,6853
+outputs/viability/metric_meta.csv,table,included,16734
+outputs/viability/metrics.csv,table,included,2305
+outputs/viability/metrics.py,code,included,819
+outputs/viability/metrics.txt,method,included,307
+outputs/viability/more.csv,table,included,7135
+outputs/viability/more.txt,method,included,932
+outputs/viability/next.csv,table,included,172605
+outputs/viability/notes.txt,method,included,19312
+outputs/viability/plan.txt,method,included,1571
+outputs/viability/priority.csv,table,included,182284
+outputs/viability/priority.py,code,included,1128
+outputs/viability/reading.bib,method,included,32048
+outputs/viability/reading.csv,table,included,85550
+outputs/viability/records.csv,table,included,595797
+outputs/viability/recover.py,code,included,1219
+outputs/viability/recovered.csv,table,included,217110
+outputs/viability/references.csv,table,included,23564
+outputs/viability/resolve.py,code,included,1410
+outputs/viability/retry.csv,table,included,73158
+outputs/viability/search.py,code,included,6875
+outputs/viability/search.zip,input/package,source or duplicate package; see source and code catalog,8999493
+outputs/viability/seeds.txt,method,included,3404
+outputs/viability/stats.json,method,included,236
+outputs/viability/supplement.py,code,included,2398
+outputs/viability/theory.txt,method,included,16321
+outputs/viability/unique.csv,table,included,553662
+outputs/weight-aging/analyze.py,code,included,10725
+outputs/weight-aging/coverage.csv,table,included,491
+outputs/weight-aging/day600_180_contrasts.csv,table,included,1070
+outputs/weight-aging/day600_180_predictions.csv,table,included,144203
+outputs/weight-aging/day600_180_scores.csv,table,included,3312
+outputs/weight-aging/day600_30_contrasts.csv,table,included,1064
+outputs/weight-aging/day600_30_predictions.csv,table,included,147509
+outputs/weight-aging/day600_30_scores.csv,table,included,3236
+outputs/weight-aging/day600_60_contrasts.csv,table,included,1060
+outputs/weight-aging/day600_60_predictions.csv,table,included,148595
+outputs/weight-aging/day600_60_scores.csv,table,included,3302
+outputs/weight-aging/external.py,code,included,4026
+outputs/weight-aging/external_coverage.csv,table,included,244
+outputs/weight-aging/external_predictions.csv,table,included,9902
+outputs/weight-aging/external_scores.csv,table,included,1550
+outputs/weight-aging/figure.py,code,included,1720
+outputs/weight-aging/followup.py,code,included,8486
+outputs/weight-aging/followup.ru.txt,method,included,8186
+outputs/weight-aging/followup_akr_auc.csv,table,included,232
+outputs/weight-aging/followup_external120.csv,table,included,652
+outputs/weight-aging/followup_intervals.csv,table,included,947
+outputs/weight-aging/followup_peaks.csv,table,included,219
+outputs/weight-aging/followup_prior_to_death.csv,table,included,147
+outputs/weight-aging/followup_weight_change.csv,table,included,256
+outputs/weight-aging/pooled_180_contrasts.csv,table,included,2171
+outputs/weight-aging/pooled_180_diet_cells.csv,table,included,21502
+outputs/weight-aging/pooled_180_natural_mix.csv,table,included,769
+outputs/weight-aging/pooled_180_overlap.csv,table,included,199
+outputs/weight-aging/pooled_180_predictions.csv,table,included,659061
+outputs/weight-aging/pooled_180_profile.csv,table,included,772
+outputs/weight-aging/pooled_180_scores.csv,table,included,16399
+outputs/weight-aging/pooled_30_contrasts.csv,table,included,2244
+outputs/weight-aging/pooled_30_diet_cells.csv,table,included,22133
+outputs/weight-aging/pooled_30_natural_mix.csv,table,included,822
+outputs/weight-aging/pooled_30_overlap.csv,table,included,201
+outputs/weight-aging/pooled_30_predictions.csv,table,included,671647
+outputs/weight-aging/pooled_30_profile.csv,table,included,823
+outputs/weight-aging/pooled_30_scores.csv,table,included,15627
+outputs/weight-aging/pooled_60_contrasts.csv,table,included,2220
+outputs/weight-aging/pooled_60_diet_cells.csv,table,included,22452
+outputs/weight-aging/pooled_60_natural_mix.csv,table,included,818
+outputs/weight-aging/pooled_60_overlap.csv,table,included,200
+outputs/weight-aging/pooled_60_predictions.csv,table,included,676987
+outputs/weight-aging/pooled_60_profile.csv,table,included,823
+outputs/weight-aging/pooled_60_scores.csv,table,included,15996
+outputs/weight-aging/protocol.txt,method,included,3889
+outputs/weight-aging/result.ru.txt,method,included,15214
+outputs/weight-aging/weaker_penalty_180_contrasts.csv,table,included,1273
+outputs/weight-aging/weaker_penalty_180_diet_cells.csv,table,included,21534
+outputs/weight-aging/weaker_penalty_180_natural_mix.csv,table,included,773
+outputs/weight-aging/weaker_penalty_180_overlap.csv,table,included,199
+outputs/weight-aging/weaker_penalty_180_predictions.csv,table,included,660522
+outputs/weight-aging/weaker_penalty_180_profile.csv,table,included,771
+outputs/weight-aging/weaker_penalty_180_scores.csv,table,included,16422
+outputs/whole-organism-clock/analyze.py,code,included,13941
+outputs/whole-organism-clock/audit.json,method,included,422
+outputs/whole-organism-clock/canopy_coverage.csv,table,included,226
+outputs/whole-organism-clock/canopy_predictions.csv,table,included,128
+outputs/whole-organism-clock/check.py,code,included,3675
+outputs/whole-organism-clock/environment_errors.csv,table,included,1152
+outputs/whole-organism-clock/extract_sabah.py,code,included,1130
+outputs/whole-organism-clock/figure.py,code,included,2665
+outputs/whole-organism-clock/observations.csv,table,included,99330
+outputs/whole-organism-clock/parameters.csv,table,included,7336
+outputs/whole-organism-clock/physiology.csv,table,included,23719
+outputs/whole-organism-clock/predictions.csv,table,included,29726
+outputs/whole-organism-clock/protocol.md,method,included,8319
+outputs/whole-organism-clock/quantiles.csv,table,included,29922
+outputs/whole-organism-clock/report.md,method,included,16980
+outputs/whole-organism-clock/shape_check.csv,table,included,7973
+outputs/whole-organism-clock/species_errors.csv,table,included,3834
+outputs/whole-organism-clock/summary.csv,table,included,634
+outputs/yeast-two-paths/author_bounds.csv,table,included,423
+outputs/yeast-two-paths/check.py,code,included,11030
+outputs/yeast-two-paths/drift.csv,table,included,2690
+outputs/yeast-two-paths/early_state_check.csv,table,included,597
+outputs/yeast-two-paths/figure.py,code,included,1625
+outputs/yeast-two-paths/forecast.csv,table,included,44347
+outputs/yeast-two-paths/protocol.txt,method,included,4802
+outputs/yeast-two-paths/scores.csv,table,included,4214
+outputs/yeast-two-paths/sources.json,method,included,435
+work/audit_all_gompertz_axioms.py,support code,included,2108
+work/audit_gompertz_math.py,support code,included,3260
+work/bio_final.py,support code,included,2033
+work/build-project-history.py,support code,included,16352
+work/build_aging_interactive.py,support code,included,370
+work/build_gompertz_explained.py,support code,included,8933
+work/build_gompertz_report.py,support code,included,37113
+work/build_universality_audit_dec15.py,support code,included,33849
+work/build_universality_report.py,support code,included,50539
+work/check_bern.py,support code,included,504
+work/check_public_files.py,support code,included,743
+work/check_reserve.py,support code,included,1987
+work/diagnose_math_count.py,support code,included,514
+work/drought-transfer/make_archive.py,support code,included,1256
+work/drought-transfer/shapefile.py,support code,included,114692
+work/edit_project_entry.py,support code,included,7818
+work/expand_lectures.py,support code,included,3781
+work/extend_reserve.py,support code,included,931
+work/finalize_checked_report.py,support code,included,10876
+work/finalize_gompertz_report.py,support code,included,7690
+work/finalize_universality_report.py,support code,included,5525
+work/find_twins.py,support code,included,1323
+work/finish_explained_audit.py,support code,included,1488
+work/g10body.py,support code,included,45991
+work/g10edit.py,support code,included,3781
+work/g10lean.py,support code,included,844
+work/g10make.py,support code,included,764
+work/g10qa.py,support code,included,568
+work/g11body.py,support code,included,27386
+work/g11finish.py,support code,included,4932
+work/g12body.py,support code,included,41406
+work/g12finish.py,support code,included,7085
+work/g13body.py,support code,included,38999
+work/g14body.py,support code,included,30899
+work/g17lean.py,support code,included,850
+work/g18lean.py,support code,included,847
+work/g19lean.py,support code,included,856
+work/g22lean.py,support code,included,850
+work/g3finish.py,support code,included,5197
+work/g3lean.py,support code,included,839
+work/g3note.py,support code,included,40027
+work/g3pack.py,support code,included,5290
+work/g3qa.py,support code,included,543
+work/g4finish.py,support code,included,8948
+work/g4lean.py,support code,included,834
+work/g4note.py,support code,included,41758
+work/g4pack.py,support code,included,7631
+work/g4qa.py,support code,included,540
+work/g5fig.py,support code,included,2466
+work/g5finish.py,support code,included,6532
+work/g5lean.py,support code,included,832
+work/g5note.py,support code,included,42543
+work/g5pack.py,support code,included,7676
+work/g5qa.py,support code,included,538
+work/g6finish.py,support code,included,6581
+work/g6lean.py,support code,included,841
+work/g6note.py,support code,included,52577
+work/g6pack.py,support code,included,11967
+work/g6probe.py,support code,included,1125
+work/g6qa.py,support code,included,552
+work/g6reproduce/search_models.py,support code,included,4451
+work/g6reproduce/verify.py,support code,included,5825
+work/g7body.py,support code,included,42241
+work/g7comp.py,support code,included,358
+work/g7edit.py,support code,included,3449
+work/g7get.py,support code,included,1215
+work/g7inspect.py,support code,included,377
+work/g7lean.py,support code,included,837
+work/g7make.py,support code,included,722
+work/g7pack.py,support code,included,900
+work/g7qa.py,support code,included,549
+work/g7read.py,support code,included,370
+work/g7replay/analyse.py,support code,included,3642
+work/g7replay/compare.py,support code,included,1006
+work/g7replay/extract.py,support code,included,4652
+work/g7replay/report.py,support code,included,44012
+work/g7replay/shape.py,support code,included,2697
+work/g7replay/verify.py,support code,included,2155
+work/g8body.py,support code,included,46258
+work/g8fix.py,support code,included,6741
+work/g8lean.py,support code,included,836
+work/g8overview.py,support code,included,5046
+work/g8qa.py,support code,included,547
+work/g9body.py,support code,included,50365
+work/g9dep.py,support code,included,347
+work/g9edit.py,support code,included,3298
+work/g9final.py,support code,included,2914
+work/g9lean.py,support code,included,844
+work/g9qa.py,support code,included,555
+work/getfia12.py,support code,included,550
+work/gomp-short-2026-12-02/audit.py,support code,included,5343
+work/gomp-short-2026-12-02/build.py,support code,included,10302
+work/gomp-short-2026-12-02/content.py,support code,included,20790
+work/gomp-short-2026-12-02/rasterize.py,support code,included,1116
+work/gompertz-graph-2026-12-07/build_review.py,support code,included,43979
+work/gompertz-graph-2026-12-07/check_review.py,support code,included,3122
+work/gompertz-graph-2026-12-07/normalize_registry.py,support code,included,754
+work/gompertz-graph-2026-12-07/rasterize.py,support code,included,961
+work/gompertz-literature-2026-12-02/build-local-report.py,support code,included,18552
+work/gompertz-literature-2026-12-02/build-quantitative.py,support code,included,10458
+work/gompertz-literature-2026-12-02/build-synthesis-report.py,support code,included,34726
+work/gompertz-literature-2026-12-02/certify-window.py,support code,included,1673
+work/gompertz-literature-2026-12-02/check-quantitative.py,support code,included,4145
+work/gompertz-literature-2026-12-02/finalize-full-lean.py,support code,included,1091
+work/gompertz-literature-2026-12-02/finalize-local-stability.py,support code,included,3412
+work/gompertz-literature-2026-12-02/finalize-quantitative.py,support code,included,9013
+work/gompertz-literature-2026-12-02/finalize-synthesis.py,support code,included,9188
+work/gompertz-literature-2026-12-02/illustrate-local-report.py,support code,included,10961
+work/gompertz-literature-2026-12-02/novelty-checks.py,support code,included,1438
+work/gompertz-literature-2026-12-02/package-full-lean.py,support code,included,2659
+work/gompertz-literature-2026-12-02/package-local-stability.py,support code,included,4611
+work/gompertz-literature-2026-12-02/package-quantitative.py,support code,included,7708
+work/gompertz-literature-2026-12-02/publish-illustrated.py,support code,included,3336
+work/gompertz-literature-2026-12-02/qa-illustrated-report.py,support code,included,2595
+work/gompertz-literature-2026-12-02/qa-local-report.py,support code,included,2569
+work/gompertz-literature-2026-12-02/qa-synthesis.py,support code,included,2622
+work/gompertz-literature-2026-12-02/quantitative-content.py,support code,included,34240
+work/gompertz-literature-2026-12-02/rasterize-illustrated.py,support code,included,1295
+work/gompertz-literature-2026-12-02/rasterize-local.py,support code,included,1257
+work/gompertz-literature-2026-12-02/rasterize-quantitative.py,support code,included,1238
+work/gompertz-literature-2026-12-02/rasterize-synthesis.py,support code,included,1259
+work/gompertz-literature-2026-12-02/run-full-lean.py,support code,included,2913
+work/gompertz-literature-2026-12-02/run-local-lean.py,support code,included,2921
+work/gompertz-literature-2026-12-02/search-novelty-databases.py,support code,included,5224
+work/gompertz-literature-2026-12-02/verify-quantitative.py,support code,included,2915
+work/gompertz_explained_content.py,support code,included,43691
+work/gompertz_explained_more.py,support code,included,87651
+work/gompertz_report_extract.py,support code,included,1125
+work/gompertz_review_fetch.py,support code,included,2915
+work/inspect_reserve.py,support code,included,493
+work/lean-fpt/check_remote.py,support code,included,2352
+work/lean-fpt/download_fast.py,support code,included,1929
+work/lean-fpt/package_final_report.py,support code,included,2407
+work/lean-fpt/setup_local.py,support code,included,1661
+work/lean-fpt/verify_local.py,support code,included,1800
+work/lean-fpt/verify_universality.py,support code,included,1906
+work/lecture_finish.py,support code,included,5938
+work/network_note.py,support code,included,36990
+work/nx3probe.py,support code,included,1070
+work/nxfinish.py,support code,included,2046
+work/nxgrowth.py,support code,included,4502
+work/nxlean.py,support code,included,842
+work/nxnote.py,support code,included,45714
+work/nxqa.py,support code,included,3357
+work/pack_search24.py,support code,included,1795
+work/plantago-baden-source/age_contrast.py,support code,included,1771
+work/polish_aging.py,support code,included,3599
+work/polish_paths.py,support code,included,3948
+work/polish_reserve.py,support code,included,6952
+work/prep16support.py,support code,included,1034
+work/prep27.py,support code,included,982
+work/prepare_universality_report.py,support code,included,18660
+work/read_graph_aging_sources.py,support code,included,1224
+work/recheck_gompertz_proofs.py,support code,included,2262
+work/reserve_fill.py,support code,included,1800
+work/reserve_meta.py,support code,included,2170
+work/reserve_report.py,support code,included,11042
+work/reserve_strehler.py,support code,included,9529
+work/reserve_text.py,support code,included,38180
+work/screen_reserve.py,support code,included,831
+work/search_reserve.py,support code,included,2086
+work/sheet_lectures.py,support code,included,284
+work/split27.py,support code,included,224
+work/update_strehler.py,support code,included,3468
+work/verify_proposal_data.py,support code,included,985

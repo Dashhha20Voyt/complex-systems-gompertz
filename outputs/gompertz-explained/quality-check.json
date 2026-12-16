@@ -1,0 +1,23 @@
+{
+  "created": "2026-11-26",
+  "source": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-28\\hf\\outputs\\gompertz-checked-report\\gompertz-checked-report.ru.docx",
+  "source_sha256": "e68cd69daad9119bd92fa2f956352a6a57dae789583e264b8a5536e3e2899e8f",
+  "output": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-28\\hf\\outputs\\gompertz-explained\\gompertz-explained.ru.docx",
+  "sha256": "e3a1fc9a3ab0c0e896bc17dd5c0f0943fe3bc130879f5e5aac4571a65b853619",
+  "chapters": 35,
+  "references": 11,
+  "native_equations": 886,
+  "content_characters": 74688,
+  "formal_sources_changed": false,
+  "visual_qa": "All final pages inspected; pages 3 4 16 identical to inspected first render; final terminology correction changed only page 10 and it was re-inspected.",
+  "pages": 30,
+  "pdf_renderer": "Microsoft Word ExportAsFixedFormat; source opened read-only",
+  "png_renderer": "packaged render_docx.py rasterize with Word PDF adapter; 120 dpi",
+  "blank_pages": 0,
+  "missing_replacement_glyphs": 0,
+  "formal_theorems_from_prior_audit": 61,
+  "formal_source_hashes_preserved": true,
+  "source_docx_preserved": true,
+  "conversion_limitation": "LibreOffice 25.2.7.2 converted individual parts but crashed on the complete document; Microsoft Word rendered the complete document correctly.",
+  "bibliography_scope": "11 sources preserved from checked report; narrative targeted review; source 7 abstract and metadata only; Scientific Agent Skills included as procedural reference 11."
+}

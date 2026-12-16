@@ -1,0 +1,11 @@
+{
+  "sha256": "b66560d11a289bc846ed96004e2aea0340fb9bb469440af0bab19104dba21460",
+  "theorems": [
+    "hurwitz_local_exp_stable",
+    "local_exp_stable_attracts"
+  ],
+  "count": 2,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T14:41:17.517128"
+}

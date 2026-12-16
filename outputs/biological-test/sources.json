@@ -1,0 +1,38 @@
+{
+  "plant.RData": [
+    "https://compadredb.org/Data/Download/COMPADRE_v.6.26.3.0.RData",
+    "baac5b63382c990d486fb59444aa0e932027f46a92ea45b559365b5770e1457d"
+  ],
+  "trait205": [
+    "https://pladias.ibot.cas.cz/public/traits/downloadTraitData/feature/205/lang/en",
+    "58e4914eee678f258588f46a1442ca337125983b3885b8311e7bb79536a77c88"
+  ],
+  "trait207": [
+    "https://pladias.ibot.cas.cz/public/traits/downloadTraitData/feature/207/lang/en",
+    "4506e2f10fe642424b04a97fd782c1d7b1cd05ed2019d8536125368633936f32"
+  ],
+  "trait208": [
+    "https://pladias.ibot.cas.cz/public/traits/downloadTraitData/feature/208/lang/en",
+    "669cf4388c8180d8314068341a8cd8740fb3f4eeeafba9e2c019dd0e0c44eed3"
+  ],
+  "trait209": [
+    "https://pladias.ibot.cas.cz/public/traits/downloadTraitData/feature/209/lang/en",
+    "c361b6cff15bd88e143ed25d214fde3f37c4b05694effe1f5595b4b7d2e66be9"
+  ],
+  "dogs.pdf": [
+    "https://ndownloader.figshare.com/files/39340550",
+    "35173da41c947518085f2ac027e3f9e312479539dd243ac783da8f2a975b86f6"
+  ],
+  "us3.xml": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC9989186.1/PMC9989186.1.xml",
+    "1cbc16837adbd2261e7e8502090d6a8cc101fb4c001befe36168f5f188b5c5ca"
+  ],
+  "uk.xml": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC9050668.1/PMC9050668.1.xml",
+    "9fcaaffb91fc39cdcd0836a02eebf70241390837a8e4ba12d5bfd28a71ce0e90"
+  ],
+  "uk.pdf": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC9050668.1/41598_2022_10341_MOESM2_ESM.pdf",
+    "1f54932b36bb510f19f5cf462394772a2a94f26ea19c5be353b143b1f18498f4"
+  ]
+}

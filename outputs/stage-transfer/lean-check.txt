@@ -1,0 +1,6 @@
+Lean and mathlib v4.24.0
+SHA256 326808f3f2fef3aa37e19fe8d2dc29d00614d9f7bfdba90131ba06d3007ef28a
+Exit 0
+'Stage.two_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage.risk_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage.gap' depends on axioms: [propext, Classical.choice, Quot.sound]

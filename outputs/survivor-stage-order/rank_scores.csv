@@ -1,0 +1,1620 @@
+site,unit,year,model,sample,weight,records,auc,resolved,tau,stages
+Bear Creek,Bear Creek,2012,struct,tagged,observed,60.0,0.5,0.06444444444444444,0.0,3
+Bear Creek,Bear Creek,2012,dynamic,tagged,observed,60.0,0.5,0.0,,3
+Bear Creek,Bear Creek,2012,projection,tagged,observed,60.0,0.5,0.0,,3
+Bear Creek,Bear Creek,2012,pareto,tagged,observed,60.0,0.5,0.0,,3
+Bear Creek,Bear Creek,2012,donor,tagged,observed,60.0,0.5805555555555556,0.27666666666666667,0.3333333333333333,3
+Bear Creek,Bear Creek,2012,continuous_projection,tagged,observed,60.0,0.5,0.0,,3
+Bear Creek,Bear Creek,2012,flat,tagged,observed,60.0,0.5,0.0,,3
+Bear Creek,Bear Creek,2012,struct,tagged_new_ids,observed,60.0,0.5,0.06444444444444444,0.0,3
+Bear Creek,Bear Creek,2012,dynamic,tagged_new_ids,observed,60.0,0.5,0.0,,3
+Bear Creek,Bear Creek,2012,projection,tagged_new_ids,observed,60.0,0.5,0.0,,3
+Bear Creek,Bear Creek,2012,pareto,tagged_new_ids,observed,60.0,0.5,0.0,,3
+Bear Creek,Bear Creek,2012,donor,tagged_new_ids,observed,60.0,0.5805555555555556,0.27666666666666667,0.3333333333333333,3
+Bear Creek,Bear Creek,2012,continuous_projection,tagged_new_ids,observed,60.0,0.5,0.0,,3
+Bear Creek,Bear Creek,2012,flat,tagged_new_ids,observed,60.0,0.5,0.0,,3
+Bear Creek,Bear Creek,2013,struct,tagged,observed,41.0,0.5681818181818181,0.13636363636363635,0.8944271909999159,4
+Bear Creek,Bear Creek,2013,dynamic,tagged,observed,41.0,0.5,0.0,,4
+Bear Creek,Bear Creek,2013,projection,tagged,observed,41.0,0.5,0.0,,4
+Bear Creek,Bear Creek,2013,pareto,tagged,observed,41.0,0.5,0.0,,4
+Bear Creek,Bear Creek,2013,donor,tagged,observed,41.0,0.6363636363636364,0.45933014354066987,0.9128709291752769,4
+Bear Creek,Bear Creek,2013,continuous_projection,tagged,observed,41.0,0.5,0.0,,4
+Bear Creek,Bear Creek,2013,flat,tagged,observed,41.0,0.5,0.0,,4
+Bear Creek,Bear Creek,2013,struct,tagged_new_ids,observed,41.0,0.5681818181818181,0.13636363636363635,0.8944271909999159,4
+Bear Creek,Bear Creek,2013,dynamic,tagged_new_ids,observed,41.0,0.5,0.0,,4
+Bear Creek,Bear Creek,2013,projection,tagged_new_ids,observed,41.0,0.5,0.0,,4
+Bear Creek,Bear Creek,2013,pareto,tagged_new_ids,observed,41.0,0.5,0.0,,4
+Bear Creek,Bear Creek,2013,donor,tagged_new_ids,observed,41.0,0.6363636363636364,0.45933014354066987,0.9128709291752769,4
+Bear Creek,Bear Creek,2013,continuous_projection,tagged_new_ids,observed,41.0,0.5,0.0,,4
+Bear Creek,Bear Creek,2013,flat,tagged_new_ids,observed,41.0,0.5,0.0,,4
+Canton Creek,Canton Creek,2012,struct,tagged,observed,59.0,0.5,0.0,,2
+Canton Creek,Canton Creek,2012,dynamic,tagged,observed,59.0,0.5,0.0,,2
+Canton Creek,Canton Creek,2012,projection,tagged,observed,59.0,0.5,0.0,,2
+Canton Creek,Canton Creek,2012,pareto,tagged,observed,59.0,0.5,0.0,,2
+Canton Creek,Canton Creek,2012,donor,tagged,observed,59.0,0.5740740740740741,0.14814814814814814,1.0,2
+Canton Creek,Canton Creek,2012,continuous_projection,tagged,observed,59.0,0.5740740740740741,0.14814814814814814,1.0,2
+Canton Creek,Canton Creek,2012,flat,tagged,observed,59.0,0.5,0.0,,2
+Canton Creek,Canton Creek,2012,struct,tagged_new_ids,observed,57.0,0.5,0.0,,2
+Canton Creek,Canton Creek,2012,dynamic,tagged_new_ids,observed,57.0,0.5,0.0,,2
+Canton Creek,Canton Creek,2012,projection,tagged_new_ids,observed,57.0,0.5,0.0,,2
+Canton Creek,Canton Creek,2012,pareto,tagged_new_ids,observed,57.0,0.5,0.0,,2
+Canton Creek,Canton Creek,2012,donor,tagged_new_ids,observed,57.0,0.54,0.08,1.0,2
+Canton Creek,Canton Creek,2012,continuous_projection,tagged_new_ids,observed,57.0,0.54,0.08,1.0,2
+Canton Creek,Canton Creek,2012,flat,tagged_new_ids,observed,57.0,0.5,0.0,,2
+Canton Creek,Canton Creek,2012,struct,tagged_measured_states,observed,59.0,0.5,0.0,,2
+Canton Creek,Canton Creek,2012,dynamic,tagged_measured_states,observed,59.0,0.5,0.0,,2
+Canton Creek,Canton Creek,2012,projection,tagged_measured_states,observed,59.0,0.5,0.0,,2
+Canton Creek,Canton Creek,2012,pareto,tagged_measured_states,observed,59.0,0.5,0.0,,2
+Canton Creek,Canton Creek,2012,donor,tagged_measured_states,observed,59.0,0.5740740740740741,0.14814814814814814,1.0,2
+Canton Creek,Canton Creek,2012,continuous_projection,tagged_measured_states,observed,59.0,0.5740740740740741,0.14814814814814814,1.0,2
+Canton Creek,Canton Creek,2012,flat,tagged_measured_states,observed,59.0,0.5,0.0,,2
+Canton Creek,Canton Creek,2013,struct,tagged,observed,65.0,0.48214285714285715,0.03571428571428571,-0.8164965809277261,3
+Canton Creek,Canton Creek,2013,dynamic,tagged,observed,65.0,0.5,0.0,,3
+Canton Creek,Canton Creek,2013,projection,tagged,observed,65.0,0.5,0.0,,3
+Canton Creek,Canton Creek,2013,pareto,tagged,observed,65.0,0.5,0.0,,3
+Canton Creek,Canton Creek,2013,donor,tagged,observed,65.0,0.6158301158301158,0.39575289575289574,-0.3333333333333333,3
+Canton Creek,Canton Creek,2013,continuous_projection,tagged,observed,65.0,0.6336872586872587,0.36003861003861004,0.5773502691896258,3
+Canton Creek,Canton Creek,2013,flat,tagged,observed,65.0,0.5,0.0,,3
+Canton Creek,Canton Creek,2013,struct,tagged_new_ids,observed,63.0,0.48214285714285715,0.03571428571428571,-0.8164965809277261,3
+Canton Creek,Canton Creek,2013,dynamic,tagged_new_ids,observed,63.0,0.5,0.0,,3
+Canton Creek,Canton Creek,2013,projection,tagged_new_ids,observed,63.0,0.5,0.0,,3
+Canton Creek,Canton Creek,2013,pareto,tagged_new_ids,observed,63.0,0.5,0.0,,3
+Canton Creek,Canton Creek,2013,donor,tagged_new_ids,observed,63.0,0.611734693877551,0.38877551020408163,-0.3333333333333333,3
+Canton Creek,Canton Creek,2013,continuous_projection,tagged_new_ids,observed,63.0,0.6295918367346939,0.35306122448979593,0.5773502691896258,3
+Canton Creek,Canton Creek,2013,flat,tagged_new_ids,observed,63.0,0.5,0.0,,3
+Canton Creek,Canton Creek,2013,struct,tagged_measured_states,observed,64.0,0.5,0.0,,2
+Canton Creek,Canton Creek,2013,dynamic,tagged_measured_states,observed,64.0,0.5,0.0,,2
+Canton Creek,Canton Creek,2013,projection,tagged_measured_states,observed,64.0,0.5,0.0,,2
+Canton Creek,Canton Creek,2013,pareto,tagged_measured_states,observed,64.0,0.5,0.0,,2
+Canton Creek,Canton Creek,2013,donor,tagged_measured_states,observed,64.0,0.6386386386386387,0.3733733733733734,1.0,2
+Canton Creek,Canton Creek,2013,continuous_projection,tagged_measured_states,observed,64.0,0.6386386386386387,0.3733733733733734,1.0,2
+Canton Creek,Canton Creek,2013,flat,tagged_measured_states,observed,64.0,0.5,0.0,,2
+Cherokee Creek,Cherokee Creek,2012,struct,tagged,observed,50.0,0.6631944444444444,0.4513888888888889,0.8164965809277261,4
+Cherokee Creek,Cherokee Creek,2012,dynamic,tagged,observed,50.0,0.671875,0.5208333333333334,1.0,4
+Cherokee Creek,Cherokee Creek,2012,projection,tagged,observed,50.0,0.671875,0.5208333333333334,1.0,4
+Cherokee Creek,Cherokee Creek,2012,pareto,tagged,observed,50.0,0.671875,0.5208333333333334,1.0,4
+Cherokee Creek,Cherokee Creek,2012,donor,tagged,observed,50.0,0.6684027777777778,0.5208333333333334,0.6666666666666666,4
+Cherokee Creek,Cherokee Creek,2012,continuous_projection,tagged,observed,50.0,0.6684027777777778,0.5208333333333334,0.6666666666666666,4
+Cherokee Creek,Cherokee Creek,2012,flat,tagged,observed,50.0,0.5,0.0,,4
+Cherokee Creek,Cherokee Creek,2012,struct,tagged_new_ids,observed,19.0,0.75,0.5,1.0,3
+Cherokee Creek,Cherokee Creek,2012,dynamic,tagged_new_ids,observed,19.0,0.75,0.5,0.8164965809277261,3
+Cherokee Creek,Cherokee Creek,2012,projection,tagged_new_ids,observed,19.0,0.75,0.5,0.8164965809277261,3
+Cherokee Creek,Cherokee Creek,2012,pareto,tagged_new_ids,observed,19.0,0.75,0.5,0.8164965809277261,3
+Cherokee Creek,Cherokee Creek,2012,donor,tagged_new_ids,observed,19.0,0.75,0.5,0.8164965809277261,3
+Cherokee Creek,Cherokee Creek,2012,continuous_projection,tagged_new_ids,observed,19.0,0.75,0.5,0.8164965809277261,3
+Cherokee Creek,Cherokee Creek,2012,flat,tagged_new_ids,observed,19.0,0.5,0.0,,3
+Cherokee Creek,Cherokee Creek,2012,struct,tagged_measured_states,observed,50.0,0.6631944444444444,0.4513888888888889,0.8164965809277261,4
+Cherokee Creek,Cherokee Creek,2012,dynamic,tagged_measured_states,observed,50.0,0.671875,0.5208333333333334,1.0,4
+Cherokee Creek,Cherokee Creek,2012,projection,tagged_measured_states,observed,50.0,0.671875,0.5208333333333334,1.0,4
+Cherokee Creek,Cherokee Creek,2012,pareto,tagged_measured_states,observed,50.0,0.671875,0.5208333333333334,1.0,4
+Cherokee Creek,Cherokee Creek,2012,donor,tagged_measured_states,observed,50.0,0.6684027777777778,0.5208333333333334,0.6666666666666666,4
+Cherokee Creek,Cherokee Creek,2012,continuous_projection,tagged_measured_states,observed,50.0,0.6684027777777778,0.5208333333333334,0.6666666666666666,4
+Cherokee Creek,Cherokee Creek,2012,flat,tagged_measured_states,observed,50.0,0.5,0.0,,4
+Cherokee Creek,Cherokee Creek,2013,struct,tagged,observed,32.0,0.6458333333333334,0.2916666666666667,1.0,2
+Cherokee Creek,Cherokee Creek,2013,dynamic,tagged,observed,32.0,0.6458333333333334,0.2916666666666667,1.0,2
+Cherokee Creek,Cherokee Creek,2013,projection,tagged,observed,32.0,0.6458333333333334,0.2916666666666667,1.0,2
+Cherokee Creek,Cherokee Creek,2013,pareto,tagged,observed,32.0,0.6458333333333334,0.2916666666666667,1.0,2
+Cherokee Creek,Cherokee Creek,2013,donor,tagged,observed,32.0,0.6458333333333334,0.2916666666666667,1.0,2
+Cherokee Creek,Cherokee Creek,2013,continuous_projection,tagged,observed,32.0,0.6458333333333334,0.2916666666666667,1.0,2
+Cherokee Creek,Cherokee Creek,2013,flat,tagged,observed,32.0,0.5,0.0,,2
+Cherokee Creek,Cherokee Creek,2013,struct,tagged_new_ids,observed,13.0,0.8333333333333333,0.6666666666666666,1.0,2
+Cherokee Creek,Cherokee Creek,2013,dynamic,tagged_new_ids,observed,13.0,0.8333333333333333,0.6666666666666666,1.0,2
+Cherokee Creek,Cherokee Creek,2013,projection,tagged_new_ids,observed,13.0,0.8333333333333333,0.6666666666666666,1.0,2
+Cherokee Creek,Cherokee Creek,2013,pareto,tagged_new_ids,observed,13.0,0.8333333333333333,0.6666666666666666,1.0,2
+Cherokee Creek,Cherokee Creek,2013,donor,tagged_new_ids,observed,13.0,0.8333333333333333,0.6666666666666666,1.0,2
+Cherokee Creek,Cherokee Creek,2013,continuous_projection,tagged_new_ids,observed,13.0,0.8333333333333333,0.6666666666666666,1.0,2
+Cherokee Creek,Cherokee Creek,2013,flat,tagged_new_ids,observed,13.0,0.5,0.0,,2
+Cherokee Creek,Cherokee Creek,2013,struct,tagged_measured_states,observed,32.0,0.6458333333333334,0.2916666666666667,1.0,2
+Cherokee Creek,Cherokee Creek,2013,dynamic,tagged_measured_states,observed,32.0,0.6458333333333334,0.2916666666666667,1.0,2
+Cherokee Creek,Cherokee Creek,2013,projection,tagged_measured_states,observed,32.0,0.6458333333333334,0.2916666666666667,1.0,2
+Cherokee Creek,Cherokee Creek,2013,pareto,tagged_measured_states,observed,32.0,0.6458333333333334,0.2916666666666667,1.0,2
+Cherokee Creek,Cherokee Creek,2013,donor,tagged_measured_states,observed,32.0,0.6458333333333334,0.2916666666666667,1.0,2
+Cherokee Creek,Cherokee Creek,2013,continuous_projection,tagged_measured_states,observed,32.0,0.6458333333333334,0.2916666666666667,1.0,2
+Cherokee Creek,Cherokee Creek,2013,flat,tagged_measured_states,observed,32.0,0.5,0.0,,2
+Chino Creek,Chino Creek,2012,struct,tagged,observed,72.0,0.49423076923076925,0.08461538461538462,0.0,4
+Chino Creek,Chino Creek,2012,dynamic,tagged,observed,72.0,0.5173076923076924,0.2076923076923077,0.23570226039551587,4
+Chino Creek,Chino Creek,2012,projection,tagged,observed,72.0,0.5173076923076924,0.2076923076923077,0.23570226039551587,4
+Chino Creek,Chino Creek,2012,pareto,tagged,observed,72.0,0.5115384615384615,0.27115384615384613,0.23570226039551587,4
+Chino Creek,Chino Creek,2012,donor,tagged,observed,72.0,0.5110576923076923,0.28365384615384615,0.3333333333333333,4
+Chino Creek,Chino Creek,2012,continuous_projection,tagged,observed,72.0,0.5110576923076923,0.28365384615384615,0.3333333333333333,4
+Chino Creek,Chino Creek,2012,flat,tagged,observed,72.0,0.5,0.0,,4
+Chino Creek,Chino Creek,2012,struct,tagged_new_ids,observed,27.0,0.532967032967033,0.1978021978021978,-0.22360679774997896,4
+Chino Creek,Chino Creek,2012,dynamic,tagged_new_ids,observed,27.0,0.6071428571428571,0.21428571428571427,0.5163977794943222,4
+Chino Creek,Chino Creek,2012,projection,tagged_new_ids,observed,27.0,0.6071428571428571,0.21428571428571427,0.5163977794943222,4
+Chino Creek,Chino Creek,2012,pareto,tagged_new_ids,observed,27.0,0.6401098901098901,0.3791208791208791,0.2581988897471611,4
+Chino Creek,Chino Creek,2012,donor,tagged_new_ids,observed,27.0,0.6373626373626373,0.4065934065934066,0.18257418583505536,4
+Chino Creek,Chino Creek,2012,continuous_projection,tagged_new_ids,observed,27.0,0.6373626373626373,0.4065934065934066,0.18257418583505536,4
+Chino Creek,Chino Creek,2012,flat,tagged_new_ids,observed,27.0,0.5,0.0,,4
+Chino Creek,Chino Creek,2012,struct,tagged_measured_states,observed,72.0,0.49423076923076925,0.08461538461538462,0.0,4
+Chino Creek,Chino Creek,2012,dynamic,tagged_measured_states,observed,72.0,0.5173076923076924,0.2076923076923077,0.23570226039551587,4
+Chino Creek,Chino Creek,2012,projection,tagged_measured_states,observed,72.0,0.5173076923076924,0.2076923076923077,0.23570226039551587,4
+Chino Creek,Chino Creek,2012,pareto,tagged_measured_states,observed,72.0,0.5115384615384615,0.27115384615384613,0.23570226039551587,4
+Chino Creek,Chino Creek,2012,donor,tagged_measured_states,observed,72.0,0.5110576923076923,0.28365384615384615,0.3333333333333333,4
+Chino Creek,Chino Creek,2012,continuous_projection,tagged_measured_states,observed,72.0,0.5110576923076923,0.28365384615384615,0.3333333333333333,4
+Chino Creek,Chino Creek,2012,flat,tagged_measured_states,observed,72.0,0.5,0.0,,4
+Chino Creek,Chino Creek,2013,struct,tagged,observed,69.0,0.5333614864864865,0.11570945945945946,0.8164965809277261,3
+Chino Creek,Chino Creek,2013,dynamic,tagged,observed,69.0,0.6021959459459459,0.3530405405405405,0.0,3
+Chino Creek,Chino Creek,2013,projection,tagged,observed,69.0,0.6021959459459459,0.3530405405405405,0.0,3
+Chino Creek,Chino Creek,2013,pareto,tagged,observed,69.0,0.6355574324324325,0.43158783783783783,0.8164965809277261,3
+Chino Creek,Chino Creek,2013,donor,tagged,observed,69.0,0.636402027027027,0.4501689189189189,1.0,3
+Chino Creek,Chino Creek,2013,continuous_projection,tagged,observed,69.0,0.636402027027027,0.4501689189189189,1.0,3
+Chino Creek,Chino Creek,2013,flat,tagged,observed,69.0,0.5,0.0,,3
+Chino Creek,Chino Creek,2013,struct,tagged_new_ids,observed,27.0,0.6071428571428571,0.21428571428571427,0.5,3
+Chino Creek,Chino Creek,2013,dynamic,tagged_new_ids,observed,27.0,0.6071428571428571,0.21428571428571427,0.5,3
+Chino Creek,Chino Creek,2013,projection,tagged_new_ids,observed,27.0,0.6071428571428571,0.21428571428571427,0.5,3
+Chino Creek,Chino Creek,2013,pareto,tagged_new_ids,observed,27.0,0.7142857142857143,0.42857142857142855,1.0,3
+Chino Creek,Chino Creek,2013,donor,tagged_new_ids,observed,27.0,0.7142857142857143,0.42857142857142855,0.8164965809277261,3
+Chino Creek,Chino Creek,2013,continuous_projection,tagged_new_ids,observed,27.0,0.7142857142857143,0.42857142857142855,0.8164965809277261,3
+Chino Creek,Chino Creek,2013,flat,tagged_new_ids,observed,27.0,0.5,0.0,,3
+Chino Creek,Chino Creek,2013,struct,tagged_measured_states,observed,69.0,0.5333614864864865,0.11570945945945946,0.8164965809277261,3
+Chino Creek,Chino Creek,2013,dynamic,tagged_measured_states,observed,69.0,0.6021959459459459,0.3530405405405405,0.0,3
+Chino Creek,Chino Creek,2013,projection,tagged_measured_states,observed,69.0,0.6021959459459459,0.3530405405405405,0.0,3
+Chino Creek,Chino Creek,2013,pareto,tagged_measured_states,observed,69.0,0.6355574324324325,0.43158783783783783,0.8164965809277261,3
+Chino Creek,Chino Creek,2013,donor,tagged_measured_states,observed,69.0,0.636402027027027,0.4501689189189189,1.0,3
+Chino Creek,Chino Creek,2013,continuous_projection,tagged_measured_states,observed,69.0,0.636402027027027,0.4501689189189189,1.0,3
+Chino Creek,Chino Creek,2013,flat,tagged_measured_states,observed,69.0,0.5,0.0,,3
+Coast Fork of Williamette,Coast Fork of Williamette,2013,struct,tagged,observed,107.0,0.5,0.0,,2
+Coast Fork of Williamette,Coast Fork of Williamette,2013,dynamic,tagged,observed,107.0,0.5,0.0,,2
+Coast Fork of Williamette,Coast Fork of Williamette,2013,projection,tagged,observed,107.0,0.5,0.0,,2
+Coast Fork of Williamette,Coast Fork of Williamette,2013,pareto,tagged,observed,107.0,0.5,0.0,,2
+Coast Fork of Williamette,Coast Fork of Williamette,2013,donor,tagged,observed,107.0,0.7192528735632184,0.4511494252873563,1.0,2
+Coast Fork of Williamette,Coast Fork of Williamette,2013,continuous_projection,tagged,observed,107.0,0.5,0.0,,2
+Coast Fork of Williamette,Coast Fork of Williamette,2013,flat,tagged,observed,107.0,0.5,0.0,,2
+Coast Fork of Williamette,Coast Fork of Williamette,2013,struct,tagged_new_ids,observed,107.0,0.5,0.0,,2
+Coast Fork of Williamette,Coast Fork of Williamette,2013,dynamic,tagged_new_ids,observed,107.0,0.5,0.0,,2
+Coast Fork of Williamette,Coast Fork of Williamette,2013,projection,tagged_new_ids,observed,107.0,0.5,0.0,,2
+Coast Fork of Williamette,Coast Fork of Williamette,2013,pareto,tagged_new_ids,observed,107.0,0.5,0.0,,2
+Coast Fork of Williamette,Coast Fork of Williamette,2013,donor,tagged_new_ids,observed,107.0,0.7192528735632184,0.4511494252873563,1.0,2
+Coast Fork of Williamette,Coast Fork of Williamette,2013,continuous_projection,tagged_new_ids,observed,107.0,0.5,0.0,,2
+Coast Fork of Williamette,Coast Fork of Williamette,2013,flat,tagged_new_ids,observed,107.0,0.5,0.0,,2
+Coast Fork of Williamette,Coast Fork of Williamette,2013,struct,tagged_measured_states,observed,97.0,0.5,0.0,,1
+Coast Fork of Williamette,Coast Fork of Williamette,2013,dynamic,tagged_measured_states,observed,97.0,0.5,0.0,,1
+Coast Fork of Williamette,Coast Fork of Williamette,2013,projection,tagged_measured_states,observed,97.0,0.5,0.0,,1
+Coast Fork of Williamette,Coast Fork of Williamette,2013,pareto,tagged_measured_states,observed,97.0,0.5,0.0,,1
+Coast Fork of Williamette,Coast Fork of Williamette,2013,donor,tagged_measured_states,observed,97.0,0.5,0.0,,1
+Coast Fork of Williamette,Coast Fork of Williamette,2013,continuous_projection,tagged_measured_states,observed,97.0,0.5,0.0,,1
+Coast Fork of Williamette,Coast Fork of Williamette,2013,flat,tagged_measured_states,observed,97.0,0.5,0.0,,1
+Corral Creek,Corral Creek,2012,struct,tagged,observed,114.0,0.6138888888888889,0.2611111111111111,0.0,4
+Corral Creek,Corral Creek,2012,dynamic,tagged,observed,114.0,0.5,0.0,,4
+Corral Creek,Corral Creek,2012,projection,tagged,observed,114.0,0.5,0.0,,4
+Corral Creek,Corral Creek,2012,pareto,tagged,observed,114.0,0.5,0.0,,4
+Corral Creek,Corral Creek,2012,donor,tagged,observed,114.0,0.6189814814814815,0.33425925925925926,0.3333333333333333,4
+Corral Creek,Corral Creek,2012,continuous_projection,tagged,observed,114.0,0.5,0.0,,4
+Corral Creek,Corral Creek,2012,flat,tagged,observed,114.0,0.5,0.0,,4
+Corral Creek,Corral Creek,2012,struct,tagged_new_ids,observed,114.0,0.6138888888888889,0.2611111111111111,0.0,4
+Corral Creek,Corral Creek,2012,dynamic,tagged_new_ids,observed,114.0,0.5,0.0,,4
+Corral Creek,Corral Creek,2012,projection,tagged_new_ids,observed,114.0,0.5,0.0,,4
+Corral Creek,Corral Creek,2012,pareto,tagged_new_ids,observed,114.0,0.5,0.0,,4
+Corral Creek,Corral Creek,2012,donor,tagged_new_ids,observed,114.0,0.6189814814814815,0.33425925925925926,0.3333333333333333,4
+Corral Creek,Corral Creek,2012,continuous_projection,tagged_new_ids,observed,114.0,0.5,0.0,,4
+Corral Creek,Corral Creek,2012,flat,tagged_new_ids,observed,114.0,0.5,0.0,,4
+Corral Creek,Corral Creek,2013,struct,tagged,observed,29.0,0.7083333333333334,0.4166666666666667,0.8164965809277261,3
+Corral Creek,Corral Creek,2013,dynamic,tagged,observed,29.0,0.5,0.0,,3
+Corral Creek,Corral Creek,2013,projection,tagged,observed,29.0,0.5,0.0,,3
+Corral Creek,Corral Creek,2013,pareto,tagged,observed,29.0,0.5,0.0,,3
+Corral Creek,Corral Creek,2013,donor,tagged,observed,29.0,0.6225490196078431,0.5882352941176471,0.3333333333333333,3
+Corral Creek,Corral Creek,2013,continuous_projection,tagged,observed,29.0,0.5,0.0,,3
+Corral Creek,Corral Creek,2013,flat,tagged,observed,29.0,0.5,0.0,,3
+Corral Creek,Corral Creek,2013,struct,tagged_new_ids,observed,29.0,0.7083333333333334,0.4166666666666667,0.8164965809277261,3
+Corral Creek,Corral Creek,2013,dynamic,tagged_new_ids,observed,29.0,0.5,0.0,,3
+Corral Creek,Corral Creek,2013,projection,tagged_new_ids,observed,29.0,0.5,0.0,,3
+Corral Creek,Corral Creek,2013,pareto,tagged_new_ids,observed,29.0,0.5,0.0,,3
+Corral Creek,Corral Creek,2013,donor,tagged_new_ids,observed,29.0,0.6225490196078431,0.5882352941176471,0.3333333333333333,3
+Corral Creek,Corral Creek,2013,continuous_projection,tagged_new_ids,observed,29.0,0.5,0.0,,3
+Corral Creek,Corral Creek,2013,flat,tagged_new_ids,observed,29.0,0.5,0.0,,3
+Deep Creek,Deep Creek,2012,struct,tagged,observed,178.0,0.6342003320420586,0.369120088544549,0.8164965809277261,4
+Deep Creek,Deep Creek,2012,dynamic,tagged,observed,178.0,0.6386275594908688,0.5513742851872349,0.6666666666666666,4
+Deep Creek,Deep Creek,2012,projection,tagged,observed,178.0,0.6386275594908688,0.5513742851872349,0.6666666666666666,4
+Deep Creek,Deep Creek,2012,pareto,tagged,observed,178.0,0.6386275594908688,0.5513742851872349,0.6666666666666666,4
+Deep Creek,Deep Creek,2012,donor,tagged,observed,178.0,0.628666297731046,0.5513742851872349,0.3333333333333333,4
+Deep Creek,Deep Creek,2012,continuous_projection,tagged,observed,178.0,0.6386275594908688,0.5513742851872349,0.6666666666666666,4
+Deep Creek,Deep Creek,2012,flat,tagged,observed,178.0,0.5,0.0,,4
+Deep Creek,Deep Creek,2012,struct,tagged_new_ids,observed,141.0,0.6128153669724771,0.2720756880733945,0.8164965809277261,4
+Deep Creek,Deep Creek,2012,dynamic,tagged_new_ids,observed,141.0,0.611381880733945,0.46875,0.3333333333333333,4
+Deep Creek,Deep Creek,2012,projection,tagged_new_ids,observed,141.0,0.611381880733945,0.46875,0.3333333333333333,4
+Deep Creek,Deep Creek,2012,pareto,tagged_new_ids,observed,141.0,0.611381880733945,0.46875,0.3333333333333333,4
+Deep Creek,Deep Creek,2012,donor,tagged_new_ids,observed,141.0,0.6136754587155964,0.46875,0.6666666666666666,4
+Deep Creek,Deep Creek,2012,continuous_projection,tagged_new_ids,observed,141.0,0.611381880733945,0.46875,0.3333333333333333,4
+Deep Creek,Deep Creek,2012,flat,tagged_new_ids,observed,141.0,0.5,0.0,,4
+Deep Creek,Deep Creek,2012,struct,tagged_measured_states,observed,178.0,0.6342003320420586,0.369120088544549,0.8164965809277261,4
+Deep Creek,Deep Creek,2012,dynamic,tagged_measured_states,observed,178.0,0.6386275594908688,0.5513742851872349,0.6666666666666666,4
+Deep Creek,Deep Creek,2012,projection,tagged_measured_states,observed,178.0,0.6386275594908688,0.5513742851872349,0.6666666666666666,4
+Deep Creek,Deep Creek,2012,pareto,tagged_measured_states,observed,178.0,0.6386275594908688,0.5513742851872349,0.6666666666666666,4
+Deep Creek,Deep Creek,2012,donor,tagged_measured_states,observed,178.0,0.628666297731046,0.5513742851872349,0.3333333333333333,4
+Deep Creek,Deep Creek,2012,continuous_projection,tagged_measured_states,observed,178.0,0.6386275594908688,0.5513742851872349,0.6666666666666666,4
+Deep Creek,Deep Creek,2012,flat,tagged_measured_states,observed,178.0,0.5,0.0,,4
+Deep Creek,Deep Creek,2013,struct,tagged,observed,128.0,0.5904255319148937,0.18085106382978725,0.8944271909999159,4
+Deep Creek,Deep Creek,2013,dynamic,tagged,observed,128.0,0.6581664580725908,0.3551314142678348,0.9128709291752769,4
+Deep Creek,Deep Creek,2013,projection,tagged,observed,128.0,0.6581664580725908,0.3551314142678348,0.9128709291752769,4
+Deep Creek,Deep Creek,2013,pareto,tagged,observed,128.0,0.6581664580725908,0.3551314142678348,0.9128709291752769,4
+Deep Creek,Deep Creek,2013,donor,tagged,observed,128.0,0.6581664580725908,0.3551314142678348,0.9128709291752769,4
+Deep Creek,Deep Creek,2013,continuous_projection,tagged,observed,128.0,0.6581664580725908,0.3551314142678348,0.9128709291752769,4
+Deep Creek,Deep Creek,2013,flat,tagged,observed,128.0,0.5,0.0,,4
+Deep Creek,Deep Creek,2013,struct,tagged_new_ids,observed,128.0,0.5904255319148937,0.18085106382978725,0.8944271909999159,4
+Deep Creek,Deep Creek,2013,dynamic,tagged_new_ids,observed,128.0,0.6581664580725908,0.3551314142678348,0.9128709291752769,4
+Deep Creek,Deep Creek,2013,projection,tagged_new_ids,observed,128.0,0.6581664580725908,0.3551314142678348,0.9128709291752769,4
+Deep Creek,Deep Creek,2013,pareto,tagged_new_ids,observed,128.0,0.6581664580725908,0.3551314142678348,0.9128709291752769,4
+Deep Creek,Deep Creek,2013,donor,tagged_new_ids,observed,128.0,0.6581664580725908,0.3551314142678348,0.9128709291752769,4
+Deep Creek,Deep Creek,2013,continuous_projection,tagged_new_ids,observed,128.0,0.6581664580725908,0.3551314142678348,0.9128709291752769,4
+Deep Creek,Deep Creek,2013,flat,tagged_new_ids,observed,128.0,0.5,0.0,,4
+Deep Creek,Deep Creek,2013,struct,tagged_measured_states,observed,128.0,0.5904255319148937,0.18085106382978725,0.8944271909999159,4
+Deep Creek,Deep Creek,2013,dynamic,tagged_measured_states,observed,128.0,0.6581664580725908,0.3551314142678348,0.9128709291752769,4
+Deep Creek,Deep Creek,2013,projection,tagged_measured_states,observed,128.0,0.6581664580725908,0.3551314142678348,0.9128709291752769,4
+Deep Creek,Deep Creek,2013,pareto,tagged_measured_states,observed,128.0,0.6581664580725908,0.3551314142678348,0.9128709291752769,4
+Deep Creek,Deep Creek,2013,donor,tagged_measured_states,observed,128.0,0.6581664580725908,0.3551314142678348,0.9128709291752769,4
+Deep Creek,Deep Creek,2013,continuous_projection,tagged_measured_states,observed,128.0,0.6581664580725908,0.3551314142678348,0.9128709291752769,4
+Deep Creek,Deep Creek,2013,flat,tagged_measured_states,observed,128.0,0.5,0.0,,4
+Deer Creek,Deer Creek,2012,struct,tagged,observed,425.0,0.5,0.0,,2
+Deer Creek,Deer Creek,2012,dynamic,tagged,observed,425.0,0.5,0.0,,2
+Deer Creek,Deer Creek,2012,projection,tagged,observed,425.0,0.5,0.0,,2
+Deer Creek,Deer Creek,2012,pareto,tagged,observed,425.0,0.5,0.0,,2
+Deer Creek,Deer Creek,2012,donor,tagged,observed,425.0,0.5126016260162601,0.10260162601626016,1.0,2
+Deer Creek,Deer Creek,2012,continuous_projection,tagged,observed,425.0,0.5126016260162601,0.10260162601626016,1.0,2
+Deer Creek,Deer Creek,2012,flat,tagged,observed,425.0,0.5,0.0,,2
+Deer Creek,Deer Creek,2012,struct,tagged_new_ids,observed,420.0,0.5,0.0,,2
+Deer Creek,Deer Creek,2012,dynamic,tagged_new_ids,observed,420.0,0.5,0.0,,2
+Deer Creek,Deer Creek,2012,projection,tagged_new_ids,observed,420.0,0.5,0.0,,2
+Deer Creek,Deer Creek,2012,pareto,tagged_new_ids,observed,420.0,0.5,0.0,,2
+Deer Creek,Deer Creek,2012,donor,tagged_new_ids,observed,420.0,0.5148148148148148,0.09876543209876543,1.0,2
+Deer Creek,Deer Creek,2012,continuous_projection,tagged_new_ids,observed,420.0,0.5148148148148148,0.09876543209876543,1.0,2
+Deer Creek,Deer Creek,2012,flat,tagged_new_ids,observed,420.0,0.5,0.0,,2
+Deer Creek,Deer Creek,2012,struct,tagged_measured_states,observed,425.0,0.5,0.0,,2
+Deer Creek,Deer Creek,2012,dynamic,tagged_measured_states,observed,425.0,0.5,0.0,,2
+Deer Creek,Deer Creek,2012,projection,tagged_measured_states,observed,425.0,0.5,0.0,,2
+Deer Creek,Deer Creek,2012,pareto,tagged_measured_states,observed,425.0,0.5,0.0,,2
+Deer Creek,Deer Creek,2012,donor,tagged_measured_states,observed,425.0,0.5126016260162601,0.10260162601626016,1.0,2
+Deer Creek,Deer Creek,2012,continuous_projection,tagged_measured_states,observed,425.0,0.5126016260162601,0.10260162601626016,1.0,2
+Deer Creek,Deer Creek,2012,flat,tagged_measured_states,observed,425.0,0.5,0.0,,2
+Deer Creek,Deer Creek,2013,struct,tagged,observed,490.0,0.4958100558659218,0.008379888268156424,-0.8164965809277261,3
+Deer Creek,Deer Creek,2013,dynamic,tagged,observed,490.0,0.4958100558659218,0.008379888268156424,-0.8164965809277261,3
+Deer Creek,Deer Creek,2013,projection,tagged,observed,490.0,0.4958100558659218,0.008379888268156424,-0.8164965809277261,3
+Deer Creek,Deer Creek,2013,pareto,tagged,observed,490.0,0.4958100558659218,0.008379888268156424,-0.8164965809277261,3
+Deer Creek,Deer Creek,2013,donor,tagged,observed,490.0,0.5055654308447605,0.49454037582529203,-0.3333333333333333,3
+Deer Creek,Deer Creek,2013,continuous_projection,tagged,observed,490.0,0.5055654308447605,0.49454037582529203,-0.3333333333333333,3
+Deer Creek,Deer Creek,2013,flat,tagged,observed,490.0,0.5,0.0,,3
+Deer Creek,Deer Creek,2013,struct,tagged_new_ids,observed,487.0,0.4957983193277311,0.008403361344537815,-0.8164965809277261,3
+Deer Creek,Deer Creek,2013,dynamic,tagged_new_ids,observed,487.0,0.4957983193277311,0.008403361344537815,-0.8164965809277261,3
+Deer Creek,Deer Creek,2013,projection,tagged_new_ids,observed,487.0,0.4957983193277311,0.008403361344537815,-0.8164965809277261,3
+Deer Creek,Deer Creek,2013,pareto,tagged_new_ids,observed,487.0,0.4957983193277311,0.008403361344537815,-0.8164965809277261,3
+Deer Creek,Deer Creek,2013,donor,tagged_new_ids,observed,487.0,0.5059039000215471,0.494203835380306,-0.3333333333333333,3
+Deer Creek,Deer Creek,2013,continuous_projection,tagged_new_ids,observed,487.0,0.5059039000215471,0.494203835380306,-0.3333333333333333,3
+Deer Creek,Deer Creek,2013,flat,tagged_new_ids,observed,487.0,0.5,0.0,,3
+Deer Creek,Deer Creek,2013,struct,tagged_measured_states,observed,490.0,0.4958100558659218,0.008379888268156424,-0.8164965809277261,3
+Deer Creek,Deer Creek,2013,dynamic,tagged_measured_states,observed,490.0,0.4958100558659218,0.008379888268156424,-0.8164965809277261,3
+Deer Creek,Deer Creek,2013,projection,tagged_measured_states,observed,490.0,0.4958100558659218,0.008379888268156424,-0.8164965809277261,3
+Deer Creek,Deer Creek,2013,pareto,tagged_measured_states,observed,490.0,0.4958100558659218,0.008379888268156424,-0.8164965809277261,3
+Deer Creek,Deer Creek,2013,donor,tagged_measured_states,observed,490.0,0.5055654308447605,0.49454037582529203,-0.3333333333333333,3
+Deer Creek,Deer Creek,2013,continuous_projection,tagged_measured_states,observed,490.0,0.5055654308447605,0.49454037582529203,-0.3333333333333333,3
+Deer Creek,Deer Creek,2013,flat,tagged_measured_states,observed,490.0,0.5,0.0,,3
+Fiddle Creek,Fiddle Creek,2012,struct,tagged,observed,30.0,0.631578947368421,0.2631578947368421,0.8944271909999159,4
+Fiddle Creek,Fiddle Creek,2012,dynamic,tagged,observed,30.0,0.6076555023923444,0.6172248803827751,0.5477225575051661,4
+Fiddle Creek,Fiddle Creek,2012,projection,tagged,observed,30.0,0.6076555023923444,0.6172248803827751,0.5477225575051661,4
+Fiddle Creek,Fiddle Creek,2012,pareto,tagged,observed,30.0,0.6076555023923444,0.6172248803827751,0.5477225575051661,4
+Fiddle Creek,Fiddle Creek,2012,donor,tagged,observed,30.0,0.6076555023923444,0.6172248803827751,0.5477225575051661,4
+Fiddle Creek,Fiddle Creek,2012,continuous_projection,tagged,observed,30.0,0.6076555023923444,0.6172248803827751,0.5477225575051661,4
+Fiddle Creek,Fiddle Creek,2012,flat,tagged,observed,30.0,0.5,0.0,,4
+Fiddle Creek,Fiddle Creek,2012,struct,tagged_new_ids,observed,4.0,0.5,0.0,,2
+Fiddle Creek,Fiddle Creek,2012,dynamic,tagged_new_ids,observed,4.0,0.25,0.5,-1.0,2
+Fiddle Creek,Fiddle Creek,2012,projection,tagged_new_ids,observed,4.0,0.25,0.5,-1.0,2
+Fiddle Creek,Fiddle Creek,2012,pareto,tagged_new_ids,observed,4.0,0.25,0.5,-1.0,2
+Fiddle Creek,Fiddle Creek,2012,donor,tagged_new_ids,observed,4.0,0.25,0.5,-1.0,2
+Fiddle Creek,Fiddle Creek,2012,continuous_projection,tagged_new_ids,observed,4.0,0.25,0.5,-1.0,2
+Fiddle Creek,Fiddle Creek,2012,flat,tagged_new_ids,observed,4.0,0.5,0.0,,2
+Fiddle Creek,Fiddle Creek,2012,struct,tagged_measured_states,observed,30.0,0.631578947368421,0.2631578947368421,0.8944271909999159,4
+Fiddle Creek,Fiddle Creek,2012,dynamic,tagged_measured_states,observed,30.0,0.6076555023923444,0.6172248803827751,0.5477225575051661,4
+Fiddle Creek,Fiddle Creek,2012,projection,tagged_measured_states,observed,30.0,0.6076555023923444,0.6172248803827751,0.5477225575051661,4
+Fiddle Creek,Fiddle Creek,2012,pareto,tagged_measured_states,observed,30.0,0.6076555023923444,0.6172248803827751,0.5477225575051661,4
+Fiddle Creek,Fiddle Creek,2012,donor,tagged_measured_states,observed,30.0,0.6076555023923444,0.6172248803827751,0.5477225575051661,4
+Fiddle Creek,Fiddle Creek,2012,continuous_projection,tagged_measured_states,observed,30.0,0.6076555023923444,0.6172248803827751,0.5477225575051661,4
+Fiddle Creek,Fiddle Creek,2012,flat,tagged_measured_states,observed,30.0,0.5,0.0,,4
+Fiddle Creek,Fiddle Creek,2013,struct,tagged,observed,22.0,0.5882352941176471,0.17647058823529413,0.8944271909999159,4
+Fiddle Creek,Fiddle Creek,2013,dynamic,tagged,observed,22.0,0.6529411764705882,0.5176470588235295,0.9128709291752769,4
+Fiddle Creek,Fiddle Creek,2013,projection,tagged,observed,22.0,0.6529411764705882,0.5176470588235295,0.9128709291752769,4
+Fiddle Creek,Fiddle Creek,2013,pareto,tagged,observed,22.0,0.6529411764705882,0.5176470588235295,0.9128709291752769,4
+Fiddle Creek,Fiddle Creek,2013,donor,tagged,observed,22.0,0.6529411764705882,0.5176470588235295,0.9128709291752769,4
+Fiddle Creek,Fiddle Creek,2013,continuous_projection,tagged,observed,22.0,0.6529411764705882,0.5176470588235295,0.9128709291752769,4
+Fiddle Creek,Fiddle Creek,2013,flat,tagged,observed,22.0,0.5,0.0,,4
+Fiddle Creek,Fiddle Creek,2013,struct,tagged_new_ids,observed,7.0,0.5,0.0,,2
+Fiddle Creek,Fiddle Creek,2013,dynamic,tagged_new_ids,observed,7.0,0.6,0.2,1.0,2
+Fiddle Creek,Fiddle Creek,2013,projection,tagged_new_ids,observed,7.0,0.6,0.2,1.0,2
+Fiddle Creek,Fiddle Creek,2013,pareto,tagged_new_ids,observed,7.0,0.6,0.2,1.0,2
+Fiddle Creek,Fiddle Creek,2013,donor,tagged_new_ids,observed,7.0,0.6,0.2,1.0,2
+Fiddle Creek,Fiddle Creek,2013,continuous_projection,tagged_new_ids,observed,7.0,0.6,0.2,1.0,2
+Fiddle Creek,Fiddle Creek,2013,flat,tagged_new_ids,observed,7.0,0.5,0.0,,2
+Fiddle Creek,Fiddle Creek,2013,struct,tagged_measured_states,observed,22.0,0.5882352941176471,0.17647058823529413,0.8944271909999159,4
+Fiddle Creek,Fiddle Creek,2013,dynamic,tagged_measured_states,observed,22.0,0.6529411764705882,0.5176470588235295,0.9128709291752769,4
+Fiddle Creek,Fiddle Creek,2013,projection,tagged_measured_states,observed,22.0,0.6529411764705882,0.5176470588235295,0.9128709291752769,4
+Fiddle Creek,Fiddle Creek,2013,pareto,tagged_measured_states,observed,22.0,0.6529411764705882,0.5176470588235295,0.9128709291752769,4
+Fiddle Creek,Fiddle Creek,2013,donor,tagged_measured_states,observed,22.0,0.6529411764705882,0.5176470588235295,0.9128709291752769,4
+Fiddle Creek,Fiddle Creek,2013,continuous_projection,tagged_measured_states,observed,22.0,0.6529411764705882,0.5176470588235295,0.9128709291752769,4
+Fiddle Creek,Fiddle Creek,2013,flat,tagged_measured_states,observed,22.0,0.5,0.0,,4
+Kitchen Creek,Kitchen Creek,2012,struct,tagged,observed,26.0,0.96,0.92,1.0,3
+Kitchen Creek,Kitchen Creek,2012,dynamic,tagged,observed,26.0,0.38,0.24,-0.5,3
+Kitchen Creek,Kitchen Creek,2012,projection,tagged,observed,26.0,0.38,0.24,-0.5,3
+Kitchen Creek,Kitchen Creek,2012,pareto,tagged,observed,26.0,0.8400000000000001,0.68,0.5,3
+Kitchen Creek,Kitchen Creek,2012,donor,tagged,observed,26.0,0.96,0.92,0.8164965809277261,3
+Kitchen Creek,Kitchen Creek,2012,continuous_projection,tagged,observed,26.0,0.96,0.92,0.8164965809277261,3
+Kitchen Creek,Kitchen Creek,2012,flat,tagged,observed,26.0,0.5,0.0,,3
+Kitchen Creek,Kitchen Creek,2012,struct,tagged_measured_states,observed,26.0,0.96,0.92,1.0,3
+Kitchen Creek,Kitchen Creek,2012,dynamic,tagged_measured_states,observed,26.0,0.38,0.24,-0.5,3
+Kitchen Creek,Kitchen Creek,2012,projection,tagged_measured_states,observed,26.0,0.38,0.24,-0.5,3
+Kitchen Creek,Kitchen Creek,2012,pareto,tagged_measured_states,observed,26.0,0.8400000000000001,0.68,0.5,3
+Kitchen Creek,Kitchen Creek,2012,donor,tagged_measured_states,observed,26.0,0.96,0.92,0.8164965809277261,3
+Kitchen Creek,Kitchen Creek,2012,continuous_projection,tagged_measured_states,observed,26.0,0.96,0.92,0.8164965809277261,3
+Kitchen Creek,Kitchen Creek,2012,flat,tagged_measured_states,observed,26.0,0.5,0.0,,3
+Little Jameson Creek,Little Jameson Creek,2012,struct,tagged,observed,139.0,0.6159825870646767,0.31654228855721395,0.0,4
+Little Jameson Creek,Little Jameson Creek,2012,dynamic,tagged,observed,139.0,0.7036691542288558,0.5304726368159204,0.23570226039551587,4
+Little Jameson Creek,Little Jameson Creek,2012,projection,tagged,observed,139.0,0.7036691542288558,0.5304726368159204,0.23570226039551587,4
+Little Jameson Creek,Little Jameson Creek,2012,pareto,tagged,observed,139.0,0.707089552238806,0.5671641791044776,0.18257418583505536,4
+Little Jameson Creek,Little Jameson Creek,2012,donor,tagged,observed,139.0,0.7132048092868988,0.5798092868988391,0.3333333333333333,4
+Little Jameson Creek,Little Jameson Creek,2012,continuous_projection,tagged,observed,139.0,0.7233623548922057,0.5798092868988391,0.6666666666666666,4
+Little Jameson Creek,Little Jameson Creek,2012,flat,tagged,observed,139.0,0.5,0.0,,4
+Little Jameson Creek,Little Jameson Creek,2012,struct,tagged_new_ids,observed,54.0,0.546875,0.09375,0.5773502691896258,4
+Little Jameson Creek,Little Jameson Creek,2012,dynamic,tagged_new_ids,observed,54.0,0.65625,0.3125,1.0,4
+Little Jameson Creek,Little Jameson Creek,2012,projection,tagged_new_ids,observed,54.0,0.65625,0.3125,1.0,4
+Little Jameson Creek,Little Jameson Creek,2012,pareto,tagged_new_ids,observed,54.0,0.65625,0.3125,0.7745966692414834,4
+Little Jameson Creek,Little Jameson Creek,2012,donor,tagged_new_ids,observed,54.0,0.65625,0.3125,0.7071067811865476,4
+Little Jameson Creek,Little Jameson Creek,2012,continuous_projection,tagged_new_ids,observed,54.0,0.65625,0.3125,0.7071067811865476,4
+Little Jameson Creek,Little Jameson Creek,2012,flat,tagged_new_ids,observed,54.0,0.5,0.0,,4
+Little Jameson Creek,Little Jameson Creek,2012,struct,tagged_measured_states,observed,139.0,0.6159825870646767,0.31654228855721395,0.0,4
+Little Jameson Creek,Little Jameson Creek,2012,dynamic,tagged_measured_states,observed,139.0,0.7036691542288558,0.5304726368159204,0.23570226039551587,4
+Little Jameson Creek,Little Jameson Creek,2012,projection,tagged_measured_states,observed,139.0,0.7036691542288558,0.5304726368159204,0.23570226039551587,4
+Little Jameson Creek,Little Jameson Creek,2012,pareto,tagged_measured_states,observed,139.0,0.707089552238806,0.5671641791044776,0.18257418583505536,4
+Little Jameson Creek,Little Jameson Creek,2012,donor,tagged_measured_states,observed,139.0,0.7132048092868988,0.5798092868988391,0.3333333333333333,4
+Little Jameson Creek,Little Jameson Creek,2012,continuous_projection,tagged_measured_states,observed,139.0,0.7233623548922057,0.5798092868988391,0.6666666666666666,4
+Little Jameson Creek,Little Jameson Creek,2012,flat,tagged_measured_states,observed,139.0,0.5,0.0,,4
+Little Jameson Creek,Little Jameson Creek,2013,struct,tagged,observed,77.0,0.6280701754385964,0.47368421052631576,0.8164965809277261,4
+Little Jameson Creek,Little Jameson Creek,2013,dynamic,tagged,observed,77.0,0.6872807017543859,0.5324561403508772,0.7071067811865476,4
+Little Jameson Creek,Little Jameson Creek,2013,projection,tagged,observed,77.0,0.6872807017543859,0.5324561403508772,0.7071067811865476,4
+Little Jameson Creek,Little Jameson Creek,2013,pareto,tagged,observed,77.0,0.7074561403508772,0.7201754385964912,0.9128709291752769,4
+Little Jameson Creek,Little Jameson Creek,2013,donor,tagged,observed,77.0,0.7057017543859649,0.7236842105263158,0.6666666666666666,4
+Little Jameson Creek,Little Jameson Creek,2013,continuous_projection,tagged,observed,77.0,0.7013157894736842,0.7236842105263158,0.3333333333333333,4
+Little Jameson Creek,Little Jameson Creek,2013,flat,tagged,observed,77.0,0.5,0.0,,4
+Little Jameson Creek,Little Jameson Creek,2013,struct,tagged_new_ids,observed,38.0,0.6730769230769231,0.34615384615384615,0.8164965809277261,3
+Little Jameson Creek,Little Jameson Creek,2013,dynamic,tagged_new_ids,observed,38.0,0.7371794871794872,0.6025641025641025,0.8164965809277261,3
+Little Jameson Creek,Little Jameson Creek,2013,projection,tagged_new_ids,observed,38.0,0.7371794871794872,0.6025641025641025,0.8164965809277261,3
+Little Jameson Creek,Little Jameson Creek,2013,pareto,tagged_new_ids,observed,38.0,0.7948717948717949,0.717948717948718,1.0,3
+Little Jameson Creek,Little Jameson Creek,2013,donor,tagged_new_ids,observed,38.0,0.7948717948717949,0.717948717948718,1.0,3
+Little Jameson Creek,Little Jameson Creek,2013,continuous_projection,tagged_new_ids,observed,38.0,0.7948717948717949,0.717948717948718,1.0,3
+Little Jameson Creek,Little Jameson Creek,2013,flat,tagged_new_ids,observed,38.0,0.5,0.0,,3
+Little Jameson Creek,Little Jameson Creek,2013,struct,tagged_measured_states,observed,77.0,0.6280701754385964,0.47368421052631576,0.8164965809277261,4
+Little Jameson Creek,Little Jameson Creek,2013,dynamic,tagged_measured_states,observed,77.0,0.6872807017543859,0.5324561403508772,0.7071067811865476,4
+Little Jameson Creek,Little Jameson Creek,2013,projection,tagged_measured_states,observed,77.0,0.6872807017543859,0.5324561403508772,0.7071067811865476,4
+Little Jameson Creek,Little Jameson Creek,2013,pareto,tagged_measured_states,observed,77.0,0.7074561403508772,0.7201754385964912,0.9128709291752769,4
+Little Jameson Creek,Little Jameson Creek,2013,donor,tagged_measured_states,observed,77.0,0.7057017543859649,0.7236842105263158,0.6666666666666666,4
+Little Jameson Creek,Little Jameson Creek,2013,continuous_projection,tagged_measured_states,observed,77.0,0.7013157894736842,0.7236842105263158,0.3333333333333333,4
+Little Jameson Creek,Little Jameson Creek,2013,flat,tagged_measured_states,observed,77.0,0.5,0.0,,4
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,struct,tagged,observed,81.0,0.5210622710622711,0.17765567765567766,0.8164965809277261,3
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,dynamic,tagged,observed,81.0,0.5412087912087912,0.43040293040293043,1.0,3
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,projection,tagged,observed,81.0,0.5412087912087912,0.43040293040293043,1.0,3
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,pareto,tagged,observed,81.0,0.5412087912087912,0.43040293040293043,1.0,3
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,donor,tagged,observed,81.0,0.5412087912087912,0.43040293040293043,1.0,3
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,continuous_projection,tagged,observed,81.0,0.5412087912087912,0.43040293040293043,1.0,3
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,flat,tagged,observed,81.0,0.5,0.0,,3
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,struct,tagged_new_ids,observed,28.0,0.5,0.0,,2
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,dynamic,tagged_new_ids,observed,28.0,0.4375,0.125,-1.0,2
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,projection,tagged_new_ids,observed,28.0,0.4375,0.125,-1.0,2
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,pareto,tagged_new_ids,observed,28.0,0.4375,0.125,-1.0,2
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,donor,tagged_new_ids,observed,28.0,0.4375,0.125,-1.0,2
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,continuous_projection,tagged_new_ids,observed,28.0,0.4375,0.125,-1.0,2
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,flat,tagged_new_ids,observed,28.0,0.5,0.0,,2
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,struct,tagged_measured_states,observed,81.0,0.5210622710622711,0.17765567765567766,0.8164965809277261,3
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,dynamic,tagged_measured_states,observed,81.0,0.5412087912087912,0.43040293040293043,1.0,3
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,projection,tagged_measured_states,observed,81.0,0.5412087912087912,0.43040293040293043,1.0,3
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,pareto,tagged_measured_states,observed,81.0,0.5412087912087912,0.43040293040293043,1.0,3
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,donor,tagged_measured_states,observed,81.0,0.5412087912087912,0.43040293040293043,1.0,3
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,continuous_projection,tagged_measured_states,observed,81.0,0.5412087912087912,0.43040293040293043,1.0,3
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,flat,tagged_measured_states,observed,81.0,0.5,0.0,,3
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,struct,tagged,observed,122.0,0.5564024390243902,0.13414634146341464,0.8164965809277261,4
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,dynamic,tagged,observed,122.0,0.6707317073170732,0.4219512195121951,0.6666666666666666,4
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,projection,tagged,observed,122.0,0.6707317073170732,0.4219512195121951,0.6666666666666666,4
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,pareto,tagged,observed,122.0,0.6707317073170732,0.4219512195121951,0.6666666666666666,4
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,donor,tagged,observed,122.0,0.6707317073170732,0.4219512195121951,0.6666666666666666,4
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,continuous_projection,tagged,observed,122.0,0.6707317073170732,0.4219512195121951,0.6666666666666666,4
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,flat,tagged,observed,122.0,0.5,0.0,,4
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,struct,tagged_new_ids,observed,80.0,0.5,0.0,,2
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,dynamic,tagged_new_ids,observed,80.0,0.5588235294117647,0.11764705882352941,1.0,2
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,projection,tagged_new_ids,observed,80.0,0.5588235294117647,0.11764705882352941,1.0,2
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,pareto,tagged_new_ids,observed,80.0,0.5588235294117647,0.11764705882352941,1.0,2
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,donor,tagged_new_ids,observed,80.0,0.5588235294117647,0.11764705882352941,1.0,2
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,continuous_projection,tagged_new_ids,observed,80.0,0.5588235294117647,0.11764705882352941,1.0,2
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,flat,tagged_new_ids,observed,80.0,0.5,0.0,,2
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,struct,tagged_measured_states,observed,122.0,0.5564024390243902,0.13414634146341464,0.8164965809277261,4
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,dynamic,tagged_measured_states,observed,122.0,0.6707317073170732,0.4219512195121951,0.6666666666666666,4
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,projection,tagged_measured_states,observed,122.0,0.6707317073170732,0.4219512195121951,0.6666666666666666,4
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,pareto,tagged_measured_states,observed,122.0,0.6707317073170732,0.4219512195121951,0.6666666666666666,4
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,donor,tagged_measured_states,observed,122.0,0.6707317073170732,0.4219512195121951,0.6666666666666666,4
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,continuous_projection,tagged_measured_states,observed,122.0,0.6707317073170732,0.4219512195121951,0.6666666666666666,4
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,flat,tagged_measured_states,observed,122.0,0.5,0.0,,4
+Mill Creek,Mill Creek,2012,struct,tagged,observed,56.0,0.5476529160739687,0.49359886201991465,0.0,4
+Mill Creek,Mill Creek,2012,dynamic,tagged,observed,56.0,0.5,0.0,,4
+Mill Creek,Mill Creek,2012,projection,tagged,observed,56.0,0.5,0.0,,4
+Mill Creek,Mill Creek,2012,pareto,tagged,observed,56.0,0.5384068278805121,0.4466571834992888,0.0,4
+Mill Creek,Mill Creek,2012,donor,tagged,observed,56.0,0.534850640113798,0.5561877667140825,0.0,4
+Mill Creek,Mill Creek,2012,continuous_projection,tagged,observed,56.0,0.4779516358463727,0.4793741109530583,0.23570226039551587,4
+Mill Creek,Mill Creek,2012,flat,tagged,observed,56.0,0.5,0.0,,4
+Mill Creek,Mill Creek,2012,struct,tagged_new_ids,observed,42.0,0.5407407407407407,0.4962962962962963,0.8164965809277261,3
+Mill Creek,Mill Creek,2012,dynamic,tagged_new_ids,observed,42.0,0.5,0.0,,3
+Mill Creek,Mill Creek,2012,projection,tagged_new_ids,observed,42.0,0.5,0.0,,3
+Mill Creek,Mill Creek,2012,pareto,tagged_new_ids,observed,42.0,0.5320987654320988,0.44938271604938274,0.5773502691896258,3
+Mill Creek,Mill Creek,2012,donor,tagged_new_ids,observed,42.0,0.5469135802469136,0.5481481481481482,1.0,3
+Mill Creek,Mill Creek,2012,continuous_projection,tagged_new_ids,observed,42.0,0.4679012345679012,0.44938271604938274,-0.5773502691896258,3
+Mill Creek,Mill Creek,2012,flat,tagged_new_ids,observed,42.0,0.5,0.0,,3
+Mill Creek,Mill Creek,2012,struct,tagged_measured_states,observed,54.0,0.5416666666666666,0.4845679012345679,0.0,3
+Mill Creek,Mill Creek,2012,dynamic,tagged_measured_states,observed,54.0,0.5,0.0,,3
+Mill Creek,Mill Creek,2012,projection,tagged_measured_states,observed,54.0,0.5,0.0,,3
+Mill Creek,Mill Creek,2012,pareto,tagged_measured_states,observed,54.0,0.5416666666666666,0.4845679012345679,0.0,3
+Mill Creek,Mill Creek,2012,donor,tagged_measured_states,observed,54.0,0.5239197530864198,0.5200617283950617,-0.3333333333333333,3
+Mill Creek,Mill Creek,2012,continuous_projection,tagged_measured_states,observed,54.0,0.47608024691358025,0.5200617283950617,0.3333333333333333,3
+Mill Creek,Mill Creek,2012,flat,tagged_measured_states,observed,54.0,0.5,0.0,,3
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2012,struct,tagged,observed,12.0,0.75,0.5,0.8164965809277261,3
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2012,dynamic,tagged,observed,12.0,0.6666666666666666,0.5,0.0,3
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2012,projection,tagged,observed,12.0,0.6666666666666666,0.5,0.0,3
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2012,pareto,tagged,observed,12.0,0.7083333333333334,0.5833333333333334,0.3333333333333333,3
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2012,donor,tagged,observed,12.0,0.625,0.5833333333333334,-0.3333333333333333,3
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2012,continuous_projection,tagged,observed,12.0,0.7083333333333334,0.5833333333333334,0.3333333333333333,3
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2012,flat,tagged,observed,12.0,0.5,0.0,,3
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2012,struct,tagged_new_ids,observed,4.0,0.5,0.0,,1
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2012,dynamic,tagged_new_ids,observed,4.0,0.5,0.0,,1
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2012,projection,tagged_new_ids,observed,4.0,0.5,0.0,,1
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2012,pareto,tagged_new_ids,observed,4.0,0.5,0.0,,1
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2012,donor,tagged_new_ids,observed,4.0,0.5,0.0,,1
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2012,continuous_projection,tagged_new_ids,observed,4.0,0.5,0.0,,1
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2012,flat,tagged_new_ids,observed,4.0,0.5,0.0,,1
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2012,struct,tagged_measured_states,observed,12.0,0.75,0.5,0.8164965809277261,3
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2012,dynamic,tagged_measured_states,observed,12.0,0.6666666666666666,0.5,0.0,3
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2012,projection,tagged_measured_states,observed,12.0,0.6666666666666666,0.5,0.0,3
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2012,pareto,tagged_measured_states,observed,12.0,0.7083333333333334,0.5833333333333334,0.3333333333333333,3
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2012,donor,tagged_measured_states,observed,12.0,0.625,0.5833333333333334,-0.3333333333333333,3
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2012,continuous_projection,tagged_measured_states,observed,12.0,0.7083333333333334,0.5833333333333334,0.3333333333333333,3
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2012,flat,tagged_measured_states,observed,12.0,0.5,0.0,,3
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2013,struct,tagged,observed,6.0,1.0,1.0,1.0,3
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2013,dynamic,tagged,observed,6.0,0.8333333333333333,0.6666666666666666,0.7071067811865475,3
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2013,projection,tagged,observed,6.0,0.8333333333333333,0.6666666666666666,0.7071067811865475,3
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2013,pareto,tagged,observed,6.0,0.8333333333333333,0.6666666666666666,0.7071067811865475,3
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2013,donor,tagged,observed,6.0,1.0,1.0,0.8164965809277261,3
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2013,continuous_projection,tagged,observed,6.0,0.8333333333333333,0.6666666666666666,0.7071067811865475,3
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2013,flat,tagged,observed,6.0,0.5,0.0,,3
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2013,struct,tagged_measured_states,observed,5.0,1.0,1.0,1.0,2
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2013,dynamic,tagged_measured_states,observed,5.0,1.0,1.0,1.0,2
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2013,projection,tagged_measured_states,observed,5.0,1.0,1.0,1.0,2
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2013,pareto,tagged_measured_states,observed,5.0,1.0,1.0,1.0,2
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2013,donor,tagged_measured_states,observed,5.0,1.0,1.0,1.0,2
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2013,continuous_projection,tagged_measured_states,observed,5.0,1.0,1.0,1.0,2
+Moss Creek Merced Drainage,Moss Creek Merced Drainage,2013,flat,tagged_measured_states,observed,5.0,0.5,0.0,,2
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2012,struct,tagged,observed,73.0,0.6025641025641025,0.20512820512820512,0.8944271909999159,4
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2012,dynamic,tagged,observed,73.0,0.6930618401206636,0.42081447963800905,0.8,4
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2012,projection,tagged,observed,73.0,0.6930618401206636,0.42081447963800905,0.8,4
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2012,pareto,tagged,observed,73.0,0.6934389140271493,0.4215686274509804,0.9128709291752769,4
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2012,donor,tagged,observed,73.0,0.6934389140271493,0.4215686274509804,0.9128709291752769,4
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2012,continuous_projection,tagged,observed,73.0,0.6934389140271493,0.4215686274509804,0.9128709291752769,4
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2012,flat,tagged,observed,73.0,0.5,0.0,,4
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2012,struct,tagged_new_ids,observed,47.0,0.5625,0.125,0.5,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2012,dynamic,tagged_new_ids,observed,47.0,0.625,0.25,0.8164965809277261,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2012,projection,tagged_new_ids,observed,47.0,0.625,0.25,0.8164965809277261,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2012,pareto,tagged_new_ids,observed,47.0,0.625,0.25,0.8164965809277261,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2012,donor,tagged_new_ids,observed,47.0,0.625,0.25,0.8164965809277261,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2012,continuous_projection,tagged_new_ids,observed,47.0,0.625,0.25,0.8164965809277261,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2012,flat,tagged_new_ids,observed,47.0,0.5,0.0,,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2012,struct,tagged_measured_states,observed,73.0,0.6025641025641025,0.20512820512820512,0.8944271909999159,4
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2012,dynamic,tagged_measured_states,observed,73.0,0.6930618401206636,0.42081447963800905,0.8,4
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2012,projection,tagged_measured_states,observed,73.0,0.6930618401206636,0.42081447963800905,0.8,4
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2012,pareto,tagged_measured_states,observed,73.0,0.6934389140271493,0.4215686274509804,0.9128709291752769,4
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2012,donor,tagged_measured_states,observed,73.0,0.6934389140271493,0.4215686274509804,0.9128709291752769,4
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2012,continuous_projection,tagged_measured_states,observed,73.0,0.6934389140271493,0.4215686274509804,0.9128709291752769,4
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2012,flat,tagged_measured_states,observed,73.0,0.5,0.0,,4
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,struct,tagged,observed,151.0,0.5451912951912952,0.1146016146016146,0.8164965809277261,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,dynamic,tagged,observed,151.0,0.6167076167076166,0.31554931554931553,1.0,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,projection,tagged,observed,151.0,0.6167076167076166,0.31554931554931553,1.0,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,pareto,tagged,observed,151.0,0.6167076167076166,0.31554931554931553,1.0,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,donor,tagged,observed,151.0,0.6167076167076166,0.31554931554931553,1.0,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,continuous_projection,tagged,observed,151.0,0.6167076167076166,0.31554931554931553,1.0,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,flat,tagged,observed,151.0,0.5,0.0,,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,struct,tagged_new_ids,observed,133.0,0.5161911231884058,0.060009057971014496,0.0,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,dynamic,tagged_new_ids,observed,133.0,0.5639719202898551,0.20357789855072464,0.3333333333333333,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,projection,tagged_new_ids,observed,133.0,0.5639719202898551,0.20357789855072464,0.3333333333333333,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,pareto,tagged_new_ids,observed,133.0,0.5639719202898551,0.20357789855072464,0.3333333333333333,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,donor,tagged_new_ids,observed,133.0,0.5639719202898551,0.20357789855072464,0.3333333333333333,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,continuous_projection,tagged_new_ids,observed,133.0,0.5639719202898551,0.20357789855072464,0.3333333333333333,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,flat,tagged_new_ids,observed,133.0,0.5,0.0,,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,struct,tagged_measured_states,observed,151.0,0.5451912951912952,0.1146016146016146,0.8164965809277261,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,dynamic,tagged_measured_states,observed,151.0,0.6167076167076166,0.31554931554931553,1.0,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,projection,tagged_measured_states,observed,151.0,0.6167076167076166,0.31554931554931553,1.0,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,pareto,tagged_measured_states,observed,151.0,0.6167076167076166,0.31554931554931553,1.0,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,donor,tagged_measured_states,observed,151.0,0.6167076167076166,0.31554931554931553,1.0,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,continuous_projection,tagged_measured_states,observed,151.0,0.6167076167076166,0.31554931554931553,1.0,3
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,flat,tagged_measured_states,observed,151.0,0.5,0.0,,3
+North Fork Tuolumne,North Fork Tuolumne,2012,struct,tagged,observed,33.0,0.5,0.0,,2
+North Fork Tuolumne,North Fork Tuolumne,2012,dynamic,tagged,observed,33.0,0.5,0.0,,2
+North Fork Tuolumne,North Fork Tuolumne,2012,projection,tagged,observed,33.0,0.5,0.0,,2
+North Fork Tuolumne,North Fork Tuolumne,2012,pareto,tagged,observed,33.0,0.5,0.0,,2
+North Fork Tuolumne,North Fork Tuolumne,2012,donor,tagged,observed,33.0,0.7083333333333334,0.4166666666666667,1.0,2
+North Fork Tuolumne,North Fork Tuolumne,2012,continuous_projection,tagged,observed,33.0,0.5,0.0,,2
+North Fork Tuolumne,North Fork Tuolumne,2012,flat,tagged,observed,33.0,0.5,0.0,,2
+North Fork Tuolumne,North Fork Tuolumne,2012,struct,tagged_new_ids,observed,33.0,0.5,0.0,,2
+North Fork Tuolumne,North Fork Tuolumne,2012,dynamic,tagged_new_ids,observed,33.0,0.5,0.0,,2
+North Fork Tuolumne,North Fork Tuolumne,2012,projection,tagged_new_ids,observed,33.0,0.5,0.0,,2
+North Fork Tuolumne,North Fork Tuolumne,2012,pareto,tagged_new_ids,observed,33.0,0.5,0.0,,2
+North Fork Tuolumne,North Fork Tuolumne,2012,donor,tagged_new_ids,observed,33.0,0.7083333333333334,0.4166666666666667,1.0,2
+North Fork Tuolumne,North Fork Tuolumne,2012,continuous_projection,tagged_new_ids,observed,33.0,0.5,0.0,,2
+North Fork Tuolumne,North Fork Tuolumne,2012,flat,tagged_new_ids,observed,33.0,0.5,0.0,,2
+North Fork Tuolumne,North Fork Tuolumne,2013,struct,tagged,observed,18.0,0.5,0.0,,2
+North Fork Tuolumne,North Fork Tuolumne,2013,dynamic,tagged,observed,18.0,0.5,0.0,,2
+North Fork Tuolumne,North Fork Tuolumne,2013,projection,tagged,observed,18.0,0.5,0.0,,2
+North Fork Tuolumne,North Fork Tuolumne,2013,pareto,tagged,observed,18.0,0.5,0.0,,2
+North Fork Tuolumne,North Fork Tuolumne,2013,donor,tagged,observed,18.0,0.8333333333333333,0.6666666666666666,1.0,2
+North Fork Tuolumne,North Fork Tuolumne,2013,continuous_projection,tagged,observed,18.0,0.5,0.0,,2
+North Fork Tuolumne,North Fork Tuolumne,2013,flat,tagged,observed,18.0,0.5,0.0,,2
+North Fork Tuolumne,North Fork Tuolumne,2013,struct,tagged_new_ids,observed,18.0,0.5,0.0,,2
+North Fork Tuolumne,North Fork Tuolumne,2013,dynamic,tagged_new_ids,observed,18.0,0.5,0.0,,2
+North Fork Tuolumne,North Fork Tuolumne,2013,projection,tagged_new_ids,observed,18.0,0.5,0.0,,2
+North Fork Tuolumne,North Fork Tuolumne,2013,pareto,tagged_new_ids,observed,18.0,0.5,0.0,,2
+North Fork Tuolumne,North Fork Tuolumne,2013,donor,tagged_new_ids,observed,18.0,0.8333333333333333,0.6666666666666666,1.0,2
+North Fork Tuolumne,North Fork Tuolumne,2013,continuous_projection,tagged_new_ids,observed,18.0,0.5,0.0,,2
+North Fork Tuolumne,North Fork Tuolumne,2013,flat,tagged_new_ids,observed,18.0,0.5,0.0,,2
+O'Neil Creek,O'Neil Creek,2012,struct,tagged,observed,78.0,0.5795454545454546,0.5,0.4082482904638631,4
+O'Neil Creek,O'Neil Creek,2012,dynamic,tagged,observed,78.0,0.6233288770053476,0.6651069518716578,0.6666666666666666,4
+O'Neil Creek,O'Neil Creek,2012,projection,tagged,observed,78.0,0.6233288770053476,0.6651069518716578,0.6666666666666666,4
+O'Neil Creek,O'Neil Creek,2012,pareto,tagged,observed,78.0,0.6233288770053476,0.6651069518716578,0.6666666666666666,4
+O'Neil Creek,O'Neil Creek,2012,donor,tagged,observed,78.0,0.5711898395721925,0.6651069518716578,0.3333333333333333,4
+O'Neil Creek,O'Neil Creek,2012,continuous_projection,tagged,observed,78.0,0.6233288770053476,0.6651069518716578,0.6666666666666666,4
+O'Neil Creek,O'Neil Creek,2012,flat,tagged,observed,78.0,0.5,0.0,,4
+O'Neil Creek,O'Neil Creek,2012,struct,tagged_new_ids,observed,30.0,0.5950226244343891,0.35294117647058826,0.8164965809277261,3
+O'Neil Creek,O'Neil Creek,2012,dynamic,tagged_new_ids,observed,30.0,0.6085972850678734,0.45248868778280543,1.0,3
+O'Neil Creek,O'Neil Creek,2012,projection,tagged_new_ids,observed,30.0,0.6085972850678734,0.45248868778280543,1.0,3
+O'Neil Creek,O'Neil Creek,2012,pareto,tagged_new_ids,observed,30.0,0.6085972850678734,0.45248868778280543,1.0,3
+O'Neil Creek,O'Neil Creek,2012,donor,tagged_new_ids,observed,30.0,0.6085972850678734,0.45248868778280543,1.0,3
+O'Neil Creek,O'Neil Creek,2012,continuous_projection,tagged_new_ids,observed,30.0,0.6085972850678734,0.45248868778280543,1.0,3
+O'Neil Creek,O'Neil Creek,2012,flat,tagged_new_ids,observed,30.0,0.5,0.0,,3
+O'Neil Creek,O'Neil Creek,2012,struct,tagged_measured_states,observed,78.0,0.5795454545454546,0.5,0.4082482904638631,4
+O'Neil Creek,O'Neil Creek,2012,dynamic,tagged_measured_states,observed,78.0,0.6233288770053476,0.6651069518716578,0.6666666666666666,4
+O'Neil Creek,O'Neil Creek,2012,projection,tagged_measured_states,observed,78.0,0.6233288770053476,0.6651069518716578,0.6666666666666666,4
+O'Neil Creek,O'Neil Creek,2012,pareto,tagged_measured_states,observed,78.0,0.6233288770053476,0.6651069518716578,0.6666666666666666,4
+O'Neil Creek,O'Neil Creek,2012,donor,tagged_measured_states,observed,78.0,0.5711898395721925,0.6651069518716578,0.3333333333333333,4
+O'Neil Creek,O'Neil Creek,2012,continuous_projection,tagged_measured_states,observed,78.0,0.6233288770053476,0.6651069518716578,0.6666666666666666,4
+O'Neil Creek,O'Neil Creek,2012,flat,tagged_measured_states,observed,78.0,0.5,0.0,,4
+O'Neil Creek,O'Neil Creek,2013,struct,tagged,observed,46.0,0.5446247464503042,0.27586206896551724,0.4082482904638631,4
+O'Neil Creek,O'Neil Creek,2013,dynamic,tagged,observed,46.0,0.49391480730223125,0.3813387423935091,0.0,4
+O'Neil Creek,O'Neil Creek,2013,projection,tagged,observed,46.0,0.49391480730223125,0.3813387423935091,0.0,4
+O'Neil Creek,O'Neil Creek,2013,pareto,tagged,observed,46.0,0.49391480730223125,0.3813387423935091,0.0,4
+O'Neil Creek,O'Neil Creek,2013,donor,tagged,observed,46.0,0.5020283975659229,0.3813387423935091,0.3333333333333333,4
+O'Neil Creek,O'Neil Creek,2013,continuous_projection,tagged,observed,46.0,0.49391480730223125,0.3813387423935091,0.0,4
+O'Neil Creek,O'Neil Creek,2013,flat,tagged,observed,46.0,0.5,0.0,,4
+O'Neil Creek,O'Neil Creek,2013,struct,tagged_new_ids,observed,24.0,0.5314685314685315,0.21678321678321677,0.4082482904638631,4
+O'Neil Creek,O'Neil Creek,2013,dynamic,tagged_new_ids,observed,24.0,0.4965034965034965,0.3006993006993007,0.3333333333333333,4
+O'Neil Creek,O'Neil Creek,2013,projection,tagged_new_ids,observed,24.0,0.4965034965034965,0.3006993006993007,0.3333333333333333,4
+O'Neil Creek,O'Neil Creek,2013,pareto,tagged_new_ids,observed,24.0,0.4965034965034965,0.3006993006993007,0.3333333333333333,4
+O'Neil Creek,O'Neil Creek,2013,donor,tagged_new_ids,observed,24.0,0.48951048951048953,0.3006993006993007,0.0,4
+O'Neil Creek,O'Neil Creek,2013,continuous_projection,tagged_new_ids,observed,24.0,0.4965034965034965,0.3006993006993007,0.3333333333333333,4
+O'Neil Creek,O'Neil Creek,2013,flat,tagged_new_ids,observed,24.0,0.5,0.0,,4
+O'Neil Creek,O'Neil Creek,2013,struct,tagged_measured_states,observed,46.0,0.5446247464503042,0.27586206896551724,0.4082482904638631,4
+O'Neil Creek,O'Neil Creek,2013,dynamic,tagged_measured_states,observed,46.0,0.49391480730223125,0.3813387423935091,0.0,4
+O'Neil Creek,O'Neil Creek,2013,projection,tagged_measured_states,observed,46.0,0.49391480730223125,0.3813387423935091,0.0,4
+O'Neil Creek,O'Neil Creek,2013,pareto,tagged_measured_states,observed,46.0,0.49391480730223125,0.3813387423935091,0.0,4
+O'Neil Creek,O'Neil Creek,2013,donor,tagged_measured_states,observed,46.0,0.5020283975659229,0.3813387423935091,0.3333333333333333,4
+O'Neil Creek,O'Neil Creek,2013,continuous_projection,tagged_measured_states,observed,46.0,0.49391480730223125,0.3813387423935091,0.0,4
+O'Neil Creek,O'Neil Creek,2013,flat,tagged_measured_states,observed,46.0,0.5,0.0,,4
+Oregon Creek,Oregon Creek,2012,struct,tagged,observed,252.0,0.5150375939849624,0.03007518796992481,0.8164965809277261,3
+Oregon Creek,Oregon Creek,2012,dynamic,tagged,observed,252.0,0.5704808239085107,0.18304163770771467,1.0,3
+Oregon Creek,Oregon Creek,2012,projection,tagged,observed,252.0,0.5704808239085107,0.18304163770771467,1.0,3
+Oregon Creek,Oregon Creek,2012,pareto,tagged,observed,252.0,0.5704808239085107,0.18304163770771467,1.0,3
+Oregon Creek,Oregon Creek,2012,donor,tagged,observed,252.0,0.5704808239085107,0.18304163770771467,1.0,3
+Oregon Creek,Oregon Creek,2012,continuous_projection,tagged,observed,252.0,0.5704808239085107,0.18304163770771467,1.0,3
+Oregon Creek,Oregon Creek,2012,flat,tagged,observed,252.0,0.5,0.0,,3
+Oregon Creek,Oregon Creek,2012,struct,tagged_new_ids,observed,209.0,0.5145631067961165,0.02912621359223301,0.5,3
+Oregon Creek,Oregon Creek,2012,dynamic,tagged_new_ids,observed,209.0,0.5776699029126213,0.1553398058252427,0.8164965809277261,3
+Oregon Creek,Oregon Creek,2012,projection,tagged_new_ids,observed,209.0,0.5776699029126213,0.1553398058252427,0.8164965809277261,3
+Oregon Creek,Oregon Creek,2012,pareto,tagged_new_ids,observed,209.0,0.5776699029126213,0.1553398058252427,0.8164965809277261,3
+Oregon Creek,Oregon Creek,2012,donor,tagged_new_ids,observed,209.0,0.5776699029126213,0.1553398058252427,0.8164965809277261,3
+Oregon Creek,Oregon Creek,2012,continuous_projection,tagged_new_ids,observed,209.0,0.5776699029126213,0.1553398058252427,0.8164965809277261,3
+Oregon Creek,Oregon Creek,2012,flat,tagged_new_ids,observed,209.0,0.5,0.0,,3
+Oregon Creek,Oregon Creek,2012,struct,tagged_measured_states,observed,252.0,0.5150375939849624,0.03007518796992481,0.8164965809277261,3
+Oregon Creek,Oregon Creek,2012,dynamic,tagged_measured_states,observed,252.0,0.5704808239085107,0.18304163770771467,1.0,3
+Oregon Creek,Oregon Creek,2012,projection,tagged_measured_states,observed,252.0,0.5704808239085107,0.18304163770771467,1.0,3
+Oregon Creek,Oregon Creek,2012,pareto,tagged_measured_states,observed,252.0,0.5704808239085107,0.18304163770771467,1.0,3
+Oregon Creek,Oregon Creek,2012,donor,tagged_measured_states,observed,252.0,0.5704808239085107,0.18304163770771467,1.0,3
+Oregon Creek,Oregon Creek,2012,continuous_projection,tagged_measured_states,observed,252.0,0.5704808239085107,0.18304163770771467,1.0,3
+Oregon Creek,Oregon Creek,2012,flat,tagged_measured_states,observed,252.0,0.5,0.0,,3
+Oregon Creek,Oregon Creek,2013,struct,tagged,observed,237.0,0.515625,0.03125,0.8164965809277261,3
+Oregon Creek,Oregon Creek,2013,dynamic,tagged,observed,237.0,0.5778409090909091,0.29318181818181815,1.0,3
+Oregon Creek,Oregon Creek,2013,projection,tagged,observed,237.0,0.5778409090909091,0.29318181818181815,1.0,3
+Oregon Creek,Oregon Creek,2013,pareto,tagged,observed,237.0,0.5778409090909091,0.29318181818181815,1.0,3
+Oregon Creek,Oregon Creek,2013,donor,tagged,observed,237.0,0.5778409090909091,0.29318181818181815,1.0,3
+Oregon Creek,Oregon Creek,2013,continuous_projection,tagged,observed,237.0,0.5778409090909091,0.29318181818181815,1.0,3
+Oregon Creek,Oregon Creek,2013,flat,tagged,observed,237.0,0.5,0.0,,3
+Oregon Creek,Oregon Creek,2013,struct,tagged_new_ids,observed,194.0,0.5152671755725191,0.030534351145038167,0.8164965809277261,3
+Oregon Creek,Oregon Creek,2013,dynamic,tagged_new_ids,observed,194.0,0.5568278201865988,0.2866836301950806,1.0,3
+Oregon Creek,Oregon Creek,2013,projection,tagged_new_ids,observed,194.0,0.5568278201865988,0.2866836301950806,1.0,3
+Oregon Creek,Oregon Creek,2013,pareto,tagged_new_ids,observed,194.0,0.5568278201865988,0.2866836301950806,1.0,3
+Oregon Creek,Oregon Creek,2013,donor,tagged_new_ids,observed,194.0,0.5568278201865988,0.2866836301950806,1.0,3
+Oregon Creek,Oregon Creek,2013,continuous_projection,tagged_new_ids,observed,194.0,0.5568278201865988,0.2866836301950806,1.0,3
+Oregon Creek,Oregon Creek,2013,flat,tagged_new_ids,observed,194.0,0.5,0.0,,3
+Oregon Creek,Oregon Creek,2013,struct,tagged_measured_states,observed,237.0,0.515625,0.03125,0.8164965809277261,3
+Oregon Creek,Oregon Creek,2013,dynamic,tagged_measured_states,observed,237.0,0.5778409090909091,0.29318181818181815,1.0,3
+Oregon Creek,Oregon Creek,2013,projection,tagged_measured_states,observed,237.0,0.5778409090909091,0.29318181818181815,1.0,3
+Oregon Creek,Oregon Creek,2013,pareto,tagged_measured_states,observed,237.0,0.5778409090909091,0.29318181818181815,1.0,3
+Oregon Creek,Oregon Creek,2013,donor,tagged_measured_states,observed,237.0,0.5778409090909091,0.29318181818181815,1.0,3
+Oregon Creek,Oregon Creek,2013,continuous_projection,tagged_measured_states,observed,237.0,0.5778409090909091,0.29318181818181815,1.0,3
+Oregon Creek,Oregon Creek,2013,flat,tagged_measured_states,observed,237.0,0.5,0.0,,3
+Paradise Creek,Paradise Creek,2012,struct,tagged,observed,63.0,0.5005040322580645,0.06149193548387097,0.0,3
+Paradise Creek,Paradise Creek,2012,dynamic,tagged,observed,63.0,0.6275201612903226,0.46068548387096775,0.3333333333333333,3
+Paradise Creek,Paradise Creek,2012,projection,tagged,observed,63.0,0.6275201612903226,0.46068548387096775,0.3333333333333333,3
+Paradise Creek,Paradise Creek,2012,pareto,tagged,observed,63.0,0.6275201612903226,0.46068548387096775,0.3333333333333333,3
+Paradise Creek,Paradise Creek,2012,donor,tagged,observed,63.0,0.6275201612903226,0.46068548387096775,0.3333333333333333,3
+Paradise Creek,Paradise Creek,2012,continuous_projection,tagged,observed,63.0,0.6275201612903226,0.46068548387096775,0.3333333333333333,3
+Paradise Creek,Paradise Creek,2012,flat,tagged,observed,63.0,0.5,0.0,,3
+Paradise Creek,Paradise Creek,2012,struct,tagged_new_ids,observed,22.0,0.5,0.0,,2
+Paradise Creek,Paradise Creek,2012,dynamic,tagged_new_ids,observed,22.0,0.5909090909090909,0.4132231404958678,1.0,2
+Paradise Creek,Paradise Creek,2012,projection,tagged_new_ids,observed,22.0,0.5909090909090909,0.4132231404958678,1.0,2
+Paradise Creek,Paradise Creek,2012,pareto,tagged_new_ids,observed,22.0,0.5909090909090909,0.4132231404958678,1.0,2
+Paradise Creek,Paradise Creek,2012,donor,tagged_new_ids,observed,22.0,0.5909090909090909,0.4132231404958678,1.0,2
+Paradise Creek,Paradise Creek,2012,continuous_projection,tagged_new_ids,observed,22.0,0.5909090909090909,0.4132231404958678,1.0,2
+Paradise Creek,Paradise Creek,2012,flat,tagged_new_ids,observed,22.0,0.5,0.0,,2
+Paradise Creek,Paradise Creek,2012,struct,tagged_measured_states,observed,63.0,0.5005040322580645,0.06149193548387097,0.0,3
+Paradise Creek,Paradise Creek,2012,dynamic,tagged_measured_states,observed,63.0,0.6275201612903226,0.46068548387096775,0.3333333333333333,3
+Paradise Creek,Paradise Creek,2012,projection,tagged_measured_states,observed,63.0,0.6275201612903226,0.46068548387096775,0.3333333333333333,3
+Paradise Creek,Paradise Creek,2012,pareto,tagged_measured_states,observed,63.0,0.6275201612903226,0.46068548387096775,0.3333333333333333,3
+Paradise Creek,Paradise Creek,2012,donor,tagged_measured_states,observed,63.0,0.6275201612903226,0.46068548387096775,0.3333333333333333,3
+Paradise Creek,Paradise Creek,2012,continuous_projection,tagged_measured_states,observed,63.0,0.6275201612903226,0.46068548387096775,0.3333333333333333,3
+Paradise Creek,Paradise Creek,2012,flat,tagged_measured_states,observed,63.0,0.5,0.0,,3
+Paradise Creek,Paradise Creek,2013,struct,tagged,observed,41.0,0.4864864864864865,0.02702702702702703,-0.5,3
+Paradise Creek,Paradise Creek,2013,dynamic,tagged,observed,41.0,0.8378378378378378,0.7297297297297297,0.0,3
+Paradise Creek,Paradise Creek,2013,projection,tagged,observed,41.0,0.8378378378378378,0.7297297297297297,0.0,3
+Paradise Creek,Paradise Creek,2013,pareto,tagged,observed,41.0,0.8378378378378378,0.7297297297297297,0.0,3
+Paradise Creek,Paradise Creek,2013,donor,tagged,observed,41.0,0.8378378378378378,0.7297297297297297,0.0,3
+Paradise Creek,Paradise Creek,2013,continuous_projection,tagged,observed,41.0,0.8378378378378378,0.7297297297297297,0.0,3
+Paradise Creek,Paradise Creek,2013,flat,tagged,observed,41.0,0.5,0.0,,3
+Paradise Creek,Paradise Creek,2013,struct,tagged_new_ids,observed,20.0,0.5,0.0,,2
+Paradise Creek,Paradise Creek,2013,dynamic,tagged_new_ids,observed,20.0,0.8611111111111112,0.7222222222222222,1.0,2
+Paradise Creek,Paradise Creek,2013,projection,tagged_new_ids,observed,20.0,0.8611111111111112,0.7222222222222222,1.0,2
+Paradise Creek,Paradise Creek,2013,pareto,tagged_new_ids,observed,20.0,0.8611111111111112,0.7222222222222222,1.0,2
+Paradise Creek,Paradise Creek,2013,donor,tagged_new_ids,observed,20.0,0.8611111111111112,0.7222222222222222,1.0,2
+Paradise Creek,Paradise Creek,2013,continuous_projection,tagged_new_ids,observed,20.0,0.8611111111111112,0.7222222222222222,1.0,2
+Paradise Creek,Paradise Creek,2013,flat,tagged_new_ids,observed,20.0,0.5,0.0,,2
+Paradise Creek,Paradise Creek,2013,struct,tagged_measured_states,observed,41.0,0.4864864864864865,0.02702702702702703,-0.5,3
+Paradise Creek,Paradise Creek,2013,dynamic,tagged_measured_states,observed,41.0,0.8378378378378378,0.7297297297297297,0.0,3
+Paradise Creek,Paradise Creek,2013,projection,tagged_measured_states,observed,41.0,0.8378378378378378,0.7297297297297297,0.0,3
+Paradise Creek,Paradise Creek,2013,pareto,tagged_measured_states,observed,41.0,0.8378378378378378,0.7297297297297297,0.0,3
+Paradise Creek,Paradise Creek,2013,donor,tagged_measured_states,observed,41.0,0.8378378378378378,0.7297297297297297,0.0,3
+Paradise Creek,Paradise Creek,2013,continuous_projection,tagged_measured_states,observed,41.0,0.8378378378378378,0.7297297297297297,0.0,3
+Paradise Creek,Paradise Creek,2013,flat,tagged_measured_states,observed,41.0,0.5,0.0,,3
+Redwood Creek,Redwood Creek,2012,struct,tagged,observed,137.0,0.7070979335130279,0.5076370170709793,0.0,4
+Redwood Creek,Redwood Creek,2012,dynamic,tagged,observed,137.0,0.6911500449236299,0.6536388140161725,0.0,4
+Redwood Creek,Redwood Creek,2012,projection,tagged,observed,137.0,0.6911500449236299,0.6536388140161725,0.0,4
+Redwood Creek,Redwood Creek,2012,pareto,tagged,observed,137.0,0.6911500449236299,0.6536388140161725,0.0,4
+Redwood Creek,Redwood Creek,2012,donor,tagged,observed,137.0,0.7351752021563343,0.6536388140161725,0.3333333333333333,4
+Redwood Creek,Redwood Creek,2012,continuous_projection,tagged,observed,137.0,0.7351752021563343,0.6536388140161725,0.3333333333333333,4
+Redwood Creek,Redwood Creek,2012,flat,tagged,observed,137.0,0.5,0.0,,4
+Redwood Creek,Redwood Creek,2012,struct,tagged_new_ids,observed,63.0,0.7407407407407407,0.48148148148148145,0.8164965809277261,3
+Redwood Creek,Redwood Creek,2012,dynamic,tagged_new_ids,observed,63.0,0.7067901234567902,0.6172839506172839,0.3333333333333333,3
+Redwood Creek,Redwood Creek,2012,projection,tagged_new_ids,observed,63.0,0.7067901234567902,0.6172839506172839,0.3333333333333333,3
+Redwood Creek,Redwood Creek,2012,pareto,tagged_new_ids,observed,63.0,0.7067901234567902,0.6172839506172839,0.3333333333333333,3
+Redwood Creek,Redwood Creek,2012,donor,tagged_new_ids,observed,63.0,0.7746913580246914,0.6172839506172839,1.0,3
+Redwood Creek,Redwood Creek,2012,continuous_projection,tagged_new_ids,observed,63.0,0.7746913580246914,0.6172839506172839,1.0,3
+Redwood Creek,Redwood Creek,2012,flat,tagged_new_ids,observed,63.0,0.5,0.0,,3
+Redwood Creek,Redwood Creek,2012,struct,tagged_measured_states,observed,137.0,0.7070979335130279,0.5076370170709793,0.0,4
+Redwood Creek,Redwood Creek,2012,dynamic,tagged_measured_states,observed,137.0,0.6911500449236299,0.6536388140161725,0.0,4
+Redwood Creek,Redwood Creek,2012,projection,tagged_measured_states,observed,137.0,0.6911500449236299,0.6536388140161725,0.0,4
+Redwood Creek,Redwood Creek,2012,pareto,tagged_measured_states,observed,137.0,0.6911500449236299,0.6536388140161725,0.0,4
+Redwood Creek,Redwood Creek,2012,donor,tagged_measured_states,observed,137.0,0.7351752021563343,0.6536388140161725,0.3333333333333333,4
+Redwood Creek,Redwood Creek,2012,continuous_projection,tagged_measured_states,observed,137.0,0.7351752021563343,0.6536388140161725,0.3333333333333333,4
+Redwood Creek,Redwood Creek,2012,flat,tagged_measured_states,observed,137.0,0.5,0.0,,4
+Redwood Creek,Redwood Creek,2013,struct,tagged,observed,108.0,0.7335562987736901,0.493125232255667,0.8164965809277261,4
+Redwood Creek,Redwood Creek,2013,dynamic,tagged,observed,108.0,0.7246376811594203,0.5800817539947974,0.3333333333333333,4
+Redwood Creek,Redwood Creek,2013,projection,tagged,observed,108.0,0.7246376811594203,0.5800817539947974,0.3333333333333333,4
+Redwood Creek,Redwood Creek,2013,pareto,tagged,observed,108.0,0.7246376811594203,0.5800817539947974,0.3333333333333333,4
+Redwood Creek,Redwood Creek,2013,donor,tagged,observed,108.0,0.7421033073206986,0.5800817539947974,0.6666666666666666,4
+Redwood Creek,Redwood Creek,2013,continuous_projection,tagged,observed,108.0,0.7421033073206986,0.5800817539947974,0.6666666666666666,4
+Redwood Creek,Redwood Creek,2013,flat,tagged,observed,108.0,0.5,0.0,,4
+Redwood Creek,Redwood Creek,2013,struct,tagged_new_ids,observed,81.0,0.6827651515151515,0.40214646464646464,0.8164965809277261,3
+Redwood Creek,Redwood Creek,2013,dynamic,tagged_new_ids,observed,81.0,0.6799242424242424,0.5063131313131313,0.3333333333333333,3
+Redwood Creek,Redwood Creek,2013,projection,tagged_new_ids,observed,81.0,0.6799242424242424,0.5063131313131313,0.3333333333333333,3
+Redwood Creek,Redwood Creek,2013,pareto,tagged_new_ids,observed,81.0,0.6799242424242424,0.5063131313131313,0.3333333333333333,3
+Redwood Creek,Redwood Creek,2013,donor,tagged_new_ids,observed,81.0,0.6856060606060606,0.5063131313131313,1.0,3
+Redwood Creek,Redwood Creek,2013,continuous_projection,tagged_new_ids,observed,81.0,0.6856060606060606,0.5063131313131313,1.0,3
+Redwood Creek,Redwood Creek,2013,flat,tagged_new_ids,observed,81.0,0.5,0.0,,3
+Redwood Creek,Redwood Creek,2013,struct,tagged_measured_states,observed,108.0,0.7335562987736901,0.493125232255667,0.8164965809277261,4
+Redwood Creek,Redwood Creek,2013,dynamic,tagged_measured_states,observed,108.0,0.7246376811594203,0.5800817539947974,0.3333333333333333,4
+Redwood Creek,Redwood Creek,2013,projection,tagged_measured_states,observed,108.0,0.7246376811594203,0.5800817539947974,0.3333333333333333,4
+Redwood Creek,Redwood Creek,2013,pareto,tagged_measured_states,observed,108.0,0.7246376811594203,0.5800817539947974,0.3333333333333333,4
+Redwood Creek,Redwood Creek,2013,donor,tagged_measured_states,observed,108.0,0.7421033073206986,0.5800817539947974,0.6666666666666666,4
+Redwood Creek,Redwood Creek,2013,continuous_projection,tagged_measured_states,observed,108.0,0.7421033073206986,0.5800817539947974,0.6666666666666666,4
+Redwood Creek,Redwood Creek,2013,flat,tagged_measured_states,observed,108.0,0.5,0.0,,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2012,struct,tagged,observed,102.0,0.572972972972973,0.23243243243243245,0.4082482904638631,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2012,dynamic,tagged,observed,102.0,0.5,0.0,,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2012,projection,tagged,observed,102.0,0.5,0.0,,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2012,pareto,tagged,observed,102.0,0.5,0.0,,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2012,donor,tagged,observed,102.0,0.6523908523908524,0.4577962577962578,0.3333333333333333,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2012,continuous_projection,tagged,observed,102.0,0.5,0.0,,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2012,flat,tagged,observed,102.0,0.5,0.0,,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2012,struct,tagged_new_ids,observed,102.0,0.572972972972973,0.23243243243243245,0.4082482904638631,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2012,dynamic,tagged_new_ids,observed,102.0,0.5,0.0,,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2012,projection,tagged_new_ids,observed,102.0,0.5,0.0,,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2012,pareto,tagged_new_ids,observed,102.0,0.5,0.0,,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2012,donor,tagged_new_ids,observed,102.0,0.6523908523908524,0.4577962577962578,0.3333333333333333,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2012,continuous_projection,tagged_new_ids,observed,102.0,0.5,0.0,,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2012,flat,tagged_new_ids,observed,102.0,0.5,0.0,,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2013,struct,tagged,observed,188.0,0.571300563236047,0.16973886328725038,0.8164965809277261,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2013,dynamic,tagged,observed,188.0,0.5,0.0,,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2013,projection,tagged,observed,188.0,0.5,0.0,,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2013,pareto,tagged,observed,188.0,0.5,0.0,,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2013,donor,tagged,observed,188.0,0.6318484383000512,0.33563748079877115,0.6666666666666666,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2013,continuous_projection,tagged,observed,188.0,0.5,0.0,,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2013,flat,tagged,observed,188.0,0.5,0.0,,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2013,struct,tagged_new_ids,observed,188.0,0.571300563236047,0.16973886328725038,0.8164965809277261,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2013,dynamic,tagged_new_ids,observed,188.0,0.5,0.0,,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2013,projection,tagged_new_ids,observed,188.0,0.5,0.0,,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2013,pareto,tagged_new_ids,observed,188.0,0.5,0.0,,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2013,donor,tagged_new_ids,observed,188.0,0.6318484383000512,0.33563748079877115,0.6666666666666666,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2013,continuous_projection,tagged_new_ids,observed,188.0,0.5,0.0,,4
+South Fork Middle Fork Tule,South Fork Middle Fork Tule,2013,flat,tagged_new_ids,observed,188.0,0.5,0.0,,4
+Sweetwater Creek,Sweetwater Creek,2012,struct,tagged,observed,21.0,0.5,0.24489795918367346,0.0,4
+Sweetwater Creek,Sweetwater Creek,2012,dynamic,tagged,observed,21.0,0.5102040816326531,0.12244897959183673,0.4082482904638631,4
+Sweetwater Creek,Sweetwater Creek,2012,projection,tagged,observed,21.0,0.5102040816326531,0.12244897959183673,0.4082482904638631,4
+Sweetwater Creek,Sweetwater Creek,2012,pareto,tagged,observed,21.0,0.5102040816326531,0.12244897959183673,0.4082482904638631,4
+Sweetwater Creek,Sweetwater Creek,2012,donor,tagged,observed,21.0,0.3826530612244898,0.5816326530612245,0.0,4
+Sweetwater Creek,Sweetwater Creek,2012,continuous_projection,tagged,observed,21.0,0.5102040816326531,0.12244897959183673,0.4082482904638631,4
+Sweetwater Creek,Sweetwater Creek,2012,flat,tagged,observed,21.0,0.5,0.0,,4
+Sweetwater Creek,Sweetwater Creek,2012,struct,tagged_new_ids,observed,8.0,0.4,0.2,-0.5,3
+Sweetwater Creek,Sweetwater Creek,2012,dynamic,tagged_new_ids,observed,8.0,0.5,0.0,,3
+Sweetwater Creek,Sweetwater Creek,2012,projection,tagged_new_ids,observed,8.0,0.5,0.0,,3
+Sweetwater Creek,Sweetwater Creek,2012,pareto,tagged_new_ids,observed,8.0,0.5,0.0,,3
+Sweetwater Creek,Sweetwater Creek,2012,donor,tagged_new_ids,observed,8.0,0.2,0.6,-0.8164965809277261,3
+Sweetwater Creek,Sweetwater Creek,2012,continuous_projection,tagged_new_ids,observed,8.0,0.5,0.0,,3
+Sweetwater Creek,Sweetwater Creek,2012,flat,tagged_new_ids,observed,8.0,0.5,0.0,,3
+Sweetwater Creek,Sweetwater Creek,2012,struct,tagged_measured_states,observed,14.0,0.5208333333333334,0.25,1.0,2
+Sweetwater Creek,Sweetwater Creek,2012,dynamic,tagged_measured_states,observed,14.0,0.5208333333333334,0.25,1.0,2
+Sweetwater Creek,Sweetwater Creek,2012,projection,tagged_measured_states,observed,14.0,0.5208333333333334,0.25,1.0,2
+Sweetwater Creek,Sweetwater Creek,2012,pareto,tagged_measured_states,observed,14.0,0.5208333333333334,0.25,1.0,2
+Sweetwater Creek,Sweetwater Creek,2012,donor,tagged_measured_states,observed,14.0,0.5208333333333334,0.25,1.0,2
+Sweetwater Creek,Sweetwater Creek,2012,continuous_projection,tagged_measured_states,observed,14.0,0.5208333333333334,0.25,1.0,2
+Sweetwater Creek,Sweetwater Creek,2012,flat,tagged_measured_states,observed,14.0,0.5,0.0,,2
+Sweetwater River,Sweetwater River,2012,struct,tagged,observed,57.0,0.7023809523809523,0.5,0.8164965809277261,3
+Sweetwater River,Sweetwater River,2012,dynamic,tagged,observed,57.0,0.7374338624338624,0.6865079365079365,0.3333333333333333,3
+Sweetwater River,Sweetwater River,2012,projection,tagged,observed,57.0,0.7374338624338624,0.6865079365079365,0.3333333333333333,3
+Sweetwater River,Sweetwater River,2012,pareto,tagged,observed,57.0,0.751984126984127,0.6203703703703703,0.8164965809277261,3
+Sweetwater River,Sweetwater River,2012,donor,tagged,observed,57.0,0.7374338624338624,0.6865079365079365,0.3333333333333333,3
+Sweetwater River,Sweetwater River,2012,continuous_projection,tagged,observed,57.0,0.7374338624338624,0.6865079365079365,0.3333333333333333,3
+Sweetwater River,Sweetwater River,2012,flat,tagged,observed,57.0,0.5,0.0,,3
+Sweetwater River,Sweetwater River,2012,struct,tagged_new_ids,observed,20.0,0.6333333333333333,0.48,0.0,3
+Sweetwater River,Sweetwater River,2012,dynamic,tagged_new_ids,observed,20.0,0.7133333333333334,0.5866666666666667,1.0,3
+Sweetwater River,Sweetwater River,2012,projection,tagged_new_ids,observed,20.0,0.7133333333333334,0.5866666666666667,1.0,3
+Sweetwater River,Sweetwater River,2012,pareto,tagged_new_ids,observed,20.0,0.7,0.56,0.8164965809277261,3
+Sweetwater River,Sweetwater River,2012,donor,tagged_new_ids,observed,20.0,0.7133333333333334,0.5866666666666667,1.0,3
+Sweetwater River,Sweetwater River,2012,continuous_projection,tagged_new_ids,observed,20.0,0.7133333333333334,0.5866666666666667,1.0,3
+Sweetwater River,Sweetwater River,2012,flat,tagged_new_ids,observed,20.0,0.5,0.0,,3
+Sweetwater River,Sweetwater River,2012,struct,tagged_measured_states,observed,57.0,0.7023809523809523,0.5,0.8164965809277261,3
+Sweetwater River,Sweetwater River,2012,dynamic,tagged_measured_states,observed,57.0,0.7374338624338624,0.6865079365079365,0.3333333333333333,3
+Sweetwater River,Sweetwater River,2012,projection,tagged_measured_states,observed,57.0,0.7374338624338624,0.6865079365079365,0.3333333333333333,3
+Sweetwater River,Sweetwater River,2012,pareto,tagged_measured_states,observed,57.0,0.751984126984127,0.6203703703703703,0.8164965809277261,3
+Sweetwater River,Sweetwater River,2012,donor,tagged_measured_states,observed,57.0,0.7374338624338624,0.6865079365079365,0.3333333333333333,3
+Sweetwater River,Sweetwater River,2012,continuous_projection,tagged_measured_states,observed,57.0,0.7374338624338624,0.6865079365079365,0.3333333333333333,3
+Sweetwater River,Sweetwater River,2012,flat,tagged_measured_states,observed,57.0,0.5,0.0,,3
+Sweetwater River,Sweetwater River,2013,struct,tagged,observed,73.0,0.6070833333333333,0.4008333333333333,0.0,4
+Sweetwater River,Sweetwater River,2013,dynamic,tagged,observed,73.0,0.7220833333333333,0.6675,0.6666666666666666,4
+Sweetwater River,Sweetwater River,2013,projection,tagged,observed,73.0,0.7220833333333333,0.6675,0.6666666666666666,4
+Sweetwater River,Sweetwater River,2013,pareto,tagged,observed,73.0,0.715,0.6233333333333333,0.5477225575051661,4
+Sweetwater River,Sweetwater River,2013,donor,tagged,observed,73.0,0.72375,0.6675,0.6666666666666666,4
+Sweetwater River,Sweetwater River,2013,continuous_projection,tagged,observed,73.0,0.7220833333333333,0.6675,0.6666666666666666,4
+Sweetwater River,Sweetwater River,2013,flat,tagged,observed,73.0,0.5,0.0,,4
+Sweetwater River,Sweetwater River,2013,struct,tagged_new_ids,observed,58.0,0.6449067431850789,0.4332855093256815,0.0,4
+Sweetwater River,Sweetwater River,2013,dynamic,tagged_new_ids,observed,58.0,0.7876614060258249,0.7589670014347202,0.6666666666666666,4
+Sweetwater River,Sweetwater River,2013,projection,tagged_new_ids,observed,58.0,0.7876614060258249,0.7589670014347202,0.6666666666666666,4
+Sweetwater River,Sweetwater River,2013,pareto,tagged_new_ids,observed,58.0,0.7833572453371593,0.7159253945480631,0.5477225575051661,4
+Sweetwater River,Sweetwater River,2013,donor,tagged_new_ids,observed,58.0,0.7905308464849354,0.7589670014347202,0.6666666666666666,4
+Sweetwater River,Sweetwater River,2013,continuous_projection,tagged_new_ids,observed,58.0,0.7876614060258249,0.7589670014347202,0.6666666666666666,4
+Sweetwater River,Sweetwater River,2013,flat,tagged_new_ids,observed,58.0,0.5,0.0,,4
+Sweetwater River,Sweetwater River,2013,struct,tagged_measured_states,observed,73.0,0.6070833333333333,0.4008333333333333,0.0,4
+Sweetwater River,Sweetwater River,2013,dynamic,tagged_measured_states,observed,73.0,0.7220833333333333,0.6675,0.6666666666666666,4
+Sweetwater River,Sweetwater River,2013,projection,tagged_measured_states,observed,73.0,0.7220833333333333,0.6675,0.6666666666666666,4
+Sweetwater River,Sweetwater River,2013,pareto,tagged_measured_states,observed,73.0,0.715,0.6233333333333333,0.5477225575051661,4
+Sweetwater River,Sweetwater River,2013,donor,tagged_measured_states,observed,73.0,0.72375,0.6675,0.6666666666666666,4
+Sweetwater River,Sweetwater River,2013,continuous_projection,tagged_measured_states,observed,73.0,0.7220833333333333,0.6675,0.6666666666666666,4
+Sweetwater River,Sweetwater River,2013,flat,tagged_measured_states,observed,73.0,0.5,0.0,,4
+Wawona,Wawona,2012,struct,tagged,observed,186.0,0.6174603174603175,0.2814814814814815,0.8164965809277261,3
+Wawona,Wawona,2012,dynamic,tagged,observed,186.0,0.71005291005291,0.5222222222222223,1.0,3
+Wawona,Wawona,2012,projection,tagged,observed,186.0,0.71005291005291,0.5222222222222223,1.0,3
+Wawona,Wawona,2012,pareto,tagged,observed,186.0,0.71005291005291,0.5222222222222223,1.0,3
+Wawona,Wawona,2012,donor,tagged,observed,186.0,0.7026455026455026,0.5222222222222223,0.3333333333333333,3
+Wawona,Wawona,2012,continuous_projection,tagged,observed,186.0,0.71005291005291,0.5222222222222223,1.0,3
+Wawona,Wawona,2012,flat,tagged,observed,186.0,0.5,0.0,,3
+Wawona,Wawona,2012,struct,tagged_new_ids,observed,116.0,0.5,0.0,,2
+Wawona,Wawona,2012,dynamic,tagged_new_ids,observed,116.0,0.5263157894736842,0.05263157894736842,1.0,2
+Wawona,Wawona,2012,projection,tagged_new_ids,observed,116.0,0.5263157894736842,0.05263157894736842,1.0,2
+Wawona,Wawona,2012,pareto,tagged_new_ids,observed,116.0,0.5263157894736842,0.05263157894736842,1.0,2
+Wawona,Wawona,2012,donor,tagged_new_ids,observed,116.0,0.5263157894736842,0.05263157894736842,1.0,2
+Wawona,Wawona,2012,continuous_projection,tagged_new_ids,observed,116.0,0.5263157894736842,0.05263157894736842,1.0,2
+Wawona,Wawona,2012,flat,tagged_new_ids,observed,116.0,0.5,0.0,,2
+Wawona,Wawona,2012,struct,tagged_measured_states,observed,186.0,0.6174603174603175,0.2814814814814815,0.8164965809277261,3
+Wawona,Wawona,2012,dynamic,tagged_measured_states,observed,186.0,0.71005291005291,0.5222222222222223,1.0,3
+Wawona,Wawona,2012,projection,tagged_measured_states,observed,186.0,0.71005291005291,0.5222222222222223,1.0,3
+Wawona,Wawona,2012,pareto,tagged_measured_states,observed,186.0,0.71005291005291,0.5222222222222223,1.0,3
+Wawona,Wawona,2012,donor,tagged_measured_states,observed,186.0,0.7026455026455026,0.5222222222222223,0.3333333333333333,3
+Wawona,Wawona,2012,continuous_projection,tagged_measured_states,observed,186.0,0.71005291005291,0.5222222222222223,1.0,3
+Wawona,Wawona,2012,flat,tagged_measured_states,observed,186.0,0.5,0.0,,3
+Wawona,Wawona,2013,struct,tagged,observed,394.0,0.5695282807958865,0.16588419405320814,0.8164965809277261,4
+Wawona,Wawona,2013,dynamic,tagged,observed,394.0,0.6216744913928013,0.2934272300469484,0.6666666666666666,4
+Wawona,Wawona,2013,projection,tagged,observed,394.0,0.6216744913928013,0.2934272300469484,0.6666666666666666,4
+Wawona,Wawona,2013,pareto,tagged,observed,394.0,0.6216744913928013,0.2934272300469484,0.6666666666666666,4
+Wawona,Wawona,2013,donor,tagged,observed,394.0,0.6142968924659066,0.2934272300469484,-0.3333333333333333,4
+Wawona,Wawona,2013,continuous_projection,tagged,observed,394.0,0.6216744913928013,0.2934272300469484,0.6666666666666666,4
+Wawona,Wawona,2013,flat,tagged,observed,394.0,0.5,0.0,,4
+Wawona,Wawona,2013,struct,tagged_new_ids,observed,342.0,0.5377358490566038,0.07547169811320754,0.5,3
+Wawona,Wawona,2013,dynamic,tagged_new_ids,observed,342.0,0.5471698113207547,0.09433962264150944,0.8164965809277261,3
+Wawona,Wawona,2013,projection,tagged_new_ids,observed,342.0,0.5471698113207547,0.09433962264150944,0.8164965809277261,3
+Wawona,Wawona,2013,pareto,tagged_new_ids,observed,342.0,0.5471698113207547,0.09433962264150944,0.8164965809277261,3
+Wawona,Wawona,2013,donor,tagged_new_ids,observed,342.0,0.5471698113207547,0.09433962264150944,0.8164965809277261,3
+Wawona,Wawona,2013,continuous_projection,tagged_new_ids,observed,342.0,0.5471698113207547,0.09433962264150944,0.8164965809277261,3
+Wawona,Wawona,2013,flat,tagged_new_ids,observed,342.0,0.5,0.0,,3
+Wawona,Wawona,2013,struct,tagged_measured_states,observed,394.0,0.5695282807958865,0.16588419405320814,0.8164965809277261,4
+Wawona,Wawona,2013,dynamic,tagged_measured_states,observed,394.0,0.6216744913928013,0.2934272300469484,0.6666666666666666,4
+Wawona,Wawona,2013,projection,tagged_measured_states,observed,394.0,0.6216744913928013,0.2934272300469484,0.6666666666666666,4
+Wawona,Wawona,2013,pareto,tagged_measured_states,observed,394.0,0.6216744913928013,0.2934272300469484,0.6666666666666666,4
+Wawona,Wawona,2013,donor,tagged_measured_states,observed,394.0,0.6142968924659066,0.2934272300469484,-0.3333333333333333,4
+Wawona,Wawona,2013,continuous_projection,tagged_measured_states,observed,394.0,0.6216744913928013,0.2934272300469484,0.6666666666666666,4
+Wawona,Wawona,2013,flat,tagged_measured_states,observed,394.0,0.5,0.0,,4
+West Fork Mojave River,West Fork Mojave River,2012,struct,tagged,observed,114.0,0.5942760942760943,0.4175084175084175,0.4082482904638631,4
+West Fork Mojave River,West Fork Mojave River,2012,dynamic,tagged,observed,114.0,0.6397306397306397,0.6423494201271979,0.7071067811865476,4
+West Fork Mojave River,West Fork Mojave River,2012,projection,tagged,observed,114.0,0.6397306397306397,0.6423494201271979,0.7071067811865476,4
+West Fork Mojave River,West Fork Mojave River,2012,pareto,tagged,observed,114.0,0.6397306397306397,0.6423494201271979,0.7071067811865476,4
+West Fork Mojave River,West Fork Mojave River,2012,donor,tagged,observed,114.0,0.643658810325477,0.6958473625140292,0.6666666666666666,4
+West Fork Mojave River,West Fork Mojave River,2012,continuous_projection,tagged,observed,114.0,0.6397306397306397,0.6423494201271979,0.7071067811865476,4
+West Fork Mojave River,West Fork Mojave River,2012,flat,tagged,observed,114.0,0.5,0.0,,4
+West Fork Mojave River,West Fork Mojave River,2012,struct,tagged_new_ids,observed,36.0,0.49507389162561577,0.4039408866995074,0.0,4
+West Fork Mojave River,West Fork Mojave River,2012,dynamic,tagged_new_ids,observed,36.0,0.4753694581280788,0.6305418719211823,-0.7071067811865476,4
+West Fork Mojave River,West Fork Mojave River,2012,projection,tagged_new_ids,observed,36.0,0.4753694581280788,0.6305418719211823,-0.7071067811865476,4
+West Fork Mojave River,West Fork Mojave River,2012,pareto,tagged_new_ids,observed,36.0,0.4753694581280788,0.6305418719211823,-0.7071067811865476,4
+West Fork Mojave River,West Fork Mojave River,2012,donor,tagged_new_ids,observed,36.0,0.4827586206896552,0.6650246305418719,-0.3333333333333333,4
+West Fork Mojave River,West Fork Mojave River,2012,continuous_projection,tagged_new_ids,observed,36.0,0.4753694581280788,0.6305418719211823,-0.7071067811865476,4
+West Fork Mojave River,West Fork Mojave River,2012,flat,tagged_new_ids,observed,36.0,0.5,0.0,,4
+West Fork Mojave River,West Fork Mojave River,2012,struct,tagged_measured_states,observed,111.0,0.5990901898734178,0.3999208860759494,0.8164965809277261,3
+West Fork Mojave River,West Fork Mojave River,2012,dynamic,tagged_measured_states,observed,111.0,0.647745253164557,0.6791930379746836,1.0,3
+West Fork Mojave River,West Fork Mojave River,2012,projection,tagged_measured_states,observed,111.0,0.647745253164557,0.6791930379746836,1.0,3
+West Fork Mojave River,West Fork Mojave River,2012,pareto,tagged_measured_states,observed,111.0,0.647745253164557,0.6791930379746836,1.0,3
+West Fork Mojave River,West Fork Mojave River,2012,donor,tagged_measured_states,observed,111.0,0.647745253164557,0.6791930379746836,1.0,3
+West Fork Mojave River,West Fork Mojave River,2012,continuous_projection,tagged_measured_states,observed,111.0,0.647745253164557,0.6791930379746836,1.0,3
+West Fork Mojave River,West Fork Mojave River,2012,flat,tagged_measured_states,observed,111.0,0.5,0.0,,3
+Whitewater Canyon,Whitewater Canyon,2012,struct,tagged,observed,84.0,0.7385138967668746,0.6131593874078276,0.8164965809277261,4
+Whitewater Canyon,Whitewater Canyon,2012,dynamic,tagged,observed,84.0,0.7334089619965967,0.6596710153148043,0.23570226039551587,4
+Whitewater Canyon,Whitewater Canyon,2012,projection,tagged,observed,84.0,0.7334089619965967,0.6596710153148043,0.23570226039551587,4
+Whitewater Canyon,Whitewater Canyon,2012,pareto,tagged,observed,84.0,0.7334089619965967,0.6596710153148043,0.23570226039551587,4
+Whitewater Canyon,Whitewater Canyon,2012,donor,tagged,observed,84.0,0.7546795235394215,0.7283040272263188,1.0,4
+Whitewater Canyon,Whitewater Canyon,2012,continuous_projection,tagged,observed,84.0,0.7334089619965967,0.6596710153148043,0.23570226039551587,4
+Whitewater Canyon,Whitewater Canyon,2012,flat,tagged,observed,84.0,0.5,0.0,,4
+Whitewater Canyon,Whitewater Canyon,2012,struct,tagged_new_ids,observed,45.0,0.7295673076923077,0.5793269230769231,0.8164965809277261,3
+Whitewater Canyon,Whitewater Canyon,2012,dynamic,tagged_new_ids,observed,45.0,0.7463942307692308,0.6322115384615384,1.0,3
+Whitewater Canyon,Whitewater Canyon,2012,projection,tagged_new_ids,observed,45.0,0.7463942307692308,0.6322115384615384,1.0,3
+Whitewater Canyon,Whitewater Canyon,2012,pareto,tagged_new_ids,observed,45.0,0.7463942307692308,0.6322115384615384,1.0,3
+Whitewater Canyon,Whitewater Canyon,2012,donor,tagged_new_ids,observed,45.0,0.7127403846153846,0.6322115384615384,0.3333333333333333,3
+Whitewater Canyon,Whitewater Canyon,2012,continuous_projection,tagged_new_ids,observed,45.0,0.7463942307692308,0.6322115384615384,1.0,3
+Whitewater Canyon,Whitewater Canyon,2012,flat,tagged_new_ids,observed,45.0,0.5,0.0,,3
+Whitewater Canyon,Whitewater Canyon,2012,struct,tagged_measured_states,observed,81.0,0.7530487804878049,0.6280487804878049,0.8164965809277261,3
+Whitewater Canyon,Whitewater Canyon,2012,dynamic,tagged_measured_states,observed,81.0,0.7509146341463415,0.7091463414634146,0.3333333333333333,3
+Whitewater Canyon,Whitewater Canyon,2012,projection,tagged_measured_states,observed,81.0,0.7509146341463415,0.7091463414634146,0.3333333333333333,3
+Whitewater Canyon,Whitewater Canyon,2012,pareto,tagged_measured_states,observed,81.0,0.7509146341463415,0.7091463414634146,0.3333333333333333,3
+Whitewater Canyon,Whitewater Canyon,2012,donor,tagged_measured_states,observed,81.0,0.7551829268292682,0.7091463414634146,1.0,3
+Whitewater Canyon,Whitewater Canyon,2012,continuous_projection,tagged_measured_states,observed,81.0,0.7509146341463415,0.7091463414634146,0.3333333333333333,3
+Whitewater Canyon,Whitewater Canyon,2012,flat,tagged_measured_states,observed,81.0,0.5,0.0,,3
+Whitewater Canyon,Whitewater Canyon,2013,struct,tagged,observed,56.0,0.6285714285714286,0.42857142857142855,0.8164965809277261,4
+Whitewater Canyon,Whitewater Canyon,2013,dynamic,tagged,observed,56.0,0.6238095238095238,0.4326530612244898,0.7071067811865476,4
+Whitewater Canyon,Whitewater Canyon,2013,projection,tagged,observed,56.0,0.6238095238095238,0.4326530612244898,0.7071067811865476,4
+Whitewater Canyon,Whitewater Canyon,2013,pareto,tagged,observed,56.0,0.6238095238095238,0.4326530612244898,0.7071067811865476,4
+Whitewater Canyon,Whitewater Canyon,2013,donor,tagged,observed,56.0,0.6238095238095238,0.5061224489795918,0.3333333333333333,4
+Whitewater Canyon,Whitewater Canyon,2013,continuous_projection,tagged,observed,56.0,0.6238095238095238,0.4326530612244898,0.7071067811865476,4
+Whitewater Canyon,Whitewater Canyon,2013,flat,tagged,observed,56.0,0.5,0.0,,4
+Whitewater Canyon,Whitewater Canyon,2013,struct,tagged_new_ids,observed,46.0,0.5980769230769231,0.3923076923076923,0.8164965809277261,4
+Whitewater Canyon,Whitewater Canyon,2013,dynamic,tagged_new_ids,observed,46.0,0.5865384615384616,0.39615384615384613,0.23570226039551587,4
+Whitewater Canyon,Whitewater Canyon,2013,projection,tagged_new_ids,observed,46.0,0.5865384615384616,0.39615384615384613,0.23570226039551587,4
+Whitewater Canyon,Whitewater Canyon,2013,pareto,tagged_new_ids,observed,46.0,0.5865384615384616,0.39615384615384613,0.23570226039551587,4
+Whitewater Canyon,Whitewater Canyon,2013,donor,tagged_new_ids,observed,46.0,0.5846153846153846,0.4461538461538462,0.6666666666666666,4
+Whitewater Canyon,Whitewater Canyon,2013,continuous_projection,tagged_new_ids,observed,46.0,0.5865384615384616,0.39615384615384613,0.23570226039551587,4
+Whitewater Canyon,Whitewater Canyon,2013,flat,tagged_new_ids,observed,46.0,0.5,0.0,,4
+Whitewater Canyon,Whitewater Canyon,2013,struct,tagged_measured_states,observed,54.0,0.6308823529411764,0.43823529411764706,0.8164965809277261,3
+Whitewater Canyon,Whitewater Canyon,2013,dynamic,tagged_measured_states,observed,54.0,0.6338235294117647,0.4676470588235294,1.0,3
+Whitewater Canyon,Whitewater Canyon,2013,projection,tagged_measured_states,observed,54.0,0.6338235294117647,0.4676470588235294,1.0,3
+Whitewater Canyon,Whitewater Canyon,2013,pareto,tagged_measured_states,observed,54.0,0.6338235294117647,0.4676470588235294,1.0,3
+Whitewater Canyon,Whitewater Canyon,2013,donor,tagged_measured_states,observed,54.0,0.6279411764705882,0.4676470588235294,0.3333333333333333,3
+Whitewater Canyon,Whitewater Canyon,2013,continuous_projection,tagged_measured_states,observed,54.0,0.6338235294117647,0.4676470588235294,1.0,3
+Whitewater Canyon,Whitewater Canyon,2013,flat,tagged_measured_states,observed,54.0,0.5,0.0,,3
+Willow Creek,Willow Creek,2012,struct,tagged,observed,39.0,0.5535714285714286,0.32142857142857145,0.8164965809277261,4
+Willow Creek,Willow Creek,2012,dynamic,tagged,observed,39.0,0.5,0.0,,4
+Willow Creek,Willow Creek,2012,projection,tagged,observed,39.0,0.5,0.0,,4
+Willow Creek,Willow Creek,2012,pareto,tagged,observed,39.0,0.5,0.0,,4
+Willow Creek,Willow Creek,2012,donor,tagged,observed,39.0,0.49776785714285715,0.5758928571428571,0.3333333333333333,4
+Willow Creek,Willow Creek,2012,continuous_projection,tagged,observed,39.0,0.5535714285714286,0.25,0.4082482904638631,4
+Willow Creek,Willow Creek,2012,flat,tagged,observed,39.0,0.5,0.0,,4
+Willow Creek,Willow Creek,2012,struct,tagged_new_ids,observed,33.0,0.5824175824175825,0.3626373626373626,0.8164965809277261,4
+Willow Creek,Willow Creek,2012,dynamic,tagged_new_ids,observed,33.0,0.5,0.0,,4
+Willow Creek,Willow Creek,2012,projection,tagged_new_ids,observed,33.0,0.5,0.0,,4
+Willow Creek,Willow Creek,2012,pareto,tagged_new_ids,observed,33.0,0.5,0.0,,4
+Willow Creek,Willow Creek,2012,donor,tagged_new_ids,observed,33.0,0.49725274725274726,0.5769230769230769,0.3333333333333333,4
+Willow Creek,Willow Creek,2012,continuous_projection,tagged_new_ids,observed,33.0,0.5824175824175825,0.2087912087912088,0.4082482904638631,4
+Willow Creek,Willow Creek,2012,flat,tagged_new_ids,observed,33.0,0.5,0.0,,4
+Willow Creek,Willow Creek,2012,struct,tagged_measured_states,observed,30.0,0.5,0.0,,2
+Willow Creek,Willow Creek,2012,dynamic,tagged_measured_states,observed,30.0,0.5,0.0,,2
+Willow Creek,Willow Creek,2012,projection,tagged_measured_states,observed,30.0,0.5,0.0,,2
+Willow Creek,Willow Creek,2012,pareto,tagged_measured_states,observed,30.0,0.5,0.0,,2
+Willow Creek,Willow Creek,2012,donor,tagged_measured_states,observed,30.0,0.4166666666666667,0.3888888888888889,-1.0,2
+Willow Creek,Willow Creek,2012,continuous_projection,tagged_measured_states,observed,30.0,0.5833333333333334,0.3888888888888889,1.0,2
+Willow Creek,Willow Creek,2012,flat,tagged_measured_states,observed,30.0,0.5,0.0,,2
+Willow Creek,Willow Creek,2013,struct,tagged,observed,37.0,0.65,0.3,0.8944271909999159,4
+Willow Creek,Willow Creek,2013,dynamic,tagged,observed,37.0,0.5,0.0,,4
+Willow Creek,Willow Creek,2013,projection,tagged,observed,37.0,0.5,0.0,,4
+Willow Creek,Willow Creek,2013,pareto,tagged,observed,37.0,0.5,0.0,,4
+Willow Creek,Willow Creek,2013,donor,tagged,observed,37.0,0.6,0.6285714285714286,0.5477225575051661,4
+Willow Creek,Willow Creek,2013,continuous_projection,tagged,observed,37.0,0.55,0.32857142857142857,0.4472135954999579,4
+Willow Creek,Willow Creek,2013,flat,tagged,observed,37.0,0.5,0.0,,4
+Willow Creek,Willow Creek,2013,struct,tagged_new_ids,observed,31.0,0.6538461538461539,0.3076923076923077,0.8944271909999159,4
+Willow Creek,Willow Creek,2013,dynamic,tagged_new_ids,observed,31.0,0.5,0.0,,4
+Willow Creek,Willow Creek,2013,projection,tagged_new_ids,observed,31.0,0.5,0.0,,4
+Willow Creek,Willow Creek,2013,pareto,tagged_new_ids,observed,31.0,0.5,0.0,,4
+Willow Creek,Willow Creek,2013,donor,tagged_new_ids,observed,31.0,0.6615384615384615,0.5384615384615384,0.9128709291752769,4
+Willow Creek,Willow Creek,2013,continuous_projection,tagged_new_ids,observed,31.0,0.49230769230769234,0.23076923076923078,-0.4472135954999579,4
+Willow Creek,Willow Creek,2013,flat,tagged_new_ids,observed,31.0,0.5,0.0,,4
+Willow Creek,Willow Creek,2013,struct,tagged_measured_states,observed,28.0,0.5,0.0,,2
+Willow Creek,Willow Creek,2013,dynamic,tagged_measured_states,observed,28.0,0.5,0.0,,2
+Willow Creek,Willow Creek,2013,projection,tagged_measured_states,observed,28.0,0.5,0.0,,2
+Willow Creek,Willow Creek,2013,pareto,tagged_measured_states,observed,28.0,0.5,0.0,,2
+Willow Creek,Willow Creek,2013,donor,tagged_measured_states,observed,28.0,0.4285714285714286,0.46938775510204084,-1.0,2
+Willow Creek,Willow Creek,2013,continuous_projection,tagged_measured_states,observed,28.0,0.5714285714285714,0.46938775510204084,1.0,2
+Willow Creek,Willow Creek,2013,flat,tagged_measured_states,observed,28.0,0.5,0.0,,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2005,struct,matrices,uniform_active,,0.700610334350476,0.5167736318860464,1.0,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2005,dynamic,matrices,uniform_active,,0.700610334350476,0.5167736318860464,1.0,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2005,projection,matrices,uniform_active,,0.700610334350476,0.5167736318860464,1.0,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2005,donor,matrices,uniform_active,,0.700610334350476,0.5167736318860464,1.0,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2005,pareto,matrices,uniform_active,,0.700610334350476,0.5167736318860464,1.0,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2005,flat,matrices,uniform_active,,0.5,0.0,,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2005,struct,matrices,early_survivors,,0.5544914006895022,0.14037023133452065,1.0,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2005,dynamic,matrices,early_survivors,,0.5544914006895022,0.14037023133452065,1.0,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2005,projection,matrices,early_survivors,,0.5544914006895022,0.14037023133452065,1.0,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2005,donor,matrices,early_survivors,,0.5544914006895022,0.14037023133452065,1.0,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2005,pareto,matrices,early_survivors,,0.5544914006895022,0.14037023133452065,1.0,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2005,flat,matrices,early_survivors,,0.5,0.0,,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2006,struct,matrices,uniform_active,,0.3995879840914448,0.5022797544091878,-1.0,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2006,dynamic,matrices,uniform_active,,0.3995879840914448,0.5022797544091878,-1.0,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2006,projection,matrices,uniform_active,,0.3995879840914448,0.5022797544091878,-1.0,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2006,donor,matrices,uniform_active,,0.3995879840914448,0.5022797544091878,-1.0,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2006,pareto,matrices,uniform_active,,0.3995879840914448,0.5022797544091878,-1.0,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2006,flat,matrices,uniform_active,,0.5,0.0,,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2006,struct,matrices,early_survivors,,0.4943195695144424,0.028414579703515772,-1.0,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2006,dynamic,matrices,early_survivors,,0.4943195695144424,0.028414579703515772,-1.0,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2006,projection,matrices,early_survivors,,0.4943195695144424,0.028414579703515772,-1.0,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2006,donor,matrices,early_survivors,,0.4943195695144424,0.028414579703515772,-1.0,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2006,pareto,matrices,early_survivors,,0.4943195695144424,0.028414579703515772,-1.0,2
+Asplenium adulterinum / Forest 1,10.3732/ajb.0900351,2006,flat,matrices,early_survivors,,0.5,0.0,,2
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2005,struct,matrices,uniform_active,,0.5,0.0,,1
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2005,dynamic,matrices,uniform_active,,0.5,0.0,,1
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2005,projection,matrices,uniform_active,,0.5,0.0,,1
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2005,donor,matrices,uniform_active,,0.5,0.0,,1
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2005,pareto,matrices,uniform_active,,0.5,0.0,,1
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2005,flat,matrices,uniform_active,,0.5,0.0,,1
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2005,struct,matrices,early_survivors,,0.5,0.0,,1
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2005,dynamic,matrices,early_survivors,,0.5,0.0,,1
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2005,projection,matrices,early_survivors,,0.5,0.0,,1
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2005,donor,matrices,early_survivors,,0.5,0.0,,1
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2005,pareto,matrices,early_survivors,,0.5,0.0,,1
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2005,flat,matrices,early_survivors,,0.5,0.0,,1
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2006,struct,matrices,uniform_active,,0.5,0.0,,1
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2006,dynamic,matrices,uniform_active,,0.5,0.0,,1
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2006,projection,matrices,uniform_active,,0.5,0.0,,1
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2006,donor,matrices,uniform_active,,0.5,0.0,,1
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2006,pareto,matrices,uniform_active,,0.5,0.0,,1
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2006,flat,matrices,uniform_active,,0.5,0.0,,1
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2006,struct,matrices,early_survivors,,0.5,0.0,,1
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2006,dynamic,matrices,early_survivors,,0.5,0.0,,1
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2006,projection,matrices,early_survivors,,0.5,0.0,,1
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2006,donor,matrices,early_survivors,,0.5,0.0,,1
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2006,pareto,matrices,early_survivors,,0.5,0.0,,1
+Asplenium adulterinum / Forest 2,10.3732/ajb.0900351,2006,flat,matrices,early_survivors,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2005,struct,matrices,uniform_active,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2005,dynamic,matrices,uniform_active,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2005,projection,matrices,uniform_active,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2005,donor,matrices,uniform_active,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2005,pareto,matrices,uniform_active,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2005,flat,matrices,uniform_active,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2005,struct,matrices,early_survivors,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2005,dynamic,matrices,early_survivors,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2005,projection,matrices,early_survivors,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2005,donor,matrices,early_survivors,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2005,pareto,matrices,early_survivors,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2005,flat,matrices,early_survivors,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2006,struct,matrices,uniform_active,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2006,dynamic,matrices,uniform_active,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2006,projection,matrices,uniform_active,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2006,donor,matrices,uniform_active,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2006,pareto,matrices,uniform_active,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2006,flat,matrices,uniform_active,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2006,struct,matrices,early_survivors,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2006,dynamic,matrices,early_survivors,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2006,projection,matrices,early_survivors,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2006,donor,matrices,early_survivors,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2006,pareto,matrices,early_survivors,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 2,10.3732/ajb.0900351,2006,flat,matrices,early_survivors,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 3,10.3732/ajb.0900351,2006,struct,matrices,uniform_active,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 3,10.3732/ajb.0900351,2006,dynamic,matrices,uniform_active,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 3,10.3732/ajb.0900351,2006,projection,matrices,uniform_active,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 3,10.3732/ajb.0900351,2006,donor,matrices,uniform_active,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 3,10.3732/ajb.0900351,2006,pareto,matrices,uniform_active,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 3,10.3732/ajb.0900351,2006,flat,matrices,uniform_active,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 3,10.3732/ajb.0900351,2006,struct,matrices,early_survivors,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 3,10.3732/ajb.0900351,2006,dynamic,matrices,early_survivors,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 3,10.3732/ajb.0900351,2006,projection,matrices,early_survivors,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 3,10.3732/ajb.0900351,2006,donor,matrices,early_survivors,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 3,10.3732/ajb.0900351,2006,pareto,matrices,early_survivors,,0.5,0.0,,1
+Asplenium cuneifolium / Forest 3,10.3732/ajb.0900351,2006,flat,matrices,early_survivors,,0.5,0.0,,1
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1989,struct,matrices,uniform_active,,0.5739768761305146,0.14795375226102922,0.4082482904638631,4
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1989,dynamic,matrices,uniform_active,,0.5921258697412008,0.773230889366181,0.3333333333333333,4
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1989,projection,matrices,uniform_active,,0.5,0.0,,4
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1989,donor,matrices,uniform_active,,0.37808610813691196,0.773230889366181,-0.3333333333333333,4
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1989,pareto,matrices,uniform_active,,0.5739768761305146,0.14795375226102922,0.4082482904638631,4
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1989,flat,matrices,uniform_active,,0.5,0.0,,4
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1989,struct,matrices,early_survivors,,0.5089940787737981,0.0179881575475962,0.4082482904638631,4
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1989,dynamic,matrices,early_survivors,,0.5092926406198165,0.3888828290408233,0.3333333333333333,4
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1989,projection,matrices,early_survivors,,0.5,0.0,,4
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1989,donor,matrices,early_survivors,,0.4834941082035974,0.3888828290408233,-0.3333333333333333,4
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1989,pareto,matrices,early_survivors,,0.5089940787737981,0.0179881575475962,0.4082482904638631,4
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1989,flat,matrices,early_survivors,,0.5,0.0,,4
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1990,struct,matrices,uniform_active,,0.5049958822332814,0.09289304171203035,0.4082482904638631,4
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1990,dynamic,matrices,uniform_active,,0.40718959255909976,0.753794115327717,-0.6666666666666666,4
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1990,projection,matrices,uniform_active,,0.5,0.0,,4
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1990,donor,matrices,uniform_active,,0.5455874253786928,0.753794115327717,0.0,4
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1990,pareto,matrices,uniform_active,,0.5049958822332814,0.09289304171203035,0.4082482904638631,4
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1990,flat,matrices,uniform_active,,0.5,0.0,,4
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1990,struct,matrices,early_survivors,,0.5003816367831245,0.007096124359670283,0.4082482904638631,4
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1990,dynamic,matrices,early_survivors,,0.44256896862760886,0.3265299557154396,-0.6666666666666666,4
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1990,projection,matrices,early_survivors,,0.5,0.0,,4
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1990,donor,matrices,early_survivors,,0.5545346807861782,0.3265299557154396,0.0,4
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1990,pareto,matrices,early_survivors,,0.5003816367831245,0.007096124359670283,0.4082482904638631,4
+Astragalus scaphoides / Haynes Creek,10.1890/03-0256,1990,flat,matrices,early_survivors,,0.5,0.0,,4
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1991,struct,matrices,uniform_active,,0.5,0.0,,3
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1991,dynamic,matrices,uniform_active,,0.5,0.0,,3
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1991,projection,matrices,uniform_active,,0.5,0.0,,3
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1991,donor,matrices,uniform_active,,0.5136100256947178,0.6691520999134355,0.3333333333333333,3
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1991,pareto,matrices,uniform_active,,0.5,0.0,,3
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1991,flat,matrices,uniform_active,,0.5,0.0,,3
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1991,struct,matrices,early_survivors,,0.5,0.0,,3
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1991,dynamic,matrices,early_survivors,,0.5,0.0,,3
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1991,projection,matrices,early_survivors,,0.5,0.0,,3
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1991,donor,matrices,early_survivors,,0.5199339470161745,0.41519757630263904,0.3333333333333333,3
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1991,pareto,matrices,early_survivors,,0.5,0.0,,3
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1991,flat,matrices,early_survivors,,0.5,0.0,,3
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1992,struct,matrices,uniform_active,,0.5,0.0,,3
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1992,dynamic,matrices,uniform_active,,0.5,0.0,,3
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1992,projection,matrices,uniform_active,,0.5,0.0,,3
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1992,donor,matrices,uniform_active,,0.41000653289502986,0.6716979294645921,-1.0,3
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1992,pareto,matrices,uniform_active,,0.5,0.0,,3
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1992,flat,matrices,uniform_active,,0.5,0.0,,3
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1992,struct,matrices,early_survivors,,0.5,0.0,,3
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1992,dynamic,matrices,early_survivors,,0.5,0.0,,3
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1992,projection,matrices,early_survivors,,0.5,0.0,,3
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1992,donor,matrices,early_survivors,,0.4190329186305088,0.4967655238724987,-1.0,3
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1992,pareto,matrices,early_survivors,,0.5,0.0,,3
+Astragalus scaphoides / McDevitt Creek,10.1890/03-0256,1992,flat,matrices,early_survivors,,0.5,0.0,,3
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1989,struct,matrices,uniform_active,,0.5169724816124133,0.07752794726010767,0.3333333333333333,5
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1989,dynamic,matrices,uniform_active,,0.43367590381442456,0.8225298548048656,-0.10540925533894598,5
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1989,projection,matrices,uniform_active,,0.5,0.0,,5
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1989,donor,matrices,uniform_active,,0.7264302406875167,0.8225298548048656,0.5270462766947299,5
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1989,pareto,matrices,uniform_active,,0.5169724816124133,0.07752794726010767,0.3333333333333333,5
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1989,flat,matrices,uniform_active,,0.5,0.0,,5
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1989,struct,matrices,early_survivors,,0.5213141739311348,0.09736019694475433,0.3333333333333333,5
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1989,dynamic,matrices,early_survivors,,0.468035056690643,0.81412174330154,-0.10540925533894598,5
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1989,projection,matrices,early_survivors,,0.5,0.0,,5
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1989,donor,matrices,early_survivors,,0.711474302535446,0.81412174330154,0.5270462766947299,5
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1989,pareto,matrices,early_survivors,,0.5213141739311348,0.09736019694475433,0.3333333333333333,5
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1989,flat,matrices,early_survivors,,0.5,0.0,,5
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1990,struct,matrices,uniform_active,,0.5209976422378402,0.1123323013415893,0.31622776601683794,5
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1990,dynamic,matrices,uniform_active,,0.5971729452441753,0.8055942991872124,0.4,5
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1990,projection,matrices,uniform_active,,0.5,0.0,,5
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1990,donor,matrices,uniform_active,,0.6635870124717835,0.8055942991872124,0.6,5
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1990,pareto,matrices,uniform_active,,0.5209976422378402,0.1123323013415893,0.31622776601683794,5
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1990,flat,matrices,uniform_active,,0.5,0.0,,5
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1990,struct,matrices,early_survivors,,0.5250620604982134,0.13407595482567936,0.31622776601683794,5
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1990,dynamic,matrices,early_survivors,,0.5812682840958954,0.7828433008038712,0.4,5
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1990,projection,matrices,early_survivors,,0.5,0.0,,5
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1990,donor,matrices,early_survivors,,0.6204211061033357,0.7828433008038712,0.6,5
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1990,pareto,matrices,early_survivors,,0.5250620604982134,0.13407595482567936,0.31622776601683794,5
+Astragalus scaphoides / Sheep Corral Gulch,10.1890/03-0256,1990,flat,matrices,early_survivors,,0.5,0.0,,5
+Geum rivale / C,10.1023/A:1015506019670,1994,struct,matrices,uniform_active,,0.33068066373179816,0.3386386725364037,-0.7071067811865475,3
+Geum rivale / C,10.1023/A:1015506019670,1994,dynamic,matrices,uniform_active,,0.5,0.0,,3
+Geum rivale / C,10.1023/A:1015506019670,1994,projection,matrices,uniform_active,,0.5,0.0,,3
+Geum rivale / C,10.1023/A:1015506019670,1994,donor,matrices,uniform_active,,0.16136132746359633,0.6772773450728073,-0.8164965809277261,3
+Geum rivale / C,10.1023/A:1015506019670,1994,pareto,matrices,uniform_active,,0.33068066373179816,0.3386386725364037,-0.7071067811865475,3
+Geum rivale / C,10.1023/A:1015506019670,1994,flat,matrices,uniform_active,,0.5,0.0,,3
+Geum rivale / C,10.1023/A:1015506019670,1994,struct,matrices,early_survivors,,0.4661085880837796,0.06778282383244086,-0.7071067811865475,3
+Geum rivale / C,10.1023/A:1015506019670,1994,dynamic,matrices,early_survivors,,0.5,0.0,,3
+Geum rivale / C,10.1023/A:1015506019670,1994,projection,matrices,early_survivors,,0.5,0.0,,3
+Geum rivale / C,10.1023/A:1015506019670,1994,donor,matrices,early_survivors,,0.12871199482827167,0.7425760103434567,-0.8164965809277261,3
+Geum rivale / C,10.1023/A:1015506019670,1994,pareto,matrices,early_survivors,,0.4661085880837796,0.06778282383244086,-0.7071067811865475,3
+Geum rivale / C,10.1023/A:1015506019670,1994,flat,matrices,early_survivors,,0.5,0.0,,3
+Geum rivale / C,10.1023/A:1015506019670,1995,struct,matrices,uniform_active,,0.6061398868137584,0.31063977344969085,0.5773502691896258,3
+Geum rivale / C,10.1023/A:1015506019670,1995,dynamic,matrices,uniform_active,,0.5,0.0,,3
+Geum rivale / C,10.1023/A:1015506019670,1995,projection,matrices,uniform_active,,0.5,0.0,,3
+Geum rivale / C,10.1023/A:1015506019670,1995,donor,matrices,uniform_active,,0.46665762717892395,0.6986094007708756,-0.3333333333333333,3
+Geum rivale / C,10.1023/A:1015506019670,1995,pareto,matrices,uniform_active,,0.6061398868137584,0.31063977344969085,0.5773502691896258,3
+Geum rivale / C,10.1023/A:1015506019670,1995,flat,matrices,uniform_active,,0.5,0.0,,3
+Geum rivale / C,10.1023/A:1015506019670,1995,struct,matrices,early_survivors,,0.534716624959027,0.10160520079631487,0.5773502691896258,3
+Geum rivale / C,10.1023/A:1015506019670,1995,dynamic,matrices,early_survivors,,0.5,0.0,,3
+Geum rivale / C,10.1023/A:1015506019670,1995,projection,matrices,early_survivors,,0.5,0.0,,3
+Geum rivale / C,10.1023/A:1015506019670,1995,donor,matrices,early_survivors,,0.3800835319566843,0.6478913272992054,-0.3333333333333333,3
+Geum rivale / C,10.1023/A:1015506019670,1995,pareto,matrices,early_survivors,,0.534716624959027,0.10160520079631487,0.5773502691896258,3
+Geum rivale / C,10.1023/A:1015506019670,1995,flat,matrices,early_survivors,,0.5,0.0,,3
+Geum rivale / D,10.1023/A:1015506019670,1994,struct,matrices,uniform_active,,0.5,0.0,,2
+Geum rivale / D,10.1023/A:1015506019670,1994,dynamic,matrices,uniform_active,,0.5,0.0,,2
+Geum rivale / D,10.1023/A:1015506019670,1994,projection,matrices,uniform_active,,0.5,0.0,,2
+Geum rivale / D,10.1023/A:1015506019670,1994,donor,matrices,uniform_active,,0.5,0.0,,2
+Geum rivale / D,10.1023/A:1015506019670,1994,pareto,matrices,uniform_active,,0.5,0.0,,2
+Geum rivale / D,10.1023/A:1015506019670,1994,flat,matrices,uniform_active,,0.5,0.0,,2
+Geum rivale / D,10.1023/A:1015506019670,1994,struct,matrices,early_survivors,,0.5,0.0,,2
+Geum rivale / D,10.1023/A:1015506019670,1994,dynamic,matrices,early_survivors,,0.5,0.0,,2
+Geum rivale / D,10.1023/A:1015506019670,1994,projection,matrices,early_survivors,,0.5,0.0,,2
+Geum rivale / D,10.1023/A:1015506019670,1994,donor,matrices,early_survivors,,0.5,0.0,,2
+Geum rivale / D,10.1023/A:1015506019670,1994,pareto,matrices,early_survivors,,0.5,0.0,,2
+Geum rivale / D,10.1023/A:1015506019670,1994,flat,matrices,early_survivors,,0.5,0.0,,2
+Geum rivale / D,10.1023/A:1015506019670,1995,struct,matrices,uniform_active,,0.5306103070526147,0.21125859587398055,0.5773502691896258,3
+Geum rivale / D,10.1023/A:1015506019670,1995,dynamic,matrices,uniform_active,,0.5,0.0,,3
+Geum rivale / D,10.1023/A:1015506019670,1995,projection,matrices,uniform_active,,0.5,0.0,,3
+Geum rivale / D,10.1023/A:1015506019670,1995,donor,matrices,uniform_active,,0.5,0.0,,3
+Geum rivale / D,10.1023/A:1015506019670,1995,pareto,matrices,uniform_active,,0.5306103070526147,0.21125859587398055,0.5773502691896258,3
+Geum rivale / D,10.1023/A:1015506019670,1995,flat,matrices,uniform_active,,0.5,0.0,,3
+Geum rivale / D,10.1023/A:1015506019670,1995,struct,matrices,early_survivors,,0.5370229330625369,0.2555156614562555,0.5773502691896258,3
+Geum rivale / D,10.1023/A:1015506019670,1995,dynamic,matrices,early_survivors,,0.5,0.0,,3
+Geum rivale / D,10.1023/A:1015506019670,1995,projection,matrices,early_survivors,,0.5,0.0,,3
+Geum rivale / D,10.1023/A:1015506019670,1995,donor,matrices,early_survivors,,0.5,0.0,,3
+Geum rivale / D,10.1023/A:1015506019670,1995,pareto,matrices,early_survivors,,0.5370229330625369,0.2555156614562555,0.5773502691896258,3
+Geum rivale / D,10.1023/A:1015506019670,1995,flat,matrices,early_survivors,,0.5,0.0,,3
+Linum flavum / LF1,10.1111/plb.12007,2002,struct,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF1,10.1111/plb.12007,2002,dynamic,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF1,10.1111/plb.12007,2002,projection,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF1,10.1111/plb.12007,2002,donor,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF1,10.1111/plb.12007,2002,pareto,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF1,10.1111/plb.12007,2002,flat,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF1,10.1111/plb.12007,2002,struct,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF1,10.1111/plb.12007,2002,dynamic,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF1,10.1111/plb.12007,2002,projection,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF1,10.1111/plb.12007,2002,donor,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF1,10.1111/plb.12007,2002,pareto,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF1,10.1111/plb.12007,2002,flat,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF1,10.1111/plb.12007,2003,struct,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF1,10.1111/plb.12007,2003,dynamic,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF1,10.1111/plb.12007,2003,projection,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF1,10.1111/plb.12007,2003,donor,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF1,10.1111/plb.12007,2003,pareto,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF1,10.1111/plb.12007,2003,flat,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF1,10.1111/plb.12007,2003,struct,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF1,10.1111/plb.12007,2003,dynamic,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF1,10.1111/plb.12007,2003,projection,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF1,10.1111/plb.12007,2003,donor,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF1,10.1111/plb.12007,2003,pareto,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF1,10.1111/plb.12007,2003,flat,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2002,struct,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2002,dynamic,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2002,projection,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2002,donor,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2002,pareto,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2002,flat,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2002,struct,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2002,dynamic,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2002,projection,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2002,donor,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2002,pareto,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2002,flat,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2003,struct,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2003,dynamic,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2003,projection,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2003,donor,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2003,pareto,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2003,flat,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2003,struct,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2003,dynamic,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2003,projection,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2003,donor,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2003,pareto,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF2,10.1111/plb.12007,2003,flat,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2002,struct,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2002,dynamic,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2002,projection,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2002,donor,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2002,pareto,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2002,flat,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2002,struct,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2002,dynamic,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2002,projection,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2002,donor,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2002,pareto,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2002,flat,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2003,struct,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2003,dynamic,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2003,projection,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2003,donor,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2003,pareto,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2003,flat,matrices,uniform_active,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2003,struct,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2003,dynamic,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2003,projection,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2003,donor,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2003,pareto,matrices,early_survivors,,0.5,0.0,,1
+Linum flavum / LF3,10.1111/plb.12007,2003,flat,matrices,early_survivors,,0.5,0.0,,1
+Linum tenuifolium / LF1,10.1111/plb.12007,2002,struct,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF1,10.1111/plb.12007,2002,dynamic,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF1,10.1111/plb.12007,2002,projection,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF1,10.1111/plb.12007,2002,donor,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF1,10.1111/plb.12007,2002,pareto,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF1,10.1111/plb.12007,2002,flat,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF1,10.1111/plb.12007,2002,struct,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF1,10.1111/plb.12007,2002,dynamic,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF1,10.1111/plb.12007,2002,projection,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF1,10.1111/plb.12007,2002,donor,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF1,10.1111/plb.12007,2002,pareto,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF1,10.1111/plb.12007,2002,flat,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF1,10.1111/plb.12007,2003,struct,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF1,10.1111/plb.12007,2003,dynamic,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF1,10.1111/plb.12007,2003,projection,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF1,10.1111/plb.12007,2003,donor,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF1,10.1111/plb.12007,2003,pareto,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF1,10.1111/plb.12007,2003,flat,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF1,10.1111/plb.12007,2003,struct,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF1,10.1111/plb.12007,2003,dynamic,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF1,10.1111/plb.12007,2003,projection,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF1,10.1111/plb.12007,2003,donor,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF1,10.1111/plb.12007,2003,pareto,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF1,10.1111/plb.12007,2003,flat,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2002,struct,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2002,dynamic,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2002,projection,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2002,donor,matrices,uniform_active,,0.5438871473354232,0.5030721003134796,1.0,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2002,pareto,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2002,flat,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2002,struct,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2002,dynamic,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2002,projection,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2002,donor,matrices,early_survivors,,0.5188014971604127,0.21551887602164493,1.0,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2002,pareto,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2002,flat,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2003,struct,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2003,dynamic,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2003,projection,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2003,donor,matrices,uniform_active,,0.484998499849985,0.5004500450045004,-1.0,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2003,pareto,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2003,flat,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2003,struct,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2003,dynamic,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2003,projection,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2003,donor,matrices,early_survivors,,0.49321875663575027,0.226222278631371,-1.0,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2003,pareto,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF2,10.1111/plb.12007,2003,flat,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2002,struct,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2002,dynamic,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2002,projection,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2002,donor,matrices,uniform_active,,0.59375,0.516875,1.0,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2002,pareto,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2002,flat,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2002,struct,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2002,dynamic,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2002,projection,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2002,donor,matrices,early_survivors,,0.5400823875256322,0.22098756322465235,1.0,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2002,pareto,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2002,flat,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2003,struct,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2003,dynamic,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2003,projection,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2003,donor,matrices,uniform_active,,0.2668997668997668,0.5745920745920746,-1.0,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2003,pareto,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2003,flat,matrices,uniform_active,,0.5,0.0,,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2003,struct,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2003,dynamic,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2003,projection,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2003,donor,matrices,early_survivors,,0.3040222212076907,0.4830852247230424,-1.0,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2003,pareto,matrices,early_survivors,,0.5,0.0,,2
+Linum tenuifolium / LF3,10.1111/plb.12007,2003,flat,matrices,early_survivors,,0.5,0.0,,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,struct,matrices,uniform_active,,0.5,0.0,,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,dynamic,matrices,uniform_active,,0.5,0.0,,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,projection,matrices,uniform_active,,0.5,0.0,,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,donor,matrices,uniform_active,,0.5515667159899224,0.5051772982853882,1.0,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,pareto,matrices,uniform_active,,0.5,0.0,,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,flat,matrices,uniform_active,,0.5,0.0,,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,struct,matrices,early_survivors,,0.5,0.0,,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,dynamic,matrices,early_survivors,,0.5,0.0,,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,projection,matrices,early_survivors,,0.5,0.0,,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,donor,matrices,early_survivors,,0.5413298950036688,0.40489149435951194,1.0,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,pareto,matrices,early_survivors,,0.5,0.0,,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,flat,matrices,early_survivors,,0.5,0.0,,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,struct,matrices,uniform_active,,0.5,0.0,,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,dynamic,matrices,uniform_active,,0.5,0.0,,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,projection,matrices,uniform_active,,0.5,0.0,,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,donor,matrices,uniform_active,,0.6102289256110666,0.5240960431385792,1.0,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,pareto,matrices,uniform_active,,0.5,0.0,,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,flat,matrices,uniform_active,,0.5,0.0,,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,struct,matrices,early_survivors,,0.5,0.0,,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,dynamic,matrices,early_survivors,,0.5,0.0,,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,projection,matrices,early_survivors,,0.5,0.0,,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,donor,matrices,early_survivors,,0.5887089858313865,0.42177702637789627,1.0,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,pareto,matrices,early_survivors,,0.5,0.0,,2
+Mimulus cardinalis / Buck Meadows,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,flat,matrices,early_survivors,,0.5,0.0,,2
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,struct,matrices,uniform_active,,0.6015362375295222,0.2677241888301233,0.5773502691896258,3
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,dynamic,matrices,uniform_active,,0.8460825548019153,0.7982924118552986,1.0,3
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,projection,matrices,uniform_active,,0.5,0.0,,3
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,donor,matrices,uniform_active,,0.8460825548019153,0.7982924118552986,1.0,3
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,pareto,matrices,uniform_active,,0.6015362375295222,0.2677241888301233,0.5773502691896258,3
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,flat,matrices,uniform_active,,0.5,0.0,,3
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,struct,matrices,early_survivors,,0.5287495406150999,0.07580493061089048,0.5773502691896258,3
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,dynamic,matrices,early_survivors,,0.806562527192801,0.7216053179029275,1.0,3
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,projection,matrices,early_survivors,,0.5,0.0,,3
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,donor,matrices,early_survivors,,0.806562527192801,0.7216053179029275,1.0,3
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,pareto,matrices,early_survivors,,0.5287495406150999,0.07580493061089048,0.5773502691896258,3
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,flat,matrices,early_survivors,,0.5,0.0,,3
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,struct,matrices,uniform_active,,0.5797997705136532,0.18460072825108811,0.5773502691896258,3
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,dynamic,matrices,uniform_active,,0.8814752543135786,0.830041491701963,1.0,3
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,projection,matrices,uniform_active,,0.5,0.0,,3
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,donor,matrices,uniform_active,,0.8814752543135786,0.830041491701963,1.0,3
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,pareto,matrices,uniform_active,,0.5797997705136532,0.18460072825108811,0.5773502691896258,3
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,flat,matrices,uniform_active,,0.5,0.0,,3
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,struct,matrices,early_survivors,,0.5173206127338928,0.040067755882639285,0.5773502691896258,3
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,dynamic,matrices,early_survivors,,0.8181179273483113,0.7209031192234739,1.0,3
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,projection,matrices,early_survivors,,0.5,0.0,,3
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,donor,matrices,early_survivors,,0.8181179273483113,0.7209031192234739,1.0,3
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,pareto,matrices,early_survivors,,0.5173206127338928,0.040067755882639285,0.5773502691896258,3
+Mimulus cardinalis / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,flat,matrices,early_survivors,,0.5,0.0,,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,struct,matrices,uniform_active,,0.5438229952598587,0.20895742823125624,0.5773502691896258,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,dynamic,matrices,uniform_active,,0.75035997190546,0.7392937166967181,1.0,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,projection,matrices,uniform_active,,0.5,0.0,,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,donor,matrices,uniform_active,,0.75035997190546,0.7392937166967181,1.0,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,pareto,matrices,uniform_active,,0.5438229952598587,0.20895742823125624,0.5773502691896258,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,flat,matrices,uniform_active,,0.5,0.0,,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,struct,matrices,early_survivors,,0.5128142887103364,0.06110127337593002,0.5773502691896258,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,dynamic,matrices,early_survivors,,0.696556376505904,0.584613455630929,1.0,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,projection,matrices,early_survivors,,0.5,0.0,,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,donor,matrices,early_survivors,,0.696556376505904,0.584613455630929,1.0,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,pareto,matrices,early_survivors,,0.5128142887103364,0.06110127337593002,0.5773502691896258,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,flat,matrices,early_survivors,,0.5,0.0,,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,struct,matrices,uniform_active,,0.5418157664669143,0.1298475696614465,0.5773502691896258,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,dynamic,matrices,uniform_active,,0.8124416143804942,0.7678315927182204,1.0,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,projection,matrices,uniform_active,,0.5,0.0,,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,donor,matrices,uniform_active,,0.8124416143804942,0.7678315927182204,1.0,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,pareto,matrices,uniform_active,,0.5418157664669143,0.1298475696614465,0.5773502691896258,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,flat,matrices,uniform_active,,0.5,0.0,,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,struct,matrices,early_survivors,,0.5109802167127795,0.03409609759607062,0.5773502691896258,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,dynamic,matrices,early_survivors,,0.7395494726063864,0.6296780505152064,1.0,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,projection,matrices,early_survivors,,0.5,0.0,,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,donor,matrices,early_survivors,,0.7395494726063864,0.6296780505152064,1.0,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,pareto,matrices,early_survivors,,0.5109802167127795,0.03409609759607062,0.5773502691896258,3
+Mimulus cardinalis / Rainbow,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,flat,matrices,early_survivors,,0.5,0.0,,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,struct,matrices,uniform_active,,0.5736979004696454,0.2302881978730563,0.5773502691896258,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,dynamic,matrices,uniform_active,,0.8076105700208778,0.77265368385097,1.0,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,projection,matrices,uniform_active,,0.5,0.0,,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,donor,matrices,uniform_active,,0.8076105700208778,0.77265368385097,1.0,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,pareto,matrices,uniform_active,,0.5736979004696454,0.2302881978730563,0.5773502691896258,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,flat,matrices,uniform_active,,0.5,0.0,,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,struct,matrices,early_survivors,,0.5109712625305017,0.034282554325710736,0.5773502691896258,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,dynamic,matrices,early_survivors,,0.7489812021862405,0.6452709583917401,1.0,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,projection,matrices,early_survivors,,0.5,0.0,,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,donor,matrices,early_survivors,,0.7489812021862405,0.6452709583917401,1.0,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,pareto,matrices,early_survivors,,0.5109712625305017,0.034282554325710736,0.5773502691896258,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,flat,matrices,early_survivors,,0.5,0.0,,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,struct,matrices,uniform_active,,0.5487042565480301,0.21915210463585955,0.5773502691896258,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,dynamic,matrices,uniform_active,,0.748309309789911,0.7369536239806201,1.0,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,projection,matrices,uniform_active,,0.5,0.0,,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,donor,matrices,uniform_active,,0.748309309789911,0.7369536239806201,1.0,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,pareto,matrices,uniform_active,,0.5487042565480301,0.21915210463585955,0.5773502691896258,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,flat,matrices,uniform_active,,0.5,0.0,,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,struct,matrices,early_survivors,,0.5065028706654124,0.029260641543609908,0.5773502691896258,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,dynamic,matrices,early_survivors,,0.7017213097699182,0.5942711565230876,1.0,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,projection,matrices,early_survivors,,0.5,0.0,,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,donor,matrices,early_survivors,,0.7017213097699182,0.5942711565230876,1.0,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,pareto,matrices,early_survivors,,0.5065028706654124,0.029260641543609908,0.5773502691896258,3
+Mimulus cardinalis / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,flat,matrices,early_survivors,,0.5,0.0,,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,struct,matrices,uniform_active,,0.5768463881913016,0.22689890870748666,0.5773502691896258,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,dynamic,matrices,uniform_active,,0.7982715755715607,0.7667530061142249,1.0,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,projection,matrices,uniform_active,,0.5,0.0,,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,donor,matrices,uniform_active,,0.7982715755715607,0.7667530061142249,1.0,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,pareto,matrices,uniform_active,,0.5768463881913016,0.22689890870748666,0.5773502691896258,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,flat,matrices,uniform_active,,0.5,0.0,,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,struct,matrices,early_survivors,,0.5250179901057312,0.07386885430339152,0.5773502691896258,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,dynamic,matrices,early_survivors,,0.7013895536883838,0.5778700217047796,1.0,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,projection,matrices,early_survivors,,0.5,0.0,,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,donor,matrices,early_survivors,,0.7013895536883838,0.5778700217047796,1.0,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,pareto,matrices,early_survivors,,0.5250179901057312,0.07386885430339152,0.5773502691896258,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,flat,matrices,early_survivors,,0.5,0.0,,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,struct,matrices,uniform_active,,0.545909037030431,0.17309956198321486,0.5773502691896258,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,dynamic,matrices,uniform_active,,0.7700586787400725,0.7470427260980428,1.0,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,projection,matrices,uniform_active,,0.5,0.0,,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,donor,matrices,uniform_active,,0.7700586787400725,0.7470427260980428,1.0,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,pareto,matrices,uniform_active,,0.545909037030431,0.17309956198321486,0.5773502691896258,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,flat,matrices,uniform_active,,0.5,0.0,,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,struct,matrices,early_survivors,,0.513531645277062,0.05102093230182646,0.5773502691896258,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,dynamic,matrices,early_survivors,,0.7010435412973414,0.5961735708985915,1.0,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,projection,matrices,early_survivors,,0.5,0.0,,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,donor,matrices,early_survivors,,0.7010435412973414,0.5961735708985915,1.0,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,pareto,matrices,early_survivors,,0.513531645277062,0.05102093230182646,0.5773502691896258,3
+Mimulus lewisii / Carlon,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,flat,matrices,early_survivors,,0.5,0.0,,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,struct,matrices,uniform_active,,0.6475267718206779,0.3450625823277106,0.5773502691896258,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,dynamic,matrices,uniform_active,,0.8542307924695185,0.7963879739484209,1.0,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,projection,matrices,uniform_active,,0.5,0.0,,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,donor,matrices,uniform_active,,0.8542307924695185,0.7963879739484209,1.0,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,pareto,matrices,uniform_active,,0.6475267718206779,0.3450625823277106,0.5773502691896258,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,flat,matrices,uniform_active,,0.5,0.0,,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,struct,matrices,early_survivors,,0.5386267317145526,0.09034726123136773,0.5773502691896258,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,dynamic,matrices,early_survivors,,0.7648339312620558,0.6821563400594247,1.0,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,projection,matrices,early_survivors,,0.5,0.0,,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,donor,matrices,early_survivors,,0.7648339312620558,0.6821563400594247,1.0,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,pareto,matrices,early_survivors,,0.5386267317145526,0.09034726123136773,0.5773502691896258,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,flat,matrices,early_survivors,,0.5,0.0,,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,struct,matrices,uniform_active,,0.6602147749156171,0.3449300378424394,0.5773502691896258,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,dynamic,matrices,uniform_active,,0.8889808129061082,0.8477962446999223,1.0,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,projection,matrices,uniform_active,,0.5,0.0,,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,donor,matrices,uniform_active,,0.8889808129061082,0.8477962446999223,1.0,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,pareto,matrices,uniform_active,,0.6602147749156171,0.3449300378424394,0.5773502691896258,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,flat,matrices,uniform_active,,0.5,0.0,,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,struct,matrices,early_survivors,,0.5347293606585968,0.0747696315306924,0.5773502691896258,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,dynamic,matrices,early_survivors,,0.7476426763642045,0.6615670988983204,1.0,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,projection,matrices,early_survivors,,0.5,0.0,,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,donor,matrices,early_survivors,,0.7476426763642045,0.6615670988983204,1.0,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,pareto,matrices,early_survivors,,0.5347293606585968,0.0747696315306924,0.5773502691896258,3
+Mimulus lewisii / May Lake,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,flat,matrices,early_survivors,,0.5,0.0,,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,struct,matrices,uniform_active,,0.6308023680735433,0.3379052725629153,0.5773502691896258,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,dynamic,matrices,uniform_active,,0.8477032877334426,0.771707111882714,1.0,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,projection,matrices,uniform_active,,0.5,0.0,,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,donor,matrices,uniform_active,,0.8477032877334426,0.771707111882714,1.0,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,pareto,matrices,uniform_active,,0.6308023680735433,0.3379052725629153,0.5773502691896258,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,flat,matrices,uniform_active,,0.5,0.0,,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,struct,matrices,early_survivors,,0.555648777206604,0.14375898163569925,0.5773502691896258,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,dynamic,matrices,early_survivors,,0.8614228381425229,0.7553071035075368,1.0,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,projection,matrices,early_survivors,,0.5,0.0,,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,donor,matrices,early_survivors,,0.8614228381425229,0.7553071035075368,1.0,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,pareto,matrices,early_survivors,,0.555648777206604,0.14375898163569925,0.5773502691896258,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,flat,matrices,early_survivors,,0.5,0.0,,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,struct,matrices,uniform_active,,0.6357969687560736,0.3174700789390769,0.5773502691896258,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,dynamic,matrices,uniform_active,,0.8549238956124652,0.8095283698457837,1.0,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,projection,matrices,uniform_active,,0.5,0.0,,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,donor,matrices,uniform_active,,0.8549238956124652,0.8095283698457837,1.0,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,pareto,matrices,uniform_active,,0.6357969687560736,0.3174700789390769,0.5773502691896258,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,flat,matrices,uniform_active,,0.5,0.0,,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,struct,matrices,early_survivors,,0.5415521933952716,0.09714191883755642,0.5773502691896258,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,dynamic,matrices,early_survivors,,0.7584841751084512,0.6766975721370232,1.0,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,projection,matrices,early_survivors,,0.5,0.0,,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,donor,matrices,early_survivors,,0.7584841751084512,0.6766975721370232,1.0,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,pareto,matrices,early_survivors,,0.5415521933952716,0.09714191883755642,0.5773502691896258,3
+Mimulus lewisii / Warren Fork,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,flat,matrices,early_survivors,,0.5,0.0,,3
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,struct,matrices,uniform_active,,0.5,0.0,,2
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,dynamic,matrices,uniform_active,,0.5,0.0,,2
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,projection,matrices,uniform_active,,0.5,0.0,,2
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,donor,matrices,uniform_active,,0.45907878715852457,0.5029217745968814,-1.0,2
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,pareto,matrices,uniform_active,,0.5,0.0,,2
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,flat,matrices,uniform_active,,0.5,0.0,,2
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,struct,matrices,early_survivors,,0.5,0.0,,2
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,dynamic,matrices,early_survivors,,0.5,0.0,,2
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,projection,matrices,early_survivors,,0.5,0.0,,2
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,donor,matrices,early_survivors,,0.4902591500182582,0.11971506264678312,-1.0,2
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,pareto,matrices,early_survivors,,0.5,0.0,,2
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2001,flat,matrices,early_survivors,,0.5,0.0,,2
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,struct,matrices,uniform_active,,0.5,0.0,,2
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,dynamic,matrices,uniform_active,,0.5,0.0,,2
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,projection,matrices,uniform_active,,0.5,0.0,,2
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,donor,matrices,uniform_active,,0.7941176470588236,0.5882352941176471,1.0,2
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,pareto,matrices,uniform_active,,0.5,0.0,,2
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,flat,matrices,uniform_active,,0.5,0.0,,2
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,struct,matrices,early_survivors,,0.5,0.0,,2
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,dynamic,matrices,early_survivors,,0.5,0.0,,2
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,projection,matrices,early_survivors,,0.5,0.0,,2
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,donor,matrices,early_survivors,,0.9761729846214124,0.952345969242825,1.0,2
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,pareto,matrices,early_survivors,,0.5,0.0,,2
+Mimulus lewisii / Wawona,10.1890/0012-9658(2006)87[2014:DOCAMP]2.0.CO;2,2002,flat,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2003,struct,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2003,dynamic,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2003,projection,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2003,donor,matrices,uniform_active,,0.24721941354903942,0.5055611729019212,-1.0,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2003,pareto,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2003,flat,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2003,struct,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2003,dynamic,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2003,projection,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2003,donor,matrices,early_survivors,,0.08935578054530341,0.8212884389093932,-1.0,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2003,pareto,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2003,flat,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2004,struct,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2004,dynamic,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2004,projection,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2004,donor,matrices,uniform_active,,0.5,0.5,,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2004,pareto,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2004,flat,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2004,struct,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2004,dynamic,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2004,projection,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2004,donor,matrices,early_survivors,,0.5,0.29775199999999996,,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2004,pareto,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Light Environment 1,10.1890/08-2321.1,2004,flat,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 1,10.1890/08-2321.1,2004,struct,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 1,10.1890/08-2321.1,2004,dynamic,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 1,10.1890/08-2321.1,2004,projection,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 1,10.1890/08-2321.1,2004,donor,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 1,10.1890/08-2321.1,2004,pareto,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 1,10.1890/08-2321.1,2004,flat,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 1,10.1890/08-2321.1,2004,struct,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 1,10.1890/08-2321.1,2004,dynamic,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 1,10.1890/08-2321.1,2004,projection,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 1,10.1890/08-2321.1,2004,donor,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 1,10.1890/08-2321.1,2004,pareto,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 1,10.1890/08-2321.1,2004,flat,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2003,struct,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2003,dynamic,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2003,projection,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2003,donor,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2003,pareto,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2003,flat,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2003,struct,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2003,dynamic,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2003,projection,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2003,donor,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2003,pareto,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2003,flat,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2004,struct,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2004,dynamic,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2004,projection,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2004,donor,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2004,pareto,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2004,flat,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2004,struct,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2004,dynamic,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2004,projection,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2004,donor,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2004,pareto,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 2,10.1890/08-2321.1,2004,flat,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 3,10.1890/08-2321.1,2004,struct,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 3,10.1890/08-2321.1,2004,dynamic,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 3,10.1890/08-2321.1,2004,projection,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 3,10.1890/08-2321.1,2004,donor,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 3,10.1890/08-2321.1,2004,pareto,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 3,10.1890/08-2321.1,2004,flat,matrices,uniform_active,,0.5,0.0,,2
+Orchis purpurea / Shaded site 3,10.1890/08-2321.1,2004,struct,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 3,10.1890/08-2321.1,2004,dynamic,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 3,10.1890/08-2321.1,2004,projection,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 3,10.1890/08-2321.1,2004,donor,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 3,10.1890/08-2321.1,2004,pareto,matrices,early_survivors,,0.5,0.0,,2
+Orchis purpurea / Shaded site 3,10.1890/08-2321.1,2004,flat,matrices,early_survivors,,0.5,0.0,,2
+Trillium grandiflorum / Dibble Hill,10.3732/ajb.90.8.1207,2000,struct,matrices,uniform_active,,0.5,0.0,,2
+Trillium grandiflorum / Dibble Hill,10.3732/ajb.90.8.1207,2000,dynamic,matrices,uniform_active,,0.5,0.0,,2
+Trillium grandiflorum / Dibble Hill,10.3732/ajb.90.8.1207,2000,projection,matrices,uniform_active,,0.5,0.0,,2
+Trillium grandiflorum / Dibble Hill,10.3732/ajb.90.8.1207,2000,donor,matrices,uniform_active,,0.5,0.0,,2
+Trillium grandiflorum / Dibble Hill,10.3732/ajb.90.8.1207,2000,pareto,matrices,uniform_active,,0.5,0.0,,2
+Trillium grandiflorum / Dibble Hill,10.3732/ajb.90.8.1207,2000,flat,matrices,uniform_active,,0.5,0.0,,2
+Trillium grandiflorum / Dibble Hill,10.3732/ajb.90.8.1207,2000,struct,matrices,early_survivors,,0.5,0.0,,2
+Trillium grandiflorum / Dibble Hill,10.3732/ajb.90.8.1207,2000,dynamic,matrices,early_survivors,,0.5,0.0,,2
+Trillium grandiflorum / Dibble Hill,10.3732/ajb.90.8.1207,2000,projection,matrices,early_survivors,,0.5,0.0,,2
+Trillium grandiflorum / Dibble Hill,10.3732/ajb.90.8.1207,2000,donor,matrices,early_survivors,,0.5,0.0,,2
+Trillium grandiflorum / Dibble Hill,10.3732/ajb.90.8.1207,2000,pareto,matrices,early_survivors,,0.5,0.0,,2
+Trillium grandiflorum / Dibble Hill,10.3732/ajb.90.8.1207,2000,flat,matrices,early_survivors,,0.5,0.0,,2
+Trillium grandiflorum / Woodcock Lake,10.3732/ajb.90.8.1207,2000,struct,matrices,uniform_active,,0.5,0.0,,2
+Trillium grandiflorum / Woodcock Lake,10.3732/ajb.90.8.1207,2000,dynamic,matrices,uniform_active,,0.5,0.0,,2
+Trillium grandiflorum / Woodcock Lake,10.3732/ajb.90.8.1207,2000,projection,matrices,uniform_active,,0.5,0.0,,2
+Trillium grandiflorum / Woodcock Lake,10.3732/ajb.90.8.1207,2000,donor,matrices,uniform_active,,0.5,0.0,,2
+Trillium grandiflorum / Woodcock Lake,10.3732/ajb.90.8.1207,2000,pareto,matrices,uniform_active,,0.5,0.0,,2
+Trillium grandiflorum / Woodcock Lake,10.3732/ajb.90.8.1207,2000,flat,matrices,uniform_active,,0.5,0.0,,2
+Trillium grandiflorum / Woodcock Lake,10.3732/ajb.90.8.1207,2000,struct,matrices,early_survivors,,0.5,0.0,,2
+Trillium grandiflorum / Woodcock Lake,10.3732/ajb.90.8.1207,2000,dynamic,matrices,early_survivors,,0.5,0.0,,2
+Trillium grandiflorum / Woodcock Lake,10.3732/ajb.90.8.1207,2000,projection,matrices,early_survivors,,0.5,0.0,,2
+Trillium grandiflorum / Woodcock Lake,10.3732/ajb.90.8.1207,2000,donor,matrices,early_survivors,,0.5,0.0,,2
+Trillium grandiflorum / Woodcock Lake,10.3732/ajb.90.8.1207,2000,pareto,matrices,early_survivors,,0.5,0.0,,2
+Trillium grandiflorum / Woodcock Lake,10.3732/ajb.90.8.1207,2000,flat,matrices,early_survivors,,0.5,0.0,,2
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2007,struct,matrices,uniform_active,,0.6693716693826737,0.3403183996003977,0.7071067811865476,4
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2007,dynamic,matrices,uniform_active,,0.5,0.0,,4
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2007,projection,matrices,uniform_active,,0.5,0.0,,4
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2007,donor,matrices,uniform_active,,0.2947445023582852,0.7712420302017438,-0.6666666666666666,4
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2007,pareto,matrices,uniform_active,,0.5842073836478829,0.1699898281308162,0.4082482904638631,4
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2007,flat,matrices,uniform_active,,0.5,0.0,,4
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2007,struct,matrices,early_survivors,,0.7419447104103893,0.4869408928632172,0.7071067811865476,4
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2007,dynamic,matrices,early_survivors,,0.5,0.0,,4
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2007,projection,matrices,early_survivors,,0.5,0.0,,4
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2007,donor,matrices,early_survivors,,0.25624551397486695,0.7630394658443856,-0.6666666666666666,4
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2007,pareto,matrices,early_survivors,,0.6631406681254959,0.32933280829343037,0.4082482904638631,4
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2007,flat,matrices,early_survivors,,0.5,0.0,,4
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2008,struct,matrices,uniform_active,,0.5265195714437254,0.2760850584654551,0.23570226039551587,4
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2008,dynamic,matrices,uniform_active,,0.5,0.0,,4
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2008,projection,matrices,uniform_active,,0.5,0.0,,4
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2008,donor,matrices,uniform_active,,0.5127497939633298,0.7629976499579766,0.0,4
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2008,pareto,matrices,uniform_active,,0.5191246909449944,0.0968841543520656,0.4082482904638631,4
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2008,flat,matrices,uniform_active,,0.5,0.0,,4
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2008,struct,matrices,early_survivors,,0.546679843426525,0.4115610110256078,0.23570226039551587,4
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2008,dynamic,matrices,early_survivors,,0.5,0.0,,4
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2008,projection,matrices,early_survivors,,0.5,0.0,,4
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2008,donor,matrices,early_survivors,,0.5056496671050422,0.7511053048096066,0.0,4
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2008,pareto,matrices,early_survivors,,0.5408764679765501,0.20707691665176484,0.4082482904638631,4
+Trollius europaeus / Rödengrund (RDGm),10.1007/s10144-015-0519-9,2008,flat,matrices,early_survivors,,0.5,0.0,,4

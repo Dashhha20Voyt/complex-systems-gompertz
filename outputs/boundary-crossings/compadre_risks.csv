@@ -1,0 +1,15 @@
+species,site,year,matrix,B_name,valid,p_plus,p_minus_low,p_minus_high,order
+Geum rivale,C,1994,243387,Small vegetative (< 39 cm),True,0.0,0.0,0.04699999999999993,touches_or_overlaps
+Geum rivale,C,1995,243388,Small vegetative (< 39 cm),True,0.25,0.028999999999999915,0.05900000000000005,strictly_higher
+Geum rivale,D,1994,243391,Small vegetative (< 39 cm),False,,,,
+Geum rivale,D,1995,243392,Small vegetative (< 39 cm),True,0.11699999999999999,0.06800000000000006,0.11099999999999999,strictly_higher
+Mimulus lewisii,Carlon,2001,244396,Sm nr: Small non reproductive: stem <5 cm,True,0.8300000000000001,0.15910000000000002,0.48430000000000006,strictly_higher
+Mimulus lewisii,Carlon,2002,244397,Sm nr: Small non reproductive: stem <5 cm,True,0.8719,0.2963,0.6761999999999999,strictly_higher
+Mimulus lewisii,May Lake,2001,244401,Sm nr: Small non reproductive: stem <5 cm,True,0.6666000000000001,0.02850000000000008,0.1351,strictly_higher
+Mimulus lewisii,May Lake,2002,244402,Sm nr: Small non reproductive: stem <5 cm,True,0.8679,0.050799999999999956,0.19479999999999997,strictly_higher
+Mimulus lewisii,Warren Fork,2001,244406,Sm nr: Small non reproductive: stem <5 cm,True,0.5569,0.0,0.1378999999999999,strictly_higher
+Mimulus lewisii,Warren Fork,2002,244407,Sm nr: Small non reproductive: stem <5 cm,True,0.7931,0.05709999999999993,0.2299,strictly_higher
+Mimulus lewisii,Wawona,2001,244391,Sm nr: Small non reproductive: stem <5 cm,True,1.0,0.28570000000000007,0.3571,strictly_higher
+Mimulus lewisii,Wawona,2002,244392,Sm nr: Small non reproductive: stem <5 cm,True,0.8,0.0,0.29999999999999993,strictly_higher
+Trollius europaeus,Rödengrund (RDGm),2007,246057,Small vegetative individual,True,0.44399999999999995,0.0,0.17699999999999994,strictly_higher
+Trollius europaeus,Rödengrund (RDGm),2008,246058,Small vegetative individual,True,0.348,0.06699999999999995,0.273,strictly_higher

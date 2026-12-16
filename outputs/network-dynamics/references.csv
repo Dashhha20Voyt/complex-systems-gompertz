@@ -1,0 +1,35 @@
+﻿key,doi,year,first_authors_up_to_three,title,record
+strehler,10.1126/science.132.3418.14,1960,"Bernard L. Strehler, Albert S. Mildvan",General Theory of Mortality and Aging,https://openalex.org/W1988643163
+gav,10.1006/jtbi.2001.2430,2001,"Leonid A. Gavrilov, Natalia S. Gavrilova",The Reliability Theory of Aging and Longevity,https://openalex.org/W2001082461
+neg,10.1016/j.tpb.2003.12.003,2004,"James W. Vaupel, Annette Baudisch, Martin Dölling",The case for negative senescence,https://openalex.org/W2164321086
+li,10.1016/j.tpb.2009.05.004,2009,"Ting Li, James Jay Anderson",The vitality model: A way to understand population survival and demographic heterogeneity,https://openalex.org/W2069980524
+deb,10.1098/rstb.2010.0071,2010,"Ingeborg M.M. van Leeuwen, Julio Vera, Olaf Wolkenhauer",Dynamic energy budget approaches for modelling organismal ageing,https://openalex.org/W2139192473
+plant,10.1111/1365-2745.12088,2013,"Hal Caswell, Roberto Salguero‐Gómez","Age, stage and senescence in plants",https://openalex.org/W2082468619
+jones,10.1038/nature12789,2013,"Owen R. Jones, Alexander Scheuerlein, Roberto Salguero‐Gómez",Diversity of ageing across the tree of life,https://openalex.org/W2014440105
+vural,10.1103/PhysRevE.89.022811,2014,"Dervis Can Vural, Greg Morrison, L. Mahadevan",Aging in complex interdependency networks,https://openalex.org/W2332299886
+dav,10.1016/j.jtbi.2014.07.015,2014,"Raziel J. Davison, Carol L. Boggs, Annette Baudisch",Resource allocation as a driver of senescence: Life history tradeoffs produce age patterns of mortality,https://openalex.org/W2035712826
+stab,10.1038/srep13589,2015,"Valeria Kogan, Ivan Molodtsov, L. I. Men’shikov","Stability analysis of a model gene network links aging, stress resistance and negligible senescence",https://openalex.org/W1273623114
+mass,10.1007/s10144-018-0617-6,2018,James Jay Anderson,The relationship of mammal survivorship and body mass modeled by metabolic and vitality theories,https://openalex.org/W2953014071
+karin,10.1038/s41467-019-13192-4,2019,"Omer Karin, Amit Agrawal, Ziv Porat",Senescent cell turnover slows with age providing an explanation for the Gompertz law,https://openalex.org/W2991063431
+far,10.7554/eLife.77632,2022,"Spencer Farrell, Alice E. Kane, Elise S. Bisset","Measurements of damage and repair of binary health attributes in aging mice and humans reveal that robustness and resilience decrease with age, operate over broad timescales, and are affected differently by interventions",https://openalex.org/W4309514412
+niel,10.1038/s41598-024-51669-5,2024,"Pernille Yde, Majken K. Jensen, Namiko Mitarai",The Gompertz Law emerges naturally from the inter-dependencies between sub-components in complex organisms,https://openalex.org/W4390827023
+mole,10.1007/s11357-024-01201-4,2024,"J. Graham Ruby, Megan Smith, Rochelle Buffenstein","Five years later, with double the demographic data, naked mole-rat mortality rates continue to defy Gompertzian laws by not increasing with age",https://openalex.org/W4398163294
+fl,10.1038/s41598-025-11454-4,2025,"Valentin Flietner, Bernd Heidergott, Frank den Hollander",A unifying theory of aging and mortality,https://openalex.org/W4413022322
+raz,10.1038/s43587-026-01138-7,2026,"Naveh Raz, Yifan Yang, Glen Pridham",A damage accumulation model identifies distinct aging regimes across species,https://openalex.org/W7164018153
+ant,10.1073/pnas.2612817123,2026,"Blaine J. Cole, Diane C. Wiernasz",A replaceable soma enables negative senescence in harvester ants,https://openalex.org/W7225633457
+sou,10.64898/2026.08.24.746687,2026,"Arttu Soukainen, Piret Avila","A life history model of indeterminate growth, somatic maintenance, and negative senescence",https://openalex.org/W7204451707
+act,10.48550/arXiv.2608.14402,2026,"Guoqian Li, Kenneth Q. Zhou, Xiaobai Zhu",A Tale of Two Pathways to Gompertz Mortality: Reliability and Vitality from an Actuarial Perspective,https://openalex.org/W7203604236
+roth,10.1016/0024-3795(75)90050-6,1975,Uriel G. Rothblum,Algebraic eigenspaces of nonnegative matrices,https://openalex.org/W2069221621
+growth,10.1103/PhysRevLett.113.028101,2014,"Srividya Iyer‐Biswas, Gavin E. Crooks, Norbert F. Scherer",Universality in Stochastic Exponential Growth,https://openalex.org/W2058764230
+synth,10.1098/rspb.2021.2146,2022,"Craig F. Purchase, Anna C. Rooke, Michael James Gaudry","A synthesis of senescence predictions for indeterminate growth, and support from multiple tests in wild lake trout",https://openalex.org/W4226394127
+hydra,10.1073/pnas.1521002112,2015,"Ralf Schaible, Alexander Scheuerlein, Maciej Jan Dańko",Constant mortality and fertility over age in Hydra,https://openalex.org/W2192623030
+tree,10.1038/s41586-023-05971-3,2023,"Julia Valentim Tavares, Rafael S. Oliveira, Maurizio Mencuccini",Basin-wide variation in tree hydraulic safety margins predicts the carbon balance of Amazon forests,https://openalex.org/W4367049729
+frail,10.2307/2061224,1979,"James W. Vaupel, Kenneth G. Mantón, Eric Stallard",The impact of heterogeneity in individual frailty on the dynamics of mortality,https://openalex.org/W2056124784
+opt,10.1073/pnas.2006375117,2020,"Eric Sun, Thomas C. T. Michaels, L. Mahadevan",Optimal control of aging in complex networks,https://openalex.org/W2934422729
+flow,10.4153/CJM-1956-045-5,1956,"L. R. Ford, Delbert R. Fulkerson",Maximal Flow Through a Network,https://openalex.org/W4213060883
+stage,10.1890/ES14-00306.1,2014,"Fernando Colchero, Ralf Schaible",Mortality as a bivariate function of age and size in indeterminate growers,https://openalex.org/W2092746116
+palm,10.1111/1365-2745.12084,2013,"Annette Baudisch, Roberto Salguero‐Gómez, Owen R. Jones",The pace and shape of senescence in angiosperms,https://openalex.org/W2076418771
+trans,10.1038/s41586-026-10542-3,2026,"Alexander Tyshkovskiy, Daria Kholdina, Maria Davitadze",Universal transcriptomic hallmarks of mammalian ageing and mortality,https://openalex.org/W7162513626
+korf,10.2174/1874196701907010014,2019,"Jakob Korf, Arthur A. Sas",Gompertz’ Hazard Law as a Network Principle of Aging,https://openalex.org/W2943431767
+west,10.1038/35098076,2001,"Geoffrey B. West, James H. Brown, Brian J. Enquist",A general model for ontogenetic growth,https://openalex.org/W2078140686
+amp,10.1371/journal.pcbi.1006100,2018,"Gonçalo M. Marques, Starrlight Augustine, Konstadia Lika",The AmP project: Comparing species on the basis of dynamic energy budget parameters,https://openalex.org/W2802367294

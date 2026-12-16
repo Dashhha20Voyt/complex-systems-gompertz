@@ -1,0 +1,11 @@
+strain,landmark,under_observation,comparable,raw_mice
+AKRJ_F,300,27,27,50
+AKRJ_F,450,3,0,50
+AKRJ_F,600,0,0,50
+AKRJ_F,750,0,0,50
+AKRJ_F,900,0,0,50
+C57_F,300,0,0,48
+C57_F,450,0,0,48
+C57_F,600,0,0,48
+C57_F,750,45,0,48
+C57_F,900,27,0,48

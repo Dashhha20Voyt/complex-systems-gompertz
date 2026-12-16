@@ -1,0 +1,42 @@
+Retrospective extensions, before computing the new comparisons. The earlier 365-day
+results are known. Compare full observed remaining lifespan on the same 36 anchors,
+same environment weights, all three pairwise exact conditional tests and Holm.
+
+Mouse item screen and path memory: use scheduled observations with known environment
+and >=24 of 31 items. For uncapped arithmetic mean survival use cohorts with complete,
+consistent death ages for all eligible anchors (cohort level, not individual case
+deletion). Index severity 0.5. For a swap of i vs j require the other item to be zero.
+Other deficits are allowed. Match cohort, laboratory, diet, strain, sex, scheduled
+visit, 28-day age band, observed-item mask and exact background score. For each
+contrast overlap first, keep earliest eligible overlapping anchor per mouse, then
+recheck overlap. Stratum weight = min of arm sizes, normalized. Compare time to
+recorded death and disappearance of the index sign by next nominal exam (+/-7 days);
+death by that date precludes alive recovery, missing assessments have bounds [0,1].
+Also give descriptive item-present vs absent lifespan difference at equal background
+and recovery among exposed. A sufficiently supported pair requires >=10 distinct
+mice per arm and >=3 overlapping strata. Test supported swaps for reversal in either
+direction with within-stratum permutation, least-favourable binary imputations,
+intersection-union of directional tests, and Holm over both directions and pairs.
+This tests conditional exchangeability and a common monotone prognostic ordering.
+Memory contrasts: previously observed positive vs zero for the same current mild
+sign, same background and previous scheduled interval (28-day band). Also match the
+entire currently observed clinical profile where possible. Record all 31 attempts.
+
+Prediction: one earliest eligible scheduled anchor per mouse. Include cohorts with
+death recording, handle partial survival follow-up by right censoring at last live
+visit. Train functional ridge regression only on next examined state (mean score
+among >=24 items measured at both visits, +/-7 days of scheduled landmark); no death
+labels. Standardize clinical values using training data only, include missingness and
+context as nuisance covariates shared by models. Learn a lognormal AFT model of
+remaining life from context and the functional score, then add a survival-specific
+linear direction orthogonal to the learned score. Same clinical transformations and
+penalty. Compare held-out log likelihood and concordance leaving each cohort out.
+Also check held-out laboratory and ridge sensitivity. Primary penalty = 0.1 in the
+average-loss convention, sensitivities 0.02 and 0.5. Distinguish testing a fixed
+family of predictors from identifying a physical number of state variables.
+
+Forest: compare upper-only vs basal-only greenery after root or bole injuries.
+Same 1991 baseline and overlapping populations for horizons 2,3,4,5 years, exact
+species, original canopy class, 40m strip and injury. Estimate any visible green,
+living leaves on original crown, and both zones active, separately; unknown field
+readings bounded, not treated as absent. Report the limits of inference for the genet.

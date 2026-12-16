@@ -1,0 +1,67 @@
+target,site,donor,year,days,n,events,observed,pred
+deer,Western Wyoming,Absaroka,2019.0,28,67,0,1.0,1.0
+deer,Western Wyoming,Absaroka,2019.0,56,67,0,1.0,0.9626865671641791
+deer,Western Wyoming,Absaroka,2019.0,84,67,2,0.9696969696969697,0.8656716417910447
+deer,Western Wyoming,Absaroka,2020.0,28,64,0,1.0,1.0
+deer,Western Wyoming,Absaroka,2020.0,56,64,0,1.0,0.9781249999999999
+deer,Western Wyoming,Absaroka,2020.0,84,64,0,1.0,0.8645833333333334
+deer,Western Wyoming,Jackson,2018.0,28,66,0,1.0,0.9929292929292929
+deer,Western Wyoming,Jackson,2018.0,56,66,1,0.9846153846153847,0.9404040404040405
+deer,Western Wyoming,Jackson,2018.0,84,66,4,0.9384615384615386,0.8191919191919191
+deer,Western Wyoming,Jackson,2019.0,28,67,0,1.0,1.0
+deer,Western Wyoming,Jackson,2019.0,56,67,0,1.0,0.9783582089552239
+deer,Western Wyoming,Jackson,2019.0,84,67,2,0.9696969696969697,0.9141791044776121
+deer,Western Wyoming,Jackson,2020.0,28,64,0,1.0,1.0
+deer,Western Wyoming,Jackson,2020.0,56,64,0,1.0,0.9984375
+deer,Western Wyoming,Jackson,2020.0,84,64,0,1.0,0.9554687500000001
+deer,Western Wyoming,Whiskey - Dubois,2017.0,28,58,0,1.0,0.996305418719212
+deer,Western Wyoming,Whiskey - Dubois,2017.0,56,58,0,1.0,0.9753694581280787
+deer,Western Wyoming,Whiskey - Dubois,2017.0,84,58,0,1.0,0.9396551724137931
+deer,Western Wyoming,Whiskey - Dubois,2018.0,28,66,0,1.0,0.9936204146730463
+deer,Western Wyoming,Whiskey - Dubois,2018.0,56,66,1,0.9846153846153847,0.9417862838915471
+deer,Western Wyoming,Whiskey - Dubois,2018.0,84,66,4,0.9384615384615386,0.8452950558213717
+deer,Western Wyoming,Whiskey - Dubois,2019.0,28,67,0,1.0,1.0
+deer,Western Wyoming,Whiskey - Dubois,2019.0,56,67,0,1.0,0.9987562189054727
+deer,Western Wyoming,Whiskey - Dubois,2019.0,84,67,2,0.9696969696969697,0.9813432835820896
+deer,Western Wyoming,Whiskey - Dubois,2020.0,28,64,0,1.0,1.0
+deer,Western Wyoming,Whiskey - Dubois,2020.0,56,64,0,1.0,1.0
+deer,Western Wyoming,Whiskey - Dubois,2020.0,84,64,0,1.0,0.9889322916666667
+sheep,Absaroka,Western Wyoming,2016.0,30,7,0,1.0,1.0
+sheep,Absaroka,Western Wyoming,2016.0,60,7,1,0.8571428571428572,1.0
+sheep,Absaroka,Western Wyoming,2016.0,90,7,1,0.8571428571428572,1.0
+sheep,Absaroka,Western Wyoming,2018.0,30,5,0,1.0,1.0
+sheep,Absaroka,Western Wyoming,2018.0,60,5,0,1.0,1.0
+sheep,Absaroka,Western Wyoming,2018.0,90,5,0,1.0,1.0
+sheep,Absaroka,Western Wyoming,2019.0,30,5,0,1.0,1.0
+sheep,Absaroka,Western Wyoming,2019.0,60,5,0,1.0,0.95
+sheep,Absaroka,Western Wyoming,2019.0,90,5,1,0.8,0.86
+sheep,Absaroka,Western Wyoming,2021.0,30,1,0,1.0,1.0
+sheep,Absaroka,Western Wyoming,2021.0,60,1,0,1.0,1.0
+sheep,Absaroka,Western Wyoming,2021.0,90,1,0,1.0,1.0
+sheep,Jackson,Western Wyoming,2016.0,30,10,0,1.0,1.0
+sheep,Jackson,Western Wyoming,2016.0,60,10,1,0.9,1.0
+sheep,Jackson,Western Wyoming,2016.0,90,10,1,0.9,1.0
+sheep,Jackson,Western Wyoming,2018.0,30,4,0,1.0,1.0
+sheep,Jackson,Western Wyoming,2018.0,60,4,0,1.0,1.0
+sheep,Jackson,Western Wyoming,2018.0,90,4,0,1.0,1.0
+sheep,Jackson,Western Wyoming,2019.0,30,7,0,1.0,1.0
+sheep,Jackson,Western Wyoming,2019.0,60,7,0,1.0,1.0
+sheep,Jackson,Western Wyoming,2019.0,90,7,0,1.0,1.0
+sheep,Jackson,Western Wyoming,2020.0,30,4,0,1.0,1.0
+sheep,Jackson,Western Wyoming,2020.0,60,4,0,1.0,1.0
+sheep,Jackson,Western Wyoming,2020.0,90,4,0,1.0,1.0
+sheep,Jackson,Western Wyoming,2021.0,30,10,0,1.0,1.0
+sheep,Jackson,Western Wyoming,2021.0,60,10,0,1.0,1.0
+sheep,Jackson,Western Wyoming,2021.0,90,10,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,2016.0,30,17,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,2016.0,60,17,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,2016.0,90,17,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,2018.0,30,10,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,2018.0,60,10,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,2018.0,90,10,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,2020.0,30,2,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,2020.0,60,2,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,2020.0,90,2,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,2021.0,30,4,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,2021.0,60,4,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,2021.0,90,4,0,1.0,1.0

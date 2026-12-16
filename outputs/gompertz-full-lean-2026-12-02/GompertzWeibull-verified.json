@@ -1,0 +1,11 @@
+{
+  "sha256": "81e180d5275bbc558df78f9abaa7a28213c9d80437eec246e0888b3fee8a5f4d",
+  "theorems": [
+    "cumulative_power",
+    "damage_to_weibull"
+  ],
+  "count": 2,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T14:03:19.502782"
+}

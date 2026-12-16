@@ -1,0 +1,18 @@
+{
+  "method": "Exact fractions, positive exponential Taylor series and geometric bound on the tail.",
+  "exponential_remainder": "tail after N <= term(N+1)/(1-x/(N+2)); x>=0 and x<N+2",
+  "rational_certificates": {
+    "etaU_below_0016653": true,
+    "etax_below_0001755": true,
+    "U_below_211790": true,
+    "hazard_ratio_above_09610": true,
+    "hazard_ratio_below_10185": true,
+    "survival_above_01061": true
+  },
+  "explanatory_decimals": {
+    "ratio_lower": 0.9610500771765756,
+    "ratio_upper": 1.018437226015,
+    "survival_lower": 0.10616612390562477
+  },
+  "statement": "Endpoint bounds plus monotonicity certify the whole interval [6,12]."
+}

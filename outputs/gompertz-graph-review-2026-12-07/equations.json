@@ -1,0 +1,10 @@
+[
+  "p=e^{-\\lambda t},\\qquad S(t)=R(p),\\qquad h(t)=\\lambda\\frac{pR^{\\prime}(p)}{R(p)}.",
+  "1-R(p)\\sim c_r(1-p)^r\\ (p\\uparrow1),\\qquad R(p)\\sim d_{\\ell}p^{\\ell}\\ (p\\downarrow0).",
+  "h(t)\\sim r c_r\\lambda^r t^{r-1}\\ (t\\downarrow0),\\qquad h(t)\\longrightarrow\\ell\\lambda\\ (t\\to\\infty).",
+  "S(t)=\\left[\\frac{1-(1-qe^{-\\lambda t})^n}{1-(1-q)^n}\\right]^m,\\quad h(t)=\\frac{mn\\lambda q e^{-\\lambda t}(1-qe^{-\\lambda t})^{n-1}}{1-(1-qe^{-\\lambda t})^n}.",
+  "S_n(t)\\longrightarrow\\exp\\left[-\\frac{a}{b}(e^{bt}-1)\\right].",
+  "u^{\\prime}=uQ,\\quad S=u\\mathbf1,\\quad \\pi=u/S,\\qquad h=\\pi d.",
+  "S_{\\infty}=e^{-KU^m},\\qquad h_{\\infty}=KmU^{m-1}U^{\\prime}.",
+  "h_c=\\mathbb E_t[h_z],\\qquad h_c^{\\prime}=\\mathbb E_t[h_z^{\\prime}]-\\operatorname{Var}_t(h_z)."
+]

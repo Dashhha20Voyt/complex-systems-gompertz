@@ -1,0 +1,16 @@
+{
+  "output": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-28\\hf\\outputs\\gompertz-quantitative-2026-12-02\\gompertz-quantitative-report.ru.docx",
+  "output_sha256": "248e414a43845567b35205f02a4160c282f3abb67ea7d88c44a6a59442fac717",
+  "native_equations": 278,
+  "planned_pages": 9,
+  "claims": 112,
+  "human_verification": "pending",
+  "visual_qa": "All nine final page images inspected; no clipping or overlap; critical square-root scope corrected.",
+  "actual_pages": 9,
+  "new_lean_theorems": 16,
+  "axiom_audit_total_theorems": 77,
+  "symbolic_identities": 25,
+  "illustrative_interval": "Exact rational Taylor enclosures; [6,12], ratio in (0.9610,1.0185), survival >0.1061",
+  "global_ODE_proofs": "Analytical; not fully Lean-formalized",
+  "priority": "not established"
+}

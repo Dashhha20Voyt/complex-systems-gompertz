@@ -1,0 +1,2 @@
+sp,environment,npair,ntest,nonpositive_rate,mae,mae_reference,pred_q25,pred_q50,pred_q75,obs_q25,obs_q50,obs_q75
+Juniperus thurifera,Shade,3,29,2,0.0574712643678161,0.2845871271172259,2542.571428571426,inf,inf,99,105,113

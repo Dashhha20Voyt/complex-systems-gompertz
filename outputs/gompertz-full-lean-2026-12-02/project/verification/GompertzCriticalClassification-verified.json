@@ -1,0 +1,15 @@
+{
+  "sha256": "9d81def560954f3d2773876a4ed91bdefd048432e91ab0e4446b9489a4d82cc1",
+  "theorems": [
+    "unshift_atTop",
+    "escape_of_linear_lower",
+    "escape_nonnegative_resource",
+    "critical_escape",
+    "critical_linear",
+    "critical_square_root"
+  ],
+  "count": 6,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T13:56:04.175365"
+}

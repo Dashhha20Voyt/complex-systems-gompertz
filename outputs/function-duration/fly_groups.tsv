@@ -1,0 +1,14 @@
+line	flow	hours	age_days	pct_low	pct_high	source
+WT60	slow	1	20-25	0	1	section 3.5, range across conditions
+WT60	slow	1	60-65	0	1	section 3.5, range across conditions
+WT60	slow	3	20-25	0	0	section 3.6, figure 6
+WT60	slow	3	60-65	0	0	section 3.6, figure 6
+WT60	slow	6	20-25	0	0	section 3.6, figure 6
+WT60	slow	6	60-65	100	100	section 3.6, figure 6
+AB46	rapid	1	5-10	0	1	section 3.5, figure 4
+AB46	rapid	1	30-35	21	21	section 3.5, figure 4
+AB46	rapid	1	40-45	62	62	section 3.5, figure 4
+AB46	slow	1	5-10	0	1	section 3.5, figure 4
+AB46	slow	1	40-45	1	1	section 3.5, figure 4
+AB46	moderate	1	5-10	0	1	section 3.5, figure 4
+AB46	moderate	1	40-45	7	7	section 3.5, figure 4

@@ -1,0 +1,5 @@
+species,model,sample,k,df,common,Q,p
+human,panel,all_signed_excesses,10,9,4,8.042161551,0.5299029995
+human,quadratic_marker,all_signed_excesses,10,9,4,9.52449594,0.3903313064
+mouse,panel,all_signed_excesses,6,5,4,3.035241174,0.6945525264
+mouse,quadratic_marker,all_signed_excesses,6,5,4,3.103771097,0.6839910773

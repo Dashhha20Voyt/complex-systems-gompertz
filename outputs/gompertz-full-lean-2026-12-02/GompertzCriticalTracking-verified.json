@@ -1,0 +1,11 @@
+{
+  "sha256": "c78793c84deaca50e14aee705cb12037d3f3cdce168fa91ac68fa275db83ada8",
+  "theorems": [
+    "critical_tracking",
+    "critical_linear_slope"
+  ],
+  "count": 2,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T13:31:12.410556"
+}

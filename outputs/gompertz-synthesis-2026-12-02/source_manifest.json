@@ -1,0 +1,319 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "evidence_id": "E001",
+      "source_type": "journal_article",
+      "title": "Brillinger D R (1961). A justification of some common laws of mortality. Trans Soc Actuaries 13:116–119.",
+      "authors": [],
+      "year": 1961,
+      "identifiers": {
+        "doi": "",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://www.stat.berkeley.edu/~brill/Papers/mortality.pdf"
+      },
+      "locator": "Scanned paper, extreme-value theorems and mortality application",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E002",
+      "source_type": "journal_article",
+      "title": "Gavrilov L A, Gavrilova N S (2001). The reliability theory of aging and longevity. J Theor Biol 213:527–545.",
+      "authors": [],
+      "year": 2001,
+      "identifiers": {
+        "doi": "10.1006/jtbi.2001.2430",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1006/jtbi.2001.2430"
+      },
+      "locator": "PubMed abstract; reliability architecture, initial defects and Gompertz/Weibull",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E003",
+      "source_type": "journal_article",
+      "title": "Sousa T et al. (2010). Dynamic energy budget theory restores coherence in biology. Phil Trans R Soc B 365:3413–3428.",
+      "authors": [],
+      "year": 2010,
+      "identifiers": {
+        "doi": "10.1098/rstb.2010.0166",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1098/rstb.2010.0166"
+      },
+      "locator": "Section h, equations 2.16–2.17, ageing module",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E004",
+      "source_type": "journal_article",
+      "title": "Vural D C, Morrison G, Mahadevan L (2014). Aging in complex interdependency networks. Phys Rev E 89:022811.",
+      "authors": [],
+      "year": 2014,
+      "identifiers": {
+        "doi": "10.1103/PhysRevE.89.022811",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1103/PhysRevE.89.022811"
+      },
+      "locator": "Primary journal PDF and arXiv:1301.6375; dependency network construction and failure simulations",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E005",
+      "source_type": "journal_article",
+      "title": "Nielsen P Y et al. (2024). The Gompertz Law emerges naturally from the inter-dependencies between sub-components in complex organisms. Sci Rep 14:1196.",
+      "authors": [],
+      "year": 2024,
+      "identifiers": {
+        "doi": "10.1038/s41598-024-51669-5",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1038/s41598-024-51669-5"
+      },
+      "locator": "Equations 5–7, assumptions of death and exponential window",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E006",
+      "source_type": "journal_article",
+      "title": "Flietner V et al. (2025). A unifying theory of aging and mortality. Sci Rep 15:28766.",
+      "authors": [],
+      "year": 2025,
+      "identifiers": {
+        "doi": "10.1038/s41598-025-11454-4",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1038/s41598-025-11454-4"
+      },
+      "locator": "A1–A2, theorem 8, remark 11, bounds 23–24; not an exact solution of the original network",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E007",
+      "source_type": "journal_article",
+      "title": "Shimoyama N, Hosonuma M (2024). Application of the first exit time stochastic model with self-repair mechanism to human mortality rates. J Math Biol.",
+      "authors": [],
+      "year": 2024,
+      "identifiers": {
+        "doi": "10.1007/s00285-024-02150-4",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1007/s00285-024-02150-4"
+      },
+      "locator": "Full text, first exit and subsystem minimum with constant repair parameter",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E008",
+      "source_type": "journal_article",
+      "title": "Cha J H, Finkelstein M (2016). Justifying the Gompertz curve of mortality via the generalized Polya process of shocks. Theor Popul Biol 109:54–62.",
+      "authors": [],
+      "year": 2016,
+      "identifiers": {
+        "doi": "10.1016/j.tpb.2016.03.001",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1016/j.tpb.2016.03.001"
+      },
+      "locator": "PubMed abstract only, history-dependent shock process; no equation equivalence asserted",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E009",
+      "source_type": "journal_article",
+      "title": "Yang Y et al. (2023). Damage dynamics and the role of chance in the timing of E. coli cell death. Nat Commun 14:2209.",
+      "authors": [],
+      "year": 2023,
+      "identifiers": {
+        "doi": "10.1038/s41467-023-37930-x",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1038/s41467-023-37930-x"
+      },
+      "locator": "Damage dynamics and saturating removal model; stochastic inference and limitations",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E010",
+      "source_type": "journal_article",
+      "title": "Raz N et al. (2026). A damage accumulation model identifies distinct aging regimes across species. Nat Aging 6:1330–1340.",
+      "authors": [],
+      "year": 2026,
+      "identifiers": {
+        "doi": "10.1038/s43587-026-01138-7",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1038/s43587-026-01138-7"
+      },
+      "locator": "Model section and ballistic versus quasi-steady regimes, no universal empirical theorem",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E011",
+      "source_type": "journal_article",
+      "title": "Lawley S D (2020). Extreme first passage times for random walks on networks. Phys Rev E 102:062118.",
+      "authors": [],
+      "year": 2020,
+      "identifiers": {
+        "doi": "10.1103/PhysRevE.102.062118",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1103/PhysRevE.102.062118"
+      },
+      "locator": "Proposition 1 and theorem 4, local power law and extreme Weibull limit",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E012",
+      "source_type": "journal_article",
+      "title": "Bourguignon M, Silva R B, Cordeiro G M (2014). The Weibull-G Family of Probability Distributions. J Data Sci 12:53–68.",
+      "authors": [],
+      "year": 2014,
+      "identifiers": {
+        "doi": "10.6339/JDS.2014.12(1).1210",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.6339/JDS.2014.12(1).1210"
+      },
+      "locator": "Section 3.2 page 57, exact Weibull-Weibull CDF; shape gamma=1, beta=m",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E013",
+      "source_type": "software",
+      "title": "Приложенный Lean-проект и журнал проверки. GompertzMain, GompertzSystemFPT, GompertzCriticalReport, GompertzC1RepairStability.",
+      "authors": [],
+      "year": 2026,
+      "identifiers": {
+        "doi": "",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": ""
+      },
+      "locator": "All corresponding sources and SHA-256 manifest; verification/final-verification.json",
+      "confidentiality": "restricted",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E014",
+      "source_type": "report",
+      "title": "Kassis T et al. (2026). Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents. Методический источник.",
+      "authors": [
+        "T. Kassis",
+        "V. Agarwal",
+        "Y. He",
+        "D. Patel",
+        "A. M. Brueckner"
+      ],
+      "year": 2026,
+      "identifiers": {
+        "doi": "10.48550/arXiv.2609.00065",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.48550/arXiv.2609.00065"
+      },
+      "locator": "Procedural skills only; not evidence for mathematical or biological claims",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    }
+  ]
+}

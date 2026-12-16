@@ -1,0 +1,13 @@
+﻿key,doi,year,authors_first_three,title,record,retracted,type,backward,forward
+heuristic,10.1016/j.exger.2015.09.005,2015,"Boonekamp, Briga, Verhulst",The heuristic value of redundancy models of aging,https://api.crossref.org/works/10.1016/j.exger.2015.09.005,,journal-article,,
+inevitable,10.1017/9781009007245.006,2024,Baudisch,The Inevitability of Senescence,https://api.crossref.org/works/10.1017/9781009007245.006,,book-chapter,,
+vital,10.4054/DemRes.2013.28.12,2013,"Li, Anderson",Shaping human mortality patterns through intrinsic and extrinsic vitality processes,https://api.crossref.org/works/10.4054/DemRes.2013.28.12,,journal-article,,
+process,10.1007/s10522-016-9669-1,2016,"Anderson, Li, Sharrow",Insights into mortality patterns and causes of death through a process point of view model,https://api.crossref.org/works/10.1007/s10522-016-9669-1,,journal-article,,
+residual,10.1093/jxb/erae159,2024,"Ziegler, Cochard, Stahl",Residual water losses mediate the trade-off between growth and drought survival across saplings of 12 tropical rainforest tree species with contrasting hydraulic strategies,https://api.crossref.org/works/10.1093/jxb/erae159,,journal-article,,
+avoidable,10.1007/s10522-017-9727-3,2017,"Jones, Vaupel",Senescence is not inevitable,https://api.crossref.org/works/10.1007/s10522-017-9727-3,,journal-article,,
+netfrail,10.1007/s10522-017-9684-x,2017,"Mitnitski, Rutenberg, Farrell","Aging, frailty and complex networks",https://api.crossref.org/works/10.1007/s10522-017-9684-x,,journal-article,,
+spread,10.1017/nws.2026.10035,2026,"Korhonen, Jansen, de Melo Silva",Stochastic spreading models reproduce embolism propagation dynamics in angiosperm xylem networks of vessels connected by bordered pits,https://api.crossref.org/works/10.1017/nws.2026.10035,,journal-article,,
+markov,10.1016/j.exger.2012.06.007,2012,"Steinsaltz, Mohan, Kolb",Markov models of aging: Theory and practice,https://api.crossref.org/works/10.1016/j.exger.2012.06.007,,journal-article,,
+mix,10.1002/asmb.815,2009,Finkelstein,Understanding the shape of the mixture failure rate (with engineering and demographic applications),https://api.crossref.org/works/10.1002/asmb.815,,journal-article,,
+unlock,10.3389/fpls.2022.835921,2022,"Li, Xi, Wu",Unlocking Drought-Induced Tree Mortality: Physiological Mechanisms to Modeling,https://api.crossref.org/works/10.3389/fpls.2022.835921,,journal-article,,
+translate,10.1007/s10522-026-10409-0,2026,Golubev,Gerontology lost in translation from demography to biology of aging and back,https://api.crossref.org/works/10.1007/s10522-026-10409-0,,journal-article,,

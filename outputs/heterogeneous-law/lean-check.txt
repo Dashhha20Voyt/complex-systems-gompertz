@@ -1,0 +1,12 @@
+Lean and mathlib v4.24.0
+SHA256 f5d2acfd3a3a962132ca41ce6431a54066cb736591a4316f037384dbd5e03ec7
+Exit 0
+'Mixtures.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixtures.exclude_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixtures.trunc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixtures.duplicate' depends on axioms: [propext, Quot.sound]
+'Mixtures.atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixtures.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixtures.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixtures.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixtures.spread' depends on axioms: [propext, Classical.choice, Quot.sound]

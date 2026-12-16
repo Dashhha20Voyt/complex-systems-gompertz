@@ -1,0 +1,10 @@
+Lean and mathlib v4.24.0
+SHA256 32696d4e10bd859e46cee352fff77c30c3d7404b34451404de1525212c151e2d
+Exit 0
+'GraphCheck.totals_A' depends on axioms: [propext]
+'GraphCheck.totals_B' depends on axioms: [propext]
+'GraphCheck.same_reliability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphCheck.opposite_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphCheck.cohort' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphCheck.growth_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphCheck.product_slope' depends on axioms: [propext, Classical.choice, Quot.sound]

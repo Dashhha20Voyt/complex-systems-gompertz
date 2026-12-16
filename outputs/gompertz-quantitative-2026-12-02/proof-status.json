@@ -1,0 +1,51 @@
+{
+  "results": [
+    {
+      "result": "Theorem 1",
+      "status": "analytical proof; main error inequality and finite survival calculus Lean-checked",
+      "lean": [
+        "finite_gompertz_error",
+        "finite_survival_hasDerivAt",
+        "finite_hazard_quotient",
+        "normalized_hazard"
+      ],
+      "not_formalized": "Poisson path construction and its probability-law identification"
+    },
+    {
+      "result": "Theorem 2",
+      "status": "analytical proof complete in report; budget identity Lean-checked",
+      "lean": [
+        "nonlinear_budget"
+      ],
+      "not_formalized": "Global existence, invariant resource bound, improper integral defining C, exponential envelope"
+    },
+    {
+      "result": "Theorem 3",
+      "status": "analytical proof combining Theorem 2 and exact hazard; envelope multiplication Lean-checked",
+      "lean": [
+        "hazard_envelope"
+      ],
+      "not_formalized": "End-to-end connection of ODE trajectories to the envelope inputs"
+    },
+    {
+      "result": "Theorem 4",
+      "status": "analytical proof of all three cases at q=c*beta; local identities checked",
+      "lean": [
+        "critical_shift",
+        "critical_budget",
+        "critical_curvature",
+        "critical_stationary_root"
+      ],
+      "not_formalized": "Tracking lemma, unboundedness and asymptotic limits, invariant rectangle and Poincare-Bendixson argument"
+    },
+    {
+      "result": "Example interval [6,12]",
+      "status": "exact rational interval certificate",
+      "evidence": "window-certificate.json",
+      "not_formalized": "Rational Taylor-enclosure algorithm not formalized in Lean"
+    }
+  ],
+  "human_independent_verification": false,
+  "priority_established": false,
+  "biological_validation": false
+}

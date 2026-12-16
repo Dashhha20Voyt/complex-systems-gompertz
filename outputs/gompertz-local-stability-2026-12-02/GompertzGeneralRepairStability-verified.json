@@ -1,0 +1,12 @@
+{
+  "sha256": "e93e863a20a946dcc54ee106024f904a27cb6a1253a643d89b8984a8f1f6301f",
+  "theorems": [
+    "field_hasFDerivAt",
+    "balance_hasDerivAt",
+    "arbitrary_repair_local_stability"
+  ],
+  "count": 3,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T14:44:04.554008"
+}

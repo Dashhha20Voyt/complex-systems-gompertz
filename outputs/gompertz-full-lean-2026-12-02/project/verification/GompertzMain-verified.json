@@ -1,0 +1,10 @@
+{
+  "sha256": "90acbf24ca5799907c4668b0738c5d2fafa83e11c6c3e0453d57b9f939fb6a33",
+  "theorems": [
+    "exists_gompertz_window"
+  ],
+  "count": 1,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T13:57:44.658930"
+}

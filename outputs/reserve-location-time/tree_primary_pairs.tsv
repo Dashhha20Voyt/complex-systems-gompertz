@@ -1,0 +1,9 @@
+species	can_90	strip	crown	basp	trsp	brsp	episode	rep	id_A	endpoint_A	persistent_A	id_B	endpoint_B	persistent_B
+ACRU	S	1.0	0	True	False	False	repeat	0	561	0.0	0.0	542	1.0	0.0
+ACRU	S	3.0	0	True	False	False	repeat	0	199	0.0	0.0	217	1.0	0.0
+ACRU	S	3.0	2	True	True	False	repeat	0	193	0.0	0.0	192	0.0	0.0
+ACRU	S	1.0	0	True	False	False	repeat	1	668	0.0	0.0	507	0.0	0.0
+ACRU	S	0.0	0	True	True	False	repeat	0	823	0.0	0.0	825	0.0	0.0
+ACRU	S	2.0	0	True	True	False	new	0	393	0.0	0.0	394	0.0	0.0
+ACRU	S	0.0	0	True	False	False	repeat	0	838	1.0	0.0	858	0.0	0.0
+QURU	I	3.0	0	True	False	False	repeat	0	204	1.0		175	1.0	0.0

@@ -1,0 +1,7 @@
+db,tolerance,all_matrices,all_pairs,close1_pairs,different_by5_pairs,close1_matrices,different_by5_matrices,close1_studies,different_by5_studies,close1_species,different_by5_species
+animal,0.01,84,184,76,7,27,5,13,4,12,4
+animal,0.02,84,184,82,2,32,2,15,1,14,1
+animal,0.05,84,184,118,12,55,8,18,4,17,4
+plant,0.01,1651,11248,5944,1174,667,453,166,138,190,144
+plant,0.02,1651,11248,6556,1353,850,548,181,148,211,163
+plant,0.05,1651,11248,7786,1386,1180,599,194,144,234,167

@@ -1,0 +1,12 @@
+{
+  "sha256": "86a48bc376aa27c7e98c7076e6b464970888b83b6874fcb6944b14b7caa9a0a2",
+  "theorems": [
+    "poisson_singleton_real",
+    "poisson_below_threshold",
+    "independent_poisson_threshold_survival"
+  ],
+  "count": 3,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T13:10:16.850247"
+}

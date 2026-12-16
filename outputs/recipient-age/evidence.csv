@@ -1,0 +1,25 @@
+study,group,recipient_age,age_unit,endpoint,horizon,value,unit,location,source
+Pascher 2003,donor 3 months,3,months,recipient deaths / at risk,24 weeks,0/6,count,Fig 1A,https://pubmed.ncbi.nlm.nih.gov/14702524/
+Pascher 2003,donor 3 months,18,months,recipient deaths / at risk,24 weeks,2/6,count,Fig 1A,https://pubmed.ncbi.nlm.nih.gov/14702524/
+Pascher 2003,donor 18 months,3,months,recipient deaths / at risk,24 weeks,0/6,count,Fig 1A,https://pubmed.ncbi.nlm.nih.gov/14702524/
+Pascher 2003,donor 18 months,18,months,recipient deaths / at risk,24 weeks,2/6,count,Fig 1A,https://pubmed.ncbi.nlm.nih.gov/14702524/
+Cargill 2003,ovaries transplanted,5,months,mean remaining lifespan,from age 11 months,245.8,days,Table 1,https://pmc.ncbi.nlm.nih.gov/articles/PMC2386250/
+Cargill 2003,ovaries transplanted,8,months,mean remaining lifespan,from age 11 months,285.9,days,Table 1,https://pmc.ncbi.nlm.nih.gov/articles/PMC2386250/
+Cargill 2003,ovaries transplanted,11,months,mean remaining lifespan,from age 11 months,367.3,days,Table 1,https://pmc.ncbi.nlm.nih.gov/articles/PMC2386250/
+Cargill 2003,intact,,,mean remaining lifespan,from age 11 months,265.6,days,Table 1,https://pmc.ncbi.nlm.nih.gov/articles/PMC2386250/
+Cargill 2003,ovariectomy control,,,mean remaining lifespan,from age 11 months,230.5,days,Table 1,https://pmc.ncbi.nlm.nih.gov/articles/PMC2386250/
+Cargill 2003,intact,,,alive,at age 5 months,28,count,Table 1,https://pmc.ncbi.nlm.nih.gov/articles/PMC2386250/
+Cargill 2003,intact,,,alive,at age 8 months,28,count,Table 1,https://pmc.ncbi.nlm.nih.gov/articles/PMC2386250/
+Cargill 2003,intact,,,alive,at age 11 months,27,count,Table 1,https://pmc.ncbi.nlm.nih.gov/articles/PMC2386250/
+Cargill 2003,ovaries transplanted,11,months,recipient deaths / at risk,300 days from 11 months,4/20,count,Results (n differs from Table 1),https://pmc.ncbi.nlm.nih.gov/articles/PMC2386250/
+Cargill 2003,ovariectomy control,,,recipient deaths / at risk,300 days from 11 months,14/22,count,Results (n differs from Table 1),https://pmc.ncbi.nlm.nih.gov/articles/PMC2386250/
+Nguyen 2014,luffa rootstock,14,days,early survival after grafting,nursery,93.05,percent,Table 2,https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/view/2046
+Nguyen 2014,luffa rootstock,19,days,early survival after grafting,nursery,91.67,percent,Table 2,https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/view/2046
+Nguyen 2014,luffa rootstock,24,days,early survival after grafting,nursery,93.19,percent,Table 2,https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/view/2046
+Nguyen 2014,luffa rootstock,14,days,survival after outplanting,28 days after outplanting,88.89,percent,Table 2,https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/view/2046
+Nguyen 2014,luffa rootstock,19,days,survival after outplanting,28 days after outplanting,91.67,percent,Table 2,https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/view/2046
+Nguyen 2014,luffa rootstock,24,days,survival after outplanting,28 days after outplanting,88.89,percent,Table 2,https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/view/2046
+Bond 2007,young mature scion,young mature,stand,scion survival,1 year,65,percent,reciprocal graft Results,https://doi.org/10.1093/treephys/27.3.441
+Bond 2007,young mature scion,old growth,stand,scion survival,1 year,30,percent,reciprocal graft Results,https://doi.org/10.1093/treephys/27.3.441
+Bond 2007,old growth scion,young mature,stand,scion survival,1 year,50,percent,reciprocal graft Results,https://doi.org/10.1093/treephys/27.3.441
+Bond 2007,old growth scion,old growth,stand,scion survival,1 year,10,percent,reciprocal graft Results,https://doi.org/10.1093/treephys/27.3.441

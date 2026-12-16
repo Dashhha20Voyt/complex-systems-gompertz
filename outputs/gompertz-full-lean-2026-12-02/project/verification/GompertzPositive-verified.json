@@ -1,0 +1,12 @@
+{
+  "sha256": "9269a88cc9cc6f2a25146375088e9d129e6a685e515707033d2fed81cc26ff5e",
+  "theorems": [
+    "shift_derivative",
+    "eventually_positive_resource",
+    "resource_lower_bound"
+  ],
+  "count": 3,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T13:16:31.240052"
+}

@@ -1,0 +1,17 @@
+Retrospective test using new individual observations, specified before scoring.
+Day zero is the source-specific time origin. A living individual begins in stage
+0. The first biological transition (foraging or reproduction) enters stage 1.
+Death or the separately stated study endpoint is absorbing. Compare:
+(1) constant daily rates from observed transition counts / animal or plant days,
+(2) observed pre-event times and post-transition durations, transported
+independently within environment, and (3) empirical donor survival.
+No predictive covariate for a target individual uses its future transition.
+Hold out whole hives (within project and introduction month), entire sowing
+cohorts (within accession and greenhouse), and, if available, whole snail
+families (within diet and mating treatment). Secondary bee comparison holds out
+an entire geographic project/year, matching introduction month only.
+Daily horizons are 1--42 (bee), 1--210 (plant), and 1--365 (snail).
+Primary score is mean daily individual Brier error; report group calibration
+error separately. Age is from introduction/emergence in bees, sowing in plants
+and the published age origin in snails. No cutoff or model selected on errors.
+Only records with an observed final endpoint are eligible; report coverage.

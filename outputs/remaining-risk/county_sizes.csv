@@ -1,0 +1,25 @@
+species,environment,arm,counties,plots
+Pinus contorta,ID/dry,A,5,54
+Pinus contorta,ID/dry,B,10,170
+Pinus contorta,ID/dry,V,11,150
+Pinus contorta,ID/ordinary,A,6,84
+Pinus contorta,ID/ordinary,B,10,267
+Pinus contorta,ID/ordinary,V,14,274
+Pinus contorta,MT/dry,A,12,166
+Pinus contorta,MT/dry,B,9,103
+Pinus contorta,MT/dry,V,13,150
+Pinus contorta,MT/ordinary,A,12,431
+Pinus contorta,MT/ordinary,B,9,142
+Pinus contorta,MT/ordinary,V,12,380
+Pseudotsuga menziesii,ID/dry,A,7,110
+Pseudotsuga menziesii,ID/dry,B,11,342
+Pseudotsuga menziesii,ID/dry,V,16,260
+Pseudotsuga menziesii,ID/ordinary,A,7,233
+Pseudotsuga menziesii,ID/ordinary,B,11,549
+Pseudotsuga menziesii,ID/ordinary,V,17,467
+Pseudotsuga menziesii,MT/dry,A,13,195
+Pseudotsuga menziesii,MT/dry,B,9,136
+Pseudotsuga menziesii,MT/dry,V,14,221
+Pseudotsuga menziesii,MT/ordinary,A,13,596
+Pseudotsuga menziesii,MT/ordinary,B,9,201
+Pseudotsuga menziesii,MT/ordinary,V,15,630

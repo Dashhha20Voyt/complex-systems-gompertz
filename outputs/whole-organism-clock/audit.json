@@ -1,0 +1,19 @@
+{
+  "trees": {
+    "source_rows": 39099,
+    "baseline_alive": 1566,
+    "disputed_histories": 152,
+    "identity_changes": 0,
+    "baseline_years_since_planting": [
+      2.105407255304586,
+      2.198494182067077,
+      2.299794661190965
+    ]
+  },
+  "primates": {
+    "individuals": 1151,
+    "independent_growth_pairs": 145,
+    "exact_dob": true,
+    "posttransfer_environment_observed": false
+  }
+}

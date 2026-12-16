@@ -1,0 +1,11 @@
+{
+  "sha256": "aa08694ae1db27415fd6b3d6f0eca87db3514f437be251f23ab0d4138ffac510",
+  "theorems": [
+    "clipped_field_bounded_lipschitz",
+    "exists_clipped_solution"
+  ],
+  "count": 2,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T13:42:44.844490"
+}

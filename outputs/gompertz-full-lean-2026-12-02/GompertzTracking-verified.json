@@ -1,0 +1,12 @@
+{
+  "sha256": "9a0b1a085db10b7988e8a8d851e04764f43ce285c0aa5cb521109dfde92506db",
+  "theorems": [
+    "decay_of_relative_forcing",
+    "tracking_residual_derivative",
+    "fast_linear_tracking"
+  ],
+  "count": 3,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T13:02:32.388753"
+}

@@ -1,0 +1,4 @@
+﻿source,file,sha256,rows,column,nonempty,distinct
+https://datadryad.org/api/v2/versions/43438/download,Bernard.et.al_2019_05-24-19.csv,384cf5534dc3cb373c7296992a2587bf0cdc17e8c442798ca5e26a1f468ebbb0,405,SpeciesAccepted,405,404
+https://datadryad.org/api/v2/versions/43438/download,Bernard.et.al_2019_05-24-19.csv,384cf5534dc3cb373c7296992a2587bf0cdc17e8c442798ca5e26a1f468ebbb0,405,Renal,405,5
+https://datadryad.org/api/v2/versions/43438/download,Bernard.et.al_2019_05-24-19.csv,384cf5534dc3cb373c7296992a2587bf0cdc17e8c442798ca5e26a1f468ebbb0,405,Lymph,405,5

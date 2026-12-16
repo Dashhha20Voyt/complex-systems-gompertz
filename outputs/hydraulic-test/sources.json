@@ -1,0 +1,98 @@
+{
+  "AZ_PLOT.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/AZ_PLOT.zip",
+    "620e6967571537769b7f1e50dd6fce96bf372c2e76164b4ba28aaf628644d9a3"
+  ],
+  "AZ_TREE.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/AZ_TREE.zip",
+    "c064fee2a6a8f4693cae832b6190772c37b4eca976ec5cc053196584c7e3b0af"
+  ],
+  "UT_PLOT.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/UT_PLOT.zip",
+    "7f9b245e6893a71068f073a9b093b2ee96af22bc6162bbf611d665e217c555aa"
+  ],
+  "UT_TREE.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/UT_TREE.zip",
+    "b8cf37845a83c9c4d16bbaef987f0576544752962db3ae3897f108513ee2247c"
+  ],
+  "NV_PLOT.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/NV_PLOT.zip",
+    "b0fe6bc36d788c5e82130d7abacd454bd9a2bf511768e3234323390aae892067"
+  ],
+  "NV_TREE.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/NV_TREE.zip",
+    "e4162de86bcd166f0fe8a81f988361c36cc9a776c2ffbf24121e6a44dae30aa6"
+  ],
+  "NM_PLOT.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/NM_PLOT.zip",
+    "4a0fa05c86ac7b4039cab2b135bc46364980c3a991d97690805f8facc4490b6f"
+  ],
+  "NM_TREE.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/NM_TREE.zip",
+    "182903643bae6d566cbe2cc70633c730fb710a22c0b408f6983b1a3baba14edb"
+  ],
+  "CO_PLOT.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/CO_PLOT.zip",
+    "28ce5bbe6eff34ca9ea1d8875e61de0bb8bda982edf0dd85603b4da2e406e6dc"
+  ],
+  "CO_TREE.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/CO_TREE.zip",
+    "e06b02a642f69f9c7e3567b87d5453f1254507f5df254ac7ad6a449bcd432323"
+  ],
+  "ID_PLOT.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/ID_PLOT.zip",
+    "613636eab32d328d3a7669b709edc0af69f38ff6994e6a5712c3fba45792667b"
+  ],
+  "ID_TREE.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/ID_TREE.zip",
+    "7e6227aabd4179d8f0180ae68c9c306b9fa6bd6fdb16ea46ac465a2b56d6c9dc"
+  ],
+  "WY_PLOT.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/WY_PLOT.zip",
+    "77f3358d48469ff31e0291d6c86aa33fc85b7956dca0103c82bcb91d62650e20"
+  ],
+  "WY_TREE.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/WY_TREE.zip",
+    "7bda45decc76636e5edfa7f6b72d85e6c598a6424cd5fc2d3e42a75a586a63c1"
+  ],
+  "MT_PLOT.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/MT_PLOT.zip",
+    "1c3a2f0ccacf181c32953ce1e8337ea1783c93a15f8a44e2195803cb79dca841"
+  ],
+  "MT_TREE.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/MT_TREE.zip",
+    "2afd758f38b1f0f8e63e029eb88c174f9034d64de40eb8f840187a281ad9e475"
+  ],
+  "species13.csv": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/REF_SPECIES.csv",
+    "55a996b9431f6108dcfff395d3547e3ef36ea7cdde47144f8a73f1f2a24002eb"
+  ],
+  "DEMOG.xpt": [
+    "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DEMO_G.XPT",
+    "eaf0525d1952626885af3e935415a1f66ad62c18698080e7354789c125af252d"
+  ],
+  "MGXG.xpt": [
+    "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/MGX_G.XPT",
+    "a91826169503b45efe605d5b51a7b0937e9cda2400011e38a6216a73200ed783"
+  ],
+  "G.dat": [
+    "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2011_2012_MORT_2019_PUBLIC.dat",
+    "ff98b6c87172643426b1c6d20f76495592bebd618ea18f742d98a44b84456b30"
+  ],
+  "DEMOH.xpt": [
+    "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.XPT",
+    "f8f0cbb3085a323d4cde22349b164878fea1e64dbc404e65b5815c7816b547d7"
+  ],
+  "MGXH.xpt": [
+    "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/MGX_H.XPT",
+    "49f0440f0bacf180bd9a674f5411c0bae0230a8c2e5a90a41e8e6754bcb8607b"
+  ],
+  "H.dat": [
+    "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2013_2014_MORT_2019_PUBLIC.dat",
+    "588acea1d4cdf47a14cc9a35bd56e372739b8788d63ca0af98bf954c70c29905"
+  ],
+  "mouse12b.zip": [
+    "https://codeload.github.com/Kane-Lab-ISB/Frailty-association-with-age-and-lifespan-across-mice-strains/zip/refs/heads/main",
+    "de7e7b5f5d161b58b8b22d1c6b500fda1728f526b10ed2fe204d27e4580d68e8"
+  ]
+}

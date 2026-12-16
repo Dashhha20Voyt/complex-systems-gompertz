@@ -1,0 +1,4 @@
+sp,environment,days,pred,observed,reference
+Juniperus thurifera,Shade,30,1.0,1.0,0.996969696969697
+Juniperus thurifera,Shade,60,1.0,1.0,0.772749111779407
+Juniperus thurifera,Shade,90,1.0,0.8275862068965517,0.20410601679577012

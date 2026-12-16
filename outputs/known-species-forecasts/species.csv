@@ -1,0 +1,978 @@
+﻿source,species,heldout_points,target_groups,mean_error_pp,within_5pp,reference_rows
+Duke,Cheirogaleus medius,6,2,19.756326308054906,0,4
+Duke,Daubentonia madagascariensis,4,1,27.62445887445888,0,4
+Duke,Eulemur albifrons,0,0,,0,4
+Duke,Eulemur collaris,6,2,41.28827962161295,0,4
+Duke,Eulemur coronatus,6,2,20.032290874465946,1,4
+Duke,Eulemur flavifrons,7,2,23.582396652352653,0,4
+Duke,Eulemur fulvus,4,1,21.571759259259256,0,4
+Duke,Eulemur macaco,4,1,19.129760376551122,0,4
+Duke,Eulemur mongoz,6,2,4.119307249086345,4,4
+Duke,Eulemur rubriventer,0,0,,0,4
+Duke,Eulemur rufus,8,2,4.641647214293925,5,4
+Duke,Eulemur sanfordi,0,0,,0,4
+Duke,Galago moholi,4,1,14.484872763276694,2,4
+Duke,Hapalemur griseus,4,1,9.642857142857144,2,4
+Duke,Lemur catta,15,4,13.478365141244085,4,4
+Duke,Loris tardigradus,3,1,20.235507246376812,0,4
+Duke,Microcebus murinus,10,3,11.74140639220291,3,4
+Duke,Mirza zaza,3,1,27.272727272727277,0,4
+Duke,Nycticebus coucang,4,1,10.399159663865545,2,4
+Duke,Nycticebus pygmaeus,0,0,,0,4
+Duke,Otolemur garnettii,11,3,11.247103383728101,3,4
+Duke,Perodicticus potto,0,0,,0,4
+Duke,Propithecus coquereli,11,3,20.85693830045868,0,4
+Duke,Varecia rubra,11,3,4.3833378128018765,7,4
+Duke,Varecia variegata,10,3,22.826014034799325,0,4
+CITP,Caenorhabditis briggsae,144,24,7.985120655545106,84,48
+CITP,Caenorhabditis elegans,126,21,6.395490327580711,87,42
+CITP,Caenorhabditis tropicalis,102,17,4.5579823975828,72,36
+Sabah,Dipterocarpus conformis,23,23,13.55072463768116,2,24
+Sabah,Dryobalanops lanceolata,24,24,12.407407407407408,8,25
+Sabah,Hopea ferruginea,0,0,,0,0
+Sabah,Hopea sangal,21,21,13.806055755635587,1,23
+Sabah,Parashorea malaanonan,17,17,12.087789661319073,4,19
+Sabah,Parashorea tomentella,29,29,14.543456881185078,4,29
+Sabah,Shorea argentifolia,0,0,,0,4
+Sabah,Shorea beccariana,11,11,5.667060212514761,4,14
+Sabah,Shorea faguetiana,21,21,13.40388007054674,8,21
+Sabah,Shorea gibbosa,18,18,24.62962962962963,0,19
+Sabah,Shorea johorensis,18,18,13.298059964726633,3,21
+Sabah,Shorea leprosula,11,11,16.56500065590975,3,12
+Sabah,Shorea macrophylla,12,12,9.512786596119927,6,16
+Sabah,Shorea macroptera,36,36,20.112433862433864,9,36
+Sabah,Shorea ovalis,22,22,24.71763085399449,1,22
+Sabah,Shorea parvifolia,23,23,13.592132505175986,1,25
+malddaba,Acinonyx jubatus,0,0,,0,10
+malddaba,Alces alces,0,0,,0,11
+malddaba,Antilocapra americana,0,0,,0,10
+malddaba,Aotus azarae,0,0,,0,0
+malddaba,Arctocephalus gazella,0,0,,0,5
+malddaba,Arctocephalus tropicalis,0,0,,0,0
+malddaba,Bison bison,0,0,,0,10
+malddaba,Brachyteles hypoxanthus,0,0,,0,10
+malddaba,Capra ibex,0,0,,0,10
+malddaba,Capreolus capreolus,20,4,3.4363750388664442,16,20
+malddaba,Cebus capucinus,0,0,,0,10
+malddaba,Cebus olivaceus,0,0,,0,10
+malddaba,Cercopithecus mitis,0,0,,0,10
+malddaba,Cervus elaphus,0,0,,0,21
+malddaba,Cervus nippon,0,0,,0,10
+malddaba,Crocuta crocuta,0,0,,0,5
+malddaba,Didelphis aurita,0,0,,0,0
+malddaba,Dipodomys spectabilis,0,0,,0,10
+malddaba,Elephas maximus,0,0,,0,10
+malddaba,Equus caballus,0,0,,0,5
+malddaba,Equus przewalskii,0,0,,0,10
+malddaba,Erinaceus europaeus,0,0,,0,9
+malddaba,Erythrocebus patas,0,0,,0,7
+malddaba,Eumetopias jubatus,0,0,,0,0
+malddaba,Gorilla beringei,0,0,,0,10
+malddaba,Helogale parvula,0,0,,0,10
+malddaba,Heterohyrax brucei,0,0,,0,7
+malddaba,Lemur catta,0,0,,0,5
+malddaba,Loxodonta africana,30,6,7.179602202886199,14,30
+malddaba,Lycaon pictus,15,3,20.69057038879533,1,20
+malddaba,Macaca fuscata,0,0,,0,10
+malddaba,Macaca mulatta,0,0,,0,10
+malddaba,Macropus giganteus,0,0,,0,2
+malddaba,Mandrillus sphinx,0,0,,0,10
+malddaba,Marmota flaviventris,0,0,,0,10
+malddaba,Marmota marmota,0,0,,0,12
+malddaba,Meles meles,0,0,,0,10
+malddaba,Microcebus murinus,0,0,,0,0
+malddaba,Mirounga angustirostris,0,0,,0,10
+malddaba,Mirounga leonina,20,4,13.536693685013054,2,20
+malddaba,Mungos mungo,0,0,,0,10
+malddaba,Muscardinus avellanarius,16,4,5.194618454543218,10,18
+malddaba,Mustela erminea,0,0,,0,9
+malddaba,Myotis bechsteinii,0,0,,0,5
+malddaba,Myotis lucifugus,0,0,,0,10
+malddaba,Odocoileus virginianus,0,0,,0,5
+malddaba,Orcinus orca,0,0,,0,15
+malddaba,Oreamnos americanus,0,0,,0,11
+malddaba,Ovis aries,0,0,,0,5
+malddaba,Ovis canadensis,30,6,12.118677775204722,6,30
+malddaba,Pan troglodytes,30,6,6.65641825584342,13,30
+malddaba,Panthera leo,0,0,,0,0
+malddaba,Panthera pardus,0,0,,0,5
+malddaba,Papio cynocephalus,0,0,,0,10
+malddaba,Papio ursinus,0,0,,0,5
+malddaba,Petrogale assimilis,0,0,,0,10
+malddaba,Plecotus auritus,0,0,,0,0
+malddaba,Pongo abelii,0,0,,0,10
+malddaba,Propithecus diadema,0,0,,0,5
+malddaba,Propithecus verreauxi,0,0,,0,10
+malddaba,Pteromys volans,0,0,,0,5
+malddaba,Rhabdomys pumilio,0,0,,0,0
+malddaba,Rhinoceros unicornis,0,0,,0,1
+malddaba,Rucervus eldii,0,0,,0,10
+malddaba,Rupicapra pyreneaica,0,0,,0,10
+malddaba,Rupicapra rupicapra,10,2,35.53779672134539,0,10
+malddaba,Saccopteryx bilineata,0,0,,0,10
+malddaba,Sapajus apella,0,0,,0,0
+malddaba,Sciurus carolinensis,20,4,5.321995549268278,14,20
+malddaba,Suricata suricatta,0,0,,0,10
+malddaba,Sus scrofa,0,0,,0,10
+malddaba,Tamias striatus,0,0,,0,0
+malddaba,Tamiasciurus hudsonicus,0,0,,0,10
+malddaba,Theropithecus gelada,0,0,,0,9
+malddaba,Tragelaphus strepsiceros,20,4,9.120898147105692,4,20
+malddaba,Trichosurus vulpecula,0,0,,0,10
+malddaba,Tupaia glis,0,0,,0,0
+malddaba,Tursiops aduncus,0,0,,0,10
+malddaba,Urocitellus armatus,0,0,,0,3
+malddaba,Urocitellus beldingi,0,0,,0,10
+malddaba,Urocitellus brunneus,0,0,,0,10
+malddaba,Ursus arctos,0,0,,0,5
+malddaba,Vulpes vulpes,0,0,,0,0
+malddaba,Zalophus californianus,0,0,,0,10
+malddaba,Zapus hudsonius,0,0,,0,6
+FIA,Abies concolor,0,0,,0,0
+FIA,Abies lasiocarpa,0,0,,0,0
+FIA,Acer grandidentatum,2,2,19.047619047619047,0,4
+FIA,Cercocarpus ledifolius,0,0,,0,0
+FIA,Fraxinus velutina,0,0,,0,0
+FIA,Juniperus californica,0,0,,0,0
+FIA,Juniperus coahuilensis,0,0,,0,1
+FIA,Juniperus deppeana,21,21,9.758266787678552,7,7
+FIA,Juniperus monosperma,29,29,4.15462759555926,21,14
+FIA,Juniperus osteosperma,250,250,4.069274317096233,172,55
+FIA,Juniperus scopulorum,27,27,9.994287025757005,15,15
+FIA,Picea engelmannii,0,0,,0,0
+FIA,Picea pungens,0,0,,0,0
+FIA,Pinus aristata,0,0,,0,0
+FIA,Pinus cembroides,0,0,,0,0
+FIA,Pinus contorta,0,0,,0,0
+FIA,Pinus discolor,0,0,,0,0
+FIA,Pinus edulis,162,162,8.325653795212569,56,41
+FIA,Pinus flexilis,0,0,,0,0
+FIA,Pinus monophylla,58,58,6.657179837724151,30,24
+FIA,Pinus ponderosa,0,0,,0,0
+FIA,Populus tremuloides,0,0,,0,0
+FIA,Prosopis glandulosa,0,0,,0,0
+FIA,Prosopis velutina,4,4,9.787878787878785,2,4
+FIA,Pseudotsuga menziesii,0,0,,0,0
+FIA,Quercus arizonica,5,5,9.780219780219781,1,6
+FIA,Quercus emoryi,0,0,,0,5
+FIA,Quercus gambelii,60,60,12.717769836313092,20,18
+FIA,Quercus grisea,0,0,,0,0
+FIA,Quercus hypoleucoides,0,0,,0,0
+FIA,Quercus oblongifolia,0,0,,0,0
+FIA,Quercus rugosa,0,0,,0,0
+matrix / plant,Abies balsamea,0,0,,0,5
+matrix / plant,Acacia aneura,0,0,,0,5
+matrix / plant,Acacia bilimekii,0,0,,0,5
+matrix / plant,Achillea millefolium,0,0,,0,5
+matrix / plant,Actaea cordifolia,10,2,28.419819356783627,0,15
+matrix / plant,Actaea elata,10,2,23.832287584994333,0,10
+matrix / plant,Actaea spicata,10,2,0.885106430866669,10,5
+matrix / plant,Adenocarpus gibbsianus,25,5,13.733564694466645,7,10
+matrix / plant,Aechmea nudicaulis,0,0,,0,60
+matrix / plant,Aesculus turbinata,0,0,,0,5
+matrix / plant,Agave marmorata,0,0,,0,5
+matrix / plant,Agave potatorum,0,0,,0,5
+matrix / plant,Agrimonia eupatoria,0,0,,0,5
+matrix / plant,Agropyron cristatum,0,0,,0,60
+matrix / plant,Ailanthus altissima,0,0,,0,5
+matrix / plant,Allium sativum,0,0,,0,5
+matrix / plant,Allium vineale,0,0,,0,5
+matrix / plant,Alnus incana,0,0,,0,5
+matrix / plant,Alternanthera philoxeroides,0,0,,0,5
+matrix / plant,Ambrosia dumosa,0,0,,0,5
+matrix / plant,Anarrhinum fruticosum,0,0,,0,5
+matrix / plant,Anemone patens,0,0,,0,5
+matrix / plant,Anthericum liliago,0,0,,0,5
+matrix / plant,Anthericum ramosum,0,0,,0,5
+matrix / plant,Anthoxanthum odoratum,0,0,,0,10
+matrix / plant,Anthyllis vulneraria,0,0,,0,20
+matrix / plant,Antirrhinum lopesianum,0,0,,0,5
+matrix / plant,Antirrhinum subbaeticum,0,0,,0,5
+matrix / plant,Aquilaria malaccensis,0,0,,0,5
+matrix / plant,Aquilaria microcarpa,0,0,,0,5
+matrix / plant,Aquilegia chrysantha,0,0,,0,5
+matrix / plant,Araucaria angustifolia,0,0,,0,5
+matrix / plant,Araucaria cunninghamii,0,0,,0,5
+matrix / plant,Araucaria laubenfelsii,0,0,,0,15
+matrix / plant,Ardisia elliptica,0,0,,0,15
+matrix / plant,Ardisia escallonioides,0,0,,0,25
+matrix / plant,Arenaria grandiflora,0,0,,0,15
+matrix / plant,Ariocarpus fissuratus,0,0,,0,15
+matrix / plant,Ariocarpus scaphirostris,0,0,,0,10
+matrix / plant,Arisaema serratum,0,0,,0,5
+matrix / plant,Aristida bipartita,0,0,,0,10
+matrix / plant,Armeria caespitosa,10,2,16.025618496000277,0,10
+matrix / plant,Armeria maritima,0,0,,0,5
+matrix / plant,Armeria merinoi,10,2,16.98407604194261,0,15
+matrix / plant,Arnica angustifolia,0,0,,0,5
+matrix / plant,Artemisia genipi,0,0,,0,5
+matrix / plant,Asclepias meadii,0,0,,0,5
+matrix / plant,Aspasia principissa,0,0,,0,5
+matrix / plant,Asplenium adulterinum,25,5,7.9876483061642976,12,5
+matrix / plant,Asplenium cuneifolium,20,4,5.0613490512406205,11,5
+matrix / plant,Asplenium scolopendrium,0,0,,0,10
+matrix / plant,Astragalus alopecurus,0,0,,0,5
+matrix / plant,Astragalus bibullatus,0,0,,0,15
+matrix / plant,Astragalus cremnophylax,0,0,,0,10
+matrix / plant,Astragalus peckii,0,0,,0,20
+matrix / plant,Astragalus scaphoides,25,5,15.920305523626276,3,20
+matrix / plant,Astragalus tremolsianus,0,0,,0,10
+matrix / plant,Astragalus tyghensis,45,9,11.374390168027666,10,15
+matrix / plant,Astrocaryum aculeatissimum,0,0,,0,5
+matrix / plant,Astrocaryum mexicanum,0,0,,0,15
+matrix / plant,Astrophytum asterias,20,4,8.379879327469304,8,15
+matrix / plant,Astrophytum capricorne,0,0,,0,10
+matrix / plant,Astrophytum myriostigma,0,0,,0,5
+matrix / plant,Astrophytum ornatum,0,0,,0,15
+matrix / plant,Atriplex acanthocarpa,0,0,,0,10
+matrix / plant,Atriplex canescens,0,0,,0,10
+matrix / plant,Attalea humilis,0,0,,0,10
+matrix / plant,Aurinia saxatilis,0,0,,0,5
+matrix / plant,Avicennia germinans,0,0,,0,5
+matrix / plant,Balsamorhiza sagittata,0,0,,0,10
+matrix / plant,Banksia ericifolia,0,0,,0,5
+matrix / plant,Bencomia exstipulata,0,0,,0,15
+matrix / plant,Bertholletia excelsa,0,0,,0,5
+matrix / plant,Betula nana,0,0,,0,10
+matrix / plant,Borassus aethiopum,0,0,,0,5
+matrix / plant,Boswellia papyrifera,0,0,,0,10
+matrix / plant,Bothriochloa insculpta,0,0,,0,10
+matrix / plant,Brassavola cucullata,0,0,,0,5
+matrix / plant,Brassica insularis,20,4,9.61611674559963,3,10
+matrix / plant,Braya fernaldii,0,0,,0,10
+matrix / plant,Braya longii,0,0,,0,10
+matrix / plant,Brosimum alicastrum,0,0,,0,5
+matrix / plant,Bursera glabrifolia,0,0,,0,5
+matrix / plant,Caladenia amonea,0,0,,0,5
+matrix / plant,Caladenia argocalla,0,0,,0,5
+matrix / plant,Caladenia clavigera,0,0,,0,5
+matrix / plant,Caladenia elegans,0,0,,0,5
+matrix / plant,Caladenia graniticola,0,0,,0,5
+matrix / plant,Caladenia macroclavia,0,0,,0,5
+matrix / plant,Caladenia oenochila,0,0,,0,5
+matrix / plant,Caladenia orientalis,0,0,,0,5
+matrix / plant,Caladenia rosella,0,0,,0,5
+matrix / plant,Caladenia valida,0,0,,0,5
+matrix / plant,Calamagrostis canescens,0,0,,0,5
+matrix / plant,Calamus nambariensis,0,0,,0,5
+matrix / plant,Calamus rhabdocladus,0,0,,0,20
+matrix / plant,Calathea ovandensis,0,0,,0,25
+matrix / plant,Callitris columellaris,0,0,,0,10
+matrix / plant,Calocedrus macrolepis,0,0,,0,5
+matrix / plant,Calochortus albus,0,0,,0,10
+matrix / plant,Calochortus lyallii,0,0,,0,10
+matrix / plant,Calochortus macrocarpus,0,0,,0,5
+matrix / plant,Calochortus obispoensis,0,0,,0,5
+matrix / plant,Calochortus pulchellus,0,0,,0,5
+matrix / plant,Calochortus tiburonensis,0,0,,0,5
+matrix / plant,Calycophyllum spruceanum,0,0,,0,5
+matrix / plant,Carapa guianensis,0,0,,0,25
+matrix / plant,Carduus nutans,0,0,,0,10
+matrix / plant,Carex humilis,0,0,,0,5
+matrix / plant,Carnegiea gigantea,0,0,,0,5
+matrix / plant,Carya sinensis,0,0,,0,5
+matrix / plant,Castanea dentata,45,9,0.8701820174893136,45,15
+matrix / plant,Catopsis compacta,0,0,,0,5
+matrix / plant,Catopsis sessiliflora,0,0,,0,5
+matrix / plant,Cecropia obtusifolia,0,0,,0,5
+matrix / plant,Cedrela odorata,0,0,,0,40
+matrix / plant,Centaurea horrida,0,0,,0,10
+matrix / plant,Centaurea podospermifolia,0,0,,0,20
+matrix / plant,Cephalocereus senilis,0,0,,0,5
+matrix / plant,Cerastium pumilum,0,0,,0,5
+matrix / plant,Ceratozamia norstogii,0,0,,0,20
+matrix / plant,Chaerophyllum aureum,0,0,,0,15
+matrix / plant,Chamaecrista lineata,0,0,,0,25
+matrix / plant,Chamaedorea radicalis,0,0,,0,90
+matrix / plant,Cheirolophus metlesicsii,0,0,,0,15
+matrix / plant,Chlorocardium rodiei,0,0,,0,10
+matrix / plant,Cirsium acaule,0,0,,0,5
+matrix / plant,Cirsium arvense,0,0,,0,5
+matrix / plant,Cirsium palustre,0,0,,0,5
+matrix / plant,Cirsium pannonicum,0,0,,0,5
+matrix / plant,Cirsium perplexans,0,0,,0,10
+matrix / plant,Cirsium pitcheri,25,5,6.012884702483209,12,10
+matrix / plant,Cirsium undulatum,0,0,,0,5
+matrix / plant,Cirsium vulgare,0,0,,0,35
+matrix / plant,Cleistesiopsis bifaria,0,0,,0,15
+matrix / plant,Cleistesiopsis divaricata,0,0,,0,5
+matrix / plant,Clidemia hirta,10,2,0.7497104442499225,10,5
+matrix / plant,Coccothrinax readii,0,0,,0,5
+matrix / plant,Cochlearia bavarica,0,0,,0,5
+matrix / plant,Cochlearia pyrenaica,0,0,,0,5
+matrix / plant,Coespeletia spicata,0,0,,0,5
+matrix / plant,Coespeletia timotensis,0,0,,0,5
+matrix / plant,Colchicum autumnale,0,0,,0,30
+matrix / plant,Conradina glabra,30,6,8.944641966225834,6,35
+matrix / plant,Corallorhiza trifida,0,0,,0,5
+matrix / plant,Cornus florida,0,0,,0,5
+matrix / plant,Coryphantha werdermannii,15,3,10.462478006180334,2,10
+matrix / plant,Cryptantha flava,0,0,,0,40
+matrix / plant,Cynoglossum officinale,0,0,,0,5
+matrix / plant,Cynoglossum virginianum,0,0,,0,15
+matrix / plant,Cypripedium calceolus,60,12,16.335610207054213,30,100
+matrix / plant,Cypripedium fasciculatum,15,3,0.8138671281189702,15,5
+matrix / plant,Cypripedium parviflorum,0,0,,0,5
+matrix / plant,Cyrtandra dentata,0,0,,0,5
+matrix / plant,Cystoseira zosteroides,10,2,13.634214311999989,0,15
+matrix / plant,Cytisus scoparius,0,0,,0,10
+matrix / plant,Dacrydium elatum,0,0,,0,5
+matrix / plant,Dactylorhiza lapponica,0,0,,0,15
+matrix / plant,Daemonorops poilanei,0,0,,0,20
+matrix / plant,Danthonia sericea,0,0,,0,10
+matrix / plant,Daphne rodriguezii,25,5,6.728400863095983,10,15
+matrix / plant,Dicentra canadensis,45,9,11.23701956321597,19,20
+matrix / plant,Dicerandra frutescens,15,3,8.207344167235144,5,10
+matrix / plant,Dicorynia guianensis,0,0,,0,5
+matrix / plant,Dicymbe altsonii,0,0,,0,10
+matrix / plant,Digitalis purpurea,0,0,,0,5
+matrix / plant,Dioon caputoi,0,0,,0,5
+matrix / plant,Dioon edule,15,3,0.5056090529452003,15,5
+matrix / plant,Dioon merolae,0,0,,0,20
+matrix / plant,Dioon sonorense,0,0,,0,5
+matrix / plant,Dioon spinulosum,10,2,0.0,10,5
+matrix / plant,Dioscorea chouardii,0,0,,0,5
+matrix / plant,Dioscorea pyrenaica,0,0,,0,5
+matrix / plant,Dipsacus fullonum,0,0,,0,5
+matrix / plant,Dorycnium spectabile,0,0,,0,10
+matrix / plant,Draba asterophora,0,0,,0,5
+matrix / plant,Dracaena cinnabari,0,0,,0,5
+matrix / plant,Dracocephalum austriacum,25,5,4.041482339172931,17,10
+matrix / plant,Duguetia neglecta,0,0,,0,10
+matrix / plant,Echeveria longissima,0,0,,0,25
+matrix / plant,Echinacea angustifolia,20,4,4.7589867080221495,12,25
+matrix / plant,Echinocactus platyacanthus,30,6,6.231965745513892,13,10
+matrix / plant,Echinospartum ibericum,0,0,,0,5
+matrix / plant,Encephalartos cycadifolius,0,0,,0,5
+matrix / plant,Encephalartos villosus,0,0,,0,5
+matrix / plant,Entandrophragma cylindricum,0,0,,0,5
+matrix / plant,Eperua falcata,0,0,,0,5
+matrix / plant,Epilobium latifolium,0,0,,0,35
+matrix / plant,Epipactis atrorubens,0,0,,0,15
+matrix / plant,Erigeron kachinensis,0,0,,0,5
+matrix / plant,Eriogonum longifolium,0,0,,0,5
+matrix / plant,Eritrichium caucasicum,0,0,,0,10
+matrix / plant,Erodium paularense,10,2,5.575129705435249,4,5
+matrix / plant,Erycina crista-galli,10,2,8.781703011787833,4,10
+matrix / plant,Eryngium alpinum,30,6,5.586196589757197,18,40
+matrix / plant,Eryngium cuneifolium,0,0,,0,10
+matrix / plant,Eryngium maritimum,0,0,,0,5
+matrix / plant,Erythronium japonicum,0,0,,0,15
+matrix / plant,Escobaria robbinsorum,0,0,,0,5
+matrix / plant,Escontria chiotilla,0,0,,0,5
+matrix / plant,Eupatorium perfoliatum,0,0,,0,5
+matrix / plant,Eupatorium resinosum,0,0,,0,10
+matrix / plant,Euphorbia fontqueriana,0,0,,0,15
+matrix / plant,Euphorbia telephioides,15,3,5.168613974111113,9,10
+matrix / plant,Euterpe edulis,0,0,,0,15
+matrix / plant,Euterpe precatoria,0,0,,0,15
+matrix / plant,Fabiana imbricata,0,0,,0,40
+matrix / plant,Fagus crenata,0,0,,0,5
+matrix / plant,Festuca eskia,0,0,,0,10
+matrix / plant,Frasera speciosa,0,0,,0,45
+matrix / plant,Fritillaria biflora,0,0,,0,5
+matrix / plant,Fritillaria meleagris,0,0,,0,5
+matrix / plant,Fumana procumbens,0,0,,0,5
+matrix / plant,Gardenia actinocarpa,0,0,,0,5
+matrix / plant,Gentiana pneumonanthe,0,0,,0,15
+matrix / plant,Geonoma macrostachys,0,0,,0,5
+matrix / plant,Geonoma pohliana,0,0,,0,5
+matrix / plant,Geranium sylvaticum,0,0,,0,40
+matrix / plant,Geum reptans,10,2,7.297841846666661,2,5
+matrix / plant,Geum rivale,0,0,,0,5
+matrix / plant,Gracilaria gracilis,10,2,2.1268979923988263,10,5
+matrix / plant,Grias peruviana,0,0,,0,5
+matrix / plant,Guaiacum sanctum,0,0,,0,10
+matrix / plant,Guarianthe aurantiaca,0,0,,0,5
+matrix / plant,Harrisia fragrans,0,0,,0,5
+matrix / plant,Helenium virginicum,0,0,,0,5
+matrix / plant,Helianthemum juliae,0,0,,0,15
+matrix / plant,Helianthemum polygonoides,0,0,,0,5
+matrix / plant,Helianthemum teneriffae,0,0,,0,10
+matrix / plant,Helianthus divaricatus,10,2,1.4976549248432791,10,5
+matrix / plant,Heliconia acuminata,0,0,,0,60
+matrix / plant,Heteropsis macrophylla,0,0,,0,5
+matrix / plant,Heteropsis oblongifolia,0,0,,0,5
+matrix / plant,Hilaria mutica,0,0,,0,5
+matrix / plant,Horkelia congesta,0,0,,0,5
+matrix / plant,Hydrangea paniculata,0,0,,0,5
+matrix / plant,Hydrastis canadensis,25,5,39.15657631805569,10,10
+matrix / plant,Hylocomium splendens,10,2,1.5745130485071628,10,20
+matrix / plant,Hyparrhenia diplandra,0,0,,0,5
+matrix / plant,Hypericum cumulicola,0,0,,0,30
+matrix / plant,Hypochaeris radicata,40,8,10.47712435398729,14,30
+matrix / plant,Ipomoea leptophylla,0,0,,0,5
+matrix / plant,Ipomopsis aggregata,0,0,,0,5
+matrix / plant,Ipomopsis tenuituba,0,0,,0,5
+matrix / plant,Iriartea deltoidea,0,0,,0,5
+matrix / plant,Iris germanica,0,0,,0,5
+matrix / plant,Jacobaea vulgaris,60,12,0.0,60,30
+matrix / plant,Jacquiniella leucomelana,0,0,,0,5
+matrix / plant,Jacquiniella teretifolia,0,0,,0,5
+matrix / plant,Juniperus procera,0,0,,0,5
+matrix / plant,Jurinea fontqueri,0,0,,0,10
+matrix / plant,Khaya senegalensis,75,15,11.181673317541351,28,60
+matrix / plant,Knautia arvensis,0,0,,0,5
+matrix / plant,Kosteletzkya pentacarpos,0,0,,0,5
+matrix / plant,Kunkeliella subsucculenta,0,0,,0,10
+matrix / plant,Lantana camara,0,0,,0,35
+matrix / plant,Laserpitium longiradium,0,0,,0,10
+matrix / plant,Lathyrus vernus,25,5,10.732463219831988,10,15
+matrix / plant,Lechea cernua,0,0,,0,15
+matrix / plant,Lechea deckertii,0,0,,0,15
+matrix / plant,Lepanthes acuminata,0,0,,0,5
+matrix / plant,Lepidium davisii,0,0,,0,15
+matrix / plant,Lepidocaryum tenue,0,0,,0,5
+matrix / plant,Leptocoryphium lanatum,0,0,,0,5
+matrix / plant,Lespedeza juncea,0,0,,0,35
+matrix / plant,Lespedeza virginica,0,0,,0,10
+matrix / plant,Liatris scariosa,0,0,,0,5
+matrix / plant,Ligularia sibirica,20,4,8.220262032834242,7,5
+matrix / plant,Limonium carolinianum,0,0,,0,5
+matrix / plant,Limonium erectum,0,0,,0,5
+matrix / plant,Limonium geronense,0,0,,0,5
+matrix / plant,Limonium malacitanum,0,0,,0,10
+matrix / plant,Lindera benzoin,0,0,,0,15
+matrix / plant,Lindera umbellata,0,0,,0,5
+matrix / plant,Linnaea borealis,0,0,,0,5
+matrix / plant,Linum catharticum,0,0,,0,5
+matrix / plant,Linum flavum,0,0,,0,5
+matrix / plant,Linum tenuifolium,0,0,,0,5
+matrix / plant,Lomatium bradshawii,30,6,4.883748429295126,20,40
+matrix / plant,Lomatium cookii,10,2,28.779511959082342,0,5
+matrix / plant,Lonicera maackii,0,0,,0,5
+matrix / plant,Lophophora diffusa,0,0,,0,5
+matrix / plant,Lotus arinagensis,20,4,8.092953470408931,4,10
+matrix / plant,Lupinus arboreus,0,0,,0,5
+matrix / plant,Lupinus lepidus,0,0,,0,15
+matrix / plant,Lupinus tidestromii,30,6,13.485699543463584,7,15
+matrix / plant,Lycaste aromatica,0,0,,0,5
+matrix / plant,Magnolia fordiana,0,0,,0,5
+matrix / plant,Magnolia macrophylla,0,0,,0,20
+matrix / plant,Magnolia salicifolia,0,0,,0,5
+matrix / plant,Mammillaria crucigera,0,0,,0,10
+matrix / plant,Mammillaria dixanthocentron,0,0,,0,5
+matrix / plant,Mammillaria gaumeri,45,9,12.454863180164317,15,15
+matrix / plant,Mammillaria hernandezii,10,2,19.913534596231365,0,10
+matrix / plant,Mammillaria huitzilopochtli,0,0,,0,20
+matrix / plant,Mammillaria magnimamma,0,0,,0,10
+matrix / plant,Mammillaria napina,0,0,,0,10
+matrix / plant,Mammillaria pectinifera,0,0,,0,10
+matrix / plant,Mammillaria solisioides,0,0,,0,5
+matrix / plant,Mammillaria supertexta,0,0,,0,5
+matrix / plant,Manilkara zapota,0,0,,0,5
+matrix / plant,Mauritia flexuosa,0,0,,0,5
+matrix / plant,Melaleuca viridiflora,0,0,,0,15
+matrix / plant,Melocactus bahiensis,0,0,,0,5
+matrix / plant,Melocactus ernestii,10,2,14.346373043415927,0,5
+matrix / plant,Mezilaurus mahuba,0,0,,0,5
+matrix / plant,Miconia albicans,0,0,,0,15
+matrix / plant,Miconia prasina,0,0,,0,5
+matrix / plant,Microberlinia bisulcata,0,0,,0,10
+matrix / plant,Mimulus cardinalis,30,6,5.671203775327637,15,10
+matrix / plant,Mimulus guttatus,0,0,,0,5
+matrix / plant,Mimulus lewisii,35,7,21.26465738217383,0,15
+matrix / plant,Minuartia obtusiloba,0,0,,0,5
+matrix / plant,Miscanthus giganteus,0,0,,0,5
+matrix / plant,Molinia caerulea,0,0,,0,10
+matrix / plant,Mora paraensis,0,0,,0,5
+matrix / plant,Myrsine guianensis,0,0,,0,10
+matrix / plant,Narcissus poeticus,0,0,,0,5
+matrix / plant,Narcissus pseudonarcissus,0,0,,0,5
+matrix / plant,Nardostachys jatamansi,0,0,,0,10
+matrix / plant,Neobuxbaumia macrocephala,0,0,,0,10
+matrix / plant,Neobuxbaumia mezcalaensis,0,0,,0,20
+matrix / plant,Neobuxbaumia polylopha,0,0,,0,10
+matrix / plant,Neobuxbaumia tetetzo,0,0,,0,30
+matrix / plant,Neotinea ustulata,0,0,,0,5
+matrix / plant,Nothofagus fusca,0,0,,0,5
+matrix / plant,Oenothera deltoides,0,0,,0,5
+matrix / plant,Olearia flocktoniae,0,0,,0,5
+matrix / plant,Oncidium poikilostalix,0,0,,0,10
+matrix / plant,Ophrys sphegodes,0,0,,0,10
+matrix / plant,Opuntia macrocentra,0,0,,0,5
+matrix / plant,Opuntia microdasys,0,0,,0,5
+matrix / plant,Opuntia rastrera,0,0,,0,20
+matrix / plant,Orchis purpurea,0,0,,0,5
+matrix / plant,Oxalis acetosella,15,3,14.996659895346445,1,5
+matrix / plant,Oxandra asbeckii,0,0,,0,5
+matrix / plant,Oxytropis jabalambrensis,0,0,,0,15
+matrix / plant,Pachycereus pecten-aboriginum,0,0,,0,10
+matrix / plant,Paeonia officinalis,0,0,,0,10
+matrix / plant,Panax quinquefolius,0,0,,0,45
+matrix / plant,Parashorea chinensis,0,0,,0,5
+matrix / plant,Parkinsonia aculeata,0,0,,0,5
+matrix / plant,Parolinia glabriuscula,0,0,,0,5
+matrix / plant,Paronychia jamesii,0,0,,0,5
+matrix / plant,Paronychia pulvinata,0,0,,0,5
+matrix / plant,Pedicularis furbishiae,0,0,,0,5
+matrix / plant,Pediocactus bradyi,45,9,11.701273172194242,8,15
+matrix / plant,Pentaclethra macroloba,0,0,,0,5
+matrix / plant,Periandra mediterranea,0,0,,0,10
+matrix / plant,Persoonia bargoensis,0,0,,0,5
+matrix / plant,Persoonia glaucescens,0,0,,0,5
+matrix / plant,Persoonia lanceolata,0,0,,0,5
+matrix / plant,Persoonia mollis,0,0,,0,10
+matrix / plant,Petrocoptis pyrenaica,0,0,,0,10
+matrix / plant,Petrophile pulchella,0,0,,0,5
+matrix / plant,Phaseolus lunatus,0,0,,0,5
+matrix / plant,Phyllanthus emblica,0,0,,0,80
+matrix / plant,Phyllanthus indofischeri,0,0,,0,20
+matrix / plant,Physaria ovalifolia,0,0,,0,5
+matrix / plant,Phytelephas seemannii,0,0,,0,5
+matrix / plant,Picea glehnii,0,0,,0,5
+matrix / plant,Pilosella floribunda,0,0,,0,5
+matrix / plant,Pimpinella saxifraga,0,0,,0,30
+matrix / plant,Pinguicula alpina,0,0,,0,5
+matrix / plant,Pinguicula villosa,0,0,,0,5
+matrix / plant,Pinguicula vulgaris,0,0,,0,5
+matrix / plant,Pinus fenzeliana,0,0,,0,5
+matrix / plant,Pinus lambertiana,0,0,,0,10
+matrix / plant,Pinus maximartinezii,0,0,,0,5
+matrix / plant,Pinus nigra,0,0,,0,10
+matrix / plant,Pinus palustris,0,0,,0,5
+matrix / plant,Pinus radiata,0,0,,0,5
+matrix / plant,Pinus strobus,0,0,,0,5
+matrix / plant,Piriqueta cistoides,0,0,,0,5
+matrix / plant,Pityopsis aspera,0,0,,0,60
+matrix / plant,Plantago coronopus,45,9,11.413179077217817,10,20
+matrix / plant,Plantago media,0,0,,0,5
+matrix / plant,Platymiscium filipes,0,0,,0,5
+matrix / plant,Poa alpina,0,0,,0,15
+matrix / plant,Podophyllum peltatum,0,0,,0,5
+matrix / plant,Polemonium van-bruntiae,0,0,,0,15
+matrix / plant,Polygonella basiramia,0,0,,0,15
+matrix / plant,Polygonella robusta,0,0,,0,10
+matrix / plant,Potentilla anserina,0,0,,0,5
+matrix / plant,Potentilla recta,0,0,,0,15
+matrix / plant,Prasophyllum correctum,0,0,,0,5
+matrix / plant,Primula elatior,0,0,,0,5
+matrix / plant,Primula farinosa,15,3,12.069678418588039,4,45
+matrix / plant,Primula veris,0,0,,0,55
+matrix / plant,Primula vulgaris,15,3,2.4661576151771345,14,25
+matrix / plant,Prosartes lanuginosa,0,0,,0,5
+matrix / plant,Prosopis glandulosa,0,0,,0,5
+matrix / plant,Prosopis laevigata,0,0,,0,5
+matrix / plant,Prunus africana,20,4,0.0,20,20
+matrix / plant,Prunus serotina,0,0,,0,5
+matrix / plant,Pseudomisopates rivas-martinezii,10,2,7.908022312987751,2,5
+matrix / plant,Pseudophoenix sargentii,0,0,,0,5
+matrix / plant,Psidium guajava,0,0,,0,5
+matrix / plant,Psoralea esculenta,15,3,2.6383315900254947,13,5
+matrix / plant,Psoralea tenuiflora,0,0,,0,5
+matrix / plant,Pterocarpus angolensis,0,0,,0,5
+matrix / plant,Pterocarya rhoifolia,0,0,,0,5
+matrix / plant,Pterocereus gaumeri,0,0,,0,15
+matrix / plant,Ptychosperma macarthurii,0,0,,0,5
+matrix / plant,Purshia subintegra,0,0,,0,5
+matrix / plant,Pyrrocoma radiata,115,23,8.097162001543243,48,25
+matrix / plant,Pyxidanthera brevifolia,0,0,,0,15
+matrix / plant,Quercus rugosa,0,0,,0,5
+matrix / plant,Ramonda myconi,35,7,5.17041730819802,24,20
+matrix / plant,Ranunculus acris,0,0,,0,5
+matrix / plant,Ranunculus bulbosus,0,0,,0,10
+matrix / plant,Ranunculus peltatus,0,0,,0,10
+matrix / plant,Ranunculus repens,0,0,,0,5
+matrix / plant,Ratibida columnifera,0,0,,0,5
+matrix / plant,Rhizophora mangle,0,0,,0,5
+matrix / plant,Rhododendron maximum,0,0,,0,10
+matrix / plant,Rhododendron ponticum,50,10,11.57392759173724,9,10
+matrix / plant,Rhopalostylis sapida,0,0,,0,5
+matrix / plant,Rosa canina,0,0,,0,5
+matrix / plant,Rosa multiflora,0,0,,0,5
+matrix / plant,Rosmarinus tomentosus,25,5,4.59000063974385,16,10
+matrix / plant,Roupala montana,0,0,,0,15
+matrix / plant,Rourea induta,0,0,,0,15
+matrix / plant,Rubus saxatilis,0,0,,0,5
+matrix / plant,Rubus ursinus,0,0,,0,5
+matrix / plant,Rumex rupestris,0,0,,0,5
+matrix / plant,Rutidosis leptorrhynchoides,0,0,,0,10
+matrix / plant,Rytigynia kigeziensis,0,0,,0,5
+matrix / plant,Sabal minor,0,0,,0,5
+matrix / plant,Sabal yapa,0,0,,0,20
+matrix / plant,Sambucus sieboldiana,0,0,,0,15
+matrix / plant,Sanicula europaea,0,0,,0,20
+matrix / plant,Santolina melidensis,0,0,,0,10
+matrix / plant,Sapium sebiferum,0,0,,0,55
+matrix / plant,Saponaria bellidifolia,35,7,5.003655421305235,21,10
+matrix / plant,Sarcocapnos baetica,0,0,,0,5
+matrix / plant,Sarcocapnos enneaphylla,10,2,25.474454302759362,0,10
+matrix / plant,Sarcocapnos pulcherrima,0,0,,0,10
+matrix / plant,Sarracenia alata,0,0,,0,10
+matrix / plant,Sarracenia purpurea,0,0,,0,25
+matrix / plant,Saussurea medusa,0,0,,0,5
+matrix / plant,Saxifraga aizoides,0,0,,0,20
+matrix / plant,Saxifraga cotyledon,0,0,,0,25
+matrix / plant,Scaphium macropodum,0,0,,0,10
+matrix / plant,Schizachyrium sanguineum,0,0,,0,5
+matrix / plant,Sclerocarya birrea,0,0,,0,5
+matrix / plant,Scorzonera hispanica,0,0,,0,5
+matrix / plant,Scorzonera humilis,0,0,,0,10
+matrix / plant,Serapias cordigera,40,8,7.747791838825282,15,15
+matrix / plant,Shorea leprosula,0,0,,0,5
+matrix / plant,Silene acaulis,65,13,2.168833803867345,62,30
+matrix / plant,Silene ciliata,15,3,22.48771242737788,0,5
+matrix / plant,Silene douglasii,0,0,,0,5
+matrix / plant,Silene regia,0,0,,0,5
+matrix / plant,Silene spaldingii,0,0,,0,5
+matrix / plant,Silene tatarica,0,0,,0,5
+matrix / plant,Solidago altissima,0,0,,0,10
+matrix / plant,Solidago mollis,0,0,,0,5
+matrix / plant,Sonchus pustulatus,0,0,,0,5
+matrix / plant,Spartina alterniflora,0,0,,0,5
+matrix / plant,Sphaeralcea coccinea,0,0,,0,5
+matrix / plant,Sporobolus heterolepis,0,0,,0,10
+matrix / plant,Stachyurus macrocarpus,0,0,,0,5
+matrix / plant,Stenaria nigricans,0,0,,0,5
+matrix / plant,Stenocereus eruca,0,0,,0,10
+matrix / plant,Stryphnodendron microstachyum,0,0,,0,5
+matrix / plant,Succisa pratensis,25,5,10.074015801297268,12,60
+matrix / plant,Swallenia alexandrae,0,0,,0,5
+matrix / plant,Swietenia macrophylla,0,0,,0,15
+matrix / plant,Syagrus coronata,0,0,,0,10
+matrix / plant,Syzygium jambos,0,0,,0,5
+matrix / plant,Taraxacum erythrospermum,0,0,,0,5
+matrix / plant,Taxus floridana,0,0,,0,5
+matrix / plant,Telipogon helleri,0,0,,0,5
+matrix / plant,Tetraberlinia bifoliolata,0,0,,0,10
+matrix / plant,Tetraneuris herbacea,0,0,,0,5
+matrix / plant,Thelesperma megapotamicum,0,0,,0,5
+matrix / plant,Thrinax radiata,20,4,3.310326655999989,20,5
+matrix / plant,Thymus vulgaris,0,0,,0,15
+matrix / plant,Tillandsia brachycaulos,0,0,,0,10
+matrix / plant,Tillandsia deppeana,0,0,,0,5
+matrix / plant,Tillandsia flexuosa,0,0,,0,5
+matrix / plant,Tillandsia juncea,0,0,,0,5
+matrix / plant,Tillandsia multicaulis,0,0,,0,15
+matrix / plant,Tillandsia punctulata,0,0,,0,15
+matrix / plant,Tillandsia recurvata,0,0,,0,10
+matrix / plant,Tillandsia violacea,0,0,,0,5
+matrix / plant,Tolumnia variegata,0,0,,0,20
+matrix / plant,Torreya taxifolia,0,0,,0,5
+matrix / plant,Tragopogon pratensis,0,0,,0,5
+matrix / plant,Trifolium montanum,0,0,,0,5
+matrix / plant,Trifolium pratense,0,0,,0,10
+matrix / plant,Trillium apetalon,0,0,,0,5
+matrix / plant,Trillium camschatcense,0,0,,0,5
+matrix / plant,Trillium grandiflorum,110,22,0.7465229328262052,109,25
+matrix / plant,Trillium ovatum,15,3,7.571813439507006,6,5
+matrix / plant,Trillium persistens,20,4,21.778628254666668,5,10
+matrix / plant,Trollius europaeus,50,10,10.866865537366944,19,15
+matrix / plant,Trollius laxus,60,12,16.10823238266146,8,40
+matrix / plant,Tsuga canadensis,0,0,,0,5
+matrix / plant,Ulex gallii,0,0,,0,10
+matrix / plant,Ulex minor,0,0,,0,10
+matrix / plant,Vella pseudocytisus,20,4,35.42862942281909,0,25
+matrix / plant,Vellozia sinconara,0,0,,0,10
+matrix / plant,Verbascum fontqueri,15,3,0.8776461549282005,14,5
+matrix / plant,Verticordia fimbrilepis,0,0,,0,5
+matrix / plant,Verticordia staminosa,0,0,,0,5
+matrix / plant,Viburnum furcatum,0,0,,0,5
+matrix / plant,Viola elatior,0,0,,0,5
+matrix / plant,Viola persicifolia,10,2,17.240003723503364,0,5
+matrix / plant,Viola pumila,0,0,,0,5
+matrix / plant,Viola sagittata,0,0,,0,5
+matrix / plant,Virola surinamensis,0,0,,0,5
+matrix / plant,Vitaliana primuliflora,0,0,,0,5
+matrix / plant,Vochysia ferruginea,0,0,,0,5
+matrix / plant,Vouacapoua americana,0,0,,0,5
+matrix / plant,Vriesea sanguinolenta,0,0,,0,5
+matrix / plant,Zamia amblyphyllidia,0,0,,0,5
+matrix / plant,Zamia inermis,0,0,,0,5
+matrix / plant,Zea diploperennis,0,0,,0,15
+matrix / animal,Abax parallelepipedus,0,0,,0,10
+matrix / animal,Accipiter cooperii,0,0,,0,5
+matrix / animal,Accipiter gentilis,0,0,,0,5
+matrix / animal,Acipenser fulvescens,0,0,,0,5
+matrix / animal,Acropora cervicornis,0,0,,0,5
+matrix / animal,Adamussium colbecki,0,0,,0,5
+matrix / animal,Aepyceros melampus,0,0,,0,5
+matrix / animal,Agelaius phoeniceus,0,0,,0,5
+matrix / animal,Alcedo atthis,0,0,,0,5
+matrix / animal,Alces alces,0,0,,0,70
+matrix / animal,Alligator mississippiensis,0,0,,0,5
+matrix / animal,Alouatta seniculus,0,0,,0,25
+matrix / animal,Alytes muletensis,0,0,,0,5
+matrix / animal,Amazona vittata,0,0,,0,5
+matrix / animal,Ambloplites rupestris,0,0,,0,5
+matrix / animal,Amietophrynus gutturalis,0,0,,0,5
+matrix / animal,Ammodramus savannarum,0,0,,0,5
+matrix / animal,Amphimedon compressa,10,2,2.721488976936666,10,5
+matrix / animal,Anarhynchus frontalis,0,0,,0,5
+matrix / animal,Anas fulvigula,0,0,,0,5
+matrix / animal,Anas laysanensis,0,0,,0,10
+matrix / animal,Anas platyrhynchos,0,0,,0,15
+matrix / animal,Anaxyrus boreas,0,0,,0,5
+matrix / animal,Anser anser,0,0,,0,5
+matrix / animal,Anser caerulescens,0,0,,0,5
+matrix / animal,Antechinus agilis,0,0,,0,5
+matrix / animal,Anthropoides paradiseus,0,0,,0,5
+matrix / animal,Apalone mutica,0,0,,0,5
+matrix / animal,Apalone spinifera,0,0,,0,5
+matrix / animal,Aquila fasciata,0,0,,0,15
+matrix / animal,Ara glaucogularis,0,0,,0,5
+matrix / animal,Arctica islandica,0,0,,0,5
+matrix / animal,Arctocephalus australis,0,0,,0,5
+matrix / animal,Assa darlingtoni,0,0,,0,5
+matrix / animal,Astroblepus ubidiai,0,0,,0,5
+matrix / animal,Bonasa umbellus,0,0,,0,10
+matrix / animal,Bos taurus,0,0,,0,5
+matrix / animal,Bostrychia hagedash,0,0,,0,5
+matrix / animal,Brachyteles hypoxanthus,0,0,,0,10
+matrix / animal,Branta leucopsis,0,0,,0,15
+matrix / animal,Bubo virginianus,0,0,,0,5
+matrix / animal,Buteo jamaicensis,0,0,,0,5
+matrix / animal,Buteo lineatus,0,0,,0,5
+matrix / animal,Buteo solitarius,0,0,,0,5
+matrix / animal,Caiman crocodilus,0,0,,0,5
+matrix / animal,Calidris temminckii,0,0,,0,5
+matrix / animal,Callorhinus ursinus,0,0,,0,5
+matrix / animal,Callospermophilus lateralis,0,0,,0,5
+matrix / animal,Calyptorhynchus lathami,0,0,,0,10
+matrix / animal,Campylorhynchus brunneicapillus,0,0,,0,5
+matrix / animal,Canis latrans,0,0,,0,5
+matrix / animal,Canis lupus,0,0,,0,25
+matrix / animal,Capra ibex,0,0,,0,10
+matrix / animal,Cardisoma guanhumi,25,5,9.52989899332501,5,10
+matrix / animal,Caretta caretta,0,0,,0,35
+matrix / animal,Castor canadensis,0,0,,0,5
+matrix / animal,Catostomus catostomus,0,0,,0,5
+matrix / animal,Catostomus commersoni,0,0,,0,5
+matrix / animal,Cebus capucinus,0,0,,0,10
+matrix / animal,Centrocercus minimus,0,0,,0,5
+matrix / animal,Centrocercus urophasianus,0,0,,0,5
+matrix / animal,Cercopithecus mitis,0,0,,0,5
+matrix / animal,Cervus canadensis,0,0,,0,10
+matrix / animal,Cervus elaphus,0,0,,0,15
+matrix / animal,Chelodina expansa,0,0,,0,10
+matrix / animal,Chelonia mydas,0,0,,0,10
+matrix / animal,Chelydra serpentina,0,0,,0,20
+matrix / animal,Chen caerulescens,0,0,,0,5
+matrix / animal,Chlorocebus aethiops,0,0,,0,5
+matrix / animal,Chrosomus oreas,0,0,,0,5
+matrix / animal,Chrysemys picta,0,0,,0,15
+matrix / animal,Ciconia ciconia,0,0,,0,10
+matrix / animal,Cistothorus palustris,0,0,,0,5
+matrix / animal,Clemmys guttata,0,0,,0,10
+matrix / animal,Clinostomus elongatus,0,0,,0,5
+matrix / animal,Clinostomus funduloides,0,0,,0,5
+matrix / animal,Colias alexandra,0,0,,0,5
+matrix / animal,Connochaetes taurinus,0,0,,0,5
+matrix / animal,Coragyps atratus,0,0,,0,10
+matrix / animal,Cottus bairdi,0,0,,0,5
+matrix / animal,Crocodylus johnsoni,0,0,,0,20
+matrix / animal,Crocodylus niloticus,0,0,,0,5
+matrix / animal,Cryptophis nigrescens,0,0,,0,5
+matrix / animal,Cyanistes caeruleus,0,0,,0,5
+matrix / animal,Cyprinus carpio,0,0,,0,5
+matrix / animal,Dama dama,0,0,,0,5
+matrix / animal,Dasypus novemcinctus,0,0,,0,5
+matrix / animal,Dendragapus obscurus,0,0,,0,5
+matrix / animal,Diadema antillarum,0,0,,0,5
+matrix / animal,Diceros bicornis,0,0,,0,5
+matrix / animal,Diomedea exulans,0,0,,0,5
+matrix / animal,Diploria strigosa,0,0,,0,5
+matrix / animal,Dipodomys spectabilis,0,0,,0,10
+matrix / animal,Drymarchon couperi,0,0,,0,5
+matrix / animal,Dryocopus pileatus,0,0,,0,5
+matrix / animal,Dugong dugon,0,0,,0,5
+matrix / animal,Eidolon helvum,0,0,,0,5
+matrix / animal,Elephas maximus,0,0,,0,5
+matrix / animal,Emydura macquarii,0,0,,0,10
+matrix / animal,Enhydra lutris,0,0,,0,5
+matrix / animal,Entosphenus macrostomus,0,0,,0,5
+matrix / animal,Epidalea calamita,0,0,,0,5
+matrix / animal,Epinephelus morio,0,0,,0,5
+matrix / animal,Erimyzon sucetta,0,0,,0,5
+matrix / animal,Erythrocebus patas,0,0,,0,5
+matrix / animal,Esox lucius,0,0,,0,20
+matrix / animal,Etheostoma flabellare,0,0,,0,5
+matrix / animal,Eubalaena glacialis,0,0,,0,10
+matrix / animal,Eumetopias jubatus,0,0,,0,15
+matrix / animal,Falco concolor,0,0,,0,5
+matrix / animal,Falco naumanni,0,0,,0,5
+matrix / animal,Falco peregrinus,0,0,,0,15
+matrix / animal,Felis catus,0,0,,0,5
+matrix / animal,Forpus passerinus,0,0,,0,10
+matrix / animal,Fratercula arctica,0,0,,0,5
+matrix / animal,Fulmarus glacialis,0,0,,0,10
+matrix / animal,Gavia immer,0,0,,0,5
+matrix / animal,Gemma gemma,0,0,,0,5
+matrix / animal,Genypterus blacodes,0,0,,0,20
+matrix / animal,Geocrinia alba,0,0,,0,5
+matrix / animal,Geocrinia vitellina,0,0,,0,5
+matrix / animal,Geukensia demissa,0,0,,0,5
+matrix / animal,Giraffa camelopardalis,0,0,,0,5
+matrix / animal,Globicephala macrorhynchus,0,0,,0,10
+matrix / animal,Gopherus agassizii,0,0,,0,30
+matrix / animal,Gorilla beringei,0,0,,0,10
+matrix / animal,Gulo gulo,0,0,,0,5
+matrix / animal,Gyps coprotheres,0,0,,0,5
+matrix / animal,Gyps fulvus,0,0,,0,5
+matrix / animal,Haematopus ostralegus,0,0,,0,5
+matrix / animal,Haliaeetus albicilla,0,0,,0,5
+matrix / animal,Halichoerus grypus,0,0,,0,10
+matrix / animal,Haliotis laevigata,0,0,,0,5
+matrix / animal,Haliotis rufescens,0,0,,0,5
+matrix / animal,Haliotis sorenseni,0,0,,0,5
+matrix / animal,Hemitragus jemlahicus,0,0,,0,5
+matrix / animal,Himantopus novaezelandiae,0,0,,0,25
+matrix / animal,Hippocamelus bisulcus,0,0,,0,5
+matrix / animal,Hirundo rustica,0,0,,0,5
+matrix / animal,Hoplocephalus bungaroides,0,0,,0,5
+matrix / animal,Hydroprogne caspia,0,0,,0,5
+matrix / animal,Hypseleotris klunzingeri,0,0,,0,5
+matrix / animal,Hystrix refossa,0,0,,0,5
+matrix / animal,Isurus oxyrinchus,0,0,,0,20
+matrix / animal,Jynx torquilla,0,0,,0,5
+matrix / animal,Kinosternon integrum,0,0,,0,5
+matrix / animal,Kinosternon subrubrum,0,0,,0,15
+matrix / animal,Kobus ellipsiprymnus,0,0,,0,20
+matrix / animal,Lacerta agilis,0,0,,0,5
+matrix / animal,Lagopus leucura,0,0,,0,5
+matrix / animal,Lagopus muta,0,0,,0,10
+matrix / animal,Lagothrix lagotricha,0,0,,0,5
+matrix / animal,Lampetra richardsoni,0,0,,0,5
+matrix / animal,Larus argentatus,0,0,,0,5
+matrix / animal,Larus ridibundus,0,0,,0,5
+matrix / animal,Lasaea rubra,0,0,,0,5
+matrix / animal,Lemmus lemmus,0,0,,0,5
+matrix / animal,Leopardus pardalis,0,0,,0,10
+matrix / animal,Leptonychotes weddellii,0,0,,0,10
+matrix / animal,Lepus americanus,0,0,,0,5
+matrix / animal,Lepus europaeus,0,0,,0,10
+matrix / animal,Lissarca miliaris,0,0,,0,5
+matrix / animal,Lissarca notorcadensis,0,0,,0,5
+matrix / animal,Lithobates areolatus,0,0,,0,45
+matrix / animal,Lontra canadensis,0,0,,0,5
+matrix / animal,Lycalopex culpaeus,0,0,,0,10
+matrix / animal,Lycaon pictus,0,0,,0,5
+matrix / animal,Lynx canadensis,0,0,,0,5
+matrix / animal,Lynx rufus,0,0,,0,10
+matrix / animal,Macaca mulatta,0,0,,0,30
+matrix / animal,Maccullochella peelii,0,0,,0,10
+matrix / animal,Macquaria ambigua,0,0,,0,10
+matrix / animal,Macropus eugenii,25,5,10.484923811533335,11,10
+matrix / animal,Malaclemys terrapin,0,0,,0,5
+matrix / animal,Marmota flaviventris,0,0,,0,10
+matrix / animal,Melanogrammus aeglefinus,0,0,,0,5
+matrix / animal,Mesocentrotus franciscanus,0,0,,0,5
+matrix / animal,Milvus migrans,0,0,,0,5
+matrix / animal,Mirounga angustirostris,0,0,,0,5
+matrix / animal,Mirounga leonina,0,0,,0,5
+matrix / animal,Morone saxatilis,0,0,,0,5
+matrix / animal,Mustela erminea,0,0,,0,5
+matrix / animal,Mya arenaria,0,0,,0,5
+matrix / animal,Nipponia nippon,0,0,,0,5
+matrix / animal,Nocomis leptocephalus,0,0,,0,5
+matrix / animal,Notropis anogenus,0,0,,0,5
+matrix / animal,Notropis photogenis,0,0,,0,5
+matrix / animal,Nuttallia obscurata,0,0,,0,5
+matrix / animal,Odocoileus virginianus,0,0,,0,15
+matrix / animal,Oncorhynchus clarkii,0,0,,0,10
+matrix / animal,Oncorhynchus gilae,0,0,,0,5
+matrix / animal,Oncorhynchus tshawytscha,0,0,,0,5
+matrix / animal,Onychogalea fraenata,0,0,,0,5
+matrix / animal,Orcinus orca,0,0,,0,20
+matrix / animal,Ovis aries,0,0,,0,5
+matrix / animal,Ovis canadensis,0,0,,0,30
+matrix / animal,Pagurus longicarpus,0,0,,0,30
+matrix / animal,Palaemonetes pugio,0,0,,0,5
+matrix / animal,Pan troglodytes,0,0,,0,5
+matrix / animal,Panopea generosa,0,0,,0,5
+matrix / animal,Panthera pardus,0,0,,0,15
+matrix / animal,Papio cynocephalus,0,0,,0,5
+matrix / animal,Paramuricea clavata,10,2,12.630703102308303,0,10
+matrix / animal,Parus major,0,0,,0,5
+matrix / animal,Percina copelandi,0,0,,0,5
+matrix / animal,Perisoreus canadensis,0,0,,0,5
+matrix / animal,Pernis apivorus,0,0,,0,10
+matrix / animal,Petauroides volans,0,0,,0,5
+matrix / animal,Petronia petronia,0,0,,0,5
+matrix / animal,Phacochoerus aethiopicus,0,0,,0,5
+matrix / animal,Phalacrocorax auritus,0,0,,0,5
+matrix / animal,Phalacrocorax carbo,0,0,,0,5
+matrix / animal,Phascolarctos cinereus,0,0,,0,25
+matrix / animal,Phoca vitulina,0,0,,0,10
+matrix / animal,Phocarctos hookeri,0,0,,0,10
+matrix / animal,Phoebastria immutabilis,0,0,,0,5
+matrix / animal,Phrynosoma cornutum,0,0,,0,5
+matrix / animal,Physeter macrocephalus,0,0,,0,5
+matrix / animal,Picoides arcticus,0,0,,0,15
+matrix / animal,Picoides borealis,0,0,,0,5
+matrix / animal,Pimephales promelas,0,0,,0,25
+matrix / animal,Platalea minor,0,0,,0,10
+matrix / animal,Pocillopora damicornis,0,0,,0,10
+matrix / animal,Podocnemis expansa,0,0,,0,5
+matrix / animal,Podocnemis lewyana,0,0,,0,5
+matrix / animal,Poecile atricapillus,0,0,,0,5
+matrix / animal,Pongo abelii,0,0,,0,5
+matrix / animal,Porites astreoides,0,0,,0,5
+matrix / animal,Presbytis thomasi,0,0,,0,5
+matrix / animal,Procyon lotor,0,0,,0,5
+matrix / animal,Propithecus edwardsi,0,0,,0,5
+matrix / animal,Propithecus verreauxi,0,0,,0,5
+matrix / animal,Pseudocheirus peregrinus,0,0,,0,5
+matrix / animal,Puffinus auricularis,0,0,,0,30
+matrix / animal,Puffinus tenuirostris,0,0,,0,5
+matrix / animal,Puma concolor,0,0,,0,80
+matrix / animal,Pygoscelis adeliae,0,0,,0,5
+matrix / animal,Pylodictis olivaris,0,0,,0,10
+matrix / animal,Rana aurora,0,0,,0,5
+matrix / animal,Rana catesbeiana,0,0,,0,5
+matrix / animal,Rana temporaria,0,0,,0,15
+matrix / animal,Rangifer tarandus,0,0,,0,15
+matrix / animal,Rattus fuscipes,0,0,,0,5
+matrix / animal,Retropinna semoni,0,0,,0,5
+matrix / animal,Rissa tridactyla,0,0,,0,5
+matrix / animal,Rutilus rutilus,0,0,,0,5
+matrix / animal,Saguinus fuscicollis,0,0,,0,5
+matrix / animal,Saguinus imperator,0,0,,0,5
+matrix / animal,Salmo salar,0,0,,0,5
+matrix / animal,Salvelinus confluentus,0,0,,0,15
+matrix / animal,Sceloporus arenicolus,0,0,,0,5
+matrix / animal,Sceloporus grammicus,0,0,,0,5
+matrix / animal,Sceloporus mucronatus,0,0,,0,5
+matrix / animal,Sciurus niger,0,0,,0,5
+matrix / animal,Scolytus ventralis,0,0,,0,10
+matrix / animal,Setophaga cerulea,0,0,,0,10
+matrix / animal,Sousa chinensis,0,0,,0,5
+matrix / animal,Sparisoma viride,0,0,,0,5
+matrix / animal,Spermophilus dauricus,0,0,,0,5
+matrix / animal,Sprattus sprattus,0,0,,0,5
+matrix / animal,Stellifer illecebrosus,0,0,,0,5
+matrix / animal,Stercorarius longicaudus,0,0,,0,15
+matrix / animal,Sterna hirundo,0,0,,0,15
+matrix / animal,Sternula antillarum,0,0,,0,35
+matrix / animal,Strix occidentalis,0,0,,0,15
+matrix / animal,Sturnella neglecta,0,0,,0,5
+matrix / animal,Sus scrofa,0,0,,0,20
+matrix / animal,Tamias striatus,30,6,8.066213482130955,16,30
+matrix / animal,Tamiasciurus douglasii,0,0,,0,5
+matrix / animal,Tamiasciurus hudsonicus,0,0,,0,5
+matrix / animal,Tautogolabrus adspersus,0,0,,0,5
+matrix / animal,Thalassarche melanophris,0,0,,0,10
+matrix / animal,Tridacna gigas,0,0,,0,5
+matrix / animal,Turdus torquatus,0,0,,0,5
+matrix / animal,Tympanuchus cupido,0,0,,0,5
+matrix / animal,Umbonium costatum,0,0,,0,5
+matrix / animal,Upupa epops,0,0,,0,5
+matrix / animal,Urocitellus armatus,0,0,,0,25
+matrix / animal,Urocitellus beldingi,0,0,,0,5
+matrix / animal,Urocitellus columbianus,0,0,,0,40
+matrix / animal,Urocyon littoralis,0,0,,0,5
+matrix / animal,Ursus americanus,0,0,,0,55
+matrix / animal,Ursus arctos,0,0,,0,45
+matrix / animal,Ursus maritimus,0,0,,0,5
+matrix / animal,Vermivora chrysoptera,0,0,,0,5
+matrix / animal,Vipera aspis,0,0,,0,5
+matrix / animal,Vireo atricapilla,0,0,,0,5
+matrix / animal,Vulpes vulpes,0,0,,0,40
+matrix / animal,Xenosaurus grandis,0,0,,0,5
+matrix / animal,Xenosaurus platyceps,10,2,47.16100956266666,0,5
+matrix / animal,Yoldia notabilis,0,0,,0,5
+matrix / animal,Zalophus californianus,0,0,,0,10
+matrix / animal,Zenaida macroura,0,0,,0,10
+matrix / animal,Zingel asper,0,0,,0,5
+matrix / animal,Zoarces viviparus,0,0,,0,15
+matrix / animal,Zootoca vivipara,0,0,,0,5

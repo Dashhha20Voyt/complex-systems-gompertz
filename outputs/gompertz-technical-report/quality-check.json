@@ -1,0 +1,31 @@
+{
+  "pdf_pages": 6,
+  "page_text_characters": [
+    1820,
+    2030,
+    1801,
+    2353,
+    1785,
+    3815
+  ],
+  "pdf_sha256": "9c3f219f87bfcedcf9210feeb9decbdbefe6fad64e8f0a74d06d3ea022e8a7f0",
+  "lean_source_sha256": "7a902ee595c92b97e2f52ae44edcd4f14b03f62f60b1d823430d59eedffa7f21",
+  "references": 14,
+  "rendered_every_page": true,
+  "visual_review": "All six final pages inspected; formulas, Cyrillic fonts, table, figure and bibliography checked.",
+  "report_formula_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "glyph_review": "Missing Times New Roman symbols U+223C and U+226A embedded with STIX font fallback.",
+  "metadata_review": "14 distinct scientific works, journal/preprint versions linked; 1 separately labelled software reference.",
+  "title_scope_review": "Conditional universality; all-complex-systems claim rejected.",
+  "source_reading_limit": "Source 7 supplementary mathematical derivation not independently inspected."
+}

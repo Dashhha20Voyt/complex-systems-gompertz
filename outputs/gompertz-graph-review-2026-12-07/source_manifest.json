@@ -1,0 +1,457 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "evidence_id": "E001",
+      "source_type": "journal_article",
+      "title": "Diversity of ageing across the tree of life",
+      "authors": [
+        "Owen R. Jones et al."
+      ],
+      "year": 2014,
+      "identifiers": {
+        "doi": "10.1038/nature12789",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1038/nature12789"
+      },
+      "locator": "Fig. 1; pp. 170–172",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E002",
+      "source_type": "journal_article",
+      "title": "Aging – What it is and how to measure it",
+      "authors": [
+        "Maryam Keshavarz",
+        "Kan Xie",
+        "Daniele Bano",
+        "Dan Ehninger"
+      ],
+      "year": 2023,
+      "identifiers": {
+        "doi": "10.1016/j.mad.2023.111837",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1016/j.mad.2023.111837"
+      },
+      "locator": "Fig. 1; Box 1",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E003",
+      "source_type": "journal_article",
+      "title": "Redundancy and Biological Aging",
+      "authors": [
+        "H. A. Johnson"
+      ],
+      "year": 1963,
+      "identifiers": {
+        "doi": "10.1126/science.141.3584.910",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1126/science.141.3584.910"
+      },
+      "locator": "Аннотация PubMed",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E004",
+      "source_type": "journal_article",
+      "title": "The reliability theory of aging and longevity",
+      "authors": [
+        "Leonid A. Gavrilov",
+        "Natalia S. Gavrilova"
+      ],
+      "year": 2001,
+      "identifiers": {
+        "doi": "10.1006/jtbi.2001.2430",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1006/jtbi.2001.2430"
+      },
+      "locator": "Разделы 3–4; Appendix A",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E005",
+      "source_type": "chapter",
+      "title": "Probabilistic Logics and the Synthesis of Reliable Organisms From Unreliable Components",
+      "authors": [
+        "John von Neumann"
+      ],
+      "year": 1956,
+      "identifiers": {
+        "doi": "10.1515/9781400882618-003",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1515/9781400882618-003"
+      },
+      "locator": "Метаданные издателя",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E006",
+      "source_type": "journal_article",
+      "title": "Hazard rate ordering of order statistics and systems",
+      "authors": [
+        "Jorge Navarro",
+        "Moshe Shaked"
+      ],
+      "year": 2006,
+      "identifiers": {
+        "doi": "10.1239/jap/1152413730",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1239/jap/1152413730"
+      },
+      "locator": "Раздел 3; Table 1, system 16; Samaniego signature",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E007",
+      "source_type": "journal_article",
+      "title": "The evolution of senescence in multi-component systems",
+      "authors": [
+        "Robert A. Laird",
+        "Thomas N. Sherratt"
+      ],
+      "year": 2010,
+      "identifiers": {
+        "doi": "10.1016/j.biosystems.2009.10.008",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1016/j.biosystems.2009.10.008"
+      },
+      "locator": "Аннотация; series, parallel and cascade architectures",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E008",
+      "source_type": "journal_article",
+      "title": "Exploring Patterns of Human Mortality and Aging: A Reliability Theory Viewpoint",
+      "authors": [
+        "Leonid A. Gavrilov",
+        "Natalia S. Gavrilova"
+      ],
+      "year": 2024,
+      "identifiers": {
+        "doi": "10.1134/S0006297924020123",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1134/S0006297924020123"
+      },
+      "locator": "Аннотация журнала",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E009",
+      "source_type": "journal_article",
+      "title": "The Gompertz Law emerges naturally from the inter-dependencies between sub-components in complex organisms",
+      "authors": [
+        "Pernille Yde Nielsen et al."
+      ],
+      "year": 2024,
+      "identifiers": {
+        "doi": "10.1038/s41598-024-51669-5",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1038/s41598-024-51669-5"
+      },
+      "locator": "Assumptions 4–5; Mortality rate in a Mean field model, eqs. 5–7",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E010",
+      "source_type": "journal_article",
+      "title": "Increased Network Interdependency Leads to Aging",
+      "authors": [
+        "Dervis Can Vural",
+        "Greg Morrison",
+        "L. Mahadevan"
+      ],
+      "year": 2013,
+      "identifiers": {
+        "doi": "10.48550/arXiv.1301.6375",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.48550/arXiv.1301.6375"
+      },
+      "locator": "Аннотация; модель зависимостей",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E011",
+      "source_type": "journal_article",
+      "title": "A damage accumulation model identifies distinct aging regimes across species",
+      "authors": [
+        "Naveh Raz et al."
+      ],
+      "year": 2026,
+      "identifiers": {
+        "doi": "10.1038/s43587-026-01138-7",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1038/s43587-026-01138-7"
+      },
+      "locator": "Species show different aging regimes; Discussion",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E012",
+      "source_type": "journal_article",
+      "title": "Extreme first-passage times for random walks on networks",
+      "authors": [
+        "Sean D. Lawley"
+      ],
+      "year": 2020,
+      "identifiers": {
+        "doi": "10.1103/PhysRevE.102.062118",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1103/PhysRevE.102.062118"
+      },
+      "locator": "Proposition 1; Theorem 4; аннотация издателя",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E013",
+      "source_type": "journal_article",
+      "title": "Testing Finch’s hypothesis: The role of organismal modularity on the escape from actuarial senescence",
+      "authors": [
+        "Connor Bernard",
+        "Aldo Compagnoni",
+        "Roberto Salguero-Gómez"
+      ],
+      "year": 2020,
+      "identifiers": {
+        "doi": "10.1111/1365-2435.13486",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1111/1365-2435.13486"
+      },
+      "locator": "Results; Discussion, sections 4.1–4.2",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E014",
+      "source_type": "journal_article",
+      "title": "The case for negative senescence",
+      "authors": [
+        "James W. Vaupel",
+        "Annette Baudisch",
+        "Martin Dölling",
+        "Deborah A. Roach",
+        "Jutta Gampe"
+      ],
+      "year": 2004,
+      "identifiers": {
+        "doi": "10.1016/j.tpb.2003.12.003",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1016/j.tpb.2003.12.003"
+      },
+      "locator": "Аннотация; модели роста и распределения ресурсов",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E015",
+      "source_type": "journal_article",
+      "title": "Age, stage and senescence in plants",
+      "authors": [
+        "Hal Caswell",
+        "Roberto Salguero-Gómez"
+      ],
+      "year": 2013,
+      "identifiers": {
+        "doi": "10.1111/1365-2745.12088",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1111/1365-2745.12088"
+      },
+      "locator": "Summary; age × stage model",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E016",
+      "source_type": "journal_article",
+      "title": "A duality in aging: the equivalence of mortality models based on radically different concepts",
+      "authors": [
+        "Anatoli I. Yashin",
+        "James W. Vaupel",
+        "Ivan A. Iachine"
+      ],
+      "year": 1994,
+      "identifiers": {
+        "doi": "10.1016/0047-6374(94)90094-9",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.1016/0047-6374(94)90094-9"
+      },
+      "locator": "Propositions 1–2; Discussion",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E017",
+      "source_type": "report",
+      "title": "Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents",
+      "authors": [
+        "Timothy Kassis",
+        "Vinayak Agarwal",
+        "Yuhuan He",
+        "Darshil Patel",
+        "Aubrey M. Brueckner"
+      ],
+      "year": 2026,
+      "identifiers": {
+        "doi": "10.48550/arXiv.2609.00065",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://doi.org/10.48550/arXiv.2609.00065"
+      },
+      "locator": "Методический источник; не свидетельство о старении",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E018",
+      "source_type": "software",
+      "title": "Локальные математические выводы и воспроизводимые иллюстрации",
+      "authors": [],
+      "year": 2026,
+      "identifiers": {
+        "doi": "",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": ""
+      },
+      "locator": "Разделы 2–6; build_review.py; mathematical-checks.json",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    }
+  ]
+}

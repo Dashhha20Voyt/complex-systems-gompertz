@@ -1,0 +1,5 @@
+﻿subset,populations,species,positive,includes_zero,negative
+all,16,10,12,3,1
+same_codes,15,9,11,3,1
+at_least_half_known,4,4,3,0,1
+exclude_lizard,14,8,11,3,0

@@ -1,0 +1,2 @@
+All rational enclosures passed.
+Upper bounds on empty probability, first and second moments: 3.3177363593538296e-13 1.002505881384115 1.010062499582894

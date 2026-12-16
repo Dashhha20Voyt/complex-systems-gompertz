@@ -1,0 +1,17 @@
+{
+  "sha256": "65e4c0c202ce259521b3cb64c1428272d40f6f11ade1c4457a6622e929528a2b",
+  "theorems": [
+    "norm_sq_le_sum",
+    "sum_sq_le_norm",
+    "energy_lower",
+    "energy_upper_sum",
+    "upper_pos",
+    "energy_upper_norm",
+    "linear_identity",
+    "energy_hasDerivAt"
+  ],
+  "count": 8,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T14:33:18.223182"
+}

@@ -1,0 +1,10 @@
+anderson|10.2307/2657211|2000|James J. Anderson|A vitality-based model relating stressors and environmental properties to organism survival|190
+pombe|10.1371/journal.pbio.2001109|2017|Nakaoka, Wakamoto|Aging, mortality, and the fast growth trade-off of Schizosaccharomyces pombe|281
+planaria|10.1038/s43587-025-00847-9|2025|Dai, Li, Tyshkovskiy|Regeneration leads to global tissue rejuvenation in aging sexual planarians|293
+aspen|10.1371/journal.pbio.1000454|2010|Ally, Ritland, Otto|Aging in a long-lived clonal tree|298
+ginkgo|10.1073/pnas.1916548117|2020|Wang et al.|Multifeature analyses of vascular cambial cells reveal longevity mechanisms in old Ginkgo biloba trees|299
+cold|10.1007/s11357-020-00214-z|2020|Sun, White, Fischer|Inducible aging in Hydra oligactis implicates sexual reproduction, loss of stem cells, and genome maintenance as major pathways|302
+metahydra|10.1111/acel.70643|2026|Marami-Zonouz, Arc, Roach|Metabolic signatures of aging and gametogenesis in Hydra oligactis|301
+finch09|10.1159/000215589|2009|Caleb E. Finch|Update on slow aging and negligible senescence — a mini-review|334
+sector|10.1073/pnas.0804294105|2008|Schenk et al.|Hydraulic integration and shrub growth form linked across continental aridity gradients|335
+dieback|10.1111/ele.13856|2021|Chen, Choat, Sterck|Hydraulic prediction of drought-induced plant dieback and top-kill depends on leaf habit and growth form|339

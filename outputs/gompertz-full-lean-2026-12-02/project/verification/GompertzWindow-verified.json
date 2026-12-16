@@ -1,0 +1,12 @@
+{
+  "sha256": "f14a2c5fa472dae23fde4fe0612b1edad891ef07e125098daa98e5cfaa42696c",
+  "theorems": [
+    "reference_is_gompertz",
+    "hazard_ratio_identity",
+    "damage_to_hazard_window"
+  ],
+  "count": 3,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T13:35:38.258659"
+}

@@ -1,0 +1,257 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "evidence_id": "E001",
+      "source_type": "report",
+      "title": "Local analytical derivations in the present report",
+      "authors": [],
+      "year": 2026,
+      "identifiers": {
+        "doi": "",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": ""
+      },
+      "locator": "Theorems 1–4, critical tracking lemma, explicit assumptions and proofs; generated locally",
+      "confidentiality": "restricted",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E002",
+      "source_type": "software",
+      "title": "Lean quantitative proof and compiler axiom audit",
+      "authors": [],
+      "year": 2026,
+      "identifiers": {
+        "doi": "",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": ""
+      },
+      "locator": "formal/GompertzQuantitative.lean; formal/verification.json; all 16 declarations; Lean 4.24.0",
+      "confidentiality": "restricted",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E003",
+      "source_type": "software",
+      "title": "Exact local symbolic and rational verification",
+      "authors": [],
+      "year": 2026,
+      "identifiers": {
+        "doi": "",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": ""
+      },
+      "locator": "mathematical-checks.json; window-certificate.json; 25 SymPy identities, exact rational interval certificate",
+      "confidentiality": "restricted",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E004",
+      "source_type": "journal_article",
+      "title": "A justification of some common laws of mortality",
+      "authors": [
+        "D. R. Brillinger"
+      ],
+      "year": 1961,
+      "identifiers": {
+        "doi": "",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://www.stat.berkeley.edu/~brill/Papers/mortality.pdf"
+      },
+      "locator": "Full scanned paper pp.116–119; Theorems I–III",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E005",
+      "source_type": "journal_article",
+      "title": "Extreme first-passage times for random walks on networks",
+      "authors": [
+        "S. D. Lawley"
+      ],
+      "year": 2020,
+      "identifiers": {
+        "doi": "10.1103/PhysRevE.102.062118",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://arxiv.org/pdf/2008.04496"
+      },
+      "locator": "Proposition 1; Theorem 4; full author preprint",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E006",
+      "source_type": "journal_article",
+      "title": "Application of the first exit time stochastic model with self-repair mechanism to human mortality rates",
+      "authors": [
+        "N. Shimoyama",
+        "M. Hosonuma"
+      ],
+      "year": 2024,
+      "identifiers": {
+        "doi": "10.1007/s00285-024-02150-4",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://link.springer.com/article/10.1007/s00285-024-02150-4"
+      },
+      "locator": "Publisher full text sections 3.2–3.4 and discussion",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E007",
+      "source_type": "journal_article",
+      "title": "A unifying theory of aging and mortality",
+      "authors": [
+        "V. Flietner",
+        "B. Heidergott",
+        "F. den Hollander",
+        "I. Lindner",
+        "A. Parvaneh",
+        "H. Strulik"
+      ],
+      "year": 2025,
+      "identifiers": {
+        "doi": "10.1038/s41598-025-11454-4",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://www.nature.com/articles/s41598-025-11454-4"
+      },
+      "locator": "Mean-field and homogeneity assumptions; sentence that error bounds remain a challenge; Theorem 8",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E008",
+      "source_type": "journal_article",
+      "title": "A Nonequilibrium Internal-Time Model of Aging: Entropy-Normalized Biological Proper Time and Repair Bifurcations",
+      "authors": [
+        "M. A. Taye"
+      ],
+      "year": 2026,
+      "identifiers": {
+        "doi": "10.29322/IJSRP.16.06.2026.p17424",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://www.ijsrp.org/research-paper-0626/ijsrp-p17424.pdf"
+      },
+      "locator": "Publisher PDF p.1 abstract and saturating-repair section; only scalar equation and fold threshold compared",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E009",
+      "source_type": "journal_article",
+      "title": "A damage accumulation model identifies distinct aging regimes across species",
+      "authors": [
+        "N. Raz",
+        "Y. Yang",
+        "G. Pridham",
+        "B. Shenhar",
+        "S. Frenkel",
+        "T. Levy",
+        "T. Tlusty",
+        "A. Mayo",
+        "U. Alon"
+      ],
+      "year": 2026,
+      "identifiers": {
+        "doi": "10.1038/s43587-026-01138-7",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13278975/"
+      },
+      "locator": "Full model equation, threshold first-passage definition, ballistic and quasi-steady regimes",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E010",
+      "source_type": "preprint",
+      "title": "Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents",
+      "authors": [
+        "T. Kassis",
+        "V. Agarwal",
+        "Y. He",
+        "D. Patel",
+        "A. M. Brueckner"
+      ],
+      "year": 2026,
+      "identifiers": {
+        "doi": "10.48550/arXiv.2609.00065",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://arxiv.org/abs/2609.00065"
+      },
+      "locator": "Current arXiv metadata opened 2026-12-02; procedural use only",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    }
+  ]
+}

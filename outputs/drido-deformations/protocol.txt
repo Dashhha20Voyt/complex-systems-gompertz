@@ -1,0 +1,25 @@
+Retrospective DRiDO model comparison. Prior results on the same animals are
+known; the following choices precede fitting these four models side by side.
+Use original study Died endpoint, time from nominal intervention at age 180,
+all 937 animals, 12 leave-one-enrollment-cohort-out folds, cages retained.
+Train Kaplan-Meier survival on AL animals only as reference S0. For each
+diet compare S0(c*t), S0(t)^theta, and literal nonnegative delay S0(t-delta)
+with survival one up to delta. Fit each scalar using the whole training diet
+curve by minimizing the daily IPCW Brier score integrated on [0,900] with
+trapezoid weights. Grid c and theta 0.10 to 3 by 0.005 (refine to 0.00025
+near the best grid point); shift 0 to 900 days by one day; check boundaries.
+Other comparators: diet-specific training KM (free shape), unchanged AL and
+training median-ratio scaling. No extrapolation model beyond the KM step
+function. Held-out scores evaluated with training diet-specific censoring
+weights and the same grid, as in drido-frailty-clock/validate.py.
+Pool mice within each intervention then average equally across the four.
+Assess paired score differences vs fitted AFT and vs no change. Approximate
+95% pointwise t jackknife intervals by deleting one enrollment cohort,
+refitting all remaining folds. Scores for diet-specific subgroups and early
+and late halves are descriptive. No observed score cutoff proves equivalence.
+
+Frailty sensitivity: same raw FI and cage/cohort weighting as the earlier
+300-600 analysis. Widen to age 300-750, slope from earliest/latest eligible
+values. Also compare both windows on the same animals with >=2 early visits
+and >=1 later visit. Full-cohort median-ratio from the published lifespan
+endpoint is purely a reference and does not enter the FI calculation.

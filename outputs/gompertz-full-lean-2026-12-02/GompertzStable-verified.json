@@ -1,0 +1,16 @@
+{
+  "sha256": "67fff23c38ff8fbd9986b6af8276a8d6c388f6302754492860ae97459a8eea8a",
+  "theorems": [
+    "softAbs_properties",
+    "softAbs_hasDerivWithinAt",
+    "softened_decay_estimate",
+    "weighted_error_contraction",
+    "tendsto_zero_of_exponential_bound",
+    "weighted_errors_tendsto_zero",
+    "critical_converges_of_resource_bounds"
+  ],
+  "count": 7,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T13:11:45.587136"
+}

@@ -1,0 +1,15 @@
+Lean and mathlib v4.24.0
+SHA256 bcead66ee2081998eec6b9d1b5f884104a8efff1ccca77be4e83842d90a0218d
+Exit 0
+'Renewal.three_ages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Renewal.two_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Renewal.series_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Renewal.certified_increase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Renewal.ordered_misses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Renewal.exp_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Renewal.increasing_compensation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Renewal.cov_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Renewal.hazard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Renewal.pivotal_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Renewal.joint_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Renewal.memory_number' depends on axioms: [propext, Classical.choice, Quot.sound]

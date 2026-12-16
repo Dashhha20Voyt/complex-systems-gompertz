@@ -1,0 +1,18 @@
+{
+  "OR_TREE.zip": {
+    "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OR_TREE.zip",
+    "sha256": "9ad87f7eda75573b88fda2dbe05f88fe3a89f6b083e8dcbf40166103d2fd5b93"
+  },
+  "OR_PLOT.zip": {
+    "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OR_PLOT.zip",
+    "sha256": "2231dad52cd4f3526d4bc8bddb2e2063b55a4b7d81ba6421a522b9990b8033f7"
+  },
+  "WA_TREE.zip": {
+    "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WA_TREE.zip",
+    "sha256": "674fbdefc64d130ffbe66c2841fe1428666b8b475cb6699beab6b1d34524fc7b"
+  },
+  "WA_PLOT.zip": {
+    "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WA_PLOT.zip",
+    "sha256": "2bba192a91ab093cc33679533a4f4fd1841d15cbda07013388e517dc819eddee"
+  }
+}

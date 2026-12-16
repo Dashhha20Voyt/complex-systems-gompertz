@@ -1,0 +1,28 @@
+data_type	facility	diet	sex	strain	agebin	gapbin	severity	Gait_disorders	Forelimb_grip_strength	Vestibular_disturbance	episode	age_assess	gapexact	rep	id_A	endpoint_A	id_B	endpoint_B
+cohort10	Koll	SF00-120	M	J	19.0	-1.0	0.5	0.0	0.5	0.0	none	547.86	-1.0	0	cohort10/D8.2		cohort10/D13.3	
+cohort6	HSPH	A17101101	M	JNIA	22.0	3.0	0.5	0.5	0.5	0.0	new	639.0	101.0	0	cohort6/SA-81	1.0	cohort6/SA-101	1.0
+cohort17	Calico	5L0D	M	DO	29.0	-1.0	0.5	0.0	0.0	0.0	none	833.0	-1.0	0	cohort17/F489584		cohort17/F491049	
+cohort14	ISB	LabDiet_5053	M	het3	16.0	-1.0	0.5	0.0	0.0	0.0	none	456.555	-1.0	0	cohort14/TW36	0.0	cohort14/TW14	0.0
+cohort17	Calico	5L0D	F	DO	20.0	-1.0	0.5	0.0	0.0	0.0	none	567.0	-1.0	0	cohort17/F493449		cohort17/F489568	
+cohort8	UWM	LabDiet_5001	M	J	26.0	-1.0	0.5	0.0	0.0	0.0	none	730.488	-1.0	0	cohort8/E124760	1.0	cohort8/E116447	1.0
+cohort13	UWM	LabDiet_5001	M	het3	18.0	-1.0	0.5	0.0	0.0	0.0	none	513.0	-1.0	0	cohort13/D30N	1.0	cohort13/D27R	1.0
+cohort13	UWM	LabDiet_5001	M	het3	18.0	-1.0	0.5	0.0	0.0	0.0	none	513.0	-1.0	1	cohort13/D38N	1.0	cohort13/D26R	1.0
+cohort3	HMS	LabDiet_5053	M	JNIA	29.0	-1.0	0.5	0.0	0.5	0.0	none	812.0	-1.0	0	cohort3/T155-1	1.0	cohort3/T156-2	1.0
+cohort14	ISB	LabDiet_5053	M	het3	16.0	-1.0	0.5	0.0	0.5	0.0	none	456.555	-1.0	0	cohort14/TW3	0.0	cohort14/TW23	1.0
+cohort3	HMS	LabDiet_5053	M	JNIA	27.0	-1.0	0.5	0.0	0.5	0.0	none	766.0	-1.0	0	cohort3/T157-2	1.0	cohort3/T156-3	1.0
+cohort17	Calico	5L0D	M	DO	31.0	-1.0	0.5	0.0	0.5	0.0	none	888.3000000000001	-1.0	0	cohort17/F492220		cohort17/F493304	
+cohort1	HMS	AIN-93G	M	JNIA	27.0	-1.0	0.5	0.0	0.5	0.0	none	773.0	-1.0	0	cohort1/U57.2	1.0	cohort1/U60.3	1.0
+cohort17	Calico	5L0D	M	DO	23.0	-1.0	0.5	0.0	0.0	0.0	none	658.0	-1.0	0	cohort17/F491925		cohort17/F490991	
+cohort13	UWM	LabDiet_5001	F	het3	18.0	-1.0	0.5	0.0	0.0	0.0	none	513.0	-1.0	0	cohort13/D17N	0.0	cohort13/D12R	1.0
+cohort1	HMS	AIN-93G	M	JNIA	19.0	-1.0	0.5	0.0	0.5	0.0	none	539.0	-1.0	0	cohort1/U60.2	1.0	cohort1/U60.1	1.0
+cohort17	Calico	5L0D	M	DO	10.0	-1.0	0.5	0.0	0.5	0.0	none	294.0	-1.0	0	cohort17/F489906		cohort17/F491577	
+cohort14	ISB	LabDiet_5053	F	het3	19.0	-1.0	0.5	0.0	0.0	0.0	none	547.866	-1.0	0	cohort14/TW19	1.0	cohort14/TW33	1.0
+cohort17	Calico	5L0D	M	DO	23.0	-1.0	0.5	0.0	0.0	0.0	none	658.0	-1.0	1	cohort17/F490992		cohort17/F492110	
+cohort14	ISB	LabDiet_5053	M	het3	19.0	-1.0	0.5	0.0	0.0	0.0	none	547.866	-1.0	0	cohort14/TW37	1.0	cohort14/TW11	0.0
+cohort1	HMS	AIN-93G	M	JNIA	19.0	-1.0	0.5	0.0	0.5	0.0	none	539.0	-1.0	1	cohort1/U61.3	0.0	cohort1/U61.1	1.0
+cohort14	ISB	LabDiet_5053	M	het3	16.0	-1.0	0.5	0.0	0.5	0.0	none	456.555	-1.0	1	cohort14/TW22	0.0	cohort14/TW35	0.0
+cohort13	UWM	LabDiet_5001	F	het3	18.0	-1.0	0.5	0.0	0.0	0.0	none	513.0	-1.0	1	cohort13/D3R	1.0	cohort13/D17L	1.0
+cohort13	UWM	LabDiet_5001	F	het3	18.0	-1.0	0.5	0.0	0.0	0.0	none	513.0	-1.0	2	cohort13/D11L	1.0	cohort13/D11R	0.0
+cohort6	HSPH	A17101101	F	JNIA	24.0	-1.0	0.5	0.0	0.5	0.0	none	689.0	-1.0	0	cohort6/SA-244	1.0	cohort6/SA-242	1.0
+cohort3	HMS	LabDiet_5053	M	JNIA	29.0	-1.0	0.5	0.0	0.5	0.0	none	812.0	-1.0	1	cohort3/T160-2	1.0	cohort3/T152-1	1.0
+cohort8	UWM	LabDiet_5001	F	J	22.0	-1.0	0.5	0.0	0.0	0.0	none	639.177	-1.0	0	cohort8/E129952	1.0	cohort8/E118126	1.0

@@ -1,0 +1,4 @@
+strata,aligned,opposite,distinct_deaths
+Cohort+dry+clip,3,2,2
+Cohort+dry+clip+Species,0,1,1
+Cohort+dry+clip+Species+burn_unit,0,0,0

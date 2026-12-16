@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "evidence_id": "E001",
+      "source_type": "report",
+      "title": "Local Lean mathematical results",
+      "authors": [],
+      "year": 2026,
+      "identifiers": {
+        "doi": "",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": ""
+      },
+      "locator": "All named theorems and explicit hypotheses in supplied source modules",
+      "confidentiality": "restricted",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E002",
+      "source_type": "software",
+      "title": "Lean build and axiom audit",
+      "authors": [],
+      "year": 2026,
+      "identifiers": {
+        "doi": "",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": ""
+      },
+      "locator": "project/verification/final-verification.json; project/manifest.json",
+      "confidentiality": "restricted",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E003",
+      "source_type": "journal_article",
+      "title": "Extreme first-passage times for random walks on networks",
+      "authors": [
+        "S. D. Lawley"
+      ],
+      "year": 2020,
+      "identifiers": {
+        "doi": "10.1103/PhysRevE.102.062118",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://arxiv.org/pdf/2008.04496"
+      },
+      "locator": "Abstract and journal metadata; background on extreme FPT only",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E004",
+      "source_type": "preprint",
+      "title": "Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents",
+      "authors": [
+        "T. Kassis",
+        "V. Agarwal",
+        "Y. He",
+        "D. Patel",
+        "A. M. Brueckner"
+      ],
+      "year": 2026,
+      "identifiers": {
+        "doi": "10.48550/arXiv.2609.00065",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://arxiv.org/abs/2609.00065"
+      },
+      "locator": "Local skills and arXiv metadata opened 2026-12-02; procedural use only",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    }
+  ]
+}

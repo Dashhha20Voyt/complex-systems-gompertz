@@ -1,0 +1,11 @@
+{
+  "sha256": "29a2fc62539ede5ce9364e537c1eda3a4aee5bf08050ca01806663e9b61031c1",
+  "theorems": [
+    "row_reconstruct",
+    "c1_repair_local_stability"
+  ],
+  "count": 2,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T14:51:09.154785"
+}

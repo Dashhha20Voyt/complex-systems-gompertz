@@ -1,0 +1,10 @@
+To: Eveline van der Steeg <evelinevdsteeg@gmail.com>
+Subject: Colony-level data for the Mascherchur Acropora digitifera outplant study
+
+Dear Dr van der Steeg,
+
+I am studying whether the fraction of tissue remaining one week after outplanting predicts survival among colonies still alive at that point. Your 2025 Coral Reefs paper on grazing deterrents provides a particularly valuable design for this question. I would like to compare predictions from fish protection alone with predictions that also use the day-7 area measurement, holding out each transect in turn.
+
+Would you be willing to share the colony-level measurements for the original October 2020 outplants, or point me to a public copy? An anonymized table would be sufficient. The fields I need are colony ID, transect, assigned deterrent, planar area at deployment and at day 7, and status at days 7 and 425. If fates are recorded as a survey history, that format is equally welcome. Distinguishing a confirmed death from a missing seeding unit is important. Any environmental measurements already recorded by day 7 and linked to those transects would also be useful if available. I do not need the photographs or the later fish-video data.
+
+I would be happy to cite the dataset and paper and follow your preferred terms of use. Thank you for considering the request.

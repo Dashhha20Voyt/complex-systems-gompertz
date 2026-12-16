@@ -1,0 +1,11 @@
+﻿key,doi,year,authors_first_three,title,record,retracted,type,backward,forward
+entropy,10.1111/2041-210X.14083,2023,"de Vries, Bernard, Salguero‐Gómez",Discretising Keyfitz' entropy for studies of actuarial senescence and comparative demography,https://api.crossref.org/works/10.1111/2041-210X.14083,,journal-article,,
+entropy2,10.1111/2041-210X.14331,2024,Giaimo,Discretizing and validating Keyfitz' entropy for any demographic classification,https://api.crossref.org/works/10.1111/2041-210X.14331,,journal-article,,
+reply,10.1111/2041-210X.14335,2024,"Bernard, de Vries, Jones",Response to Discretising and validating Keyfitz' entropy for any demographic classification,https://api.crossref.org/works/10.1111/2041-210X.14335,,journal-article,,
+shape,10.1002/ece3.10076,2023,"Healy, Kelly, Carnevale",Measuring the shape of mortality across animals and plants: Alternatives to <i>H</i> entropy metrics reveal hidden type <scp>IV</scp> survivorship curves and associations with parental care at macro‐ecological scales,https://api.crossref.org/works/10.1002/ece3.10076,,journal-article,,
+damage6,10.1111/nph.17832,2021,"Zuleta, Arellano, Muller‐Landau",Individual tree damage dominates mortality risk factors across six tropical forests,https://api.crossref.org/works/10.1111/nph.17832,,journal-article,,
+division,10.1098/rstb.2019.0729,2021,"Pen, Flatt","Asymmetry, division of labour and the evolution of ageing in multicellular organisms",https://api.crossref.org/works/10.1098/rstb.2019.0729,,journal-article,,
+azbel,10.1103/PhysRevE.66.016107,2002,Azbel’,Law of universal mortality,https://api.crossref.org/works/10.1103/PhysRevE.66.016107,,journal-article,,
+invariants,10.1073/pnas.95.15.9037,1998,Azbel’,Mortality invariants and their genetic implications,https://api.crossref.org/works/10.1073/pnas.95.15.9037,,journal-article,,
+selection,10.1098/rspb.2021.0851,2021,"Roper, Capdevila, Salguero-Gómez",Senescence: why and where selection gradients might not decline with age,https://api.crossref.org/works/10.1098/rspb.2021.0851,,journal-article,,
+lemna,10.1139/cjb-2024-0010,2025,"Thwaites, Chmilar, Luzardo",Minimal assay detects population-level senescence in the aquatic plant <i>Lemna minor</i>,https://api.crossref.org/works/10.1139/cjb-2024-0010,,journal-article,,

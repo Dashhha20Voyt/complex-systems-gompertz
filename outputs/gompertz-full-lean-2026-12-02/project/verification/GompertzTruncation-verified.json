@@ -1,0 +1,14 @@
+{
+  "sha256": "8dd40a1beddf440617ebf2b94859808041ca22b9252dd63dde56d47c46bb6771",
+  "theorems": [
+    "bounded_product_lipschitz",
+    "clip_lipschitz",
+    "clip_mem",
+    "clip_eq_self",
+    "clipped_source"
+  ],
+  "count": 5,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T13:41:32.560556"
+}

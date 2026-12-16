@@ -1,0 +1,9 @@
+Synthetic checks passed. 100000 paths per graph. Seed 20261209.
+path saturation time=11.4194959
+path max relative error vs h(4) exp(-2 lambda (t-4)), t in [4,9]: 0.2339092
+path lambda=-0.198062264 R8=2.0388244 h8=0.24056938 S8=0.5897025 simulated=0.5892600
+critical c=1.66666667 with max v=1
+fork lambda=0.000000000 R8=7.0875674 h8=0.01990699 S8=0.9089542 simulated=0.9088000
+star minimum R at 0.4095431, R=14.0671989
+star lambda=0.236067977 R8=21.2159959 h8=0.00222164 S8=0.9739370 simulated=0.9734800
+Independent renewal and two-unit absorption checks passed.

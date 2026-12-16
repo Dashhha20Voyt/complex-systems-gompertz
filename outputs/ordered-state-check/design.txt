@@ -1,0 +1,55 @@
+Retrospective check of two fixed candidate scalar states; no death labels,
+survival curves or scores learned from mortality are inputs. Existing source
+datasets have been studied in earlier work. Rules written before computing
+the contrasts for these new scales.
+
+Trees. Experimental Harvard Forest HF002 plot. Analyse red maple and red oak
+separately. Main annual transition summer 1992 to 1993, repeat 1993 to 1994
+as a temporal sensitivity using the same plot, possibly the same individuals.
+Use primary root or bole injuries as previously coded. Base B = any basal
+sprouts; upper U = green original crown or trunk or branch sprouts.
+D = 2-B-U counts inactive zones. At study entry require visible greenery;
+D'=2 at the next visit means no green signal, not verified death.
+For D=1 compare only upper growth vs only basal growth, matched on injury,
+40-m spatial strip and original canopy class. Compare initial D=1 vs D=0
+within those same strata as a test of direction. Also compare root vs bole
+injury matched on environment and full current two-zone pattern, separately
+for D=0 and D=1. Use no condition codes in these analyses.
+
+Mice. Use only two independently scored items (gait and forelimb grip).
+D=2*(gait+grip), higher is more impairment. At D=1 compare gait-only vs
+grip-only. For the order check compare D=1 vs D=0. One first eligible
+non-final scheduled visit per mouse per contrast; the cohort's next
+scheduled label is determined by ascending median age, not future score.
+Correction before mouse outcomes were compared: the order by median age
+reversed labelled visits in cohorts 9 and 17, due to different entry ages.
+Use protocol label order (BL followed by numeric T, or numeric mo), verifying
+that each observed matched label-to-label visit occurs strictly later.
+Two cohort6 IDs (SA-41 and SA-43) had ages 952 then 754 days at successive
+labelled visits; remove these IDs before selecting their intervals.
+Keep animals with missing next assessments in the denominator of the audit.
+Match on cohort, facility, diet, sex, strain, current scheduled visit and
+28-day age band. Report actual follow-up gaps; tighten baseline age and
+observed gap in sensitivity calculations if timing differs.
+
+Match each animal/tree once within contrast in deterministic SHA-256 ID
+order. Compare tails of D' (all thresholds), primary >=1. Direction =
+first arm minus second arm; closure predicts zero at every threshold;
+ordered severity predicts nonnegative differences for D=1 vs D=0.
+Equivalence tolerance +/-10 percentage points, exploratory. Paired 95%
+conservative Clopper-Pearson difference limits on discordances, exact
+two-sided McNemar tests; Holm-adjust across the three primary composition
+comparisons (1992 maple, 1992 oak, mice at threshold 1). Additional
+thresholds, injury comparisons and later forest year are exploratory.
+Report bounds across pairings/missing scores separately from sample CIs.
+Intervals do not cover inter-site or ascertainment uncertainty. Finite-
+interval ordering is weaker than identifying a nearest-neighbour generator.
+
+Exploratory robustness checks added after primary counts: fix previous-year
+zone count in the tree composition comparison; test previous deficit within
+the current configuration; examine the same pairs with greenery at follow-up
+in both members; and use all complete common-stratum observations, not just
+one pairing. For the latter, stratify exactly, weight each stratum's risk
+difference by min(n1,n0); compute a conditional two-sided hypergeometric
+test of the total arm-1 events around its null expected value. This test
+assumes exchangeability in each stratum; damage was not randomized to strata.

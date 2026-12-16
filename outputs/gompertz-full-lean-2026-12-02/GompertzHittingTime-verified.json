@@ -1,0 +1,12 @@
+{
+  "sha256": "c560b64aa4ad6c5b9bce28bf5a41bde1c9b5f18a21e74070fe5728880235bbc7",
+  "theorems": [
+    "threshold_set_closed",
+    "firstPassage_gt_iff",
+    "poisson_first_passage_survival"
+  ],
+  "count": 3,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T13:23:46.442996"
+}

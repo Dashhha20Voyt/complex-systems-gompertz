@@ -1,0 +1,31 @@
+Objective-marker follow-up, fixed after seeing the Zhu stop test and inspecting
+the DRiDO file schema; fixed before deriving survival outcomes or contrasts
+in DRiDO. Dataset calico/do_bwd commit 5e5604dca5838974bc105510133530edacd22f56.
+Use original scale weights in grams at measured ages, never processed latent
+states, interpolated weights, or variables calculated over a whole lifespan.
+Target: mice still under observation at day 600 (near median age in Zhu).
+Use the last actual weight in days 586–600, and the weight nearest to 30 days
+before that last weight, allowing a seven-day tolerance, ties prefer the
+earlier measurement. Average measurements at the same age before selection.
+Count deaths after day 600 to day 780 inclusive; exclude event/censoring at or
+before day 600. Fixed horizon of 180 days. No future measurements required.
+
+Controls: diet, days since last measurement, log inter-measurement gap.
+Fit separate ridge logistic regressions at original penalty 0.1, with current
+weight and its square, then add signed change in grams per 30 days. Hold out
+one entire breeding generation at a time; each has the same analysis weight.
+Report paired refitted delete-generation intervals as approximate and exploratory.
+Secondary endpoint: probability of being found dead by 780 in the experiment,
+with protocol deaths before 780 as competing events and administrative losses
+right-censored; this endpoint is not natural survival in an untreated population.
+Report optional ranking conditional on diet (only pairs from the same
+generation and diet); pool pair masses within each generation. No coefficient
+is transferred from Zhu. This tests the same comparison on a different marker.
+
+Codebook check before landmark extraction: 51 of 960 mice have COE "Missing
+(MSG)" with Died=True. Retain the published Died field for the primary study
+endpoint. Additionally compute composite mortality censoring MSG at exit and
+apply the same censoring rule to the found-dead secondary endpoint.
+
+After observing the aggregate results, also calculate intervals for the
+rate model versus controls alone to clarify dependence on the reference model.

@@ -1,0 +1,11 @@
+{
+  "sha256": "6d76b2b0f9dffddec55a7847e9c708334b5a4084c307cc1f464823106c62bcd9",
+  "theorems": [
+    "thresholdSurvival_zero",
+    "poisson_failure_small_clock"
+  ],
+  "count": 2,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T13:36:56.969638"
+}

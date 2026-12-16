@@ -1,0 +1,35 @@
+Question fixed before examining paired landmark outcomes: does the rate of change of the
+frailty index improve prediction of death in the next 180 days in an unseen mouse cohort?
+The earlier 601 first-visit anchors in the ten death-reporting cohorts define the source
+population. Select one new landmark per identified mouse: the earliest second examination
+at or after whose occurrence two successive attended visits have positive elapsed days,
+known context at the landmark and >=24 of the same 31 items measured on both dates.
+Include a last scheduled examination; a future visit is not a requirement. Start risk
+time at this second visit, use no post-landmark scores in features. Use valid original
+death age, otherwise right-censor at the last documented living examination. Do not select
+individuals based on future death data. Target is survivors with two comparable visits.
+
+On the identical shared items compute FI_previous and FI_current as arithmetic means.
+Velocity = 30*(FI_current-FI_previous)/elapsed_days. Both models have current FI, age
+and age squared, log inter-visit gap, coverage, item-missingness indicators, sex, strain,
+facility and diet. Add one continuous standardized velocity to the second model.
+All standardization and categorical feature definitions fitted on training mice.
+Fixed ridge logistic risk models at each horizon (average loss; penalty 0.1, intercept
+unpenalized). Marginal inverse censoring weights by cohort (reverse Kaplan–Meier).
+Estimate training weights only in training cohorts; evaluation weights in the test
+cohort are used only for scoring. The conditional independence of censoring is unverified.
+
+Leave one entire cohort out, never recalibrate predictions there. Primary metric:
+180-day IPCW Brier error, averaged equally over evaluable held-out cohorts, paired
+baseline minus augmented score (positive favours velocity). Secondary cumulative/dynamic
+AUC (augmented minus baseline) and calibration in the large by cohort. Require both cases
+and controls for AUC. Report counts and unknown outcomes for all cohorts. Report
+delete-one-cohort jackknife approximate 95% intervals, refitting both models and redoing
+outer validation after each deletion. The number of independent cohorts is small.
+Also bound the empirical change in paired Brier error over arbitrary binary assignments
+of unobserved horizon status for the same fixed predictions (not a sampling interval).
+
+Secondary horizon 365 days. Sensitivity checks at 180 days: penalties 0.02 and 0.5,
+curvature of the current FI in both models, and cohorts with complete 180-day status.
+No hyperparameter or horizon selected using validation scores. The estimated gain measures
+prediction at a landmark; it cannot establish a causal or memory mechanism.

@@ -1,0 +1,39 @@
+species,site,eco,habitat,year,observed,stage_component,period_component
+Asplenium adulterinum,Forest 1,TBM,forest,2004,0.026690366042444,-0.000439633957556,0.0271300000000001
+Asplenium adulterinum,Forest 2,TBM,forest,2004,-0.0230740266259101,0.0002589733740898,-0.023333
+Asplenium cuneifolium,Forest 2,TBM,forest,2004,0.0119238993665655,0.0006878993665654,0.0112360000000001
+Asplenium cuneifolium,Forest 3,TBM,forest,2004,0.049245920408,0.000226920408,0.049019
+Astragalus scaphoides,Haynes Creek,DES,unrecorded,1988,0.0410337440651141,-0.0252662559348857,0.0662999999999999
+Astragalus scaphoides,McDevitt Creek,DES,unrecorded,1990,-0.113476,0.0180239999999999,-0.1314999999999999
+Astragalus scaphoides,Sheep Corral Gulch,DES,unrecorded,1988,0.0775811118888111,-0.0059188881111888,0.0835
+Geum rivale,C,TBM,unrecorded,1993,0.0521269999999999,0.023127,0.0289999999999999
+Geum rivale,D,TBM,unrecorded,1993,0.0934285714285714,-0.0175714285714285,0.1109999999999999
+Linum flavum,LF1,TBM,unrecorded,2001,0.0799999999999999,0.0,0.0799999999999999
+Linum flavum,LF2,TBM,unrecorded,2001,-0.12,0.0,-0.12
+Linum flavum,LF3,TBM,unrecorded,2001,0.1,0.0,0.1
+Linum tenuifolium,LF1,TBM,unrecorded,2001,0.0737500000000001,0.06375,0.0100000000000001
+Linum tenuifolium,LF2,TBM,unrecorded,2001,0.1847826086956521,0.0047826086956521,0.1799999999999999
+Linum tenuifolium,LF3,TBM,unrecorded,2001,-0.2354901960784314,0.1945098039215686,-0.43
+Mimulus cardinalis,Buck Meadows,TGS,unrecorded,2000,0.0419726350189197,0.0064726350189198,0.0354999999999999
+Mimulus cardinalis,Carlon,TGS,unrecorded,2000,-0.1076449837274489,-0.2503783170607823,0.1427333333333333
+Mimulus cardinalis,Rainbow,TGS,unrecorded,2000,0.196134655407028,0.0115846554070279,0.1845500000000001
+Mimulus cardinalis,Wawona,TGS,unrecorded,2000,-0.1393113775563168,-0.1513447108896501,0.0120333333333333
+Mimulus lewisii,Carlon,TGS,unrecorded,2000,0.0284681470806584,-0.095198519586008,0.1236666666666664
+Mimulus lewisii,May Lake,TGS,unrecorded,2000,0.018926377695491,-0.0220736223045088,0.0409999999999998
+Mimulus lewisii,Warren Fork,TGS,unrecorded,2000,0.0631909537618816,-0.0113590462381182,0.0745499999999999
+Mimulus lewisii,Wawona,TGS,unrecorded,2000,-0.2904177788147457,0.0666822211852543,-0.3571
+Orchis purpurea,Light Environment 1,TBM,open,2002,0.058,0.0,0.058
+Orchis purpurea,Light Environment 2,TBM,open,2002,0.0,0.0,0.0
+Orchis purpurea,Light Environment 3,TBM,open,2002,0.0,0.0,0.0
+Orchis purpurea,Shaded site 1,TBM,shade,2002,0.038577,-0.128423,0.167
+Orchis purpurea,Shaded site 2,TBM,shade,2002,-0.014,0.016,-0.03
+Orchis purpurea,Shaded site 3,TBM,shade,2002,0.028,0.028,0.0
+Trillium grandiflorum,Denny Run,TBM,unrecorded,1999,0.0,0.0,0.0
+Trillium grandiflorum,Dibble Hill,TBM,unrecorded,1999,-4.8572257327350605e-17,-4.8572257327350605e-17,0.0
+Trillium grandiflorum,Fox Road,TBM,unrecorded,1999,0.0,0.0,0.0
+Trillium grandiflorum,R. Higgens property,TBM,unrecorded,1998,0.0,0.0,0.0
+Trillium grandiflorum,Raymilton,TBM,unrecorded,1999,0.0,0.0,0.0
+Trillium grandiflorum,Tryon Webber Woods,TBM,unrecorded,1998,0.0,0.0,0.0
+Trillium grandiflorum,Whitehill Road,TBM,unrecorded,1999,0.0,0.0,0.0
+Trillium grandiflorum,Woodcock Lake,TBM,unrecorded,1999,2.886579864025407e-17,2.886579864025407e-17,0.0
+Trollius europaeus,Rödengrund (RDGm),TBM,unrecorded,2006,0.0492530186608122,0.0337530186608123,0.0154999999999999

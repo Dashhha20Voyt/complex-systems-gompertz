@@ -1,0 +1,88 @@
+target,site,donor,age_band,days,n,nrisk,deaths,pred,observed
+deer,Western Wyoming,Absaroka,all,28,131,127,0,1.0,1.0
+deer,Western Wyoming,Absaroka,all,56,131,127,0,0.9702290076335878,1.0
+deer,Western Wyoming,Absaroka,all,84,131,127,2,0.8651399491094148,0.984251968503937
+deer,Western Wyoming,Absaroka,4+,28,119,115,0,1.0,1.0
+deer,Western Wyoming,Absaroka,4+,56,119,115,0,0.9697478991596639,1.0
+deer,Western Wyoming,Absaroka,4+,84,119,115,2,0.8680672268907563,0.9826086956521739
+deer,Western Wyoming,Absaroka,<4,28,12,12,0,1.0,1.0
+deer,Western Wyoming,Absaroka,<4,56,12,12,0,0.9750000000000001,1.0
+deer,Western Wyoming,Absaroka,<4,84,12,12,0,0.8361111111111111,1.0
+deer,Western Wyoming,Absaroka,4–<8,28,72,69,0,1.0,1.0
+deer,Western Wyoming,Absaroka,4–<8,56,72,69,0,0.9701388888888888,1.0
+deer,Western Wyoming,Absaroka,4–<8,84,72,69,1,0.8506944444444444,0.9855072463768116
+deer,Western Wyoming,Absaroka,8+,28,47,46,0,1.0,1.0
+deer,Western Wyoming,Absaroka,8+,56,47,46,0,0.9691489361702127,1.0
+deer,Western Wyoming,Absaroka,8+,84,47,46,1,0.8946808510638298,0.9782608695652174
+deer,Western Wyoming,Jackson,all,28,197,192,0,0.9976311336717428,1.0
+deer,Western Wyoming,Jackson,all,56,197,191,1,0.9721658206429781,0.9947916666666666
+deer,Western Wyoming,Jackson,all,84,197,190,6,0.8957698815566836,0.9687500000000001
+deer,Western Wyoming,Jackson,4+,28,177,172,0,0.9973634651600753,1.0
+deer,Western Wyoming,Jackson,4+,56,177,171,1,0.969020715630885,0.9941860465116279
+deer,Western Wyoming,Jackson,4+,84,177,170,6,0.8911487758945386,0.9651162790697675
+deer,Western Wyoming,Jackson,<4,28,20,20,0,1.0,1.0
+deer,Western Wyoming,Jackson,<4,56,20,20,0,1.0,1.0
+deer,Western Wyoming,Jackson,<4,84,20,20,0,0.9366666666666668,1.0
+deer,Western Wyoming,Jackson,4–<8,28,109,106,0,1.0,1.0
+deer,Western Wyoming,Jackson,4–<8,56,109,106,0,0.9788990825688073,1.0
+deer,Western Wyoming,Jackson,4–<8,84,109,106,1,0.897553516819572,0.9905660377358491
+deer,Western Wyoming,Jackson,8+,28,68,66,0,0.9931372549019608,1.0
+deer,Western Wyoming,Jackson,8+,56,68,65,1,0.9531862745098039,0.9848484848484849
+deer,Western Wyoming,Jackson,8+,84,68,64,5,0.8808823529411766,0.9242424242424243
+deer,Western Wyoming,Whiskey - Dubois,all,28,255,249,0,0.9975084770750405,1.0
+deer,Western Wyoming,Whiskey - Dubois,all,56,255,246,1,0.9790038822546563,0.9959839357429718
+deer,Western Wyoming,Whiskey - Dubois,all,84,255,245,6,0.9385534915720675,0.9757403598132367
+deer,Western Wyoming,Whiskey - Dubois,4+,28,225,220,0,0.9971762740183793,1.0
+deer,Western Wyoming,Whiskey - Dubois,4+,56,225,217,1,0.9762043998886103,0.9954545454545455
+deer,Western Wyoming,Whiskey - Dubois,4+,84,225,216,6,0.9332553606237817,0.9725178047758694
+deer,Western Wyoming,Whiskey - Dubois,<4,28,30,29,0,1.0,1.0
+deer,Western Wyoming,Whiskey - Dubois,<4,56,30,29,0,1.0,1.0
+deer,Western Wyoming,Whiskey - Dubois,<4,84,30,29,0,0.9782894736842104,1.0
+deer,Western Wyoming,Whiskey - Dubois,4–<8,28,138,135,0,0.9994824016563149,1.0
+deer,Western Wyoming,Whiskey - Dubois,4–<8,56,138,133,0,0.9845537757437072,1.0
+deer,Western Wyoming,Whiskey - Dubois,4–<8,84,138,133,1,0.9417474846536631,0.9924812030075187
+deer,Western Wyoming,Whiskey - Dubois,8+,28,87,85,0,0.9935182784547575,1.0
+deer,Western Wyoming,Whiskey - Dubois,8+,56,87,84,1,0.9629605623253535,0.9882352941176471
+deer,Western Wyoming,Whiskey - Dubois,8+,84,87,83,5,0.9197850949212111,0.9411764705882354
+sheep,Absaroka,Western Wyoming,all,30,18,18,0,1.0,1.0
+sheep,Absaroka,Western Wyoming,all,60,18,17,1,0.9861111111111112,0.9444444444444444
+sheep,Absaroka,Western Wyoming,all,90,18,15,2,0.9611111111111111,0.8888888888888888
+sheep,Absaroka,Western Wyoming,4+,30,18,18,0,1.0,1.0
+sheep,Absaroka,Western Wyoming,4+,60,18,17,1,0.9861111111111112,0.9444444444444444
+sheep,Absaroka,Western Wyoming,4+,90,18,15,2,0.9611111111111111,0.8888888888888888
+sheep,Absaroka,Western Wyoming,4–<8,30,12,12,0,1.0,1.0
+sheep,Absaroka,Western Wyoming,4–<8,60,12,12,0,0.9791666666666666,1.0
+sheep,Absaroka,Western Wyoming,4–<8,90,12,10,1,0.9416666666666668,0.9166666666666666
+sheep,Absaroka,Western Wyoming,8+,30,6,6,0,1.0,1.0
+sheep,Absaroka,Western Wyoming,8+,60,6,5,1,1.0,0.8333333333333334
+sheep,Absaroka,Western Wyoming,8+,90,6,5,1,1.0,0.8333333333333334
+sheep,Jackson,Western Wyoming,all,30,35,35,0,1.0,1.0
+sheep,Jackson,Western Wyoming,all,60,35,34,1,1.0,0.9714285714285714
+sheep,Jackson,Western Wyoming,all,90,35,34,1,1.0,0.9714285714285714
+sheep,Jackson,Western Wyoming,4+,30,29,29,0,1.0,1.0
+sheep,Jackson,Western Wyoming,4+,60,29,28,1,1.0,0.9655172413793104
+sheep,Jackson,Western Wyoming,4+,90,29,28,1,1.0,0.9655172413793104
+sheep,Jackson,Western Wyoming,<4,30,6,6,0,1.0,1.0
+sheep,Jackson,Western Wyoming,<4,60,6,6,0,1.0,1.0
+sheep,Jackson,Western Wyoming,<4,90,6,6,0,1.0,1.0
+sheep,Jackson,Western Wyoming,4–<8,30,20,20,0,1.0,1.0
+sheep,Jackson,Western Wyoming,4–<8,60,20,19,1,1.0,0.95
+sheep,Jackson,Western Wyoming,4–<8,90,20,19,1,1.0,0.95
+sheep,Jackson,Western Wyoming,8+,30,9,9,0,1.0,1.0
+sheep,Jackson,Western Wyoming,8+,60,9,9,0,1.0,1.0
+sheep,Jackson,Western Wyoming,8+,90,9,9,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,all,30,33,32,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,all,60,33,32,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,all,90,33,32,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,4+,30,32,31,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,4+,60,32,31,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,4+,90,32,31,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,<4,30,1,1,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,<4,60,1,1,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,<4,90,1,1,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,4–<8,30,22,21,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,4–<8,60,22,21,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,4–<8,90,22,21,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,8+,30,10,10,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,8+,60,10,10,0,1.0,1.0
+sheep,Whiskey - Dubois,Western Wyoming,8+,90,10,10,0,1.0,1.0

@@ -1,0 +1,19 @@
+{
+  "input": "C:\\Users\\Admin\\Desktop\\общее\\word\\gomp_rep.docx",
+  "input_sha256": "443097ba2881ee83553b5d666d1e2c0b9763c4d12fdd2c9607f8910213c91dbb",
+  "output": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-28\\hf\\outputs\\gompertz-technical-report-2026-12-02\\gompertz-technical-report.ru.docx",
+  "output_sha256": "e8555d128eb3b9c77e3bd6f60a3196bbbc877769c113ffe6b56aa62c4d3c73c9",
+  "native_equations": 173,
+  "planned_pages": 5,
+  "external_scientific_references": 5,
+  "procedural_references": 1,
+  "human_verification": "pending",
+  "visual_qa": "All five final pages inspected at 140 dpi after Word PDF export",
+  "pages": 5,
+  "renderer": "Microsoft Word plus packaged render_docx.py rasterizer",
+  "symbolic_identities_passed": 14,
+  "source_correction": "Added missing -q/R^2 to Dulac divergence; sign and conclusion unchanged",
+  "reference_syntax": "passed",
+  "claim_hashes": "53 matched",
+  "input_preserved": true
+}

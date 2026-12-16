@@ -1,0 +1,10 @@
+test,p1,p2,rho,pairs,power
+TOST_normal,0.15,0.15,0,219,
+TOST_normal,0.15,0.15,0.3,153,
+TOST_normal,0.3,0.3,0,360,
+TOST_normal,0.3,0.3,0.3,252,
+TOST_normal,0.5,0.5,0,429,
+TOST_normal,0.5,0.5,0.3,300,
+exact_McNemar,0.33,0.05,0,35,0.80853391
+exact_McNemar,0.67,0.11,0,15,0.81914858
+exact_McNemar,0.5,0.2,0,46,0.80531726

@@ -1,0 +1,153 @@
+species,site,year,weight,eligible_stages,status
+Asplenium adulterinum,Forest 1,2005,uniform_active,2,scored
+Asplenium adulterinum,Forest 1,2005,early_survivors,2,scored
+Asplenium adulterinum,Forest 1,2006,uniform_active,2,scored
+Asplenium adulterinum,Forest 1,2006,early_survivors,2,scored
+Asplenium adulterinum,Forest 2,2005,uniform_active,1,scored
+Asplenium adulterinum,Forest 2,2005,early_survivors,1,scored
+Asplenium adulterinum,Forest 2,2006,uniform_active,1,scored
+Asplenium adulterinum,Forest 2,2006,early_survivors,1,scored
+Asplenium cuneifolium,Forest 2,2005,uniform_active,1,scored
+Asplenium cuneifolium,Forest 2,2005,early_survivors,1,scored
+Asplenium cuneifolium,Forest 2,2006,uniform_active,1,scored
+Asplenium cuneifolium,Forest 2,2006,early_survivors,1,scored
+Asplenium cuneifolium,Forest 3,2005,uniform_active,1,no death-survivor pair
+Asplenium cuneifolium,Forest 3,2005,early_survivors,1,no death-survivor pair
+Asplenium cuneifolium,Forest 3,2006,uniform_active,1,scored
+Asplenium cuneifolium,Forest 3,2006,early_survivors,1,scored
+Astragalus scaphoides,Haynes Creek,1989,uniform_active,4,scored
+Astragalus scaphoides,Haynes Creek,1989,early_survivors,4,scored
+Astragalus scaphoides,Haynes Creek,1990,uniform_active,4,scored
+Astragalus scaphoides,Haynes Creek,1990,early_survivors,4,scored
+Astragalus scaphoides,McDevitt Creek,1991,uniform_active,3,scored
+Astragalus scaphoides,McDevitt Creek,1991,early_survivors,3,scored
+Astragalus scaphoides,McDevitt Creek,1992,uniform_active,3,scored
+Astragalus scaphoides,McDevitt Creek,1992,early_survivors,3,scored
+Astragalus scaphoides,Sheep Corral Gulch,1989,uniform_active,5,scored
+Astragalus scaphoides,Sheep Corral Gulch,1989,early_survivors,5,scored
+Astragalus scaphoides,Sheep Corral Gulch,1990,uniform_active,5,scored
+Astragalus scaphoides,Sheep Corral Gulch,1990,early_survivors,5,scored
+Geum rivale,C,1994,uniform_active,3,scored
+Geum rivale,C,1994,early_survivors,3,scored
+Geum rivale,C,1995,uniform_active,3,scored
+Geum rivale,C,1995,early_survivors,3,scored
+Geum rivale,D,1994,uniform_active,2,scored
+Geum rivale,D,1994,early_survivors,2,scored
+Geum rivale,D,1995,uniform_active,3,scored
+Geum rivale,D,1995,early_survivors,3,scored
+Linum flavum,LF1,2002,uniform_active,1,scored
+Linum flavum,LF1,2002,early_survivors,1,scored
+Linum flavum,LF1,2003,uniform_active,1,scored
+Linum flavum,LF1,2003,early_survivors,1,scored
+Linum flavum,LF2,2002,uniform_active,1,scored
+Linum flavum,LF2,2002,early_survivors,1,scored
+Linum flavum,LF2,2003,uniform_active,1,scored
+Linum flavum,LF2,2003,early_survivors,1,scored
+Linum flavum,LF3,2002,uniform_active,1,scored
+Linum flavum,LF3,2002,early_survivors,1,scored
+Linum flavum,LF3,2003,uniform_active,1,scored
+Linum flavum,LF3,2003,early_survivors,1,scored
+Linum tenuifolium,LF1,2002,uniform_active,2,scored
+Linum tenuifolium,LF1,2002,early_survivors,2,scored
+Linum tenuifolium,LF1,2003,uniform_active,2,scored
+Linum tenuifolium,LF1,2003,early_survivors,2,scored
+Linum tenuifolium,LF2,2002,uniform_active,2,scored
+Linum tenuifolium,LF2,2002,early_survivors,2,scored
+Linum tenuifolium,LF2,2003,uniform_active,2,scored
+Linum tenuifolium,LF2,2003,early_survivors,2,scored
+Linum tenuifolium,LF3,2002,uniform_active,2,scored
+Linum tenuifolium,LF3,2002,early_survivors,2,scored
+Linum tenuifolium,LF3,2003,uniform_active,2,scored
+Linum tenuifolium,LF3,2003,early_survivors,2,scored
+Mimulus cardinalis,Buck Meadows,2001,uniform_active,2,scored
+Mimulus cardinalis,Buck Meadows,2001,early_survivors,2,scored
+Mimulus cardinalis,Buck Meadows,2002,uniform_active,2,scored
+Mimulus cardinalis,Buck Meadows,2002,early_survivors,2,scored
+Mimulus cardinalis,Carlon,2001,uniform_active,3,scored
+Mimulus cardinalis,Carlon,2001,early_survivors,3,scored
+Mimulus cardinalis,Carlon,2002,uniform_active,3,scored
+Mimulus cardinalis,Carlon,2002,early_survivors,3,scored
+Mimulus cardinalis,Rainbow,2001,uniform_active,3,scored
+Mimulus cardinalis,Rainbow,2001,early_survivors,3,scored
+Mimulus cardinalis,Rainbow,2002,uniform_active,3,scored
+Mimulus cardinalis,Rainbow,2002,early_survivors,3,scored
+Mimulus cardinalis,Wawona,2001,uniform_active,3,scored
+Mimulus cardinalis,Wawona,2001,early_survivors,3,scored
+Mimulus cardinalis,Wawona,2002,uniform_active,3,scored
+Mimulus cardinalis,Wawona,2002,early_survivors,3,scored
+Mimulus lewisii,Carlon,2001,uniform_active,3,scored
+Mimulus lewisii,Carlon,2001,early_survivors,3,scored
+Mimulus lewisii,Carlon,2002,uniform_active,3,scored
+Mimulus lewisii,Carlon,2002,early_survivors,3,scored
+Mimulus lewisii,May Lake,2001,uniform_active,3,scored
+Mimulus lewisii,May Lake,2001,early_survivors,3,scored
+Mimulus lewisii,May Lake,2002,uniform_active,3,scored
+Mimulus lewisii,May Lake,2002,early_survivors,3,scored
+Mimulus lewisii,Warren Fork,2001,uniform_active,3,scored
+Mimulus lewisii,Warren Fork,2001,early_survivors,3,scored
+Mimulus lewisii,Warren Fork,2002,uniform_active,3,scored
+Mimulus lewisii,Warren Fork,2002,early_survivors,3,scored
+Mimulus lewisii,Wawona,2001,uniform_active,2,scored
+Mimulus lewisii,Wawona,2001,early_survivors,2,scored
+Mimulus lewisii,Wawona,2002,uniform_active,2,scored
+Mimulus lewisii,Wawona,2002,early_survivors,2,scored
+Orchis purpurea,Light Environment 1,2003,uniform_active,2,scored
+Orchis purpurea,Light Environment 1,2003,early_survivors,2,scored
+Orchis purpurea,Light Environment 1,2004,uniform_active,2,scored
+Orchis purpurea,Light Environment 1,2004,early_survivors,2,scored
+Orchis purpurea,Light Environment 2,2003,uniform_active,2,no death-survivor pair
+Orchis purpurea,Light Environment 2,2003,early_survivors,2,no death-survivor pair
+Orchis purpurea,Light Environment 2,2004,uniform_active,2,no death-survivor pair
+Orchis purpurea,Light Environment 2,2004,early_survivors,2,no death-survivor pair
+Orchis purpurea,Light Environment 3,2003,uniform_active,2,no death-survivor pair
+Orchis purpurea,Light Environment 3,2003,early_survivors,2,no death-survivor pair
+Orchis purpurea,Light Environment 3,2004,uniform_active,2,no death-survivor pair
+Orchis purpurea,Light Environment 3,2004,early_survivors,2,no death-survivor pair
+Orchis purpurea,Shaded site 1,2003,uniform_active,2,no death-survivor pair
+Orchis purpurea,Shaded site 1,2003,early_survivors,2,no death-survivor pair
+Orchis purpurea,Shaded site 1,2004,uniform_active,2,scored
+Orchis purpurea,Shaded site 1,2004,early_survivors,2,scored
+Orchis purpurea,Shaded site 2,2003,uniform_active,2,scored
+Orchis purpurea,Shaded site 2,2003,early_survivors,2,scored
+Orchis purpurea,Shaded site 2,2004,uniform_active,2,scored
+Orchis purpurea,Shaded site 2,2004,early_survivors,2,scored
+Orchis purpurea,Shaded site 3,2003,uniform_active,2,no death-survivor pair
+Orchis purpurea,Shaded site 3,2003,early_survivors,2,no death-survivor pair
+Orchis purpurea,Shaded site 3,2004,uniform_active,2,scored
+Orchis purpurea,Shaded site 3,2004,early_survivors,2,scored
+Trillium grandiflorum,Denny Run,2000,uniform_active,2,no death-survivor pair
+Trillium grandiflorum,Denny Run,2000,early_survivors,2,no death-survivor pair
+Trillium grandiflorum,Denny Run,2001,uniform_active,2,no death-survivor pair
+Trillium grandiflorum,Denny Run,2001,early_survivors,2,no death-survivor pair
+Trillium grandiflorum,Dibble Hill,2000,uniform_active,2,scored
+Trillium grandiflorum,Dibble Hill,2000,early_survivors,2,scored
+Trillium grandiflorum,Dibble Hill,2001,uniform_active,2,no death-survivor pair
+Trillium grandiflorum,Dibble Hill,2001,early_survivors,2,no death-survivor pair
+Trillium grandiflorum,Fox Road,2000,uniform_active,2,no death-survivor pair
+Trillium grandiflorum,Fox Road,2000,early_survivors,2,no death-survivor pair
+Trillium grandiflorum,Fox Road,2001,uniform_active,2,no death-survivor pair
+Trillium grandiflorum,Fox Road,2001,early_survivors,2,no death-survivor pair
+Trillium grandiflorum,R. Higgens property,1999,uniform_active,2,no death-survivor pair
+Trillium grandiflorum,R. Higgens property,1999,early_survivors,2,no death-survivor pair
+Trillium grandiflorum,R. Higgens property,2000,uniform_active,2,no death-survivor pair
+Trillium grandiflorum,R. Higgens property,2000,early_survivors,2,no death-survivor pair
+Trillium grandiflorum,Raymilton,2000,uniform_active,2,no death-survivor pair
+Trillium grandiflorum,Raymilton,2000,early_survivors,2,no death-survivor pair
+Trillium grandiflorum,Raymilton,2001,uniform_active,2,no death-survivor pair
+Trillium grandiflorum,Raymilton,2001,early_survivors,2,no death-survivor pair
+Trillium grandiflorum,Tryon Webber Woods,1999,uniform_active,2,no death-survivor pair
+Trillium grandiflorum,Tryon Webber Woods,1999,early_survivors,2,no death-survivor pair
+Trillium grandiflorum,Tryon Webber Woods,2000,uniform_active,2,no death-survivor pair
+Trillium grandiflorum,Tryon Webber Woods,2000,early_survivors,2,no death-survivor pair
+Trillium grandiflorum,Whitehill Road,2000,uniform_active,2,no death-survivor pair
+Trillium grandiflorum,Whitehill Road,2000,early_survivors,2,no death-survivor pair
+Trillium grandiflorum,Whitehill Road,2001,uniform_active,2,no death-survivor pair
+Trillium grandiflorum,Whitehill Road,2001,early_survivors,2,no death-survivor pair
+Trillium grandiflorum,Woodcock Lake,2000,uniform_active,2,scored
+Trillium grandiflorum,Woodcock Lake,2000,early_survivors,2,scored
+Trillium grandiflorum,Woodcock Lake,2001,uniform_active,2,no death-survivor pair
+Trillium grandiflorum,Woodcock Lake,2001,early_survivors,2,no death-survivor pair
+Trollius europaeus,Rödengrund (RDGm),2007,uniform_active,4,scored
+Trollius europaeus,Rödengrund (RDGm),2007,early_survivors,4,scored
+Trollius europaeus,Rödengrund (RDGm),2008,uniform_active,4,scored
+Trollius europaeus,Rödengrund (RDGm),2008,early_survivors,4,scored

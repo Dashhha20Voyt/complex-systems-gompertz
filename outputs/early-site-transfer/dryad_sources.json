@@ -1,0 +1,26 @@
+{
+  "mimulus_DemoSitesWeather_ClimateWNAOutput_1951-2014YT.csv": [
+    "https://datadryad.org/api/v2/versions/22251",
+    "https://zenodo.org/api/records/4935673/files/DemoSitesWeather_ClimateWNAOutput_1951-2014YT.csv/content",
+    "DemoSitesWeather_ClimateWNAOutput_1951-2014YT.csv",
+    "d19d10e9f9b56e1a421d47c55fcc10e2473a69698667487ae41727ee92b9e419"
+  ],
+  "mimulus_Mcard_demog_data_2010-2013.csv": [
+    "https://datadryad.org/api/v2/versions/22251",
+    "https://zenodo.org/api/records/4935673/files/Mcard_demog_data_2010-2013.csv/content",
+    "Mcard_demog_data_2010-2013.csv",
+    "f8be0790d8c895eefa11d223a35b2741fcd26f2f2a2d3234317e418ba25e5b40"
+  ],
+  "mimulus_README_for_Mcard_demog_data_2010-2013.rtf": [
+    "https://datadryad.org/api/v2/versions/22251",
+    "https://zenodo.org/api/records/4935673/files/README_for_Mcard_demog_data_2010-2013.rtf/content",
+    "README_for_Mcard_demog_data_2010-2013.rtf",
+    "3575822771575813cc229558303464790b848b6acda7a442817b72102880fb4d"
+  ],
+  "mimulus_Sheth_Angert_PNAS_2018_Rscripts.zip": [
+    "https://datadryad.org/api/v2/versions/22251",
+    "https://zenodo.org/api/records/4935673/files/Sheth_Angert_PNAS_2018_Rscripts.zip/content",
+    "Sheth_Angert_PNAS_2018_Rscripts.zip",
+    "bad54ac9a807261eff4acfc7a1ea697e811cbd476a80e898bb0d2a157d57b67e"
+  ]
+}

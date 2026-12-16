@@ -1,0 +1,13 @@
+mode,part,model,within_event_gain
+climate,external,base3,0.0015562775579033936
+climate,external,tail3,0.0008064079286978854
+climate,original,base3,0.0024496253600230543
+climate,original,tail3,0.002232391002251608
+climate,pine,base3,0.00394971106965007
+climate,pine,tail3,0.0025446081420612285
+map_climate,external,base3,-0.0017366453013867935
+map_climate,external,tail3,-0.008717335330520328
+map_climate,original,base3,0.0038251353271595207
+map_climate,original,tail3,0.0016369139046279874
+map_climate,pine,base3,0.002614676137893638
+map_climate,pine,tail3,0.0011595439627025662

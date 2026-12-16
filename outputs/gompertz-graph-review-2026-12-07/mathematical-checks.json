@@ -1,0 +1,34 @@
+{
+  "series2": {
+    "r": 1,
+    "c_r": 2,
+    "ell": 2,
+    "d_ell": 1
+  },
+  "parallel2": {
+    "r": 2,
+    "c_r": 1,
+    "ell": 1,
+    "d_ell": 2
+  },
+  "asymmetric4": {
+    "r": 2,
+    "c_r": 3,
+    "ell": 1,
+    "d_ell": 1
+  },
+  "curves": {
+    "lambda": 0.2,
+    "n": 10,
+    "q": 0.3,
+    "m": 5,
+    "h0": 0.12457989467692578,
+    "exact_log_slope_at_zero": 0.4,
+    "cohort": {
+      "A": 0.03,
+      "b": 0.4,
+      "theta": 2
+    },
+    "empirical_data_used": false
+  }
+}

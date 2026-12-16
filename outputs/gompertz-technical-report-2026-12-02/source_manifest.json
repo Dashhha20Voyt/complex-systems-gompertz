@@ -1,0 +1,247 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "evidence_id": "E001",
+      "source_type": "report",
+      "title": "gomp_rep.docx",
+      "authors": [],
+      "year": null,
+      "identifiers": {
+        "doi": "",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": ""
+      },
+      "locator": "Local paragraphs 0–80; input SHA256 recorded separately",
+      "confidentiality": "restricted",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E002",
+      "source_type": "journal_article",
+      "title": "The Gompertz Law emerges naturally from the inter-dependencies between sub-components in complex organisms",
+      "authors": [
+        "P. Y. Nielsen",
+        "M. K. Jensen",
+        "N. Mitarai",
+        "S. Bhatt"
+      ],
+      "year": 2024,
+      "identifiers": {
+        "doi": "10.1038/s41598-024-51669-5",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10786855/"
+      },
+      "locator": "Assumption 4; equations 5–8; mean field mortality section",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E003",
+      "source_type": "journal_article",
+      "title": "Exponential increase in mortality with age is a generic property of a simple model system of damage accumulation and death",
+      "authors": [
+        "A. Ledberg"
+      ],
+      "year": 2020,
+      "identifiers": {
+        "doi": "10.1371/journal.pone.0233384",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0233384"
+      },
+      "locator": "Equation 3; section Basic model properties; threshold definition",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E004",
+      "source_type": "journal_article",
+      "title": "Aging in complex interdependency networks",
+      "authors": [
+        "D. C. Vural",
+        "G. Morrison",
+        "L. Mahadevan"
+      ],
+      "year": 2014,
+      "identifiers": {
+        "doi": "10.1103/PhysRevE.89.022811",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://softmath.seas.harvard.edu/wp-content/uploads/2019/10/2014-07.pdf"
+      },
+      "locator": "Abstract; section II network structures and aging dynamics",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E005",
+      "source_type": "journal_article",
+      "title": "Extreme first-passage times for random walks on networks",
+      "authors": [
+        "S. D. Lawley"
+      ],
+      "year": 2020,
+      "identifiers": {
+        "doi": "10.1103/PhysRevE.102.062118",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://arxiv.org/pdf/2008.04496"
+      },
+      "locator": "Proposition 1; Theorem 4; arXiv PDF pages 7–8",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E006",
+      "source_type": "journal_article",
+      "title": "Unobserved population heterogeneity: A review of formal relationships",
+      "authors": [
+        "J. W. Vaupel",
+        "T. I. Missov"
+      ],
+      "year": 2014,
+      "identifiers": {
+        "doi": "10.4054/DemRes.2014.31.22",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://www.demographic-research.org/volumes/vol31/22/31-22.pdf"
+      },
+      "locator": "Sections 5B 5C and 6; equations 32 36 40; journal pages 670 671 674 675",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E007",
+      "source_type": "preprint",
+      "title": "Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents",
+      "authors": [
+        "T. Kassis",
+        "V. Agarwal",
+        "Y. He",
+        "D. Patel",
+        "A. M. Brueckner"
+      ],
+      "year": 2026,
+      "identifiers": {
+        "doi": "10.48550/arXiv.2609.00065",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://arxiv.org/abs/2609.00065"
+      },
+      "locator": "Current arXiv bibliographic record; procedural use only",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E008",
+      "source_type": "webpage",
+      "title": "Wikipedia Signs of AI writing",
+      "authors": [],
+      "year": null,
+      "identifiers": {
+        "doi": "",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing"
+      },
+      "locator": "Introduction; Caveats; Content; Citations; editorial context only",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E009",
+      "source_type": "webpage",
+      "title": "Artificial intelligence content detection",
+      "authors": [],
+      "year": null,
+      "identifiers": {
+        "doi": "",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_content_detection"
+      },
+      "locator": "Accuracy issues; Text detection; editorial context only",
+      "confidentiality": "public",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    },
+    {
+      "evidence_id": "E010",
+      "source_type": "software",
+      "title": "Local symbolic verification of the technical report",
+      "authors": [],
+      "year": 2026,
+      "identifiers": {
+        "doi": "",
+        "pmid": "",
+        "pmcid": "",
+        "isbn": "",
+        "url": ""
+      },
+      "locator": "symbolic-checks.json; corrected Dulac divergence and thirteen other identity checks; generated locally",
+      "confidentiality": "restricted",
+      "verification": {
+        "status": "unverified",
+        "source_opened": true,
+        "verified_by": "",
+        "verified_on": ""
+      }
+    }
+  ]
+}

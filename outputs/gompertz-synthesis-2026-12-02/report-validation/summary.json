@@ -1,0 +1,21 @@
+{
+  "unexpected_errors": [],
+  "native_equations": 17,
+  "theorem_count_consistent": true,
+  "human_verification": "pending",
+  "publication_gate": "not_passed_pending_accountable_human",
+  "issue_codes": {
+    "references": {
+      "NO_IDENTIFIER_TO_CHECK": 1,
+      "NO_SOURCE_IDENTIFIER": 1
+    },
+    "claims": {
+      "CLAIM_NOT_VERIFIED": 66,
+      "UNVERIFIED_CITATION_MARKER": 200,
+      "UNVERIFIED_CLAIM_EVIDENCE": 200
+    },
+    "consistency": {},
+    "manifest": {}
+  },
+  "docx_sha256": "053a75637c845442ef4ee8186ca202e949be14c8dc257c1d917d77431c83eb78"
+}

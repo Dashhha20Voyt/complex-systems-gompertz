@@ -1,0 +1,14 @@
+species,stratum,eligible,trees
+122.0,OR_0_0,True,34
+122.0,OR_0_1,True,662
+122.0,OR_1_1,True,843
+122.0,WA_0_0,True,94
+122.0,WA_0_1,True,29
+122.0,WA_1_1,False,49
+202.0,OR_0_0,True,1271
+202.0,OR_0_1,True,1474
+202.0,OR_1_0,False,73
+202.0,OR_1_1,True,526
+202.0,WA_0_0,True,1042
+202.0,WA_0_1,True,59
+202.0,WA_1_1,True,81

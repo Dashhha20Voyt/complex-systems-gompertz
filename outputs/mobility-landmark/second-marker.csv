@@ -1,0 +1,5 @@
+group,n,M_before_B,M_after_D,M_equals_D,M_lead_at_least_2d,median_D_minus_M
+QZ0,1239,0,22,910,14,0.0
+QZ414,578,0,11,234,78,0.2917000000000023
+wildtype UV-inactivated 20,1441,0,31,307,495,1.25
+wildtype UV-inactivated 25,2346,0,13,605,594,0.9271000000000011

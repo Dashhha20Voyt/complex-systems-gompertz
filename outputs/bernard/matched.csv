@@ -1,0 +1,17 @@
+﻿population,species,Renal,Lymph,slope,lower95,upper95,individuals,known_age,fraction_known,interval,source
+Anaxyrus boreas,Anaxyrus_boreas,3,2,0.09428023,0.03,0.16,1062,0,0.0,positive,Hossack
+Anaxyrus boreas 1,Anaxyrus_boreas,3,2,0.713109598,0.66,0.76,3334,0,0.0,positive,Muths
+Anaxyrus boreas 2,Anaxyrus_boreas,3,2,0.352690496,0.21,0.51,504,0,0.0,positive,Muths
+Anaxyrus boreas 3,Anaxyrus_boreas,3,2,1.09748205,0.85,1.37,750,0,0.0,positive,Muths
+Anaxyrus boreas 4,Anaxyrus_boreas,3,2,0.092500504,0.07,0.12,1710,0,0.0,positive,Lambert
+Chelydra serpentina,Chelydra_serpentina,3,2,0.000704407,-0.009,0.02,212,0,0.0,includes_zero,Rose
+Chrysemys picta,Chrysemys_picta,3,2,0.036369291,0.005,0.13,885,609,0.688135593220339,positive,Reinke
+Chrysemys picta 1,Chrysemys_picta,3,2,0.013579212,-0.002,0.03,4263,746,0.17499413558526858,includes_zero,Janzen
+Crocodylus acutus,Crocodylus_acutus,2,2,0.239758384,0.1,0.38,7428,7407,0.997172859450727,positive,Briggs-Gonzalez and Mazzotti
+Epidalea calamita,Epidalea_calamita,3,2,0.331071716,0.21,0.46,1038,219,0.21098265895953758,positive,"Martínez-Solano, Sánchez-Montes, Gutiérrez-Rodríguez"
+Kinosternon flavescens,Kinosternon_flavescens,3,2,0.039536068,0.03,0.05,3167,2580,0.8146510893590149,positive,Iverson
+Rana temporaria,Rana_temporaria,3,2,1.179665565,0.98,1.4,768,11,0.014322916666666666,positive,Elmberg
+Sternotherus odoratus,Sternotherus_odoratus,3,2,0.052158435,0.02,0.1,2502,0,0.0,positive,Rose
+Trachemys scripta,Trachemys_scripta,3,2,0.225329493,0.13,0.32,209,106,0.507177033492823,positive,Iverson
+Trachemys scripta 1,Trachemys_scripta,3,2,0.005320717,-0.01,0.03,1131,0,0.0,includes_zero,Rose
+Zootoca vivipara,Zootoca_vivipara,3,2,-0.107152815,-0.16,-0.05,4972,4339,0.8726870474658085,negative,Clobert and Richard

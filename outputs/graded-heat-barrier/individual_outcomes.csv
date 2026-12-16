@@ -1,0 +1,13 @@
+selection,temp,n,alive,dead
+within_exposure,all,822,296,526
+within_exposure,34,110,19,91
+within_exposure,35,185,38,147
+within_exposure,36,152,45,107
+within_exposure,37,131,49,82
+within_exposure,38,244,145,99
+all_recorded,all,824,297,527
+all_recorded,34,110,19,91
+all_recorded,35,185,38,147
+all_recorded,36,152,45,107
+all_recorded,37,132,50,82
+all_recorded,38,245,145,100

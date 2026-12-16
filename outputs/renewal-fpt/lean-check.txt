@@ -1,0 +1,8 @@
+Lean and mathlib v4.24.0
+SHA256 505ed7a95dfe4d5b4f266d930927afa1177648428073d054a58cf8c74f1000e5
+Exit 0
+'Renewal.fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Renewal.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Renewal.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Renewal.ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Renewal.inverseRate' depends on axioms: [propext, Classical.choice, Quot.sound]

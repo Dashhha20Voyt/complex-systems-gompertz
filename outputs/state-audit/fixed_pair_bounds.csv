@@ -1,0 +1,3 @@
+rule,gait_low,gait_high,grip_low,grip_high,diff_low,diff_high
+unrestricted,0.375,0.75,0.125,0.375,0,0.625
+death_precludes_recovery_at_nominal_visit,0.375,0.6875,0.125,0.375,0,0.5625

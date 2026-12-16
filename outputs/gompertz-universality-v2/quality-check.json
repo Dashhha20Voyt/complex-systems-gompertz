@@ -1,0 +1,42 @@
+{
+  "pdf_pages": 8,
+  "page_text_characters": [
+    1984,
+    2294,
+    1895,
+    2030,
+    1805,
+    2354,
+    1787,
+    4386
+  ],
+  "pdf_sha256": "dac3b4b003c34b69b2eed454360c4ad3ec746be10b5666e86e2ac1ad0ef17876",
+  "lean_source_sha256": "7a902ee595c92b97e2f52ae44edcd4f14b03f62f60b1d823430d59eedffa7f21",
+  "references": 17,
+  "rendered_every_page": true,
+  "visual_review": "All eight pages rendered and inspected, including the two new proofs and expanded bibliography.",
+  "report_formula_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "new_lean_source_sha256": "dd2700fed8614f52ebbbe23e8b31c57ebef1540af65b19d29fdc5250bf13d950",
+  "new_lean_declarations": 16,
+  "lean_file_gate_passed": true,
+  "lean_module_build_passed": true,
+  "only_standard_axioms": true,
+  "core_source_unchanged": true,
+  "signatures_of_existing_theorems_unchanged": true,
+  "formal_scope": "Exact weighted linear-network dynamics, rare-marking composition, finite-rate obstruction, derivative-growth envelopes.",
+  "outside_formal_scope": "Perron-Frobenius theorem, trajectory construction of CTMC, empirical model applicability, finite-window integrated bounds."
+}

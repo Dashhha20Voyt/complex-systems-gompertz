@@ -1,0 +1,51 @@
+Decisions before checking new outcome results. Prior four-model Zhu/DRiDO and
+DRiDO temperature/RDW findings in this project are known. Prior study-wide
+batch correction in released DRiDO measurements carries over. No causal test.
+
+Mouse primary: 180-day death; landmark ages 450,600,750,900, with temperature
+and latest pre-landmark CBC; compare all marker models on exactly the same
+visits, require values from the same CBC draw. Prespecified compact CBC
+panel is RDWcv, haemoglobin (Hgb), neutrophil/lymphocyte ratio (NLR), and
+platelet count (NumPlt), using released transformations. No outcome-based
+selection or claims of mathematical orthogonality. Previous six-generation
+leave-out, IPCW, same discrete-interval logistic ridge 0.1. Secondary ridge
+0.01 to assess model dependence. Refit after deleting each generation for
+approximate paired uncertainty. Verify arithmetic on original five landmarks
+and original post-CBC complete panel. Separate four-way age contrasts for
+RDW alone, both (T+RDW), CBC, and T+CBC. Test halving of residual age gain
+by T+CBC relative to T+RDW on identical subjects; show signed contrast and
+interval. Evaluate paired discrimination inside age-generation (also within
+diet), signed calibration errors per age and least-squares slope against
+age (percentage points per 100 days). Equal weight per age and generation.
+
+Additional prospective mouse landmarks 375 and 730 days (all CBC waves
+end at 349 and 716 days, respectively); latest CBC & temperature within
+120 days in this pair. Hold out entire generations. Repeat original common
+support rules for age, weight history, diet, generation and RDW bins and
+use identical mice/target weights for both direct comparisons. Report
+coverage, numbers of coarse cells allowing variation and paired change.
+
+External population: six independent NHANES survey cycles 2005–2016, ages
+40–79 (avoid top coding), both sexes, positive MEC examination weights,
+linked public 2019 outcomes, measured weight and RDW and self-reported
+greatest non-pregnancy weight. Drop current pregnancies if identified.
+Use measured kg / max(measured kg, recalled maximum pounds in kg); document
+discordance and check excluding measurements exceeding recalled peak by >5%.
+Outcome PERMTH_EXM <6 completed/reported months and died; repeat inclusive
+<=6 as rounding sensitivity. No early losses silently classified alive.
+Use sex in every model. Ratio and its square; standardized log RDW, age
+and age squared. Equal cycle weight in evaluation, MEC-weighted fitting
+and scores (WTMEC2YR scaling constant cancels). Refit in five other cycles,
+no parameter tuning on test. Fixed ridge 0.001 given rare human 6-month
+endpoint; 0.01 sensitivity. Approximate delete-cycle intervals, not a
+design-based national standard error. Direct within-age/sex ranking using
+case-control pairs of the same age in years and same sex in a cycle.
+Inspect human support age 40–49 versus 70–79 within cycle, sex, weight
+fraction (bins .05) and RDW (bins 1 percentage point). Independent test of
+predictor structure; self-reported historical maximum, different age scale,
+exposures and model coefficients preclude an exact transfer from mice.
+
+Exploratory extension after observing only 38 six-month events: repeat NHANES
+at 24 months on the identical people and frozen feature/penalty choices; verify
+full administrative coverage. Keep the 6-month endpoint primary. This cannot
+replace a mouse-to-human six-month replication.

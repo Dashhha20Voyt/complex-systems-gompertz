@@ -1,0 +1,11 @@
+{
+  "four_band_panels": 27,
+  "full_forecasts": 5,
+  "independent_forecasts": 10,
+  "full_observed": 26,
+  "full_with_survivor": 22,
+  "shared_shape_error_panels": 9,
+  "joint_better": 4,
+  "joint_mean_error": 1.2097477528627898,
+  "ind_mean_error": 1.3641767469166555
+}

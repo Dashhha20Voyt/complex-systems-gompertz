@@ -1,0 +1,8 @@
+{
+  "individual_forecasts": 138,
+  "max_probability_change_doubled_grid": 3.1652229948164745e-08,
+  "max_abs_simulation_error": 0.006678146766915138,
+  "simulation_paths_per_tree": 40000,
+  "baseline_matched": true,
+  "outcomes_and_scores_matched": true
+}

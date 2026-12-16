@@ -1,0 +1,11 @@
+{
+  "sha256": "9e431c9143fd486f8c343271c0522216d1d1416cb62b996be64cb19464dc19c1",
+  "theorems": [
+    "local_unique_Icc",
+    "exists_forward_global"
+  ],
+  "count": 2,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T13:46:54.043333"
+}

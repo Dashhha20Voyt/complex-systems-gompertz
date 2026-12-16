@@ -1,0 +1,11 @@
+{
+  "sha256": "61f3abbbdbe7860c85487fc1c84efb7d2e73edda6492f7ef3f0ef2ccdd21c1e2",
+  "theorems": [
+    "linear_resource_nonneg",
+    "repair_exponential_mode"
+  ],
+  "count": 2,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T13:29:26.851247"
+}

@@ -1,0 +1,6 @@
+species,low,high,method
+dog,1.3139073413827052,29.765322696647193,"two binomial intervals, Bonferroni"
+human,6.602391607298397,14.397294594013477,"cluster score, log scale"
+mouse,10.33143231674533,64.13112377697743,"conditional Poisson approximation, fixed exposure"
+naked,0.30233354339848806,1.8245768992327664,"conditional Poisson approximation, fixed exposure"
+pine,0.3724077955367671,0.6087304723679373,"cluster score, log scale"

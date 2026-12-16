@@ -1,0 +1,40 @@
+Retrospective analysis of location invariance and transfer. Samples and rule
+fixed before computing the new forest outcomes and transfer. Previously
+published summaries and results from related analyses were known.
+
+Trees. Harvard Forest HF002 manipulation only. Acer rubrum is the source and
+Quercus rubra the target, the two dominant named species. Use the established
+summer 1992 landmark, restrict to living evidence and current crown deficit
+(crown class 0,1,2). Transfer only within the same weather years and 40m strip,
+1990 canopy class, 1992 crown class, three separate sprouting indicators, and
+presence of the deficit at one versus two annual assessments. Exact time
+below a physiological threshold is unavailable. Compare root versus bole
+primary damage in maple using one-to-one outcome-blind deterministic matches.
+Keep and publish secondary injuries. Fixed annual evaluations in 1993, 1994,
+1995, years with full tracking of all sprout locations. Primary survival
+proxy is absence of any first visit coded D with no green crown and no basal,
+trunk or branch sprouts. This event is observable even if growth reappears
+later; check later green evidence separately. Recovery is crown class 3 or
+4 before that first event. Both are cumulative, with all individuals retained.
+Predict the oak curve by averaging source stratum curves over supported
+individual oaks; primary rule does not use location. Secondary rule includes
+location; report its coverage and use common support for comparison. No
+target mortality in either rule. No extrapolation to unsupported strata;
+give worst-case bounds for all eligible oaks. No species-specific time scale.
+For within-species equivalence use an exploratory +/-10 percentage-point
+margin, chosen here, not a physiological constant. Use paired discordances
+and conservative simultaneous exact 95% difference bounds (marginal
+intervals with Bonferroni). This quantifies small sample uncertainty only.
+
+Sea cucumbers. Toscano & Cirino (2018), table 1 and text, same husbandry
+protocol. Origin: completed fission. Unit: anterior or posterior fission
+product, paired by parent. Source H. tubulosa, target H. polii, as ordered
+in paper. Primary rule pools equally weighted halves in source and transfers
+the same survival to each half of target; secondary transfers each source
+half unchanged. Recovery assessed by reappearance of alimentary passage.
+Report interval identification during early deaths; no assigned individual
+death or recovery times. Table counts and ranges were visible before this
+rule was implemented. Same gross division plane and time since fission;
+metabolic reserve and pre-fission dysfunction duration were not measured.
+Keep laboratory and field studies separate. The curve is conditional on
+the beginning of follow-up and does not estimate survival from birth.

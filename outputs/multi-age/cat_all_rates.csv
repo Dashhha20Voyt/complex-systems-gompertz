@@ -1,0 +1,11 @@
+group,cohort,nonCV,CV,all,cancer,renal,GI_syndrome,other,unknown
+Total population,Apparently healthy,60.9,1.9,75.4,27.8,12.7,8.7,11.1,12.7
+Total population,HCM/HOCM,68.6,63.4,147.4,23.2,17.8,11.5,12.2,15.3
+Age quartile 1 (<2.5 years),Apparently healthy,18.3,0,24.8,4.6,0,5.2,7.8,6.5
+Age quartile 1 (<2.5 years),HCM/HOCM,19.4,57.1,87.7,8.2,2.0,2.0,3.1,11.2
+Age quartile 2 (2.5‐5.6 years),Apparently healthy,39.3,1.12,47.2,15.7,6.7,9.0,7.9,6.7
+Age quartile 2 (2.5‐5.6 years),HCM/HOCM,39.5,57.7,110.2,11.4,6.8,8.4,8.4,12.9
+Age quartile 3 (>5.6‐10 years),Apparently healthy,80.4,4.7,101.7,34.3,18.9,10.6,13.0,16.6
+Age quartile 3 (>5.6‐10 years),HCM/HOCM,69.7,72.7,153.4,29.4,19.1,11.7,10.3,11
+Age quartile 4 (>10 years),Apparently healthy,193.6,3.9,232.8,107.3,50.9,15.6,23.5,35.2
+Age quartile 4 (>10 years),HCM/HOCM,178.5,64.7,275.6,51.8,54.3,28.5,34.9,33.7

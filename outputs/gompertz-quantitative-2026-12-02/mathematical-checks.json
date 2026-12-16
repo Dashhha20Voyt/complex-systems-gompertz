@@ -1,0 +1,116 @@
+{
+  "sympy_version": "1.14.0",
+  "exact_identities": {
+    "bounded_nonlinear_budget": true,
+    "critical_shift": true,
+    "critical_budget": true,
+    "stationary_curvature": true,
+    "original_dulac": true,
+    "critical_shifted_dulac": true,
+    "equilibrium_saturating_repair": true,
+    "critical_equilibrium_determinant": true,
+    "critical_equilibrium_trace": true,
+    "poisson_survival_derivative_m1": true,
+    "finite_hazard_ratio_m1": true,
+    "poisson_survival_derivative_m2": true,
+    "finite_hazard_ratio_m2": true,
+    "poisson_survival_derivative_m3": true,
+    "finite_hazard_ratio_m3": true,
+    "poisson_survival_derivative_m4": true,
+    "finite_hazard_ratio_m4": true,
+    "poisson_survival_derivative_m5": true,
+    "finite_hazard_ratio_m5": true,
+    "poisson_survival_derivative_m6": true,
+    "finite_hazard_ratio_m6": true,
+    "poisson_survival_derivative_m7": true,
+    "finite_hazard_ratio_m7": true,
+    "poisson_survival_derivative_m8": true,
+    "finite_hazard_ratio_m8": true
+  },
+  "count": 25,
+  "window_example": {
+    "parameters": {
+      "s": 1,
+      "beta": 1,
+      "k": 1,
+      "c": 1,
+      "mu": 1,
+      "J0": 0.1,
+      "q": 0.2,
+      "x0": 10,
+      "R0": 0.1,
+      "kappa": 1e-05,
+      "n": 10000,
+      "m": 2
+    },
+    "T1": 6.0,
+    "T2": 12.0,
+    "M": 0.2,
+    "G": 1.26,
+    "L": 1.775,
+    "Cminus": 8.325,
+    "Cplus": 11.475,
+    "etaU": 0.016652262947836914,
+    "etax": 0.0017546908122535185,
+    "Umax": 2.117892918312493,
+    "umax": 0.02117892918312493,
+    "ratio_lower": 0.9610511632426081,
+    "ratio_upper": 1.0184361733328882,
+    "survival_lower": 0.10616771622691375,
+    "continuous_interval_reason": "Both eta functions decrease here since L/Cminus<1; Umax increases."
+  },
+  "synthetic_critical_ODE_RK4": [
+    {
+      "coarse": {
+        "delta": -0.5,
+        "t": 1000.0,
+        "x": 505.7010818152162,
+        "R": 1.0009867770044212,
+        "diagnostic": 1.0114021636304324
+      },
+      "fine": {
+        "delta": -0.5,
+        "t": 1000.0,
+        "x": 505.701081841328,
+        "R": 1.00098677700437,
+        "diagnostic": 1.011402163682656
+      },
+      "relative_step_change": 5.163489104373564e-11
+    },
+    {
+      "coarse": {
+        "delta": 0.0,
+        "t": 1000.0,
+        "x": 43.69428672664675,
+        "R": 1.0223744748810364,
+        "diagnostic": 0.977033953491489
+      },
+      "fine": {
+        "delta": 0.0,
+        "t": 1000.0,
+        "x": 43.69428672738243,
+        "R": 1.0223744748806667,
+        "diagnostic": 0.9770339535079394
+      },
+      "relative_step_change": 1.683702362144875e-11
+    },
+    {
+      "coarse": {
+        "delta": 0.5,
+        "t": 1000.0,
+        "x": 1.9999999999999778,
+        "R": 1.5000000000000044,
+        "diagnostic": 0.9999999999999889
+      },
+      "fine": {
+        "delta": 0.5,
+        "t": 1000.0,
+        "x": 1.999999999999963,
+        "R": 1.5000000000000073,
+        "diagnostic": 0.9999999999999815
+      },
+      "relative_step_change": 7.438494264988686e-15
+    }
+  ],
+  "status": "Symbolic identities and numerical consistency checks; numerical agreement is not a proof of asymptotics."
+}

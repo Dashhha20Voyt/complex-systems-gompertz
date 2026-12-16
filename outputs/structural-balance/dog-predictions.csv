@@ -1,0 +1,4 @@
+group,young,old,delta_A,delta_B,delta_both,delta_either,cardiac_structure,cardiac_structure_95,total_prediction
+cold,18,13,-0.07692307692307687,-0.09829059829059827,-0.09829059829059827,-0.07692307692307687,nonincreasing,undetermined,undetermined
+hot,13,13,0.0,-0.07692307692307687,-0.07692307692307687,0.0,nonincreasing,undetermined,undetermined
+intermediate,16,13,0.0,-0.23076923076923073,-0.23076923076923073,0.0,nonincreasing,undetermined,undetermined

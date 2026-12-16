@@ -1,0 +1,25 @@
+taxon	matching	subgroup	endpoint	eligible_A	eligible_B	pairs	complete	events_A	events_B	only_A	only_B	difference	low95	high95	missing_bound_low	missing_bound_high
+tree	primary	all	endpoint	198	57	8	8	2	3	1	2	-0.125000	-0.692628	0.553364	-0.125000	-0.125000
+tree	primary	all	persistent	198	57	8	7	0	0	0	0	0.000000	-0.465276	0.465276	0.000000	0.125000
+tree	primary	current_deficit	endpoint	198	57	8	8	2	3	1	2	-0.125000	-0.692628	0.553364	-0.125000	-0.125000
+tree	primary	current_deficit	persistent	198	57	8	7	0	0	0	0	0.000000	-0.465276	0.465276	0.000000	0.125000
+tree	primary	no_current_deficit	endpoint	198	57	0	0	0	0	0	0					
+tree	primary	no_current_deficit	persistent	198	57	0	0	0	0	0	0					
+tree	stricter	all	endpoint	198	57	7	7	2	3	1	2	-0.142857	-0.749863	0.603265	-0.142857	-0.142857
+tree	stricter	all	persistent	198	57	7	6	0	0	0	0	0.000000	-0.518254	0.518254	0.000000	0.142857
+tree	stricter	current_deficit	endpoint	198	57	7	7	2	3	1	2	-0.142857	-0.749863	0.603265	-0.142857	-0.142857
+tree	stricter	current_deficit	persistent	198	57	7	6	0	0	0	0	0.000000	-0.518254	0.518254	0.000000	0.142857
+tree	stricter	no_current_deficit	endpoint	198	57	0	0	0	0	0	0					
+tree	stricter	no_current_deficit	persistent	198	57	0	0	0	0	0	0					
+tree	reserve_amount_sensitivity	all	endpoint	198	57	1	1	0	0	0	0	0.000000	-0.987500	0.987500	0.000000	0.000000
+tree	reserve_amount_sensitivity	all	persistent	198	57	1	1	0	0	0	0	0.000000	-0.987500	0.987500	0.000000	0.000000
+tree	reserve_amount_sensitivity	current_deficit	endpoint	198	57	1	1	0	0	0	0	0.000000	-0.987500	0.987500	0.000000	0.000000
+tree	reserve_amount_sensitivity	current_deficit	persistent	198	57	1	1	0	0	0	0	0.000000	-0.987500	0.987500	0.000000	0.000000
+tree	reserve_amount_sensitivity	no_current_deficit	endpoint	198	57	0	0	0	0	0	0					
+tree	reserve_amount_sensitivity	no_current_deficit	persistent	198	57	0	0	0	0	0	0					
+mouse	primary	all	endpoint	276	163	34	27	21	22	3	4	-0.037037	-0.346366	0.284235	-0.235294	0.176471
+mouse	primary	current_deficit	endpoint	276	163	1	1	1	1	0	0	0.000000	-0.987500	0.987500	0.000000	0.000000
+mouse	primary	no_current_deficit	endpoint	276	163	33	26	20	21	3	4	-0.038462	-0.357656	0.293509	-0.242424	0.181818
+mouse	stricter	all	endpoint	276	163	27	20	15	16	2	3	-0.050000	-0.402447	0.323968	-0.296296	0.222222
+mouse	stricter	current_deficit	endpoint	276	163	1	1	1	1	0	0	0.000000	-0.987500	0.987500	0.000000	0.000000
+mouse	stricter	no_current_deficit	endpoint	276	163	26	19	14	15	2	3	-0.052632	-0.419740	0.338034	-0.307692	0.230769

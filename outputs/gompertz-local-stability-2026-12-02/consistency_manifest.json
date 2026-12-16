@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "methods": [],
+  "results": [],
+  "numeric_facts": [
+    {
+      "fact_id": "N001",
+      "concept": "Lean theorem count",
+      "section": "Воспроизводимость",
+      "value": 218,
+      "unit": "theorems",
+      "numerator": null,
+      "denominator": null,
+      "sample_size": null,
+      "analysis_set": "full Lean package",
+      "evidence_ids": [
+        "E002"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "sha256": "4b93a4a0ab0929af27d02a3328222f862566dae82a17aed3e3ba6958adea11e5",
+  "theorems": [
+    "thresholdSurvival_le_one",
+    "rare_poisson_survival",
+    "threshold_survival_floor",
+    "normalized_hazard_limit"
+  ],
+  "count": 4,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T13:48:41.288108"
+}

@@ -1,0 +1,18 @@
+{
+  "Bee_Life_History_Traits_RSOS.csv": {
+    "source": "https://doi.org/10.5061/dryad.s7h44j154",
+    "sha256": "71137974ffa3d4794aa456eeec963f97f9ac9e04f4b4a1c0cb55d7ee43768db6"
+  },
+  "plaa018_suppl_supplementary_dataset_tables.xlsx": {
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7299267/#supplementary-material",
+    "sha256": "3791fcdca14e00ae64624c356ac054ee5cfb85c3430a5a90eadcf27c11408d4f"
+  },
+  "Auld Data.xlsx": {
+    "source": "https://doi.org/10.5061/dryad.vk5176r",
+    "sha256": "8fa1f3d0ec59ff6b0bd68d241735eef08e0329aca027dc43301a0a7c72cc6210"
+  },
+  "bmt.csv": {
+    "source": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/KMsurv/bmt.csv",
+    "sha256": "6643c86e0251f6d00e73ea4cabe3f4b702fb67fffbbb07d073c2f383122d25ff"
+  }
+}

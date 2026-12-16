@@ -1,0 +1,4 @@
+sample,f,G,W,flat,inconsistent,outside_witness
+worm_stop_plus_observed_exceptions,1.05,True,True,False,False,0.0264049975262|0.0604585633023|0.144666223074|0.286168996325|0.358436212507
+worm_stop_plus_observed_exceptions,1.1,True,True,False,False,0.0264049975262|0.0604585633023|0.144666223074|0.286168996325|0.358436212507
+worm_stop_plus_observed_exceptions,1.25,True,True,False,False,0.0264049975262|0.0604585633023|0.144666223074|0.346793618142|0.358436212507

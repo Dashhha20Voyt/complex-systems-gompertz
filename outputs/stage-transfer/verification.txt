@@ -1,0 +1,4 @@
+Exact rational threshold checks on serialized survival values: 1161 matrices, both directions.
+Grid discrepancies for shape compatibility at 0.02: 0 of 2322
+All 19 increasing Gompertz cases excluding constant risk also allow increasing Weibull.
+Checks passed.

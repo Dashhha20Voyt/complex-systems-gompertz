@@ -1,0 +1,2 @@
+Independent forward generator checks: 27
+Max absolute survival error, max relative hazard error: [1.26169353e-11 5.70654635e-14]

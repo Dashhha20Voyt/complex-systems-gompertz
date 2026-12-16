@@ -1,0 +1,15 @@
+{
+  "sha256": "62c0005b311cc548aeb0d44c31b443d954dbaf6ba41734b2c007c6df43d9d8be",
+  "theorems": [
+    "exp_early_lower",
+    "exp_late_upper",
+    "exp_clock_upper",
+    "exp_survival_upper",
+    "endpoint_certificate",
+    "rounded_mortality_certificate"
+  ],
+  "count": 6,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T14:18:52.172501"
+}

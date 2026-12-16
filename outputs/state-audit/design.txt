@@ -1,0 +1,38 @@
+Retrospective extensions of the matched study. Preserve previous matching variables.
+Mouse attrition: retain the original 16 pairs and each observed member. Distinguish missing
+scores from death. Estimate the next scheduled day by median positive observed interval
+for the same cohort and label transition. Tabulate known death by this reference day,
+alive past it, and unknown. Repeat mortality on a common 90-day horizon. Primary bounds
+for recovery at next examination allow any score for each missing mouse. Separately
+compute bounds for alive and recovered using death by the nominal landmark as sensitivity.
+For comparing visits across individuals note variations in actual dates.
+
+Trees: compare upper-only vs basal-only, 1 vs 0 inactive zones, and 2 vs 1 for the death
+code restricted to living stems at entry. Pool all usable annual transitions from 1991
+through 1996. Compare horizons of 1, 2, 3 and 4 years within species, calendar-year,
+initial damage type, canopy class and 40m strip. At next visit distinguish two active
+zones, field condition D among baseline live tags, and D with no visible green signal
+among baseline stems with evidence of life. Report indeterminate component readings.
+Path memory: exact current configuration, previous two active zones vs at most one.
+
+Mice: pool successive scheduled assessments, retaining original cohort, facility, diet,
+sex, strain, visit and age band for exact stratification. Analyse both motor findings
+at the next visit and death within 90 days. Report ascertainment bounds separately.
+Memory: same current gait/grip configuration and prior scheduled score 0 vs >=1.
+Explore profiles giving exactly one mild deficit in the 31 measured items; separately
+accept partially observed panels, compare only identical item availability at entry.
+Frequent = at least five distinct mice with that isolated deficit before outcomes.
+Also examine a fixed three-item panel (gait, forelimb grip, coat condition), comparing
+all three single-mild-deficit profiles on the same overlapping strata. Use the same
+evaluable records for recovery, a newly observed deficit in a previously unaffected item,
+and mortality by the nominal next visit. When death demonstrably precedes the scheduled
+examination it precludes observing a living recovered or newly impaired animal there.
+These endpoints do not identify transient unmeasured recovery or damage before death.
+Rankings are exploratory. Verify overlapping support before interpreting any reversal.
+
+Use all observations within overlapping strata. Weight each stratum by its smaller
+arm. For missing binary outcomes also compute worst/best cases on fixed baseline overlap.
+For repeated measures resample entire individuals (tree tags or mice) with replacement
+and recalculate stratum means and overlap weights. Intervals are descriptive, pointwise,
+conditional on these sites, and unstable in sparse cells. Clock time in the forest is
+time since disturbance. Comparisons do not by themselves yield age-specific mortality.

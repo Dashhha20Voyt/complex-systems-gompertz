@@ -1,0 +1,14 @@
+food,temp,experiment,test_n,donors,donor_names,same_last,lag_gt_1,lag_negative,status,n6,n18,pred6,pred18,obs6,obs18,residual_only6,residual_only18,pred_delta,pred_lo,pred_hi,pred_label,obs_delta,obs_lo,obs_hi,obs_label
+HT115,25,adl_hr1,544,0,,544,200,0,insufficient donor or test support,,,,,,,,,,,,,,,,
+Live,20,eat2,991,0,,991,239,9,insufficient donor or test support,,,,,,,,,,,,,,,,
+Live,20,eat2_wt_20c,1239,1,eat2,1239,58,22,tested,1238,29,0.16784631,0.79039301,0.035541195,1,0.16784631,0.79039301,0.6225467,0.56369558,0.68208364,rise,0.9644588,0.94649815,0.97793026,rise
+Live,20,wt_glp1_arrest_lifespan,205,1,eat2,205,115,0,insufficient donor or test support,,,,,,,,,,,,,,,,
+Live,25,daf2_age1_25C,912,0,,912,337,3,insufficient donor or test support,,,,,,,,,,,,,,,,
+Live,25,stirred_lifespan,99,0,,99,15,0,insufficient donor or test support,,,,,,,,,,,,,,,,
+Live,25,tbooh_1_5mm_6mm,1409,0,,1409,370,2,insufficient donor or test support,,,,,,,,,,,,,,,,
+UV,20,AMP100_Dosage_Series,208,5,CA1200_AMP100_dosage|ant_dosage_3|eat2_wt_20c=2|four_temp_scaling|nuo6_hif1_21_to_27C,208,138,2,tested,208,205,0.0035174309,0.63885078,0,0.082926829,0.0035174309,0.63885078,0.63533335,0.57628039,0.69709235,rise,0.082926829,0.038452381,0.12682927,uncertain
+UV,20,CA1200_AMP100_dosage,175,5,AMP100_Dosage_Series|ant_dosage_3|eat2_wt_20c=2|four_temp_scaling|nuo6_hif1_21_to_27C,175,149,0,tested,175,162,0.0035174309,0.53636534,0,0.29012346,0.0035174309,0.53636534,0.53284791,0.47286095,0.59650991,rise,0.29012346,0.10464926,0.48026775,rise
+UV,20,ant_dosage_3,361,5,AMP100_Dosage_Series|CA1200_AMP100_dosage|eat2_wt_20c=2|four_temp_scaling|nuo6_hif1_21_to_27C,361,124,25,tested,361,337,0.0035174309,0.58852063,0,0.32937685,0.0035174309,0.58852063,0.5850032,0.53001329,0.64332244,rise,0.32937685,0.18566678,0.4957511,rise
+UV,20,eat2_wt_20c=2,615,5,AMP100_Dosage_Series|CA1200_AMP100_dosage|ant_dosage_3|four_temp_scaling|nuo6_hif1_21_to_27C,615,255,14,tested,615,475,0.0031922276,0.55390093,0,0.57684211,0.0031922276,0.55390093,0.55070871,0.49194971,0.61247736,rise,0.57684211,0.44881769,0.70796701,rise
+UV,20,four_temp_scaling,1441,5,AMP100_Dosage_Series|CA1200_AMP100_dosage|ant_dosage_3|eat2_wt_20c=2|nuo6_hif1_21_to_27C,1441,813,31,tested,1441,981,0.00032520325,0.54313788,0.0062456627,0.55453619,0.00032520325,0.54313788,0.54281268,0.48306165,0.60523998,rise,0.54829052,0.45558559,0.64816957,rise
+UV,20,nuo6_hif1_21_to_27C,328,5,AMP100_Dosage_Series|CA1200_AMP100_dosage|ant_dosage_3|eat2_wt_20c=2|four_temp_scaling,328,124,1,tested,328,202,0.0035174309,0.52559658,0,0.71287129,0.0035174309,0.52559658,0.52207914,0.47624407,0.57090947,rise,0.71287129,0.54364648,0.85549442,rise

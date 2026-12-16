@@ -1,0 +1,9 @@
+﻿source,url,reported,rows,error
+OpenAlex,https://api.openalex.org/works?filter=cites:W2991306124&per_page=200,27,0,HTTP Error 429: Too Many Requests
+SemanticScholar,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1111/1365-2435.13486/citations?fields=title,year,externalIds,openAccessPdf,contexts&limit=100",11,11,
+OpenCitations,https://api.opencitations.net/index/v2/citations/doi:10.1111/1365-2435.13486,24,24,
+Crossref,https://api.crossref.org/works/10.1111/1365-2435.13486,26,0,
+EuropePMC,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=REF%3A%2210.1111%2F1365-2435.13486%22&format=json&pageSize=100,6,6,
+OpenAIRE,https://api.openaire.eu/search/publications?doi=10.1111/1365-2435.13486&format=json,1,0,
+besjournals.onlinelibrary.wiley.com,https://besjournals.onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2F1365-2435.13486&file=fec13486-sup-0002-TableS1-S5.docx,,0,HTTP Error 403: Forbidden
+onlinelibrary.wiley.com,https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2F1365-2435.13486&file=fec13486-sup-0002-TableS1-S5.docx,,0,HTTP Error 403: Forbidden

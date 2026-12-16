@@ -1,0 +1,11 @@
+{
+  "sha256": "93d6e89d604b41466e77721f57547fa3ac6008a979ce17fdeb71f3d35ddb481d",
+  "theorems": [
+    "compact_lipschitz_of_local",
+    "lipschitz_on_compact"
+  ],
+  "count": 2,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T13:08:03.479939"
+}

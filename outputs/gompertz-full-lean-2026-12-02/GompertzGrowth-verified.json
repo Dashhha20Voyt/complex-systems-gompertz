@@ -1,0 +1,14 @@
+{
+  "sha256": "7c3d22ccd6956ed1df05dd692d02b030f47aa1ec2b664a456e56125b9979af67",
+  "theorems": [
+    "transfer_resource_error",
+    "growth_from_budget",
+    "amplitude_positive_of_certificate",
+    "exposure_error_from_damage",
+    "relative_bounds"
+  ],
+  "count": 5,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T12:01:43.698105"
+}

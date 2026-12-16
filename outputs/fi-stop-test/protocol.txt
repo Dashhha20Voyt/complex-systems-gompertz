@@ -1,0 +1,31 @@
+Question and decisions recorded before computing the new comparisons. Earlier
+analyses of the same cohorts, including the 180-day FI and rate results, are known.
+Use the existing two-visit selection, censoring rules, within-test-cohort AUC,
+IPCW Brier, and equally weighted cohort averages. Primary horizon 180 days,
+secondary 30 and 60. One mouse once. No feature or penalty selection. Logistic
+ridge penalty 0.1, transformations and levels learned in training only. Each
+whole cohort held out once. Refit the entire procedure after omitting each
+cohort for approximate, unadjusted paired 95% jackknife intervals.
+
+Controls: age and its square, sex, strain, facility, diet and log visit gap.
+For like-for-like contrasts add coverage and item missingness to every model
+except the literal controls-only row. Append FI and FI squared, then total
+two-visit rate as in the original protocol. Compare with two linear block
+means and, separately, add one systemic-minus-external contrast on top of
+FI and FI squared to isolate composition. Only use items observed both times.
+
+The external/structural block has fur/skin, whiskers, eyes/vision, hearing,
+tail, grip, kyphosis and malocclusion (exact field names in the script).
+Place all remaining items in the complementary systemic/other block, including
+mass and temperature scores, breathing, tremor, piloerection and distention.
+The division is an operational choice, not validated physiology.
+For the distinct history question, add two prespecified terms to the adjusted
+composition model: mean external score shared by both visits (itemwise min)
+and mean newly accrued systemic score (positive itemwise change). Retain log
+gap. Two inspections cannot establish continuous persistence or onset timing.
+
+Compare paired predictions without refitting on the held-out cohort. Primary
+contrast: nonlinear FI over equally adjusted controls at 180 days. All other
+contrasts exploratory. Report numbers with outcomes and AUC-eligible cohorts;
+do not equate small increments or CIs crossing zero with equivalence. Interpret
+facilities/diets as observed covariates, not an experiment isolating environment.

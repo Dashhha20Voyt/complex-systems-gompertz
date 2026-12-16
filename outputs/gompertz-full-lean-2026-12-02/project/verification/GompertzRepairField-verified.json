@@ -1,0 +1,12 @@
+{
+  "sha256": "69847e91fb4015b9cd83a24d44faf9d7f5f62fc3984a5051dfd4fc2ee6a639b4",
+  "theorems": [
+    "field_locally_lipschitz",
+    "field_inward",
+    "exists_damage_repair_global"
+  ],
+  "count": 3,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T13:49:25.022198"
+}

@@ -1,0 +1,12 @@
+{
+  "sha256": "3ef783311da0d16d10c28f3d65419ad626ff6c9e5f14f0d7ff2b201a6d4ee3d7",
+  "theorems": [
+    "systemCount_monotone",
+    "systemCount_right",
+    "system_first_passage_survival"
+  ],
+  "count": 3,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T14:14:21.909811"
+}

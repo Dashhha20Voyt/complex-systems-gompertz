@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "claim": "Rare independent FPT product and hazard limits",
+    "verification": "Lean core plus short analytic proof"
+  },
+  {
+    "id": "2",
+    "claim": "Conditional minimum Gumbel; finite-state hazard bound",
+    "verification": "Lean analytic statements; CTMC interpretation analytic"
+  },
+  {
+    "id": "3",
+    "claim": "Birth-repair mean and exact linear-network projection",
+    "verification": "Network projection and growth bounds Lean; generator and Perron theory analytic"
+  },
+  {
+    "id": "4",
+    "claim": "Marked branching backward equation and rare marking",
+    "verification": "ODE solution and limit Lean; probabilistic ODE derivation analytic"
+  },
+  {
+    "id": "5",
+    "claim": "Nonrenewable reserve crosses repair threshold",
+    "verification": "Analytic comparison and integrating-factor proof"
+  },
+  {
+    "id": "6",
+    "claim": "General J local determinant and stability",
+    "verification": "Determinant Lean; linearization theorem analytic"
+  },
+  {
+    "id": "7",
+    "claim": "Affine J phase classification and threshold",
+    "verification": "Budget, discriminant identities Lean; phase-plane and asymptotics analytic"
+  },
+  {
+    "id": "8",
+    "claim": "Poisson m-hit FPT and rare-clock limit",
+    "verification": "Rare-clock limit and survival derivative Lean; Erlang integral proof analytic"
+  },
+  {
+    "id": "9",
+    "claim": "Exact versus asymptotic Gompertz and finite-n window",
+    "verification": "Analytic formulas and Bernoulli inequality; symbolic identity checks"
+  },
+  {
+    "id": "10",
+    "claim": "Inverse clock, resource limit, adaptive budget constraint",
+    "verification": "Integer-power exponent identity and algebraic constraints Lean; real powers and limits analytic"
+  },
+  {
+    "id": "11",
+    "claim": "Early-time obstruction and Weibull alternatives",
+    "verification": "Zero multihit hazard Lean; time asymptotics analytic"
+  },
+  {
+    "id": "12",
+    "claim": "Frailty counterexample and nonidentifiability",
+    "verification": "Frailty integral and counterexample Lean; inverse construction analytic"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "sha256": "75577b708ac8353a73ea1ed5333730714950f82df3efcc3542183f7039ae5c03",
+  "theorems": [
+    "finite_survival_floor",
+    "observable_survival"
+  ],
+  "count": 2,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T14:08:18.160452"
+}

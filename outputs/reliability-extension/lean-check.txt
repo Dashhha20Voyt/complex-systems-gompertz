@@ -1,0 +1,14 @@
+Lean and mathlib v4.24.0
+SHA256 0c6f10b049ae51af67e751041d3d63ae404699b66e1beb80ef4c53b4944228af
+Exit 0
+'Reliability.single_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reliability.single_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reliability.paired_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reliability.common_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reliability.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reliability.conditional_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reliability.average_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reliability.range_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reliability.selection_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reliability.slope_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reliability.repair_integrand' depends on axioms: [propext, Classical.choice, Quot.sound]

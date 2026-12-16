@@ -1,0 +1,25 @@
+species,rotation,env,younger_group,any_difference,both_difference
+Pinus ponderosa,0,OR/3/2000,0,-0.2,0.0
+Pinus ponderosa,0,OR/3/2000,1,0.1875,0.0
+Pinus ponderosa,0,OR/3/2000,2,-0.1875,0.0
+Pinus ponderosa,1,OR/3/2000,0,-0.0625,0.0
+Pinus ponderosa,1,OR/3/2000,1,0.0,0.0
+Pinus ponderosa,1,OR/3/2000,2,0.0,0.0
+Pseudotsuga menziesii,0,OR/0/2000,0,0.0,0.0
+Pseudotsuga menziesii,0,OR/0/2000,1,0.0,0.0
+Pseudotsuga menziesii,0,OR/0/2000,2,0.0,0.0
+Pseudotsuga menziesii,0,OR/2/2000,0,-0.11428571428571428,0.0
+Pseudotsuga menziesii,0,OR/2/2000,1,0.0,0.0
+Pseudotsuga menziesii,0,OR/2/2000,2,0.0,0.0
+Pseudotsuga menziesii,0,OR/4/2000,0,0.0,0.0
+Pseudotsuga menziesii,0,OR/4/2000,1,0.0,0.0
+Pseudotsuga menziesii,0,OR/4/2000,2,0.0,0.0
+Pseudotsuga menziesii,1,OR/0/2000,0,-0.020833333333333332,0.0
+Pseudotsuga menziesii,1,OR/0/2000,1,0.0,0.0
+Pseudotsuga menziesii,1,OR/0/2000,2,0.0,0.0
+Pseudotsuga menziesii,1,OR/2/2000,0,-0.1746031746031746,0.0
+Pseudotsuga menziesii,1,OR/2/2000,1,0.0,0.0
+Pseudotsuga menziesii,1,OR/2/2000,2,0.0,0.0
+Pseudotsuga menziesii,1,OR/4/2000,0,0.0,0.0
+Pseudotsuga menziesii,1,OR/4/2000,1,0.0,0.0
+Pseudotsuga menziesii,1,OR/4/2000,2,0.0,0.0

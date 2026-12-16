@@ -1,0 +1,14 @@
+{
+  "sha256": "81cf99af8d380d9de40dac67f34357edf9ef706782821df347862c1730fb4c95",
+  "theorems": [
+    "H_pos",
+    "linear_form_bound",
+    "derivative_split",
+    "remainder_bound",
+    "nonlinear_dissipation"
+  ],
+  "count": 5,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T14:35:11.765709"
+}

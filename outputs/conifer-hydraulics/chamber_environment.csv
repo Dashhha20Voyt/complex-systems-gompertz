@@ -1,0 +1,10 @@
+Treat,VPD_kPa,window
+Control,0.69221465125,end_drought
+Mild,1.712042708,end_drought
+Severe,2.20163000375,end_drought
+Control,0.55985425175,week_2
+Mild,1.0661976801250002,week_2
+Severe,1.690314445875,week_2
+Control,0.5306413805,week_4
+Mild,0.856370135,week_4
+Severe,1.372378778,week_4

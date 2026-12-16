@@ -1,0 +1,11 @@
+{
+  "sha256": "b4a9d60c466fb39c31aa96070005a7b750011d88c7adc8a8ea803b827e17f784",
+  "theorems": [
+    "transient_antitone",
+    "continuous_interval_certificate"
+  ],
+  "count": 2,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T14:22:04.954754"
+}

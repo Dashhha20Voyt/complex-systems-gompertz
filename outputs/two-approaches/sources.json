@@ -1,0 +1,14 @@
+{
+  "plant.RData": [
+    "https://compadredb.org/Data/Download/COMPADRE_v.6.26.3.0.RData",
+    "baac5b63382c990d486fb59444aa0e932027f46a92ea45b559365b5770e1457d"
+  ],
+  "animal.RData": [
+    "https://compadredb.org/Data/Download/COMADRE_v.4.26.4.0.RData",
+    "490666bacce563c2f8ed43467634b6a60c4fee2d1389900d22b087fe665d313f"
+  ],
+  "species13.csv": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/REF_SPECIES.csv",
+    "55a996b9431f6108dcfff395d3547e3ef36ea7cdde47144f8a73f1f2a24002eb"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "sha256": "ea0bfe2109a76ca3b92497ee6dbb15ac905f077bde6838c557532200e0441edf",
+  "theorems": [
+    "critical_stable_of_positive_resource"
+  ],
+  "count": 1,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T13:19:29.424831"
+}

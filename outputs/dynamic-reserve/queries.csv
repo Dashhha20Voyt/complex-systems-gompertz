@@ -1,0 +1,20 @@
+﻿База,Запрос или работа для поиска цитирований,Число записей
+Europe PMC,"TITLE_ABS:(""negative senescence"" OR ""negligible senescence"") AND TITLE_ABS:(growth OR model OR maintenance)",56
+OpenAlex,cites DOI 10.1016/j.exger.2015.09.005,15
+OpenAlex,cites DOI 10.1073/pnas.2006375117,32
+OpenAlex,cites DOI 10.1016/j.mbs.2006.09.007,13
+OpenAlex,cites DOI 10.1006/jtbi.2001.2430,613
+OpenAlex,cites DOI 10.1134/s0006297924020123,8
+OpenAlex,cites DOI 10.1016/j.biosystems.2009.10.008,7
+OpenAlex,cites DOI 10.1371/journal.pone.0233384,34
+OpenAlex,cites DOI 10.1111/1365-2435.13486,27
+Europe PMC,"TITLE_ABS:(modularity OR modular OR regeneration) AND TITLE_ABS:(""negative senescence"" OR ""actuarial senescence"")",6
+OpenAlex,cites DOI 10.1016/j.tpb.2003.12.003,390
+Europe PMC,TITLE_ABS:(network OR redundancy) AND TITLE_ABS:(Gompertz AND (repair OR damage)),6
+Europe PMC,"TITLE_ABS:(""reliability theory"" OR ""redundancy model"" OR ""redundancy exhaustion"") AND TITLE_ABS:(aging OR ageing OR senescence)",32
+Europe PMC,"TITLE_ABS:(redundancy OR regeneration OR ""functional reserve"") AND TITLE_ABS:(Gompertz OR ""mortality model"" OR ""aging model"")",42
+Europe PMC,"TITLE_ABS:(""damage and repair"" OR ""damage accumulation"") AND TITLE_ABS:(mortality AND (model OR network))",50
+OpenAlex,cites DOI 10.1126/science.132.3418.14,607
+OpenAlex,cites DOI 10.1103/physreve.93.022309,44
+Europe PMC,"TITLE_ABS:(""vitality model"" OR ""Strehler-Mildvan"") AND TITLE_ABS:mortality",46
+OpenAlex,cites DOI 10.1103/physreve.89.022811,48

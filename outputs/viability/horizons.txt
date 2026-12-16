@@ -1,0 +1,86 @@
+signature|survival signature coherent systems repairable component types
+cutset|minimal cut sets system reliability dependent competing shocks
+dynamicfault|dynamic fault trees common cause failure repair Markov
+firstfail|first passage failure repairable coherent systems availability reliability
+strength|time dependent stress strength interference random degradation shocks
+avalanche|fiber bundle creep rupture aging time failure hierarchical load sharing
+interdependent|interdependent network cascading failure recovery resilience aging
+percolation|bootstrap k core percolation collapse recovery networks aging
+absorbing|absorbing state phase transitions extinction finite population quasi stationary lifetime
+extreme|extreme value theory Gompertz mortality first passage Gumbel aging
+rare|large deviations extinction WKB population first passage quasipotential
+ruin|Parisian ruin drawdown recoveries risk finite time
+degrade|gamma process degradation first hitting failure stochastic maintenance
+maintenance|imperfect repair virtual age Kijima reliability systems
+ageprocess|Markov additive fluid queues reliability first passage storage
+thermo|nonequilibrium thermodynamics aging mortality entropy damage repair
+mechanics|fracture fatigue damage accumulation healing biological aging reliability
+controlnet|network controllability target control structural robustness biological networks
+survivalset|stochastic reachability viability capture basin controlled invariance resilience
+energycost|minimum energy recovery viability safe set ecological resilience
+reservephys|physiological reserve homeostenosis frailty mortality recovery perturbations
+stressors|vitality model mortality challenges magnitude frequency Anderson Li
+biodemog|Strehler Mildvan correlation vitality heterogeneity mortality compensation
+shape|pace shape mortality senescence comparative demography phylogenetic age size
+selection|heterogeneity attrition cohort mortality Vaupel variance frailty
+stagematrix|age stage demographic matrix senescence survivorship bias Markov
+causes|competing risks identifiability multistate illness death observation mortality
+disability|damage repair frailty transitions mice humans network model deficit
+phylo|phylogenetic prediction survival age mortality traits species out of sample
+senescence|comparative senescence mortality plants animals across tree life
+metabolic|predicting natural mortality rates plants animals body size temperature metabolism
+dynamicbudget|dynamic energy budget aging survival hazard species prediction
+allostasis|allostatic load dysregulation physiological networks resilience mortality
+lifespan|invariant rate aging primates mammals mortality scaling universality
+disposable|disposable soma optimal allocation repair senescence age mortality
+pleiotropy|evolution senescence age structured Hamilton negative senescence growth
+indeterminate|indeterminate growth negative senescence fish reptiles trees size mortality
+bacteria|single cell aging asymmetric damage segregation mortality rejuvenation
+yeastage|replicative aging yeast death single cell trajectories competing fates
+slime|modular organisms senescence regeneration clonal fragmentation mortality
+colonies|colonial corals bryozoans partial mortality size senescence
+sponges|sponges longevity senescence modular regeneration mortality
+hydrozoan|hydra negligible inducible aging stem cells mortality regeneration
+planaria|planarian fission rejuvenation aging mortality regeneration
+jellyfish|life cycle reversal rejuvenation senescence jellyfish
+insects|social insects colony senescence negative mortality replaceable soma
+beetles|insect mortality deceleration plateau medfly drosophila heterogeneity
+wormage|Caenorhabditis elegans competing causes death scaling senescence
+bivalves|bivalve mollusc longevity senescence mortality ocean quahog
+cephalopod|semelparous death programmed senescence octopus salmon
+fish|fish size dependent natural mortality age growth senescence predation
+reptile|ectotherm turtle tortoise negligible senescence age mortality
+birds|wild birds senescence survival longitudinal individual frailty aging
+bats|bats exceptional longevity senescence age survival wild
+molerat|naked mole rat mortality hazard senescence controversy
+dog|dog breed size mortality aging rate age causes death
+mouse|mice lifespan mortality hazard frailty longitudinal prediction aging
+human|human late life mortality plateau data quality age validation
+hibernation|hibernation torpor seasonal biological aging mortality survival
+fasting|starvation endurance body fat fasting survival polar bear birds
+treesizes|tree size growth mortality U shaped competition forest demographic
+dendro|tree longevity age mortality tree ring survivorship bias
+plantdemog|perennial plant demography senescence modularity clonality genet ramet
+meristem|meristem somatic mutations tree senescence longevity sectoriality
+hydraulics|xylem embolism hydraulic safety margin drought tree death recovery
+carbon|nonstructural carbohydrates carbon starvation hydraulic failure tree mortality
+forestmodel|process based forest mortality prediction drought out of sample validation
+grass|resprouting drought mortality meristem survival perennial grass recovery
+seed|seed viability longevity survival equation Ellis Roberts temperature
+phytoplankton|phytoplankton mortality size thermal tolerance survival stress
+dehydration|critical water loss dehydration tolerance arthropod survival time
+oxygen|oxygen supply demand safety margin thermal mortality ectotherms
+thermaldeath|thermal death time landscapes cumulative injury recovery survival
+hazardpulse|toxicokinetic toxicodynamic GUTS out of sample pulsed survival
+starveplant|carbon starvation darkness plant survival energy reserves mortality
+ecoforecast|mechanistic species distribution biophysical model survival validation NicheMapR
+data|COMPADRE COMADRE DATLife AnAge comparative aging demographic database
+predictclock|cross species mortality transcriptomic epigenetic clocks prediction validation
+inverse|nonidentifiability phase type distribution generator survival competing risks
+path|transition path theory committor irreversible commitment cell death
+history|historical mortality law Gompertz Makeham Perks Beard Weibull Siler
+russian3|математическая теория старения надежность систем кинетика смертности
+italian|invecchiamento mortalità teoria affidabilità sistemi biologici
+polish|starzenie śmiertelność niezawodność układów biologicznych
+korean|노화 사망률 생존 신뢰성 이론
+dutch|veroudering sterfte overleving model levensduur

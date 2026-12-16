@@ -1,0 +1,58 @@
+{
+  "AZ_TREE.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/AZ_TREE.zip",
+    "c064fee2a6a8f4693cae832b6190772c37b4eca976ec5cc053196584c7e3b0af"
+  ],
+  "AZ_PLOT.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/AZ_PLOT.zip",
+    "620e6967571537769b7f1e50dd6fce96bf372c2e76164b4ba28aaf628644d9a3"
+  ],
+  "UT_TREE.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/UT_TREE.zip",
+    "b8cf37845a83c9c4d16bbaef987f0576544752962db3ae3897f108513ee2247c"
+  ],
+  "UT_PLOT.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/UT_PLOT.zip",
+    "7f9b245e6893a71068f073a9b093b2ee96af22bc6162bbf611d665e217c555aa"
+  ],
+  "NV_TREE.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/NV_TREE.zip",
+    "e4162de86bcd166f0fe8a81f988361c36cc9a776c2ffbf24121e6a44dae30aa6"
+  ],
+  "NV_PLOT.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/NV_PLOT.zip",
+    "b0fe6bc36d788c5e82130d7abacd454bd9a2bf511768e3234323390aae892067"
+  ],
+  "NM_TREE.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/NM_TREE.zip",
+    "182903643bae6d566cbe2cc70633c730fb710a22c0b408f6983b1a3baba14edb"
+  ],
+  "NM_PLOT.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/NM_PLOT.zip",
+    "4a0fa05c86ac7b4039cab2b135bc46364980c3a991d97690805f8facc4490b6f"
+  ],
+  "CO_TREE.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/CO_TREE.zip",
+    "e06b02a642f69f9c7e3567b87d5453f1254507f5df254ac7ad6a449bcd432323"
+  ],
+  "CO_PLOT.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/CO_PLOT.zip",
+    "28ce5bbe6eff34ca9ea1d8875e61de0bb8bda982edf0dd85603b4da2e406e6dc"
+  ],
+  "ID_TREE.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/ID_TREE.zip",
+    "7e6227aabd4179d8f0180ae68c9c306b9fa6bd6fdb16ea46ac465a2b56d6c9dc"
+  ],
+  "ID_PLOT.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/ID_PLOT.zip",
+    "613636eab32d328d3a7669b709edc0af69f38ff6994e6a5712c3fba45792667b"
+  ],
+  "WY_TREE.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/WY_TREE.zip",
+    "7bda45decc76636e5edfa7f6b72d85e6c598a6424cd5fc2d3e42a75a586a63c1"
+  ],
+  "WY_PLOT.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/WY_PLOT.zip",
+    "77f3358d48469ff31e0291d6c86aa33fc85b7956dca0103c82bcb91d62650e20"
+  ]
+}

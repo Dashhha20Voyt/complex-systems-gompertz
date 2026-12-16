@@ -1,0 +1,7 @@
+Treat,Group,fragments,any_loss,lost_all,max_percent
+T1 (Warming),Control (n=3),6,3,0,14.0
+T1 (Warming),Manipulated (n=7),14,10,0,98.0
+T2 (Acidification),Control (n=3),6,5,0,84.0
+T2 (Acidification),Manipulated (n=7),14,10,0,40.0
+T3 (Combined warming and acidification),Control (n=3),6,5,0,13.0
+T3 (Combined warming and acidification),Manipulated (n=7),14,12,0,94.0

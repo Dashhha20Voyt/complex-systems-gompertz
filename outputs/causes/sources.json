@@ -1,0 +1,26 @@
+{
+  "DEMOG.xpt": [
+    "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DEMO_G.XPT",
+    "eaf0525d1952626885af3e935415a1f66ad62c18698080e7354789c125af252d"
+  ],
+  "DEMOH.xpt": [
+    "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.XPT",
+    "f8f0cbb3085a323d4cde22349b164878fea1e64dbc404e65b5815c7816b547d7"
+  ],
+  "G.dat": [
+    "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2011_2012_MORT_2019_PUBLIC.dat",
+    "ff98b6c87172643426b1c6d20f76495592bebd618ea18f742d98a44b84456b30"
+  ],
+  "H.dat": [
+    "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2013_2014_MORT_2019_PUBLIC.dat",
+    "588acea1d4cdf47a14cc9a35bd56e372739b8788d63ca0af98bf954c70c29905"
+  ],
+  "OR_TREE.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/OR_TREE.zip",
+    "9ad87f7eda75573b88fda2dbe05f88fe3a89f6b083e8dcbf40166103d2fd5b93"
+  ],
+  "OR_PLOT.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/OR_PLOT.zip",
+    "2231dad52cd4f3526d4bc8bddb2e2063b55a4b7d81ba6421a522b9990b8033f7"
+  ]
+}

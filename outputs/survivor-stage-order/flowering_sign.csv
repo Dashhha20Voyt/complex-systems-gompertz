@@ -1,0 +1,148 @@
+site,unit,year,sample,model,certificate,observed,low,high,young,older,lost
+Chino Creek,Chino Creek,2013,flowering,struct,up,down,-0.5,-0.5,10,1,0
+Chino Creek,Chino Creek,2013,flowering,dynamic,down,down,-0.5,-0.5,10,1,0
+Chino Creek,Chino Creek,2013,flowering,projection,down,down,-0.5,-0.5,10,1,0
+Chino Creek,Chino Creek,2013,flowering,pareto,both,down,-0.5,-0.5,10,1,0
+Chino Creek,Chino Creek,2013,flowering,donor,up,down,-0.5,-0.5,10,1,0
+Chino Creek,Chino Creek,2013,flowering,continuous_projection,up,down,-0.5,-0.5,10,1,0
+Chino Creek,Chino Creek,2013,flowering,flat,zero,down,-0.5,-0.5,10,1,0
+Deep Creek,Deep Creek,2012,flowering,struct,zero,zero,0.0,0.0,1,1,0
+Deep Creek,Deep Creek,2012,flowering,dynamic,zero,zero,0.0,0.0,1,1,0
+Deep Creek,Deep Creek,2012,flowering,projection,zero,zero,0.0,0.0,1,1,0
+Deep Creek,Deep Creek,2012,flowering,pareto,zero,zero,0.0,0.0,1,1,0
+Deep Creek,Deep Creek,2012,flowering,donor,zero,zero,0.0,0.0,1,1,0
+Deep Creek,Deep Creek,2012,flowering,continuous_projection,zero,zero,0.0,0.0,1,1,0
+Deep Creek,Deep Creek,2012,flowering,flat,zero,zero,0.0,0.0,1,1,0
+Fiddle Creek,Fiddle Creek,2012,flowering,struct,up,down,-0.3333333333333333,-0.3333333333333333,6,1,0
+Fiddle Creek,Fiddle Creek,2012,flowering,dynamic,up,down,-0.3333333333333333,-0.3333333333333333,6,1,0
+Fiddle Creek,Fiddle Creek,2012,flowering,projection,up,down,-0.3333333333333333,-0.3333333333333333,6,1,0
+Fiddle Creek,Fiddle Creek,2012,flowering,pareto,up,down,-0.3333333333333333,-0.3333333333333333,6,1,0
+Fiddle Creek,Fiddle Creek,2012,flowering,donor,up,down,-0.3333333333333333,-0.3333333333333333,6,1,0
+Fiddle Creek,Fiddle Creek,2012,flowering,continuous_projection,up,down,-0.3333333333333333,-0.3333333333333333,6,1,0
+Fiddle Creek,Fiddle Creek,2012,flowering,flat,zero,down,-0.3333333333333333,-0.3333333333333333,6,1,0
+Fiddle Creek,Fiddle Creek,2013,flowering,struct,down,up,0.3333333333333333,0.3333333333333333,2,3,0
+Fiddle Creek,Fiddle Creek,2013,flowering,dynamic,down,up,0.3333333333333333,0.3333333333333333,2,3,0
+Fiddle Creek,Fiddle Creek,2013,flowering,projection,down,up,0.3333333333333333,0.3333333333333333,2,3,0
+Fiddle Creek,Fiddle Creek,2013,flowering,pareto,down,up,0.3333333333333333,0.3333333333333333,2,3,0
+Fiddle Creek,Fiddle Creek,2013,flowering,donor,down,up,0.3333333333333333,0.3333333333333333,2,3,0
+Fiddle Creek,Fiddle Creek,2013,flowering,continuous_projection,down,up,0.3333333333333333,0.3333333333333333,2,3,0
+Fiddle Creek,Fiddle Creek,2013,flowering,flat,zero,up,0.3333333333333333,0.3333333333333333,2,3,0
+Little Jameson Creek,Little Jameson Creek,2012,flowering,struct,down,down,-0.3,-0.3,20,3,0
+Little Jameson Creek,Little Jameson Creek,2012,flowering,dynamic,both,down,-0.3,-0.3,20,3,0
+Little Jameson Creek,Little Jameson Creek,2012,flowering,projection,both,down,-0.3,-0.3,20,3,0
+Little Jameson Creek,Little Jameson Creek,2012,flowering,pareto,down,down,-0.3,-0.3,20,3,0
+Little Jameson Creek,Little Jameson Creek,2012,flowering,donor,down,down,-0.3,-0.3,20,3,0
+Little Jameson Creek,Little Jameson Creek,2012,flowering,continuous_projection,down,down,-0.3,-0.3,20,3,0
+Little Jameson Creek,Little Jameson Creek,2012,flowering,flat,zero,down,-0.3,-0.3,20,3,0
+Little Jameson Creek,Little Jameson Creek,2013,flowering,struct,down,down,-0.021008403361344546,-0.021008403361344546,17,14,0
+Little Jameson Creek,Little Jameson Creek,2013,flowering,dynamic,both,down,-0.021008403361344546,-0.021008403361344546,17,14,0
+Little Jameson Creek,Little Jameson Creek,2013,flowering,projection,both,down,-0.021008403361344546,-0.021008403361344546,17,14,0
+Little Jameson Creek,Little Jameson Creek,2013,flowering,pareto,down,down,-0.021008403361344546,-0.021008403361344546,17,14,0
+Little Jameson Creek,Little Jameson Creek,2013,flowering,donor,down,down,-0.021008403361344546,-0.021008403361344546,17,14,0
+Little Jameson Creek,Little Jameson Creek,2013,flowering,continuous_projection,down,down,-0.021008403361344546,-0.021008403361344546,17,14,0
+Little Jameson Creek,Little Jameson Creek,2013,flowering,flat,zero,down,-0.021008403361344546,-0.021008403361344546,17,14,0
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,flowering,struct,zero,down,-0.42857142857142855,-0.42857142857142855,7,1,0
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,flowering,dynamic,zero,down,-0.42857142857142855,-0.42857142857142855,7,1,0
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,flowering,projection,zero,down,-0.42857142857142855,-0.42857142857142855,7,1,0
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,flowering,pareto,zero,down,-0.42857142857142855,-0.42857142857142855,7,1,0
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,flowering,donor,zero,down,-0.42857142857142855,-0.42857142857142855,7,1,0
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,flowering,continuous_projection,zero,down,-0.42857142857142855,-0.42857142857142855,7,1,0
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2012,flowering,flat,zero,down,-0.42857142857142855,-0.42857142857142855,7,1,0
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,flowering,struct,zero,up,0.08333333333333331,0.08333333333333331,8,3,0
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,flowering,dynamic,zero,up,0.08333333333333331,0.08333333333333331,8,3,0
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,flowering,projection,zero,up,0.08333333333333331,0.08333333333333331,8,3,0
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,flowering,pareto,zero,up,0.08333333333333331,0.08333333333333331,8,3,0
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,flowering,donor,zero,up,0.08333333333333331,0.08333333333333331,8,3,0
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,flowering,continuous_projection,zero,up,0.08333333333333331,0.08333333333333331,8,3,0
+Little North Fork Middle Fork Feather,Little North Fork Middle Fork Feather,2013,flowering,flat,zero,up,0.08333333333333331,0.08333333333333331,8,3,0
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,flowering,struct,down,down,-0.2,-0.2,5,6,0
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,flowering,dynamic,down,down,-0.2,-0.2,5,6,0
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,flowering,projection,down,down,-0.2,-0.2,5,6,0
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,flowering,pareto,down,down,-0.2,-0.2,5,6,0
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,flowering,donor,down,down,-0.2,-0.2,5,6,0
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,flowering,continuous_projection,down,down,-0.2,-0.2,5,6,0
+North Fork Middle Fork Tule,North Fork Middle Fork Tule,2013,flowering,flat,zero,down,-0.2,-0.2,5,6,0
+O'Neil Creek,O'Neil Creek,2012,flowering,struct,down,down,-0.2,-0.2,5,1,0
+O'Neil Creek,O'Neil Creek,2012,flowering,dynamic,down,down,-0.2,-0.2,5,1,0
+O'Neil Creek,O'Neil Creek,2012,flowering,projection,down,down,-0.2,-0.2,5,1,0
+O'Neil Creek,O'Neil Creek,2012,flowering,pareto,down,down,-0.2,-0.2,5,1,0
+O'Neil Creek,O'Neil Creek,2012,flowering,donor,down,down,-0.2,-0.2,5,1,0
+O'Neil Creek,O'Neil Creek,2012,flowering,continuous_projection,down,down,-0.2,-0.2,5,1,0
+O'Neil Creek,O'Neil Creek,2012,flowering,flat,zero,down,-0.2,-0.2,5,1,0
+Oregon Creek,Oregon Creek,2012,flowering,struct,zero,down,-0.5,-0.5,2,2,0
+Oregon Creek,Oregon Creek,2012,flowering,dynamic,zero,down,-0.5,-0.5,2,2,0
+Oregon Creek,Oregon Creek,2012,flowering,projection,zero,down,-0.5,-0.5,2,2,0
+Oregon Creek,Oregon Creek,2012,flowering,pareto,zero,down,-0.5,-0.5,2,2,0
+Oregon Creek,Oregon Creek,2012,flowering,donor,zero,down,-0.5,-0.5,2,2,0
+Oregon Creek,Oregon Creek,2012,flowering,continuous_projection,zero,down,-0.5,-0.5,2,2,0
+Oregon Creek,Oregon Creek,2012,flowering,flat,zero,down,-0.5,-0.5,2,2,0
+Oregon Creek,Oregon Creek,2013,flowering,struct,down,down,-0.25,-0.25,20,3,0
+Oregon Creek,Oregon Creek,2013,flowering,dynamic,down,down,-0.25,-0.25,20,3,0
+Oregon Creek,Oregon Creek,2013,flowering,projection,down,down,-0.25,-0.25,20,3,0
+Oregon Creek,Oregon Creek,2013,flowering,pareto,down,down,-0.25,-0.25,20,3,0
+Oregon Creek,Oregon Creek,2013,flowering,donor,down,down,-0.25,-0.25,20,3,0
+Oregon Creek,Oregon Creek,2013,flowering,continuous_projection,down,down,-0.25,-0.25,20,3,0
+Oregon Creek,Oregon Creek,2013,flowering,flat,zero,down,-0.25,-0.25,20,3,0
+Paradise Creek,Paradise Creek,2012,flowering,struct,zero,zero,0.0,0.0,2,1,0
+Paradise Creek,Paradise Creek,2012,flowering,dynamic,zero,zero,0.0,0.0,2,1,0
+Paradise Creek,Paradise Creek,2012,flowering,projection,zero,zero,0.0,0.0,2,1,0
+Paradise Creek,Paradise Creek,2012,flowering,pareto,zero,zero,0.0,0.0,2,1,0
+Paradise Creek,Paradise Creek,2012,flowering,donor,zero,zero,0.0,0.0,2,1,0
+Paradise Creek,Paradise Creek,2012,flowering,continuous_projection,zero,zero,0.0,0.0,2,1,0
+Paradise Creek,Paradise Creek,2012,flowering,flat,zero,zero,0.0,0.0,2,1,0
+Paradise Creek,Paradise Creek,2013,flowering,struct,zero,zero,0.0,0.0,2,1,0
+Paradise Creek,Paradise Creek,2013,flowering,dynamic,zero,zero,0.0,0.0,2,1,0
+Paradise Creek,Paradise Creek,2013,flowering,projection,zero,zero,0.0,0.0,2,1,0
+Paradise Creek,Paradise Creek,2013,flowering,pareto,zero,zero,0.0,0.0,2,1,0
+Paradise Creek,Paradise Creek,2013,flowering,donor,zero,zero,0.0,0.0,2,1,0
+Paradise Creek,Paradise Creek,2013,flowering,continuous_projection,zero,zero,0.0,0.0,2,1,0
+Paradise Creek,Paradise Creek,2013,flowering,flat,zero,zero,0.0,0.0,2,1,0
+Redwood Creek,Redwood Creek,2013,flowering,struct,down,down,-0.25,-0.25,8,5,0
+Redwood Creek,Redwood Creek,2013,flowering,dynamic,down,down,-0.25,-0.25,8,5,0
+Redwood Creek,Redwood Creek,2013,flowering,projection,down,down,-0.25,-0.25,8,5,0
+Redwood Creek,Redwood Creek,2013,flowering,pareto,down,down,-0.25,-0.25,8,5,0
+Redwood Creek,Redwood Creek,2013,flowering,donor,down,down,-0.25,-0.25,8,5,0
+Redwood Creek,Redwood Creek,2013,flowering,continuous_projection,down,down,-0.25,-0.25,8,5,0
+Redwood Creek,Redwood Creek,2013,flowering,flat,zero,down,-0.25,-0.25,8,5,0
+Sweetwater Creek,Sweetwater Creek,2012,flowering,struct,down,up,0.33333333333333337,0.33333333333333337,3,1,0
+Sweetwater Creek,Sweetwater Creek,2012,flowering,dynamic,both,up,0.33333333333333337,0.33333333333333337,3,1,0
+Sweetwater Creek,Sweetwater Creek,2012,flowering,projection,both,up,0.33333333333333337,0.33333333333333337,3,1,0
+Sweetwater Creek,Sweetwater Creek,2012,flowering,pareto,both,up,0.33333333333333337,0.33333333333333337,3,1,0
+Sweetwater Creek,Sweetwater Creek,2012,flowering,donor,up,up,0.33333333333333337,0.33333333333333337,3,1,0
+Sweetwater Creek,Sweetwater Creek,2012,flowering,continuous_projection,both,up,0.33333333333333337,0.33333333333333337,3,1,0
+Sweetwater Creek,Sweetwater Creek,2012,flowering,flat,zero,up,0.33333333333333337,0.33333333333333337,3,1,0
+Wawona,Wawona,2012,flowering,struct,down,down,-0.25,-0.25,12,2,0
+Wawona,Wawona,2012,flowering,dynamic,down,down,-0.25,-0.25,12,2,0
+Wawona,Wawona,2012,flowering,projection,down,down,-0.25,-0.25,12,2,0
+Wawona,Wawona,2012,flowering,pareto,down,down,-0.25,-0.25,12,2,0
+Wawona,Wawona,2012,flowering,donor,up,down,-0.25,-0.25,12,2,0
+Wawona,Wawona,2012,flowering,continuous_projection,down,down,-0.25,-0.25,12,2,0
+Wawona,Wawona,2012,flowering,flat,zero,down,-0.25,-0.25,12,2,0
+Wawona,Wawona,2013,flowering,struct,down,zero,0.0,0.0,6,9,0
+Wawona,Wawona,2013,flowering,dynamic,down,zero,0.0,0.0,6,9,0
+Wawona,Wawona,2013,flowering,projection,down,zero,0.0,0.0,6,9,0
+Wawona,Wawona,2013,flowering,pareto,down,zero,0.0,0.0,6,9,0
+Wawona,Wawona,2013,flowering,donor,up,zero,0.0,0.0,6,9,0
+Wawona,Wawona,2013,flowering,continuous_projection,down,zero,0.0,0.0,6,9,0
+Wawona,Wawona,2013,flowering,flat,zero,zero,0.0,0.0,6,9,0
+West Fork Mojave River,West Fork Mojave River,2012,flowering,struct,down,up,0.5555555555555556,0.5555555555555556,18,1,0
+West Fork Mojave River,West Fork Mojave River,2012,flowering,dynamic,both,up,0.5555555555555556,0.5555555555555556,18,1,0
+West Fork Mojave River,West Fork Mojave River,2012,flowering,projection,both,up,0.5555555555555556,0.5555555555555556,18,1,0
+West Fork Mojave River,West Fork Mojave River,2012,flowering,pareto,both,up,0.5555555555555556,0.5555555555555556,18,1,0
+West Fork Mojave River,West Fork Mojave River,2012,flowering,donor,down,up,0.5555555555555556,0.5555555555555556,18,1,0
+West Fork Mojave River,West Fork Mojave River,2012,flowering,continuous_projection,both,up,0.5555555555555556,0.5555555555555556,18,1,0
+West Fork Mojave River,West Fork Mojave River,2012,flowering,flat,zero,up,0.5555555555555556,0.5555555555555556,18,1,0
+West Fork Mojave River,West Fork Mojave River,2013,flowering,struct,up,zero,0.0,0.0,2,6,0
+West Fork Mojave River,West Fork Mojave River,2013,flowering,dynamic,both,zero,0.0,0.0,2,6,0
+West Fork Mojave River,West Fork Mojave River,2013,flowering,projection,both,zero,0.0,0.0,2,6,0
+West Fork Mojave River,West Fork Mojave River,2013,flowering,pareto,both,zero,0.0,0.0,2,6,0
+West Fork Mojave River,West Fork Mojave River,2013,flowering,donor,up,zero,0.0,0.0,2,6,0
+West Fork Mojave River,West Fork Mojave River,2013,flowering,continuous_projection,both,zero,0.0,0.0,2,6,0
+West Fork Mojave River,West Fork Mojave River,2013,flowering,flat,zero,zero,0.0,0.0,2,6,0
+Willow Creek,Willow Creek,2013,flowering,struct,down,down,-0.2,-0.2,5,2,0
+Willow Creek,Willow Creek,2013,flowering,dynamic,both,down,-0.2,-0.2,5,2,0
+Willow Creek,Willow Creek,2013,flowering,projection,both,down,-0.2,-0.2,5,2,0
+Willow Creek,Willow Creek,2013,flowering,pareto,both,down,-0.2,-0.2,5,2,0
+Willow Creek,Willow Creek,2013,flowering,donor,down,down,-0.2,-0.2,5,2,0
+Willow Creek,Willow Creek,2013,flowering,continuous_projection,both,down,-0.2,-0.2,5,2,0
+Willow Creek,Willow Creek,2013,flowering,flat,zero,down,-0.2,-0.2,5,2,0

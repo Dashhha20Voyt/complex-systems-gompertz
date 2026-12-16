@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-26",
+  "review_type": "targeted narrative proof audit",
+  "verification": "Agent source checks; not independent human verification or evidence of a unique biological mechanism.",
+  "sources": [
+    {
+      "id": 1,
+      "reference": "1. Nielsen P. Y., Jensen M. K., Mitarai N., Bhatt S. The Gompertz Law emerges naturally from the inter-dependencies between sub-components in complex organisms. Scientific Reports. 2024;14:1196.",
+      "doi": "10.1038/s41598-024-51669-5",
+      "url": "https://doi.org/10.1038/s41598-024-51669-5",
+      "access_scope": "Supplied full PDF; model assumptions and equations rechecked.",
+      "doi_registration_confirmed": true
+    },
+    {
+      "id": 2,
+      "reference": "2. Ledberg A. Exponential increase in mortality with age is a generic property of a simple model system of damage accumulation and death. PLOS ONE. 2020;15:e0233384.",
+      "doi": "10.1371/journal.pone.0233384",
+      "url": "https://doi.org/10.1371/journal.pone.0233384",
+      "access_scope": "Supplied full PDF; queue derivation and difference from absorbing first exit rechecked.",
+      "doi_registration_confirmed": true
+    },
+    {
+      "id": 3,
+      "reference": "3. Vural D. C., Morrison G., Mahadevan L. Aging in complex interdependency networks. Physical Review E. 2014;89:022811. Предоставлен связанный препринт arXiv:1301.6375v3.",
+      "doi": "10.1103/PhysRevE.89.022811",
+      "url": "https://doi.org/10.1103/PhysRevE.89.022811",
+      "access_scope": "Supplied preprint full PDF; theory and vehicle figure caption rechecked.",
+      "doi_registration_confirmed": true
+    },
+    {
+      "id": 4,
+      "reference": "4. Lawley S. D. Extreme first-passage times for random walks on networks. Physical Review E. 2020;102:062118.",
+      "doi": "10.1103/PhysRevE.102.062118",
+      "url": "https://doi.org/10.1103/PhysRevE.102.062118",
+      "access_scope": "Primary arXiv full text and published metadata; short-time theorem and rare-FPT limit.",
+      "doi_registration_confirmed": true
+    },
+    {
+      "id": 5,
+      "reference": "5. Kogan V., Molodtsov I., Menshikov L. I., Shmookler Reis R. J., Fedichev P. Stability analysis of a model gene network links aging, stress resistance, and negligible senescence. Scientific Reports. 2015;5:13589.",
+      "doi": "10.1038/srep13589",
+      "url": "https://doi.org/10.1038/srep13589",
+      "access_scope": "Primary abstract and model passages; repair versus proliferation interpretation.",
+      "doi_registration_confirmed": true
+    },
+    {
+      "id": 6,
+      "reference": "6. Podolskiy D. et al. Critical dynamics of gene networks is a mechanism behind ageing and Gompertz law. arXiv:1502.04307, revision v2, 2016. Препринт.",
+      "doi": "10.48550/arXiv.1502.04307",
+      "url": "https://doi.org/10.48550/arXiv.1502.04307",
+      "access_scope": "Primary arXiv full text v2; related critical-dynamics and FPT mechanism.",
+      "doi_registration_confirmed": true
+    },
+    {
+      "id": 7,
+      "reference": "7. Hansen C. W., Strulik H. How do we age? A decomposition of Gompertz law. Journal of Health Economics. 2025;101:102988.",
+      "doi": "10.1016/j.jhealeco.2025.102988",
+      "url": "https://doi.org/10.1016/j.jhealeco.2025.102988",
+      "access_scope": "Primary PubMed abstract and university metadata only; journal full text not retrieved.",
+      "doi_registration_confirmed": true
+    },
+    {
+      "id": 8,
+      "reference": "8. Vaupel J. W., Missov T. I. Unobserved population heterogeneity: A review of formal relationships. Demographic Research. 2014;31:659–686.",
+      "doi": "10.4054/DemRes.2014.31.22",
+      "url": "https://doi.org/10.4054/DemRes.2014.31.22",
+      "access_scope": "Primary article abstract and formal relationships; population heterogeneity.",
+      "doi_registration_confirmed": true
+    },
+    {
+      "id": 9,
+      "reference": "9. Sontag E. D. A concept of antifragility for dynamical systems. arXiv:2410.17953, revision v2, 2024. Раздел 2 о положительных линейных системах.",
+      "doi": "10.48550/arXiv.2410.17953",
+      "url": "https://doi.org/10.48550/arXiv.2410.17953",
+      "access_scope": "Author PDF v2; Section 2 spectral projection for irreducible Metzler systems.",
+      "doi_registration_confirmed": true
+    },
+    {
+      "id": 10,
+      "reference": "10. Hänggi P., Talkner P., Borkovec M. Reaction-rate theory: fifty years after Kramers. Reviews of Modern Physics. 1990;62:251–341.",
+      "doi": "10.1103/RevModPhys.62.251",
+      "url": "https://doi.org/10.1103/RevModPhys.62.251",
+      "access_scope": "Publisher record and primary review; activated escape approximation; no full systematic review.",
+      "doi_registration_confirmed": true
+    },
+    {
+      "id": 11,
+      "reference": "11. Kassis T., Agarwal V., He Y., Patel D., Brueckner A. M. Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents. 2026.",
+      "doi": "10.48550/arXiv.2609.00065",
+      "url": "https://doi.org/10.48550/arXiv.2609.00065",
+      "access_scope": "Primary arXiv metadata v2 checked 2026-11-26; procedural software citation.",
+      "doi_registration_confirmed": true
+    }
+  ]
+}

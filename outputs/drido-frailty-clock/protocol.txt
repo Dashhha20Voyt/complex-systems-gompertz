@@ -1,0 +1,56 @@
+DRiDO retrospective test, decisions fixed before extracting FI values or comparing
+these predictions with mortality. Individual survival summaries by diet are already
+known from earlier work. Source: Di Francesco et al. (2024), Figshare 24600255,
+Data_v2.zip / Data/AllData_20240509.RDS, published population of 937 females.
+
+Physiological coefficient: age 300 through 600 days inclusive, raw Frailty
+composite from the authors (not batch-adjusted using information from other
+cohorts). Use each animal with >=2 distinct dated, nonmissing observations.
+Take last minus first score divided by actual days between them. To adjust for
+the enrollment design, average slopes inside original housing pen, then over
+available pens of that diet in each enrollment cohort, then equally over
+training cohorts. c = mean diet slope / mean unrestricted (AL) slope;
+c_AL = 1. Increases and improvements both count. This is a local linear
+working hypothesis with diet-specific initial levels, not a result of AFT.
+Nonpositive or unestimable rates make a physiological speed unavailable:
+report coverage and abstain rather than truncating or refitting to mortality.
+Do not use outcomes to impute missing visits or select biomarkers or ages.
+
+Hold out each entire enrollment cohort once (12 folds). Estimate every
+coefficient and the empirical control survival on the remaining 11.
+All study entrants in the held-out cohort contribute to scoring, including
+those who died before the paired assays. Thus this predicts at group level
+using early measurements from other animals; it is not an individual
+prospective prediction from that animal's future FI. Survival since age
+180 days; use the published Died endpoint, including right censoring.
+Predict KM_control(c*t). Comparators: c=1 and a KM median-ratio c from
+training-arm outcomes (explicit benchmark for how much information group
+deaths add). No test-arm outcomes used for any predictions.
+
+Primary score: IPCW integrated Brier score over days 0-900 after diet
+start on a daily grid (trapezoid, normalized); also 0-450 and 450-900.
+Estimate censor survival on training data by diet; use G(t) for survivors,
+G(event-) for failures, and zero contribution after censoring. Per-diet
+scores weight mice equally; main combined score weights the four
+intervention diets equally, excluding AL. Paired uncertainty for score
+differences: delete one enrollment cohort, repeat the complete validation
+on the others, t-based cluster jackknife (approximate, 12 blocks). Report
+variation or interval for the physiological coefficient across cohorts.
+Descriptive calibration: average the 12 out-of-fold survival predictions,
+weighted by each held-out group's size, then invert the mixture for Q25,
+Q50 and Q75. Compare with pooled observed KM quantiles. Mixing weights
+depend only on group sizes. Keep forecasts for each fold.
+
+Secondary prospective check: only among animals at risk at age 600, predict
+conditional survival from elapsed day 420 to 900 using S(c*t)/S(c*420);
+use corresponding training baseline and conditional censoring. Report
+IBS and number of eligible animals. This does not recover the physiology
+of animals who died before 600. Fixed at design stage; no outcome tuning.
+
+Implementation clarification after inspecting physiological slopes only,
+before scoring survival: compare IBS head-to-head on exactly the folds
+where c_FI is defined, for every model. State abstentions. In a separate
+all-entrants operational sensitivity, use the unscaled control when the
+physiological rule abstains. Never label this fallback a physiological fit.
+Calculate mixture quantiles and observed quantiles on the same eligible
+validation cohorts. Flag any predicted quartile above observed follow-up.

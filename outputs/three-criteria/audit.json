@@ -1,0 +1,13 @@
+{
+  "taxa": 25,
+  "subjects": 105545,
+  "rows": 107283,
+  "tree_test_subjects": 45611,
+  "tree_test_known": 44549,
+  "tree_deaths": 7353,
+  "worm_forecast_bootstrap": {
+    "plateau": 1110,
+    "unclear": 294,
+    "rising": 596
+  }
+}

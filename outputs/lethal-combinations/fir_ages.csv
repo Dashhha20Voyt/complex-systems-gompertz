@@ -1,0 +1,5 @@
+band,source_state,joint,independent,risk,joint_class,independent_class,observed_class,confirmed,min_per_band,cells
+1,CO+UT+WY,0.0,0.0,0.09102812436104785,unclear,unclear,rising,rising,291,23
+2,CO+UT+WY,0.0028780743066457353,0.0015536521135873324,0.15862888223007512,unclear,unclear,rising,rising,291,23
+3,CO+UT+WY,0.00736490022204308,0.0035553260809353645,0.23372026619568553,unclear,unclear,rising,rising,291,23
+4,CO+UT+WY,0.009922912907987535,0.005999173422804244,0.32007834338100344,unclear,unclear,rising,rising,291,23

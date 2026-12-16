@@ -1,0 +1,13 @@
+plot,origin,soil,dead_stems,grafted_to_live_tree
+N1,natural,sand,2,1
+N2,natural,sand,5,1
+N3,natural,sand,5,1
+N4,natural,clay,8,3
+N5,natural,clay,4,0
+N6,natural,clay,3,2
+P1,planted,sand,2,2
+P2,planted,sand,2,2
+P3,planted,sand,2,2
+P4,planted,clay,1,0
+P5,planted,clay,1,0
+P6,planted,clay,2,1

@@ -1,0 +1,20 @@
+[
+  {
+    "file": "s41598-024-51669-5.pdf",
+    "sha256": "9460b35e8802262b1aa09b2518c52c3bd863484c6a3d0afda5c408651f437d4c",
+    "unchanged": true,
+    "pages": 11
+  },
+  {
+    "file": "file.pdf",
+    "sha256": "4b3ff81a90f0f1acee2cf54d53c624446fd14da106dcb21c050ff0270fef82f5",
+    "unchanged": true,
+    "pages": 17
+  },
+  {
+    "file": "1301.6375v3.pdf",
+    "sha256": "2901ce9c0ec9da7f5b53f466013183a5c1b8ed623a8d62286746f5b072896b2a",
+    "unchanged": true,
+    "pages": 11
+  }
+]

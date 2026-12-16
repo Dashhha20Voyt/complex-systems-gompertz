@@ -1,0 +1,11 @@
+{
+  "balance_bayes_and_forward": 120,
+  "five_age_cases_excluded_possible_only_guaranteed": [
+    17,
+    56,
+    27
+  ],
+  "lp_checks": 3300,
+  "example_curves": 5,
+  "power_lower_factor_at_10_percent": 1.1338644950197752
+}

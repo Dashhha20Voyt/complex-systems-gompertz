@@ -1,0 +1,31 @@
+{
+  "theorems": [
+    "partialExp_ge_one",
+    "partialExp_le_exp",
+    "partialExp_succ",
+    "partialExp_hasDerivAt",
+    "thresholdSurvival_pos",
+    "thresholdSurvival_hasDerivAt",
+    "finite_survival_hasDerivAt",
+    "finite_hazard_quotient",
+    "normalized_hazard",
+    "finite_gompertz_error",
+    "hazard_envelope",
+    "nonlinear_budget",
+    "critical_shift",
+    "critical_budget",
+    "critical_curvature",
+    "critical_stationary_root"
+  ],
+  "count": 16,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "no_sorry": true,
+  "target_build_passed": true,
+  "all_axioms_passed": true,
+  "source_sha256": "523f03a97632b8892528015a3e426f9908376fbcaf5c1ff285ab856a4cc76c78",
+  "scope": "Finite Poisson survival calculus and error bounds; resource algebra. Global ODE arguments are not formalized."
+}

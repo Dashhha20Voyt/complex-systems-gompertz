@@ -1,0 +1,445 @@
+{
+  "mole": {
+    "name": "Naked mole-rat",
+    "latin": "Heterocephalus glaber",
+    "art": "mole",
+    "entry": 0.5013698630136987,
+    "start": "Adult entry at day 183",
+    "env": "Captive colonies",
+    "groups": [
+      {
+        "name": "Full 2021 record",
+        "s": [
+          1.0,
+          0.968766080799626,
+          0.9420107694101213,
+          0.913650413832924,
+          0.8919446354480218,
+          0.8693323959159414,
+          0.8476370093666552,
+          0.8352326794734863,
+          0.8216252502581246,
+          0.810580926920121,
+          0.7972991805894788,
+          0.7824448051108353,
+          0.7693117729047475,
+          0.7626503101256491,
+          0.751280700185935,
+          0.7464647982616661,
+          0.7406330420252468,
+          0.7406330420252468,
+          0.6957959895927461,
+          0.6837995070135608,
+          0.6662661863209054
+        ],
+        "note": "6,893 animals reached day 183. Survival starts just before that day’s events. Kaplan–Meier estimates count recorded deaths and right-censor departures. The figure shows 20 adult years of a record extending beyond 30.",
+        "predictions": [],
+        "counts": [
+          6893,
+          5831,
+          4569,
+          3355,
+          2496,
+          1950,
+          1707,
+          1478,
+          1350,
+          1164,
+          881,
+          561,
+          374,
+          214,
+          184,
+          143,
+          84,
+          74,
+          58,
+          39,
+          27
+        ]
+      }
+    ],
+    "links": [
+      [
+        "Study and supplement",
+        "https://doi.org/10.1007/s11357-024-01201-4"
+      ],
+      [
+        "Individual records",
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11336006.1/11357_2024_1201_MOESM4_ESM.xlsx"
+      ]
+    ]
+  },
+  "mouse": {
+    "name": "House mouse",
+    "latin": "Mus musculus",
+    "art": "mouse",
+    "entry": 0.4931506849315068,
+    "start": "Diet starts at day 180",
+    "env": "DRiDO laboratory diets",
+    "groups": [
+      {
+        "name": "40% calorie restriction",
+        "s": [
+          1.0,
+          0.9061612544758614,
+          0.6077910853191748
+        ],
+        "note": "182 female mice. Each forecast withheld one enrollment cohort at a time. This diet has 12 evaluable folds. The observations are pooled Kaplan–Meier estimates. A plotted year is 365 days.",
+        "predictions": [
+          {
+            "name": "Early frailty",
+            "s": [
+              1.0,
+              0.9546904131579992,
+              0.8258992122794743
+            ],
+            "detail": "Frailty slopes set the time scale. Control deaths in training cohorts set the baseline curve."
+          },
+          {
+            "name": "Median lifespan",
+            "s": [
+              1.0,
+              0.9304664766942221,
+              0.6678235712771019
+            ],
+            "detail": "Training-cohort deaths set both the time scale and the control survival curve."
+          }
+        ],
+        "counts": null
+      },
+      {
+        "name": "20% calorie restriction",
+        "s": [
+          1.0,
+          0.8782579573961107,
+          0.5269547744376665
+        ],
+        "note": "157 female mice. Each forecast withheld one enrollment cohort at a time. This diet has 10 evaluable folds. The observations are pooled Kaplan–Meier estimates. A plotted year is 365 days.",
+        "predictions": [
+          {
+            "name": "Early frailty",
+            "s": [
+              1.0,
+              0.9866283993037211,
+              0.9464903796293067
+            ],
+            "detail": "Frailty slopes set the time scale. Control deaths in training cohorts set the baseline curve."
+          },
+          {
+            "name": "Median lifespan",
+            "s": [
+              1.0,
+              0.9094291770156984,
+              0.4962690024248179
+            ],
+            "detail": "Training-cohort deaths set both the time scale and the control survival curve."
+          }
+        ],
+        "counts": null
+      },
+      {
+        "name": "One fasting day per week",
+        "s": [
+          1.0,
+          0.8452279635258356,
+          0.4072772902253141
+        ],
+        "note": "188 female mice. Each forecast withheld one enrollment cohort at a time. This diet has 12 evaluable folds. The observations are pooled Kaplan–Meier estimates. A plotted year is 365 days.",
+        "predictions": [
+          {
+            "name": "Early frailty",
+            "s": [
+              1.0,
+              0.6526648368200534,
+              0.0984131703601626
+            ],
+            "detail": "Frailty slopes set the time scale. Control deaths in training cohorts set the baseline curve."
+          },
+          {
+            "name": "Median lifespan",
+            "s": [
+              1.0,
+              0.8885741883643478,
+              0.4600653507564625
+            ],
+            "detail": "Training-cohort deaths set both the time scale and the control survival curve."
+          }
+        ],
+        "counts": null
+      },
+      {
+        "name": "Two fasting days per week",
+        "s": [
+          1.0,
+          0.8721806765559419,
+          0.4227133340363148
+        ],
+        "note": "190 female mice. Each forecast withheld one enrollment cohort at a time. This diet has 12 evaluable folds. The observations are pooled Kaplan–Meier estimates. A plotted year is 365 days.",
+        "predictions": [
+          {
+            "name": "Early frailty",
+            "s": [
+              1.0,
+              0.9308953428822049,
+              0.7388921835887449
+            ],
+            "detail": "Frailty slopes set the time scale. Control deaths in training cohorts set the baseline curve."
+          },
+          {
+            "name": "Median lifespan",
+            "s": [
+              1.0,
+              0.8880442447761221,
+              0.4493299523618637
+            ],
+            "detail": "Training-cohort deaths set both the time scale and the control survival curve."
+          }
+        ],
+        "counts": null
+      },
+      {
+        "name": "Unrestricted food",
+        "s": [
+          1.0,
+          0.8450272220532181,
+          0.2960286446683246
+        ],
+        "note": "188 female mice. Each forecast withheld one enrollment cohort at a time. This diet has 12 evaluable folds. The observations are pooled Kaplan–Meier estimates. A plotted year is 365 days.",
+        "predictions": [
+          {
+            "name": "Early frailty",
+            "s": [
+              1.0,
+              0.845139542610512,
+              0.2961184551753012
+            ],
+            "detail": "Frailty slopes set the time scale. Control deaths in training cohorts set the baseline curve."
+          },
+          {
+            "name": "Median lifespan",
+            "s": [
+              1.0,
+              0.845139542610512,
+              0.2961184551753012
+            ],
+            "detail": "Training-cohort deaths set both the time scale and the control survival curve."
+          }
+        ],
+        "counts": null
+      }
+    ],
+    "links": [
+      [
+        "DRiDO measurements",
+        "https://doi.org/10.6084/m9.figshare.24600255"
+      ]
+    ]
+  },
+  "deer": {
+    "name": "Mule deer",
+    "latin": "Odocoileus hemionus",
+    "art": "deer",
+    "entry": 6.5,
+    "start": "Estimated entry age 6½ years",
+    "env": "Wild winter ranges",
+    "groups": [
+      {
+        "name": "All recorded snow conditions",
+        "s": [
+          1.0,
+          0.7673076923076922,
+          0.4220192307692308,
+          0.23445512820512826
+        ],
+        "note": "Female deer, entry age estimated from teeth. Winter snow is compared with earlier years. Survival follows the study’s censoring rules, including capture-related exclusions. Display stops before fewer than five deer remain at risk.",
+        "predictions": [
+          {
+            "name": "Jackson sheep",
+            "s": [
+              1.0,
+              0.8424447866586539,
+              0.6753493088942307,
+              0.5622981144831731
+            ],
+            "detail": "Earlier bighorn fat changes drive the model from the deer’s measured winter fat to depletion. No deer deaths set its coefficients."
+          },
+          {
+            "name": "Whiskey–Dubois sheep",
+            "s": [
+              1.0,
+              0.9239548903245193,
+              0.8591637244591346,
+              0.8042039137620193
+            ],
+            "detail": "Earlier bighorn fat changes drive the model from the deer’s measured winter fat to depletion. No deer deaths set its coefficients."
+          }
+        ],
+        "counts": [
+          26,
+          18,
+          9,
+          5
+        ]
+      },
+      {
+        "name": "Snow above historical median",
+        "s": [
+          1.0,
+          0.7619047619047618,
+          0.42328042328042326,
+          0.26455026455026454
+        ],
+        "note": "Female deer, entry age estimated from teeth. Winter snow is compared with earlier years. Survival follows the study’s censoring rules, including capture-related exclusions. Display stops before fewer than five deer remain at risk.",
+        "predictions": [
+          {
+            "name": "Jackson sheep",
+            "s": [
+              1.0,
+              0.815185546875,
+              0.6238664899553571,
+              0.49666922433035715
+            ],
+            "detail": "Earlier bighorn fat changes drive the model from the deer’s measured winter fat to depletion. No deer deaths set its coefficients."
+          },
+          {
+            "name": "Whiskey–Dubois sheep",
+            "s": [
+              1.0,
+              0.9081275576636905,
+              0.8355305989583334,
+              0.7773204985119048
+            ],
+            "detail": "Earlier bighorn fat changes drive the model from the deer’s measured winter fat to depletion. No deer deaths set its coefficients."
+          }
+        ],
+        "counts": [
+          21,
+          16,
+          8,
+          5
+        ]
+      }
+    ],
+    "links": [
+      [
+        "Target records",
+        "https://zenodo.org/records/14218251"
+      ]
+    ]
+  },
+  "flower": {
+    "name": "Narrow-leaved coneflower",
+    "latin": "Echinacea angustifolia",
+    "art": "flower",
+    "entry": 0,
+    "start": "Entry at germination",
+    "env": "Minnesota prairie sites",
+    "groups": [
+      {
+        "name": "2007 germination cohort",
+        "s": [
+          1.0,
+          0.7435897435897436,
+          0.4188034188034188,
+          0.3162393162393162
+        ],
+        "note": "Seedlings followed in Minnesota tallgrass prairie. Counts are individuals alive at the annual field census. Juvenile age and calendar year advance together within a cohort.",
+        "predictions": [],
+        "counts": [
+          117,
+          87,
+          49,
+          37
+        ]
+      },
+      {
+        "name": "2009 germination cohort · 6 matched sites",
+        "s": [
+          1.0,
+          0.8695652173913043,
+          0.782608695652174,
+          0.6086956521739131
+        ],
+        "note": "Seedlings followed in Minnesota tallgrass prairie. Counts are individuals alive at the annual field census. Juvenile age and calendar year advance together within a cohort.",
+        "predictions": [
+          {
+            "name": "Year-three bounds",
+            "bounds": [
+              0.7461175910790462,
+              0.7565574720670082
+            ],
+            "at": 3,
+            "detail": "Only year three was withheld. Years one and two of this cohort and site/year effects from other cohorts set the model bounds. These are possible model values, not confidence limits."
+          }
+        ],
+        "counts": [
+          46,
+          40,
+          36,
+          28
+        ]
+      },
+      {
+        "name": "2010 germination cohort · 4 matched sites",
+        "s": [
+          1.0,
+          0.8888888888888888,
+          0.7407407407407407,
+          0.6296296296296297
+        ],
+        "note": "Seedlings followed in Minnesota tallgrass prairie. Counts are individuals alive at the annual field census. Juvenile age and calendar year advance together within a cohort.",
+        "predictions": [
+          {
+            "name": "Year-three bounds",
+            "bounds": [
+              0.4553575218892554,
+              0.7256951366412392
+            ],
+            "at": 3,
+            "detail": "Only year three was withheld. Years one and two of this cohort and site/year effects from other cohorts set the model bounds. These are possible model values, not confidence limits."
+          }
+        ],
+        "counts": [
+          27,
+          24,
+          20,
+          17
+        ]
+      },
+      {
+        "name": "2012 germination cohort · 7 matched sites",
+        "s": [
+          1.0,
+          0.6805555555555556,
+          0.4722222222222222,
+          0.3472222222222222
+        ],
+        "note": "Seedlings followed in Minnesota tallgrass prairie. Counts are individuals alive at the annual field census. Juvenile age and calendar year advance together within a cohort.",
+        "predictions": [
+          {
+            "name": "Year-three bounds",
+            "bounds": [
+              0.24320038419754392,
+              0.41982398343521987
+            ],
+            "at": 3,
+            "detail": "Only year three was withheld. Years one and two of this cohort and site/year effects from other cohorts set the model bounds. These are possible model values, not confidence limits."
+          }
+        ],
+        "counts": [
+          72,
+          49,
+          34,
+          25
+        ]
+      }
+    ],
+    "links": [
+      [
+        "Field study",
+        "https://doi.org/10.1002/ecy.4331"
+      ]
+    ]
+  }
+}

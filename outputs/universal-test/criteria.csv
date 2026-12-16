@@ -1,0 +1,4 @@
+domain,calibration,beats_age,matches_local,direction
+tree,False,False,False,True
+mouse,False,True,False,True
+human,False,True,False,True

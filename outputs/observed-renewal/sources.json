@@ -1,0 +1,30 @@
+{
+  "OR_TREE.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/OR_TREE.zip",
+    "9ad87f7eda75573b88fda2dbe05f88fe3a89f6b083e8dcbf40166103d2fd5b93"
+  ],
+  "OR_PLOT.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/OR_PLOT.zip",
+    "2231dad52cd4f3526d4bc8bddb2e2063b55a4b7d81ba6421a522b9990b8033f7"
+  ],
+  "WA_TREE.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/WA_TREE.zip",
+    "674fbdefc64d130ffbe66c2841fe1428666b8b475cb6699beab6b1d34524fc7b"
+  ],
+  "WA_PLOT.zip": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/WA_PLOT.zip",
+    "2bba192a91ab093cc33679533a4f4fd1841d15cbda07013388e517dc819eddee"
+  ],
+  "species13.csv": [
+    "https://apps.fs.usda.gov/fia/datamart/CSV/REF_SPECIES.csv",
+    "55a996b9431f6108dcfff395d3547e3ef36ea7cdde47144f8a73f1f2a24002eb"
+  ],
+  "mouse12b.zip": [
+    "https://codeload.github.com/Kane-Lab-ISB/Frailty-association-with-age-and-lifespan-across-mice-strains/zip/refs/heads/main",
+    "de7e7b5f5d161b58b8b22d1c6b500fda1728f526b10ed2fe204d27e4580d68e8"
+  ],
+  "pbcseq.csv": [
+    "https://vincentarelbundock.github.io/Rdatasets/csv/survival/pbcseq.csv",
+    "03aca2f2e449c388b14ec130383654a09d91240f85f935ce364d206c8e848aed"
+  ]
+}

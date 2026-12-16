@@ -1,0 +1,26 @@
+NV baseline 14065 linked eligible status counts {1: 4457, 2: 340, 0: 171} duplicate links 0
+UT baseline 23779 linked eligible status counts {1: 10246, 2: 1269, 0: 757} duplicate links 0
+AZ baseline 26864 linked eligible status counts {1: 11507, 2: 1485, 0: 709} duplicate links 0
+mouse ranges -25.244000000000028 825.756 0.0 0.675
+mouse id conflicts 0
+G early censor 0
+H early censor 0
+                     id      y                        age            
+                nunique   size   sum      mean        min         max
+domain group                                                         
+human  G           2732   2732   103  0.037701  40.000000   79.000000
+       H           3035   3035   132  0.043493  40.000000   79.000000
+mouse  cohort1       45    174    28  0.160920   1.056810    2.491444
+       cohort10       6     35     4  0.114286   0.999973    2.249966
+       cohort13      60    340    75  0.220588   1.188227    2.943190
+       cohort14      37    205    28  0.136585   0.999984    2.499959
+       cohort16      35     35     6  0.171429   1.642710    1.642710
+       cohort3       60    271   100  0.369004   1.796030    3.195072
+       cohort4       49    116    35  0.301724   1.908077    2.581123
+       cohort6      101    277    89  0.321300   1.472964    2.713210
+       cohort7       78    250    47  0.188000   0.517454    2.012320
+       cohort8       57    218    48  0.220183   1.499975    2.749955
+       cohort9       48    271    53  0.195572   1.327858    2.748802
+tree   AZ         10676  10676  1212  0.113526   3.000000  500.000000
+       NV          4797   4797   340  0.070878   6.000000  608.000000
+       UT          9663   9663  1077  0.111456   5.000000  664.000000

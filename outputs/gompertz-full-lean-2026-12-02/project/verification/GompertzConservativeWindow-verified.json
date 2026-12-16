@@ -1,0 +1,11 @@
+{
+  "sha256": "f8fb4a0255f9cb6b283793b76f260556975d4e8b0572b6398996b3117c9c8b57",
+  "theorems": [
+    "exposure_upper",
+    "conservative_window"
+  ],
+  "count": 2,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T14:11:07.538055"
+}

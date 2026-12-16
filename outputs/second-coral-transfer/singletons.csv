@@ -1,0 +1,4 @@
+treatment,predicted,weeks,week_labels,n1,n2,d1,d2,plugs1,plugs2,trays,observed,conditional_ci_lo,conditional_ci_hi
+Control,0.2476486312967664,0,,,,,,,,,,,
+1 Feed,0.2476486312967664,3,15|18|19,22.0,4.0,7.0,0.0,11.0,3.0,6.0,0.33999999999999997,-0.9372997440226836,0.8217055990507576
+2 Feed,0.2476486312967664,0,,,,,,,,,,,

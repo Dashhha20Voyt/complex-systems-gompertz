@@ -1,0 +1,21 @@
+site,threshold,stage,dynamic,future_risk,initial,future_mix
+C,seedling,Seedling,,1.0,0.0,0.0
+C,seedling,Juvenile (< 25 cm),0.0,0.0,0.0,0.0
+C,seedling,Small vegetative (< 39 cm),0.0,0.25,0.0,0.087
+C,seedling,Large vegetative,0.0,0.05900000000000005,0.0,0.13
+C,seedling,Reproductive,0.0,0.028999999999999915,1.0,0.783
+C,small_vegetative_or_lower,Seedling,,1.0,0.0,0.0
+C,small_vegetative_or_lower,Juvenile (< 25 cm),1.0,0.0,0.0,0.0
+C,small_vegetative_or_lower,Small vegetative (< 39 cm),0.182,0.25,0.0,0.087
+C,small_vegetative_or_lower,Large vegetative,0.15384615384615383,0.05900000000000005,0.0,0.13
+C,small_vegetative_or_lower,Reproductive,0.06693306693306693,0.028999999999999915,1.0,0.783
+D,seedling,Seedling,0.0,0.692,0.0,0.0
+D,seedling,Juvenile (< 25 cm),0.0,0.357,0.0,0.0
+D,seedling,Small vegetative (< 39 cm),0.0,0.11699999999999999,0.0,0.14285714285714285
+D,seedling,Large vegetative,0.0,0.06800000000000006,0.0,0.4285714285714286
+D,seedling,Reproductive,0.0,0.11099999999999999,1.0,0.4285714285714286
+D,small_vegetative_or_lower,Seedling,1.0,0.692,0.0,0.0
+D,small_vegetative_or_lower,Juvenile (< 25 cm),1.0,0.357,0.0,0.0
+D,small_vegetative_or_lower,Small vegetative (< 39 cm),0.8534303534303534,0.11699999999999999,0.0,0.14285714285714285
+D,small_vegetative_or_lower,Large vegetative,0.2707292707292707,0.06800000000000006,0.0,0.4285714285714286
+D,small_vegetative_or_lower,Reproductive,0.25,0.11099999999999999,1.0,0.4285714285714286

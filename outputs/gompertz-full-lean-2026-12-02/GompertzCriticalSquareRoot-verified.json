@@ -1,0 +1,11 @@
+{
+  "sha256": "d8a1a44a8d634f13a0f55688be4e89c1555380060c6a9668aa1d08557eec5a06",
+  "theorems": [
+    "critical_square_root_of_escape",
+    "critical_square_root"
+  ],
+  "count": 2,
+  "all_axioms_standard": true,
+  "build_passed": true,
+  "date": "2026-12-02T13:35:34.216259"
+}

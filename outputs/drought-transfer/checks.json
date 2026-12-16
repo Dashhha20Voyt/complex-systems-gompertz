@@ -1,0 +1,9 @@
+{
+  "target_trees": 234,
+  "site_level_gain": -0.004997758456554762,
+  "fine_mesh_checks": 48,
+  "max_absolute_probability_difference": 1.2617722182639568e-06,
+  "station_files_verified": 17,
+  "dry_calendar_rows_verified": 1944,
+  "original_predictions_sha256": "dcf6bafe70e3f4409b96d2a13e5ff8d02e2d85f73f1ba7f18fc300c9dc6d864a"
+}

@@ -1,0 +1,5 @@
+Lean and mathlib v4.24.0
+SHA256 491ae1dea3bc16b0810ee5814ab732a45be6074a0a00d7b8159491e17ffd26ec
+Exit 0
+'Reserve.finiteSurvivalTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reserve.compressionError' depends on axioms: [propext, Classical.choice, Quot.sound]
