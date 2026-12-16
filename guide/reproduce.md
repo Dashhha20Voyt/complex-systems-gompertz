@@ -3,7 +3,7 @@
 ## What can be run immediately
 
 1. Clone the repository or download its source ZIP. Run commands from its root unless a study protocol says otherwise.
-2. With Python 3.10 or later, run **python scripts/verify_results.py**. No packages or downloads are required. The script recomputes the mathematical examples; for empirical slides it reads deposited tables and checks the specified rows against the values reported to the audience.
+2. With Python 3.10 or later, run **python scripts/verify_results.py**. No packages or downloads are required. The script recomputes the mathematical examples; for empirical results it reads deposited tables and checks the specified rows against the values in the report.
 3. Open **docs/report.html** in a browser to change the wiring, allocation of repair, regime and species. The black dot on the phase diagram represents a parameter choice. Switches in circuit diagrams represent component failures. The species comparison retains its original age origins and environments.
 
 ## Mathematical examples
@@ -14,7 +14,7 @@
 
 **Phase sketch.** x′=s+(β−δ−γ)x describes damage input, propagation, repair and healthy growth dilution. The biological closure h=νxᵏ is explicit. With s=0 and positive initial burden and propagation surplus, mortality is exactly Gompertz in this reduced model. With positive influx and a propagation surplus, exponential dominance can create an approximately Gompertzian interval. With balanced rates and zero initial burden, linear burden produces Weibull survival of shape k+1. Negative surplus gives convergence to an equilibrium and the starting burden sets the initial direction. Extending rare-loss kinetics to very high burden is an additional assumption.
 
-**Selection of survivors.** The current hazard is the survivor-weighted mean of lethal exit rates. Consequently a declining population hazard can reflect changing survivor composition, even without improvement within any individual. The three-switch example in slide 13 supplies a different limitation: equality of marginal and pairwise risks does not determine the lethal joint outcome.
+**Selection of survivors.** The current hazard is the survivor-weighted mean of lethal exit rates. Consequently a declining population hazard can reflect changing survivor composition, even without improvement within any individual. The three-switch example in the interactive report supplies a different limitation: equality of marginal and pairwise risks does not determine the lethal joint outcome.
 
 ## Refit an empirical study
 
@@ -27,13 +27,13 @@ For theory, see [the first-passage Lean package](../outputs/lean-fpt/) and the [
 ## Interpreting numbers
 
 - **Forecast** means calculated under the source-data restriction named in the protocol. Some baseline curves use deaths from other cohorts or donor species. Only tests that withheld all target-species deaths are described as such.
-- **Observed** can be a Kaplan–Meier estimate, a census fraction, digitized trajectory continuation or a fixed-window event count. The slide-evidence guide states which one.
+- **Observed** can be a Kaplan–Meier estimate, a census fraction, digitized trajectory continuation or a fixed-window event count. The report and study protocols identify the endpoint.
 - **Time** can be age from birth, years since cohort entry, days since diet change, time after movement loss, or cell divisions. An unknown germination age is never inferred merely from time after the second census.
 - **Effect and error** use percentage points for absolute differences in probabilities. An age slope, a risk ratio and a Brier score have different units.
 - **Environments** such as laboratory, food, calendar period, scanner, field plot or captivity remain part of the relevant comparison. Residual differences between environments limit attribution.
 
 ## File inventory and source rights
 
-The table dictionary lists columns in the original order; study protocols define local variables and denominators. Source-register entries are locators extracted from scripts and reports, including studies screened during the project. Inclusion in that register does not certify replication, license or relevance to a particular slide. Use the curated slide guide for evidence supporting public claims.
+The table dictionary lists columns in the original order; study protocols define local variables and denominators. Source-register entries are locators extracted from scripts and reports, including studies screened during the project. Inclusion in that register does not certify replication or license. Follow each study’s protocol and result tables to check individual claims.
 
 The release redistributes project calculations and documented results. Original papers, third-party raw files and participant-level datasets remain available on the terms set by their providers. Historical caches and duplicate rendered packages are inventoried separately from the release materials.
